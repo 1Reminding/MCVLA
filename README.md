@@ -28,3 +28,5 @@
 ## 入口
 
 - [领域调研（2026-11-17）](docs/survey_20261117.md)
+- [信用分配设计 v1（当前方案）](docs/credit_design_v1_20261117.md)
+- [数据设计草案 v0（已被 v1 部分取代）](docs/credit_data_design_20261117.md)
