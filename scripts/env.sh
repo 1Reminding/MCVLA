@@ -10,7 +10,7 @@ export GROW_ROOT="$MCVLA_ROOT/third_party/GROW"
 export OPENHA_ROOT="$GROW_ROOT/third_party/OpenHA"
 
 export MINESTUDIO_DIR="$MCVLA_ROOT/runtime/minestudio"
-export PATH="$PY_ENV/bin:$V2A_RENDER/usr/bin:$JAVA_HOME/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+export PATH="$MCVLA_ROOT/scripts/bin:$PY_ENV/bin:$V2A_RENDER/usr/bin:$JAVA_HOME/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 export PYTHONPATH="$MCVLA_ROOT:$GROW_ROOT:$OPENHA_ROOT"
 unset PYTHONHOME
 export PYTHONDONTWRITEBYTECODE=1
