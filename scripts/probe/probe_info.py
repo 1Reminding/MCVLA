@@ -153,7 +153,7 @@ def run_task(task_name, args, bridge, mapper, transformer, out_root):
         if step % args.voxel_every == 0 or step == 1:
             rec["voxels"] = to_jsonable(info.get("voxels"), max_list=100000)
         log.write(json.dumps(rec, ensure_ascii=False) + "\n")
-        if step % args.frame_every == 0 or gui != prev_gui or (gui and step % 5 == 0):
+        if step % args.frame_every == 0 or gui != prev_gui or (gui and (args.gui_every_step or step % 5 == 0)):
             pov = info.get("pov")
             if isinstance(pov, np.ndarray):
                 Image.fromarray(pov).save(out / "frames" / f"{step:04d}.jpg", quality=85)
@@ -183,7 +183,10 @@ def main():
     p.add_argument("--gpu-mem", type=float, default=0.3)
     p.add_argument("--max-model-len", type=int, default=8192)
     p.add_argument("--frame-every", type=int, default=10)
-    p.add_argument("--voxel-every", type=int, default=10)
+    p.add_argument("--voxel-every", type=int, default=1)
+    p.add_argument("--voxel-box", default="-6,6,-3,3,-6,6")
+    p.add_argument("--repeat", type=int, default=1)
+    p.add_argument("--gui-every-step", action="store_true")
     a = p.parse_args()
 
     from jarvisvla.evaluate.openha_eval import build_parser, create_runtime_components, ensure_openha_importable, expand_task_patterns
@@ -197,9 +200,9 @@ def main():
         "--temperature", "1", "--history_num", "0", "--action-chunk-len", "4",
         "--use-keyboard", "--no-record-video",
     ])
-    args.voxel_every, args.frame_every = a.voxel_every, a.frame_every
+    args.voxel_every, args.frame_every, args.gui_every_step = a.voxel_every, a.frame_every, a.gui_every_step
 
-    install_probe_callback(mobs_box=[-16, 16, -8, 8, -16, 16], voxel_box=[-3, 3, -2, 2, -3, 3])
+    install_probe_callback(mobs_box=[-16, 16, -8, 8, -16, 16], voxel_box=[int(v) for v in a.voxel_box.split(",")])
     patch_vllm(a.gpu_mem, a.max_model_len)
 
     from openagents.envs.tasks.task_manager import get_available_tasks
@@ -218,8 +221,9 @@ def main():
     bridge, mapper, transformer = create_runtime_components(args)
     results = []
     for t in chosen:
+      for rep in range(a.repeat):
         try:
-            results.append(run_task(t, args, bridge, mapper, transformer, out_root))
+            results.append(run_task(t, args, bridge, mapper, transformer, out_root / f"rep{rep}"))
         except Exception as e:  # 单个任务失败不影响其他任务
             import traceback
             traceback.print_exc()
