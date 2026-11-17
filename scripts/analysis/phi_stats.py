@@ -159,7 +159,11 @@ def main():
             w.writerow({**r, "info": json.dumps(r["info"])})
     np.savez_compressed(out / "phi_arrays.npz", **{k.replace("/", "|"): v for k, v in arrays.items()})
 
-    import matplotlib
+    print(json.dumps(summary, indent=1))
+    try:
+        import matplotlib
+    except ImportError:
+        return  # 远端环境没有 matplotlib：用 scripts/analysis/plot_phi.py 在本地画
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
@@ -175,7 +179,6 @@ def main():
     axes[0].set_ylabel("Φ")
     fig.tight_layout()
     fig.savefig(out / "phi_curves.png", dpi=110)
-    print(json.dumps(summary, indent=1))
 
 
 if __name__ == "__main__":
