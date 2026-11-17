@@ -1,0 +1,16 @@
+# 大文件只在本地或远端各自保存，不进 git
+paper/*.pdf
+assets/
+outputs/
+runs/
+wandb/
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
