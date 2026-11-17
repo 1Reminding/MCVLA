@@ -12,7 +12,7 @@ for i in $(seq 0 15); do
   mkdir -p "$O/w$i"
   CUDA_VISIBLE_DEVICES=$g setsid nohup python -u scripts/probe/probe_info.py \
     --tasks "$tasks" --out "$O/w$i" --repeat 4 --gui-every-step --max-steps 600 \
-    --gpu-mem 0.3 --voxel-box "-8,8,-4,4,-8,8" > "$O/w$i/run.log" 2>&1 < /dev/null &
+    --gpu-mem 0.3 --voxel-box=-8,8,-4,4,-8,8 > "$O/w$i/run.log" 2>&1 < /dev/null &
   sleep 3
 done
 echo "launched 16 workers"
