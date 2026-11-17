@@ -182,15 +182,38 @@ def decode_attack(rows, mapper, transformer) -> np.ndarray:
     return np.array(out)
 
 
-# ---------------------------------------------------------------- 各任务族
-def phi_mine(rows, target: str, attack: np.ndarray, t_break: dict) -> tuple[np.ndarray, np.ndarray, dict]:
+# ---------------------------------------------------------------- 各任务族：先算分量，再按权重组合
+# 每个 components_* 返回 dict：分量数组（长度 T）、done（布尔数组）、phase（离散阶段）、diag（诊断量）
+DEFAULT_WEIGHTS = {
+    "mine": {"seen": 0.1, "approach": 0.3, "aim": 0.1, "prog": 0.5},
+    "kill": {"hit": 0.9, "health": 0.1},
+    "craft": {"station": 0.2, "grid": 0.6, "res": 0.2},
+    "smelt": {"station": 0.2, "inp": 0.25, "fuel": 0.25, "arrow": 0.2, "res": 0.1},
+}
+
+
+def combine(fam: str, comp: dict, weights: dict | None = None) -> np.ndarray:
+    w = (weights or DEFAULT_WEIGHTS)[fam]
+    tot = sum(w.values()) or 1.0
+    phi = sum(w[k] * comp[k] for k in w) / tot
+    if fam in ("craft", "smelt"):
+        # 单帧解析噪声（光标遮挡、悬停高亮）会让 Φ 跳动：5 帧滑动中值去掉孤立跳变
+        phi = median_filter(phi, GUI_SMOOTH)
+    phi = phi * PRE_DONE_CAP
+    phi[comp["done"]] = 1.0
+    return phi
+
+
+def components_mine(rows, target: str, attack: np.ndarray, t_break: dict) -> dict:
     targets = {target}
     T = len(rows)
-    phi, phase = np.zeros(T), np.zeros(T, dtype=int)
+    c = {k: np.zeros(T) for k in ("seen", "approach", "aim", "prog")}
+    phase = np.zeros(T, dtype=int)
     counter, cur_cell, vmap = 0, None, {}
     prev_cell, prev_counter = None, 0
     broke_at = None
-    break_counts = []
+    break_counts, interrupted = [], []
+    tb = t_break.get(target, 20.0)
     for i, r in enumerate(rows):
         if r.get("voxels") is not None:
             vmap = voxel_map(r["voxels"])
@@ -200,36 +223,55 @@ def phi_mine(rows, target: str, attack: np.ndarray, t_break: dict) -> tuple[np.n
         nt = nearest_target(pos, vmap, targets) if vmap else None
         aim = hit is not None and hit.block in targets
         cell = (hit.cell[0] + fx, hit.cell[1] + fy, hit.cell[2] + fz) if aim else None
+        # 检测真实破坏：上一步攻击中的目标方块这一步消失
+        broke_now = False
+        if i and prev_cell is not None:
+            rel = (prev_cell[0] - fx, prev_cell[1] - fy, prev_cell[2] - fz)
+            in_box = abs(rel[0]) <= 7 and abs(rel[1]) <= 3 and abs(rel[2]) <= 7
+            if in_box and vmap.get(rel) not in targets:
+                broke_now = True
+                if broke_at is None:
+                    broke_at = i
+                break_counts.append(prev_counter)
         # 破坏进度：对同一方块持续攻击才累积，中断或换方块就清零（MC 机制）
         if aim and attack[i]:
+            if cell != cur_cell and counter > 0 and not broke_now:
+                interrupted.append(counter)
             counter = counter + 1 if cell == cur_cell else 1
             cur_cell = cell
         else:
+            if counter > 0 and not broke_now:
+                interrupted.append(counter)
             counter, cur_cell = 0, None
-        # 检测真实破坏：上一步瞄准的目标方块这一步消失
-        if i and broke_at is None and prev_cell is not None:
-            rel = (prev_cell[0] - fx, prev_cell[1] - fy, prev_cell[2] - fz)
-            in_box = abs(rel[0]) <= 5 and abs(rel[1]) <= 2 and abs(rel[2]) <= 5
-            if in_box and vmap.get(rel) not in targets:
-                broke_at = i
-                break_counts.append(prev_counter)
         prev_cell, prev_counter = (cell if aim and attack[i] else None), counter
-        tb = t_break.get(target, 20.0)
         seen = nt is not None
-        approach = min(1.0, max(0.0, (D_MAX - nt[0]) / (D_MAX - REACH))) if seen else 0.0
-        phi[i] = 0.1 * seen + 0.3 * approach + 0.1 * aim + 0.5 * min(1.0, counter / tb)
+        c["seen"][i] = seen
+        c["approach"][i] = min(1.0, max(0.0, (D_MAX - nt[0]) / (D_MAX - REACH))) if seen else 0.0
+        c["aim"][i] = aim
+        c["prog"][i] = min(1.0, counter / tb)
         phase[i] = 3 if aim else (2 if seen and nt[0] <= REACH else (1 if seen else 0))
-    stat_done = done_mask(stat_series(rows, "mine_block", targets))
-    # 只有统计确认成功时，才用射线检测到的破坏时刻（更精确）提前完成点
-    if broke_at is not None and stat_done.any() and broke_at < int(np.argmax(stat_done)):
-        stat_done[broke_at:] = True
-    phi *= PRE_DONE_CAP
-    phi[stat_done] = 1.0
-    phase[stat_done] = 9
-    return phi, phase, {"break_counts": break_counts}
+    done = done_mask(stat_series(rows, "mine_block", targets))
+    if broke_at is not None and done.any() and broke_at < int(np.argmax(done)):
+        done[broke_at:] = True
+    phase[done] = 9
+    # 挖错方块：mine_block 统计里非目标方块的增量
+    wrong = 0
+    for i in range(1, T):
+        a = rows[i - 1]["stats_nonzero"].get("mine_block") or {}
+        b = rows[i]["stats_nonzero"].get("mine_block") or {}
+        wrong += sum(max(0, b[k] - a.get(k, 0)) for k in b if k not in targets)
+    pre = ~done
+    c.update(done=done, phase=phase, diag={
+        "break_counts": break_counts,
+        "attack_bursts_interrupted": sum(1 for x in interrupted if x >= 2),
+        "wasted_attack_steps": int(sum(x for x in interrupted if x >= 2)),
+        "wrong_block_breaks": int(wrong),
+        "frac_target_unseen": float((c["seen"][pre] == 0).mean()) if pre.any() else 0.0,
+    })
+    return c
 
 
-def phi_kill(rows, target: str) -> tuple[np.ndarray, np.ndarray, dict]:
+def components_kill(rows, target: str) -> dict:
     T = len(rows)
     weapon = (rows[0].get("equipped_items") or {}).get("mainhand", {}).get("type", "air")
     dmg = WEAPON_DMG.get(weapon, 1)
@@ -238,29 +280,32 @@ def phi_kill(rows, target: str) -> tuple[np.ndarray, np.ndarray, dict]:
     mine = stat_series(rows, "mine_block")
     hits = np.zeros(T)
     for i in range(1, T):
-        hit = use[i] > use[i - 1] and not mine[i] > mine[i - 1]
-        hits[i] = hits[i - 1] + hit
+        hits[i] = hits[i - 1] + (use[i] > use[i - 1] and not mine[i] > mine[i - 1])
     health = np.array([float(r["health"] or 0) for r in rows])
     if EVENT_LAG:
         health = np.concatenate([health[EVENT_LAG:], np.repeat(health[-1:], EVENT_LAG)])
-    phi = 0.9 * np.minimum(1.0, hits / need) + 0.1 * health / 20.0
-    phase = hits.astype(int)
     done = done_mask(stat_series(rows, "kill_entity", {target}))
-    phi *= PRE_DONE_CAP
-    phi[done] = 1.0
+    phase = hits.astype(int)
     phase[done] = 99
-    return phi, phase, {"weapon": weapon, "need_hits": need, "hits": int(hits[-1])}
+    first_hit = int(np.argmax(hits > 0)) if hits[-1] > 0 else None
+    return {"hit": np.minimum(1.0, hits / need), "health": health / 20.0, "done": done, "phase": phase,
+            "diag": {"weapon": weapon, "need_hits": need, "hits": int(hits[-1]),
+                     "health_lost": float(20 - health.min()),
+                     "first_hit_step": first_hit,
+                     "hits_ge_need_but_alive": bool(hits[-1] >= need and not done.any())}}
 
 
-def phi_gui(rows, target: str, recipes: list[Recipe], frames: dict, is_smelt: bool):
+def components_gui(rows, target: str, recipes: list, frames: dict, is_smelt: bool) -> dict:
     """frames: step -> RGB ndarray（缺失的步沿用上一次解析）。"""
     T = len(rows)
     bank = gp.IconBank()
-    phi, phase = np.zeros(T), np.zeros(T, dtype=int)
+    keys = ("station", "inp", "fuel", "arrow", "res") if is_smelt else ("station", "grid", "res")
+    c = {k: np.zeros(T) for k in keys}
+    gui_open, wrong_station, recipe_book = np.zeros(T, bool), np.zeros(T, bool), np.zeros(T, bool)
+    phase = np.zeros(T, dtype=int)
     needs_3x3 = any(r.kind == "shaped" and (r.h > 2 or r.w > 2) for r in recipes) or \
         any(r.kind == "shapeless" and len(r.ingredients) > 4 for r in recipes)
     last = None
-    layouts = []
     for i, r in enumerate(rows):
         img = frames.get(r["step"])
         if img is not None:
@@ -268,35 +313,48 @@ def phi_gui(rows, target: str, recipes: list[Recipe], frames: dict, is_smelt: bo
         elif not r["isGuiOpen"]:
             last = None
         p = last
-        layouts.append(p["layout"] if p else None)
         if p is None:
             continue
+        gui_open[i] = True
+        recipe_book[i] = p["recipe_book"]
         if is_smelt:
-            ok_station = p["layout"] == "furnace"
-            if not ok_station:
+            if p["layout"] != "furnace":
+                wrong_station[i] = True
                 continue
             ing = recipes[0].ingredients[0] if recipes else {}
             inp = ing_ok(ing, p.get("input", "empty"))
             fuel = p.get("fuel", "empty")
             fuel_ok = fuel not in ("empty", "unknown") and is_fuel(fuel)
-            arrow = p.get("arrow_progress", 0.0) if (inp and fuel_ok) else 0.0
-            phi[i] = 0.2 + 0.25 * inp + 0.25 * fuel_ok + 0.2 * arrow + 0.1 * p["result_filled"]
+            c["station"][i], c["inp"][i], c["fuel"][i] = 1, inp, fuel_ok
+            c["arrow"][i] = p.get("arrow_progress", 0.0) if (inp and fuel_ok) else 0.0
+            c["res"][i] = p["result_filled"]
             phase[i] = 1 + inp + 2 * fuel_ok + 4 * p["result_filled"]
         else:
             if p["layout"] == "furnace" or (p["layout"] == "inventory" and needs_3x3):
-                continue  # 开错工作站：Φ=0
+                wrong_station[i] = True
+                continue
             g = grid_progress(p["grid"], p["grid_shape"], [x for x in recipes if x.kind != "smelting"])
-            res = p["result_filled"] and g > 0
-            phi[i] = 0.2 + 0.6 * g + 0.2 * res
-            n_ok = int(round(g * 10))
-            phase[i] = 1 + n_ok + 20 * res
-    # 单帧解析噪声（光标遮挡图标、悬停高亮）会让 Φ 在相邻帧间跳动：用 5 帧滑动中值去掉孤立跳变
-    phi = median_filter(phi, GUI_SMOOTH)
+            c["station"][i], c["grid"][i] = 1, g
+            c["res"][i] = p["result_filled"] and g > 0
+            phase[i] = 1 + int(round(g * 10)) + 20 * c["res"][i]
     done = done_mask(stat_series(rows, "craft_item", {target}))
-    phi *= PRE_DONE_CAP
-    phi[done] = 1.0
     phase[done] = 99
-    return phi, phase, {"layouts": layouts}
+    pre = ~done
+    n_pre = max(int(pre.sum()), 1)
+    diag = {"frac_no_gui": float((~gui_open & pre).sum() / n_pre),
+            "frac_wrong_station": float((wrong_station & pre).sum() / n_pre),
+            "frac_recipe_book": float((recipe_book & pre).sum() / n_pre)}
+    if is_smelt:
+        ok = c["inp"].astype(bool) & c["fuel"].astype(bool)
+        diag["first_loaded_step"] = int(np.argmax(ok)) if ok.any() else None
+        diag["steps_result_ready_before_done"] = int((c["res"].astype(bool) & pre).sum())
+    else:
+        sm = median_filter(c["grid"], GUI_SMOOTH)
+        diag["steps_grid_complete_before_done"] = int(((sm >= 0.999) & pre).sum())
+        diag["grid_regressions"] = int(sum(1 for i in range(1, T) if pre[i] and sm[i] < sm[i - 1] - 0.05))
+        diag["max_grid"] = float(sm[pre].max()) if pre.any() else 1.0
+    c.update(done=done, phase=phase, diag=diag)
+    return c
 
 
 # ---------------------------------------------------------------- 片段

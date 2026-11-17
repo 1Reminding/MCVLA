@@ -20,7 +20,7 @@ for ax, fam in zip(axes, fams):
     for r in rows:
         if r["fam"] != fam:
             continue
-        y = arr[f"{fam}|{r['task']}|{r['rep']}"]
+        y = arr[r["rep"].replace("/", "|")]
         ok = r["success"] == "True"
         ax.plot(np.arange(len(y)), y, lw=1.0, ls="-" if ok else "--",
                 color="#1b7f5a" if ok else "#c0392b", alpha=0.7)
