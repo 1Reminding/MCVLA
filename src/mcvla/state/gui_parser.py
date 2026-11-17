@@ -63,9 +63,11 @@ def slot_frame_ok(g: np.ndarray, o: tuple[int, int], xy: tuple[int, int]) -> boo
     h, w = g.shape[:2]
     if x < 1 or y < 1 or x + 17 > w or y + 17 > h:
         return False
-    top, left = g[y - 1, x - 1: x + 16].mean(), g[y - 1: y + 16, x - 1].mean()
-    bottom, right = g[y + 16, x: x + 17].mean(), g[y: y + 17, x + 16].mean()
-    return top < 110 and left < 110 and bottom > 200 and right > 200
+    # 物品数量数字画在格子右下角并带阴影，会盖住本格的右/下边框以及右侧、下方格子的左/上边框的后半段。
+    # 所以只用上边框的左段和左边框的上段（数字永远碰不到），再要求格子外侧是界面底色（亮灰）。
+    top, left = g[y - 1, x - 1: x + 6].mean(), g[y - 1: y + 6, x - 1].mean()
+    outside = g[y - 2, x - 1: x + 6].mean() if y >= 2 else 255.0
+    return top < 110 and left < 110 and outside > 120
 
 
 def _layout_slots(name: str) -> list[tuple[int, int]]:
