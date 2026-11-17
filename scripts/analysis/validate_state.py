@@ -106,7 +106,8 @@ def check_gui(d, rows, report):
             key = "NO_GUI"
         else:
             layouts[(parsed["layout"], parsed["recipe_book"])] += 1
-            a, b = gp.inventory_visible_check(img, r["inventory"], gp.detect(img)[1])
+            o = gp.origin(img, parsed["recipe_book"])
+            a, b = gp.inventory_visible_check(img, r["inventory"], o)
             ok, tot = ok + a, tot + b
             key = json.dumps({k: v for k, v in parsed.items() if k not in ("arrow_progress", "score")})
         if not seq or seq[-1][1] != key:

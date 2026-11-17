@@ -52,14 +52,17 @@ def origin(img: np.ndarray, shifted: bool = False) -> tuple[int, int]:
     return (w - GUI_W) // 2 + (RECIPE_BOOK_SHIFT if shifted else 0), (h - GUI_H) // 2
 
 
-def slot_frame_ok(img: np.ndarray, o: tuple[int, int], xy: tuple[int, int]) -> bool:
-    """格子边框：上边、左边是深灰 (55)，下边、右边是白色 (255)。与格子里放了什么无关。"""
+def gray(img: np.ndarray) -> np.ndarray:
+    return img.astype(np.float32).mean(axis=2) if img.ndim == 3 else img.astype(np.float32)
+
+
+def slot_frame_ok(g: np.ndarray, o: tuple[int, int], xy: tuple[int, int]) -> bool:
+    """格子边框：上边、左边是深灰 (55)，下边、右边是白色 (255)。与格子里放了什么无关。g 为灰度图。"""
     ox, oy = o
     x, y = ox + xy[0], oy + xy[1]
-    h, w = img.shape[:2]
+    h, w = g.shape[:2]
     if x < 1 or y < 1 or x + 17 > w or y + 17 > h:
         return False
-    g = img.astype(np.float32).mean(axis=2)
     top, left = g[y - 1, x - 1: x + 16].mean(), g[y - 1: y + 16, x - 1].mean()
     bottom, right = g[y + 16, x: x + 17].mean(), g[y: y + 17, x + 16].mean()
     return top < 110 and left < 110 and bottom > 200 and right > 200
@@ -78,14 +81,15 @@ def detect(img: np.ndarray, min_score: float = 0.8):
     打分：背包 36 格 + 该布局的专属格子中，边框特征成立的比例。返回 (layout, origin, score) 或 None。
     """
     best = None
+    g = gray(img)
     for shifted in (False, True):
         o = origin(img, shifted)
-        inv = [slot_frame_ok(img, o, xy) for xy in INVENTORY_SLOTS.values()]
+        inv = [slot_frame_ok(g, o, xy) for xy in INVENTORY_SLOTS.values()]
         inv_score = sum(inv) / len(inv)
         if inv_score < min_score:
             continue
         for name in LAYOUTS:
-            own = [slot_frame_ok(img, o, xy) for xy in _layout_slots(name)]
+            own = [slot_frame_ok(g, o, xy) for xy in _layout_slots(name)]
             s = sum(own) / len(own)
             # 专属格子分数相同时，格子更多的布局更具体（3x3 优先于 2x2 子集不会出现，因为坐标不同）
             if best is None or s > best[2] + 1e-9:
