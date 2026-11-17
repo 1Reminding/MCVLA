@@ -19,6 +19,7 @@ from mcvla.state import gui_parser as gp
 from mcvla.state.raycast import REACH, nearest_target, raycast, voxel_map
 
 EVENT_LAG = 4
+PRE_DONE_CAP = 0.95  # 未完成时 Φ 的上限，Φ=1 只留给真正完成
 D_MAX = 9.0  # voxels 观测范围（水平 ±6）内的最远距离
 
 # ---------------------------------------------------------------- 游戏常量
@@ -213,6 +214,7 @@ def phi_mine(rows, target: str, attack: np.ndarray, t_break: dict) -> tuple[np.n
     # 只有统计确认成功时，才用射线检测到的破坏时刻（更精确）提前完成点
     if broke_at is not None and stat_done.any() and broke_at < int(np.argmax(stat_done)):
         stat_done[broke_at:] = True
+    phi *= PRE_DONE_CAP
     phi[stat_done] = 1.0
     phase[stat_done] = 9
     return phi, phase, {"break_counts": break_counts}
@@ -235,6 +237,7 @@ def phi_kill(rows, target: str) -> tuple[np.ndarray, np.ndarray, dict]:
     phi = 0.9 * np.minimum(1.0, hits / need) + 0.1 * health / 20.0
     phase = hits.astype(int)
     done = done_mask(stat_series(rows, "kill_entity", {target}))
+    phi *= PRE_DONE_CAP
     phi[done] = 1.0
     phase[done] = 99
     return phi, phase, {"weapon": weapon, "need_hits": need, "hits": int(hits[-1])}
@@ -279,6 +282,7 @@ def phi_gui(rows, target: str, recipes: list[Recipe], frames: dict, is_smelt: bo
             n_ok = int(round(g * 10))
             phase[i] = 1 + n_ok + 20 * res
     done = done_mask(stat_series(rows, "craft_item", {target}))
+    phi *= PRE_DONE_CAP
     phi[done] = 1.0
     phase[done] = 99
     return phi, phase, {"layouts": layouts}

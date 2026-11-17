@@ -107,9 +107,16 @@ def crop(img: np.ndarray, xy: tuple[int, int], o: tuple[int, int] | None = None)
     return img[oy + y: oy + y + 16, ox + x: ox + x + 16].astype(np.float32)
 
 
-def is_empty(patch: np.ndarray, tol: float = 14.0) -> bool:
-    """空格子是均匀的 (139,139,139)。JPEG 压缩会带来少量噪声，用均值偏差判断。"""
-    return float(np.abs(patch - SLOT_BG).mean()) < tol
+def is_empty(patch: np.ndarray) -> bool:
+    """空格子是均匀的灰色：平时 (139,139,139)，鼠标悬停时叠一层半透明白色后约为 197。
+
+    物品图标的像素方差很大，所以用「低方差 + 均值接近这两种底色」判断，兼容 JPEG 噪声。
+    """
+    g = patch.mean(axis=2) if patch.ndim == 3 else patch
+    if float(g.std()) > 9.0:
+        return False
+    m = float(g.mean())
+    return abs(m - 139) < 14 or abs(m - 197) < 14
 
 
 class IconBank:
@@ -167,8 +174,9 @@ def parse(img: np.ndarray, bank: IconBank, inventory: dict | None = None) -> dic
         ox, oy = o
         x, y, w, h = lay["arrow"]
         reg = img[oy + y: oy + y + h, ox + x: ox + x + w].astype(np.float32)
-        # 进度箭头填充部分是白色，未填充是灰色轮廓：按列统计白色像素比例
-        white_cols = (reg.mean(axis=2) > 200).any(axis=0)
+        # 已烧制的部分是纯白箭头（≈255），未烧制部分是界面底色 198 上的灰色轮廓。
+        # 一列里有至少 3 个近白像素才算填充，避免 JPEG 噪声。
+        white_cols = ((reg.mean(axis=2) > 240).sum(axis=0) >= 3)
         out["arrow_progress"] = float(white_cols.mean())
     return out
 
