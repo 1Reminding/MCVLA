@@ -103,6 +103,8 @@ def main():
                 continue
             summ = json.load(open(d / "summary.json"))
             task = summ["task"]
+            if ":" not in task:
+                continue  # 自定义任务（如 "craft item crafting_table"）不在四个任务族里
             fam, target = task.split(":", 1)
             fam = {"mine_block": "mine", "kill_entity": "kill"}.get(fam, fam)
             if fam == "craft_item":
