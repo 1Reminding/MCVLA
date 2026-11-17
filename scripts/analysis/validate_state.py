@@ -29,30 +29,41 @@ def diff_stats(prev, cur, key):
     return {k: b[k] - a.get(k, 0) for k in b if b[k] - a.get(k, 0) > 0}
 
 
+def abs_cells(r, vmap):
+    fx, fy, fz = (math.floor(r["player_pos"][k]) for k in ("x", "y", "z"))
+    return {(x + fx, y + fy, z + fz): b for (x, y, z), b in vmap.items()}
+
+
 def check_mine(d, rows, report):
+    """破坏时刻 = 上一步准星命中的方块在这一步从 voxels 消失；再看 mine_block 统计晚了几步。"""
     target = d.name.split("_", 2)[-1]
-    events, ok = 0, 0
-    trace = []
-    last_vmap = {}
-    hits = {}
+    breaks = []  # (step, block)
+    prev = None
     for r in rows:
-        if r.get("voxels") is not None:
-            last_vmap = voxel_map(r["voxels"])
-        h = raycast(r["player_pos"], last_vmap) if last_vmap else None
-        hits[r["step"]] = h
+        if r.get("voxels") is None:
+            prev = None
+            continue
+        vmap = voxel_map(r["voxels"])
+        cur = {"abs": abs_cells(r, vmap), "hit": raycast(r["player_pos"], vmap), "pos": r["player_pos"]}
+        if prev and prev["hit"]:
+            fx, fy, fz = (math.floor(prev["pos"][k]) for k in ("x", "y", "z"))
+            c = prev["hit"].cell
+            a = (c[0] + fx, c[1] + fy, c[2] + fz)
+            if cur["abs"].get(a) != prev["hit"].block:
+                breaks.append((r["step"], prev["hit"].block))
+        prev = cur
+    stat_events = []
     for i in range(1, len(rows)):
-        mined = diff_stats(rows[i - 1]["stats_nonzero"], rows[i]["stats_nonzero"], "mine_block")
-        for blk in mined:
-            events += 1
-            prev_hits = [hits.get(rows[i]["step"] - k) for k in (1, 2, 3)]
-            got = [h.block for h in prev_hits if h]
-            match = blk in got
-            ok += int(match)
-            trace.append(f"    step {rows[i]['step']}: mined {blk}; raycast t-1..t-3 = {got} -> {'OK' if match else 'MISS'}")
-    nt = [nearest_target(r["player_pos"], voxel_map(r["voxels"]), {target}) for r in rows if r.get("voxels")]
-    seen = sum(x is not None for x in nt)
-    report.append(f"  [ray] mine events {ok}/{events} matched; target {target} within voxel box on {seen}/{len(nt)} steps")
-    report.extend(trace[:8])
+        for blk in diff_stats(rows[i - 1]["stats_nonzero"], rows[i]["stats_nonzero"], "mine_block"):
+            stat_events.append((rows[i]["step"], blk))
+    matched, lags = 0, []
+    for s, blk in stat_events:
+        cands = [bs for bs, bb in breaks if bb == blk and 0 <= s - bs <= 15]
+        if cands:
+            matched += 1
+            lags.append(s - max(cands))
+    report.append(f"  [ray] stat mine events {matched}/{len(stat_events)} explained by a raycast-target disappearing "
+                  f"(lag steps {lags}); raycast breaks={breaks[:6]}{'...' if len(breaks) > 6 else ''}")
 
 
 def check_kill(d, rows, report):
@@ -74,30 +85,37 @@ def check_kill(d, rows, report):
                   f"{(round(min(all_d), 2), round(float(np.median(all_d)), 2), round(max(all_d), 2)) if all_d else None}")
 
 
-def check_gui(d, rows, report, layout):
+def check_gui(d, rows, report):
     bank = gp.IconBank()
     frames = {int(p.stem): p for p in (d / "frames").glob("*.jpg")}
     ok = tot = 0
+    flag_disagree = n_frames = 0
+    layouts = Counter()
     seq = []
     craft_step = None
     for i, r in enumerate(rows):
-        if i and diff_stats(rows[i - 1]["stats_nonzero"], r["stats_nonzero"], "craft_item") and craft_step is None:
+        if i and craft_step is None and diff_stats(rows[i - 1]["stats_nonzero"], r["stats_nonzero"], "craft_item"):
             craft_step = r["step"]
-        if not r["isGuiOpen"] or r["step"] not in frames:
+        if r["step"] not in frames:
             continue
         img = np.asarray(Image.open(frames[r["step"]]).convert("RGB"))
-        inv = r["inventory"]
-        a, b = gp.inventory_visible_check(img, inv)
-        ok, tot = ok + a, tot + b
-        bank.harvest(img, inv)
-        parsed = gp.parse(img, layout, bank)
-        key = json.dumps({k: v for k, v in parsed.items() if k != "arrow_progress"})
+        parsed = gp.parse(img, bank, r["inventory"])
+        n_frames += 1
+        flag_disagree += int((parsed is not None) != bool(r["isGuiOpen"]))
+        if parsed is None:
+            key = "NO_GUI"
+        else:
+            layouts[(parsed["layout"], parsed["recipe_book"])] += 1
+            a, b = gp.inventory_visible_check(img, r["inventory"], gp.detect(img)[1])
+            ok, tot = ok + a, tot + b
+            key = json.dumps({k: v for k, v in parsed.items() if k not in ("arrow_progress", "score")})
         if not seq or seq[-1][1] != key:
-            seq.append((r["step"], key, parsed.get("arrow_progress")))
-    report.append(f"  [gui] layout={layout} inventory-slot visibility agreement {ok}/{tot} "
-                  f"({ok / max(tot, 1):.3f}); craft event at step {craft_step}; templates={sorted(bank.bank)}")
-    for s, k, arrow in seq[:25]:
-        report.append(f"    step {s}: {k}" + (f" arrow={arrow:.2f}" if arrow is not None else ""))
+            seq.append((r["step"], key))
+    report.append(f"  [gui] layouts={dict(layouts)} slot agreement {ok}/{tot} ({ok / max(tot, 1):.3f}); "
+                  f"isGuiOpen vs image disagree {flag_disagree}/{n_frames}; craft event step {craft_step}; "
+                  f"templates={sorted(bank.bank)}")
+    for s, k in seq[:30]:
+        report.append(f"    step {s}: {k}")
 
 
 def main(root):
@@ -115,10 +133,7 @@ def main(root):
             elif name.startswith("kill_entity"):
                 check_kill(d, rows, report)
             else:
-                # 熔炼任务在探测时单独放在 smelt 目录；需要工作台的合成任务会把 0 号槽设为禁用
-                forbidden = cfg.get("callback", {}).get("init_inventory", {}).get("forbidden_slots", [])
-                layout = "furnace" if "smelt" in d.parts else ("crafting_table" if 0 in forbidden else "inventory")
-                check_gui(d, rows, report, layout)
+                check_gui(d, rows, report)
         except Exception as e:  # noqa: BLE001
             report.append(f"  ERROR {e!r}")
     print("\n".join(report))

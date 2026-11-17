@@ -44,13 +44,59 @@ _MASK = np.ones((16, 16), dtype=bool)
 _MASK[8:, 6:] = False
 
 
-def origin(img: np.ndarray) -> tuple[int, int]:
+RECIPE_BOOK_SHIFT = 77  # 1.16：打开配方书后容器界面右移 77 像素（GUI 缩放 1）
+
+
+def origin(img: np.ndarray, shifted: bool = False) -> tuple[int, int]:
     h, w = img.shape[:2]
-    return (w - GUI_W) // 2, (h - GUI_H) // 2
+    return (w - GUI_W) // 2 + (RECIPE_BOOK_SHIFT if shifted else 0), (h - GUI_H) // 2
 
 
-def crop(img: np.ndarray, xy: tuple[int, int]) -> np.ndarray:
-    ox, oy = origin(img)
+def slot_frame_ok(img: np.ndarray, o: tuple[int, int], xy: tuple[int, int]) -> bool:
+    """格子边框：上边、左边是深灰 (55)，下边、右边是白色 (255)。与格子里放了什么无关。"""
+    ox, oy = o
+    x, y = ox + xy[0], oy + xy[1]
+    h, w = img.shape[:2]
+    if x < 1 or y < 1 or x + 17 > w or y + 17 > h:
+        return False
+    g = img.astype(np.float32).mean(axis=2)
+    top, left = g[y - 1, x - 1: x + 16].mean(), g[y - 1: y + 16, x - 1].mean()
+    bottom, right = g[y + 16, x: x + 17].mean(), g[y: y + 17, x + 16].mean()
+    return top < 110 and left < 110 and bottom > 200 and right > 200
+
+
+def _layout_slots(name: str) -> list[tuple[int, int]]:
+    lay = LAYOUTS[name]
+    pts = list(lay.get("grid", []))
+    pts += [lay[k] for k in ("input", "fuel") if k in lay]
+    return pts
+
+
+def detect(img: np.ndarray, min_score: float = 0.8):
+    """判断当前画面是否显示容器界面、是哪种、是否因配方书偏移。
+
+    打分：背包 36 格 + 该布局的专属格子中，边框特征成立的比例。返回 (layout, origin, score) 或 None。
+    """
+    best = None
+    for shifted in (False, True):
+        o = origin(img, shifted)
+        inv = [slot_frame_ok(img, o, xy) for xy in INVENTORY_SLOTS.values()]
+        inv_score = sum(inv) / len(inv)
+        if inv_score < min_score:
+            continue
+        for name in LAYOUTS:
+            own = [slot_frame_ok(img, o, xy) for xy in _layout_slots(name)]
+            s = sum(own) / len(own)
+            # 专属格子分数相同时，格子更多的布局更具体（3x3 优先于 2x2 子集不会出现，因为坐标不同）
+            if best is None or s > best[2] + 1e-9:
+                best = (name, o, s)
+    if best is None or best[2] < min_score:
+        return None
+    return best
+
+
+def crop(img: np.ndarray, xy: tuple[int, int], o: tuple[int, int] | None = None) -> np.ndarray:
+    ox, oy = o if o is not None else origin(img)
     x, y = xy
     return img[oy + y: oy + y + 16, ox + x: ox + x + 16].astype(np.float32)
 
@@ -67,13 +113,13 @@ class IconBank:
         self.bank: dict[str, list[np.ndarray]] = {}
         self.max_per_item = max_per_item
 
-    def harvest(self, img: np.ndarray, inventory: dict) -> int:
+    def harvest(self, img: np.ndarray, inventory: dict, o: tuple[int, int]) -> int:
         n = 0
         for key, stack in inventory.items():
             t = stack.get("type", "none")
             if t in ("none", "air") or key not in INVENTORY_SLOTS:
                 continue
-            p = crop(img, INVENTORY_SLOTS[key])
+            p = crop(img, INVENTORY_SLOTS[key], o)
             if is_empty(p):
                 continue  # 被光标遮挡或渲染延迟
             lst = self.bank.setdefault(t, [])
@@ -94,18 +140,25 @@ class IconBank:
         return best
 
 
-def parse(img: np.ndarray, layout: str, bank: IconBank) -> dict:
+def parse(img: np.ndarray, bank: IconBank, inventory: dict | None = None) -> dict | None:
+    """检测界面并解析；没有界面时返回 None。传入 inventory 时顺便补充图标模板。"""
+    det = detect(img)
+    if det is None:
+        return None
+    layout, o, score = det
+    if inventory is not None:
+        bank.harvest(img, inventory, o)
     lay = LAYOUTS[layout]
-    out = {}
+    out = {"layout": layout, "recipe_book": o[0] != origin(img)[0], "score": round(score, 2)}
     if "grid" in lay:
-        out["grid"] = [bank.classify(crop(img, xy)) for xy in lay["grid"]]
+        out["grid"] = [bank.classify(crop(img, xy, o)) for xy in lay["grid"]]
         out["grid_shape"] = lay["grid_shape"]
     for k in ("input", "fuel"):
         if k in lay:
-            out[k] = bank.classify(crop(img, lay[k]))
-    out["result_filled"] = not is_empty(crop(img, lay["result"]))
+            out[k] = bank.classify(crop(img, lay[k], o))
+    out["result_filled"] = not is_empty(crop(img, lay["result"], o))
     if "arrow" in lay:
-        ox, oy = origin(img)
+        ox, oy = o
         x, y, w, h = lay["arrow"]
         reg = img[oy + y: oy + y + h, ox + x: ox + x + w].astype(np.float32)
         # 进度箭头填充部分是白色，未填充是灰色轮廓：按列统计白色像素比例
@@ -114,14 +167,14 @@ def parse(img: np.ndarray, layout: str, bank: IconBank) -> dict:
     return out
 
 
-def inventory_visible_check(img: np.ndarray, inventory: dict) -> tuple[int, int]:
+def inventory_visible_check(img: np.ndarray, inventory: dict, o: tuple[int, int]) -> tuple[int, int]:
     """布局自检：info 说有物品的背包槽，画面上应当非空。返回 (一致数, 总数)。"""
     ok = tot = 0
     for key, stack in inventory.items():
         if key not in INVENTORY_SLOTS:
             continue
         has = stack.get("type", "none") not in ("none", "air")
-        seen = not is_empty(crop(img, INVENTORY_SLOTS[key]))
+        seen = not is_empty(crop(img, INVENTORY_SLOTS[key], o))
         tot += 1
         ok += int(has == seen)
     return ok, tot
