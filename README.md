@@ -31,4 +31,5 @@
 - [信用分配设计 v1（当前方案）](docs/credit_design_v1_20261117.md)
 - [数据设计草案 v0（已被 v1 部分取代）](docs/credit_data_design_20261117.md)
 - [info 探测结果](docs/probe_findings_20261117.md)
+- [Φ 标注与动机统计 v2（399 条，当前版本）](docs/phi_motivation_v2_20261117.md)
 - [Φ 标注与动机统计 v1](docs/phi_motivation_v1_20261117.md)
