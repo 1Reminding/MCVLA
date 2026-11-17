@@ -271,28 +271,67 @@ def components_mine(rows, target: str, attack: np.ndarray, t_break: dict) -> dic
     return c
 
 
-def components_kill(rows, target: str) -> dict:
+# 1.16 攻击速度（次/秒）→ 冷却 tick 数 = 20 / 速度。未列出的物品按空手（4.0）。
+ATTACK_SPEED = {"wooden_sword": 1.6, "golden_sword": 1.6, "stone_sword": 1.6, "iron_sword": 1.6,
+                "diamond_sword": 1.6, "netherite_sword": 1.6, "wooden_axe": 0.8, "stone_axe": 0.8,
+                "iron_axe": 0.9, "golden_axe": 1.0, "diamond_axe": 1.0, "netherite_axe": 1.0}
+SWING_MATCH_WINDOW = 6  # 命中（对齐后的统计事件）与挥击动作之间允许的步数误差
+
+
+def components_kill(rows, target: str, attack: np.ndarray | None = None) -> dict:
+    """战斗进度 = 累计有效伤害 / 目标血量。
+
+    MC 1.16 攻击冷却：挥击时的伤害 = 基础伤害 × (0.2 + 0.8 p²)，p = 距上次挥击的 tick / 冷却时长（截断到 1）。
+    挥击 = 攻击键的上升沿（按住不放不会重复攻击实体）。命中 = 武器 use_item 增量且同一步没有挖方块。
+    不传 attack 时退化为「每次命中按满伤害」。
+    """
     T = len(rows)
     weapon = (rows[0].get("equipped_items") or {}).get("mainhand", {}).get("type", "air")
     dmg = WEAPON_DMG.get(weapon, 1)
-    need = math.ceil(MOB_HP.get(target, 20) / dmg)
+    hp = MOB_HP.get(target, 20)
+    need = math.ceil(hp / dmg)
+    cd = 20.0 / ATTACK_SPEED.get(weapon, 4.0)
     use = stat_series(rows, "use_item")
     mine = stat_series(rows, "mine_block")
+    swings = []
+    if attack is not None:
+        swings = [i for i in range(T) if attack[i] and (i == 0 or not attack[i - 1])]
     hits = np.zeros(T)
+    eff = np.zeros(T)
+    mults = []
     for i in range(1, T):
-        hits[i] = hits[i - 1] + (use[i] > use[i - 1] and not mine[i] > mine[i - 1])
+        is_hit = use[i] > use[i - 1] and not mine[i] > mine[i - 1]
+        hits[i] = hits[i - 1] + is_hit
+        add = 0.0
+        if is_hit:
+            m = 1.0
+            if swings:
+                cand = [s for s in swings if i - SWING_MATCH_WINDOW <= s <= i]
+                if cand:
+                    s = cand[-1]
+                    prev = [x for x in swings if x < s]
+                    gap = s - prev[-1] if prev else s + cd  # 第一次挥击：冷却已满
+                    p = min(1.0, (gap + 0.5) / cd)
+                    m = 0.2 + 0.8 * p * p
+            mults.append(m)
+            add = dmg * m
+        eff[i] = eff[i - 1] + add
     health = np.array([float(r["health"] or 0) for r in rows])
     if EVENT_LAG:
         health = np.concatenate([health[EVENT_LAG:], np.repeat(health[-1:], EVENT_LAG)])
     done = done_mask(stat_series(rows, "kill_entity", {target}))
-    phase = hits.astype(int)
+    hit_frac = np.minimum(1.0, eff / hp)
+    phase = np.floor(hit_frac * 4).astype(int)
     phase[done] = 99
     first_hit = int(np.argmax(hits > 0)) if hits[-1] > 0 else None
-    return {"hit": np.minimum(1.0, hits / need), "health": health / 20.0, "done": done, "phase": phase,
+    return {"hit": hit_frac, "health": health / 20.0, "done": done, "phase": phase,
             "diag": {"weapon": weapon, "need_hits": need, "hits": int(hits[-1]),
+                     "mean_cooldown_mult": float(np.mean(mults)) if mults else None,
+                     "eff_damage_frac": float(eff[-1] / hp),
                      "health_lost": float(20 - health.min()),
                      "first_hit_step": first_hit,
-                     "hits_ge_need_but_alive": bool(hits[-1] >= need and not done.any())}}
+                     "hits_ge_need_but_alive": bool(hits[-1] >= need and not done.any()),
+                     "eff_dmg_ge_hp_but_alive": bool(eff[-1] >= hp and not done.any())}}
 
 
 def components_gui(rows, target: str, recipes: list, frames: dict, is_smelt: bool) -> dict:

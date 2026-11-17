@@ -86,6 +86,7 @@ def main():
     ap.add_argument("roots", nargs="+")
     ap.add_argument("--out", default="outputs/phi_v2")
     ap.add_argument("--n-random-weights", type=int, default=30)
+    ap.add_argument("--recompute", default="", help="逗号分隔的任务族，忽略缓存重算（例如 kill）")
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -117,6 +118,10 @@ def main():
 
     cache_f = out / "components.pkl"
     cache = pickle.load(open(cache_f, "rb")) if cache_f.exists() else {}
+    redo = set(filter(None, a.recompute.split(",")))
+    for t in trajs:
+        if t["fam"] in redo:
+            cache.pop(t["key"], None)
 
     # 第一遍：挖掘任务的攻击解码 + 估计破坏所需步数
     rows_of = {}
@@ -141,7 +146,7 @@ def main():
             attack = rows_of[t["key"]][1] if t["key"] in rows_of else P.decode_attack(rows, mapper, transformer)
             c = P.components_mine(rows, t["target"], attack, t_break)
         elif t["fam"] == "kill":
-            c = P.components_kill(rows, t["target"])
+            c = P.components_kill(rows, t["target"], P.decode_attack(rows, mapper, transformer))
         else:
             if t["target"] not in recipes_cache:
                 recipes_cache[t["target"]] = P.load_recipes(os.environ["OPENHA_ROOT"], t["target"])
@@ -202,7 +207,8 @@ def main():
         return round(float(np.mean(v)), 3) if v else None
 
     diag_keys = {"mine": ["attack_bursts_interrupted", "wasted_attack_steps", "wrong_block_breaks", "frac_target_unseen"],
-                 "kill": ["hits", "need_hits", "health_lost", "hits_ge_need_but_alive"],
+                 "kill": ["hits", "need_hits", "mean_cooldown_mult", "eff_damage_frac", "health_lost",
+                          "hits_ge_need_but_alive", "eff_dmg_ge_hp_but_alive"],
                  "craft": ["frac_no_gui", "frac_wrong_station", "frac_recipe_book", "max_grid",
                            "steps_grid_complete_before_done", "grid_regressions"],
                  "smelt": ["frac_no_gui", "frac_wrong_station", "frac_recipe_book", "steps_result_ready_before_done"]}
@@ -210,6 +216,28 @@ def main():
         for ok in (True, False):
             sel = [r for r in recs if r["fam"] == fam and r["success"] == ok]
             summary["failure_modes"][f"{fam}/{'success' if ok else 'failure'}"] = {k: mean_diag(sel, k) for k in ks}
+
+    # Φ 的预测效度：截至第 t 步的最高 Φ 预测最终成败（只用 t 时尚未结束、尚未完成的轨迹）
+    def auc(pos, neg):
+        if not pos or not neg:
+            return None
+        pos, neg = np.array(pos), np.array(neg)
+        return round(float((pos[:, None] > neg[None, :]).mean() + 0.5 * (pos[:, None] == neg[None, :]).mean()), 3)
+
+    summary["predictive_auc"] = {}
+    for fam in ("all", "mine", "kill", "craft", "smelt"):
+        row = {}
+        for tt in (50, 100, 200, 300):
+            pos, neg = [], []
+            for r in recs:
+                if fam != "all" and r["fam"] != fam:
+                    continue
+                y = arrays[r["key"]]
+                if len(y) <= tt or y[tt] >= 1.0:
+                    continue
+                (pos if r["success"] else neg).append(float(y[:tt + 1].max()))
+            row[tt] = auc(pos, neg)
+        summary["predictive_auc"][fam] = row
 
     json.dump(summary, open(out / "summary.json", "w"), indent=1, default=str)
     with open(out / "trajectories.csv", "w", newline="") as f:
@@ -221,7 +249,7 @@ def main():
                         r["seg"]["neutral"], r["seg"]["regress"], round(r["step_frac"]["progress"], 3),
                         round(r["peak"], 3), round(r["final"], 3), r["after_peak"], json.dumps(r["diag"], default=str)])
     np.savez_compressed(out / "phi_arrays.npz", **{k.replace("/", "|"): v for k, v in arrays.items()})
-    print(json.dumps({k: summary[k] for k in ("success_rate_by_family", "default", "sensitivity")}, indent=1))
+    print(json.dumps({k: summary[k] for k in ("success_rate_by_family", "default", "sensitivity", "predictive_auc")}, indent=1))
 
 
 if __name__ == "__main__":
