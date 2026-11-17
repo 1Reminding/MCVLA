@@ -20,6 +20,15 @@ from mcvla.state.raycast import REACH, nearest_target, raycast, voxel_map
 
 EVENT_LAG = 4
 PRE_DONE_CAP = 0.95  # 未完成时 Φ 的上限，Φ=1 只留给真正完成
+GUI_SMOOTH = 5
+
+
+def median_filter(x: np.ndarray, k: int) -> np.ndarray:
+    if k <= 1 or len(x) < k:
+        return x
+    pad = k // 2
+    xp = np.pad(x, pad, mode="edge")
+    return np.array([np.median(xp[i:i + k]) for i in range(len(x))])
 D_MAX = 9.0  # voxels 观测范围（水平 ±6）内的最远距离
 
 # ---------------------------------------------------------------- 游戏常量
@@ -281,6 +290,8 @@ def phi_gui(rows, target: str, recipes: list[Recipe], frames: dict, is_smelt: bo
             phi[i] = 0.2 + 0.6 * g + 0.2 * res
             n_ok = int(round(g * 10))
             phase[i] = 1 + n_ok + 20 * res
+    # 单帧解析噪声（光标遮挡图标、悬停高亮）会让 Φ 在相邻帧间跳动：用 5 帧滑动中值去掉孤立跳变
+    phi = median_filter(phi, GUI_SMOOTH)
     done = done_mask(stat_series(rows, "craft_item", {target}))
     phi *= PRE_DONE_CAP
     phi[done] = 1.0
