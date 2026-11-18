@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# 建立 RL 训练用的 Python 环境：以 V2A 的 v2a-openha（torch 2.6 + vllm 0.8.5 + minestudio）为基础，
+# 用 --system-site-packages 的 venv 叠加 verl 需要的额外依赖。只写入 MCVLA/.venv-rl，不修改 V2A 的环境。
+set -euo pipefail
+ROOT=/mnt/liyang/xingqinghua/MCVLA
+BASE_PY=/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/bin/python
+VENV=$ROOT/.venv-rl
+MTRL=$ROOT/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL
+export PIP_EXTRA_INDEX_URL=""   # 服务器上 NGC 附加源无法解析，禁用
+export PIP_DISABLE_PIP_VERSION_CHECK=1
+
+if [ ! -x "$VENV/bin/python" ]; then
+  "$BASE_PY" -m venv --system-site-packages "$VENV"
+fi
+P="$VENV/bin/pip"
+"$P" install -q "transformers==4.51.1" "tensordict<=0.6.2" hydra-core codetiming torchdata liger-kernel \
+    "qwen-vl-utils[decord]" pylatexenc dill pybind11 "pyarrow>=19.0.0"
+ABI=$("$VENV/bin/python" -c "import torch;print('TRUE' if torch._C._GLIBCXX_USE_CXX11_ABI else 'FALSE')")
+FA=https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1+cu12torch2.6cxx11abi${ABI}-cp310-cp310-linux_x86_64.whl
+"$P" install -q "$FA"
+"$P" install -q --no-deps -e "$MTRL"
+"$VENV/bin/python" - <<'EOF'
+import torch, vllm, transformers, verl, flash_attn, ray, hydra, tensordict, minestudio
+print("torch", torch.__version__, "vllm", vllm.__version__, "transformers", transformers.__version__,
+      "flash_attn", flash_attn.__version__, "ray", ray.__version__, "tensordict", tensordict.__version__)
+print("verl from", verl.__file__)
+EOF
+echo SETUP_OK
