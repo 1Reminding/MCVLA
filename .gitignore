@@ -16,3 +16,6 @@ __pycache__/
 .ipynb_checkpoints/
 third_party/
 runtime/
+
+# 本地 API 凭据，绝不进 git / 不同步到远端
+API/
