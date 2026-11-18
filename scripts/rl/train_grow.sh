@@ -25,7 +25,8 @@ mkdir -p "$OUT"
 python scripts/rl/patch_mtrl.py "$MTRL" > "$OUT/patch.log"
 python scripts/rl/prepare_dummy_data.py --out "$OUT/data" --train "$N_TASKS" --val "$VAL_N" > /dev/null
 
-cd "$MTRL"
+# MTRL 会导入 OpenHA 的 system_prompt 模块，它用相对路径读取 openagents/assets/...，所以要在 OpenHA 根目录运行
+cd "$OPENHA_ROOT"
 python3 -m verl.trainer.main_ppo \
     algorithm.adv_estimator=$ADV \
     algorithm.gamma=0.995 \
