@@ -6,7 +6,9 @@ ROOT=/mnt/liyang/xingqinghua/MCVLA
 BASE_PY=/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/bin/python
 VENV=$ROOT/.venv-rl
 MTRL=$ROOT/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL
-export PIP_EXTRA_INDEX_URL=""   # 服务器上 NGC 附加源无法解析，禁用
+# 服务器的 pip 配置里有一个无法解析的 NGC 附加源：忽略配置文件，只用 PyPI
+export PIP_CONFIG_FILE=/dev/null
+export PIP_INDEX_URL=https://pypi.org/simple
 export PIP_DISABLE_PIP_VERSION_CHECK=1
 
 if [ ! -x "$VENV/bin/python" ]; then
