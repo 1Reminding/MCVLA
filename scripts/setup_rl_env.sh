@@ -15,6 +15,7 @@ if [ ! -x "$VENV/bin/python" ]; then
   "$BASE_PY" -m venv --system-site-packages "$VENV"
 fi
 P="$VENV/bin/pip"
+"$P" install -q "ray[default]==2.43.0"  # ray 2.59 需要的 opentelemetry 与 vllm 0.8.5 冲突，节点启动超时
 "$P" install -q "transformers==4.51.1" "tensordict<=0.6.2" hydra-core codetiming torchdata liger-kernel \
     "qwen-vl-utils[decord]" pylatexenc dill pybind11 "pyarrow>=19.0.0"
 ABI=$("$VENV/bin/python" -c "import torch;print('TRUE' if torch._C._GLIBCXX_USE_CXX11_ABI else 'FALSE')")
