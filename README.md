@@ -34,4 +34,5 @@
 - [Φ 标注与动机统计 v2（399 条，当前版本）](docs/phi_motivation_v2_20261117.md)
 - [Φ 三项小修与标签抽查](docs/phi_fixes_audit_20261117.md)
 - [强模型评审执行规范（给 Codex）](docs/audit_runbook_codex.md)
+- [强模型评审结果 audit_v3（Φ v1 未达标，问题清单）](docs/audit_v3_results_20261118.md)
 - [Φ 标注与动机统计 v1](docs/phi_motivation_v1_20261117.md)
