@@ -186,12 +186,17 @@ def main():
 
     # 敏感性分析：权重、阈值、片段长度
     sens = {"default": key_numbers(recs)}
-    uniform = {f: {k: 1.0 for k in w} for f, w in P.DEFAULT_WEIGHTS.items()}
+    # 正权重项改为等权；负权重项（v2 的 wrong 惩罚）保持不变
+    uniform = {f: {k: (1.0 if v > 0 else v) for k, v in w.items()} for f, w in P.DEFAULT_WEIGHTS.items()}
     sens["uniform_weights"] = key_numbers(evaluate(uniform)[0])
     rng = np.random.default_rng(0)
     rand = []
     for _ in range(a.n_random_weights):
-        w = {f: dict(zip(ws, rng.dirichlet(np.array(list(ws.values())) * 10))) for f, ws in P.DEFAULT_WEIGHTS.items()}
+        w = {}
+        for f, ws in P.DEFAULT_WEIGHTS.items():
+            pos = [k for k, v in ws.items() if v > 0]
+            draw = rng.dirichlet(np.array([ws[k] for k in pos]) * 10)
+            w[f] = {**{k: v for k, v in ws.items() if v <= 0}, **dict(zip(pos, draw))}
         rand.append(key_numbers(evaluate(w)[0]))
     sens["random_weights_range"] = {k: [round(min(x[k] for x in rand), 3), round(max(x[k] for x in rand), 3)]
                                     for k in rand[0]}
