@@ -19,3 +19,4 @@ runtime/
 
 # 本地 API 凭据，绝不进 git / 不同步到远端
 API/
+.claude/
