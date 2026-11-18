@@ -4,7 +4,7 @@
 每个片段拼成一张图：起点 | 中点 | 终点三帧（取自 _records 中逐步保存的原始 PNG），并附动作摘要。
 评审者只看到 items.jsonl（不含我们的标签）；我们的标签单独存在 key.jsonl。
 
-用法：python scripts/audit/build_audit.py --probe outputs/probe_v3 --phi outputs/phi_v2 --out outputs/audit_v3         --per-cell 25 --natural 240 --cap-per-traj 2 --seed 2
+用法：python scripts/audit/build_audit.py --probe outputs/probe_v3 --phi outputs/phi_v2 --out outputs/audit_v3         --per-cell 25 --natural-per-fam 60 --cap-per-traj 2 --seed 2
 两部分：A = 按「任务族 × Φ 标签」分层（估计精确率）；B = 按自然分布随机抽（估计整体一致率、召回率）。
 """
 import argparse
@@ -79,7 +79,7 @@ def main():
     ap.add_argument("--out", default="outputs/audit_v1")
     ap.add_argument("--per-cell", type=int, default=10)
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--natural", type=int, default=0, help="B 部分：按自然分布随机抽取的片段数")
+    ap.add_argument("--natural-per-fam", type=int, default=0, help="B 部分：每个任务族内按自然分布随机抽取的片段数")
     ap.add_argument("--cap-per-traj", type=int, default=2, help="每条轨迹最多贡献的片段数")
     a = ap.parse_args()
     out = Path(a.out)
@@ -138,12 +138,16 @@ def main():
 
     chosen = []
     # A 部分：按「任务族 × Φ 标签」分层，估计每类标签的精确率
-    for fam in ("mine", "kill", "craft", "smelt"):
-        for lab in ("progress", "neutral", "regress"):
-            chosen += take([c for c in cands if c["fam"] == fam and c["label"] == lab], a.per_cell, "A")
+    cells = [(fam, lab) for fam in ("mine", "kill", "craft", "smelt") for lab in ("progress", "neutral", "regress")]
+    # 最稀有的格子先抽，避免它们的轨迹名额被大格子占满
+    cells.sort(key=lambda fl: sum(1 for c in cands if c["fam"] == fl[0] and c["label"] == fl[1]))
+    for fam, lab in cells:
+        chosen += take([c for c in cands if c["fam"] == fam and c["label"] == lab], a.per_cell, "A")
     # B 部分：从全部候选片段中按自然分布随机抽（与 A 不重复），估计整体一致率和召回率
-    if a.natural:
-        chosen += take(cands, a.natural, "B")
+    # 每个任务族各抽 natural_per_fam 个，族内按自然分布（汇总时按任务族宏平均）
+    if a.natural_per_fam:
+        for fam in ("mine", "kill", "craft", "smelt"):
+            chosen += take([c for c in cands if c["fam"] == fam], a.natural_per_fam, "B")
     rng.shuffle(chosen)
 
     items, keys = [], []
