@@ -59,14 +59,25 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--key-file", default=str(Path(__file__).resolve().parents[2] / "API" / "APIKEY.md"))
     ap.add_argument("--limit", type=int, default=0, help="只跑前 N 条（用于连通性测试）")
+    ap.add_argument("--only-disagree", nargs=2, default=None, metavar=("JUDGE_A", "JUDGE_B"),
+                    help="只评这两个评审结果文件中标签不一致的条目（用于第三方裁决）")
     a = ap.parse_args()
     root = Path(a.audit)
     base = os.environ.get("CIYUAN_BASE_URL", "http://10.40.1.215:4407/v1").rstrip("/")
     key = load_key(a.key_file)
     short = a.model.split("/")[-1].replace(".", "_")
     out_f = root / f"judge_{short}.jsonl"
-    done = {json.loads(l)["id"] for l in open(out_f)} if out_f.exists() else set()
+    # 只有拿到有效标签的条目才算完成；失败的条目重跑时会重试（读取时以最后一条记录为准）
+    done = set()
+    if out_f.exists():
+        last = {j["id"]: j for j in map(json.loads, open(out_f))}
+        done = {i for i, j in last.items() if j.get("label") in ("PROGRESS", "NO_CHANGE", "REGRESS")}
     items = [json.loads(l) for l in open(root / "items.jsonl")]
+    if a.only_disagree:
+        ja, jb = ({j["id"]: j.get("label") for j in map(json.loads, open(root / f))} for f in a.only_disagree)
+        valid = ("PROGRESS", "NO_CHANGE", "REGRESS")
+        keep = {i for i in ja if ja[i] in valid and jb.get(i) in valid and ja[i] != jb[i]}
+        items = [it for it in items if it["id"] in keep]
     todo = [it for it in items if it["id"] not in done]
     if a.limit:
         todo = todo[: a.limit]

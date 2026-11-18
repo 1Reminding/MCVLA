@@ -33,4 +33,5 @@
 - [info 探测结果](docs/probe_findings_20261117.md)
 - [Φ 标注与动机统计 v2（399 条，当前版本）](docs/phi_motivation_v2_20261117.md)
 - [Φ 三项小修与标签抽查](docs/phi_fixes_audit_20261117.md)
+- [强模型评审执行规范（给 Codex）](docs/audit_runbook_codex.md)
 - [Φ 标注与动机统计 v1](docs/phi_motivation_v1_20261117.md)
