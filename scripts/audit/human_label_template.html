@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Φ 片段人工标注</title>
+<style>
+  :root { --fg:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7; --bg:#fafafa; --pick:#0b6bcb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.55 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color:var(--fg); background:var(--bg); }
+  header { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); padding:10px 20px; display:flex; gap:16px; align-items:center; z-index:2; }
+  header b { font-size:16px; }
+  .bar { flex:1; height:8px; background:#eee; border-radius:4px; overflow:hidden; }
+  .bar > div { height:100%; background:var(--pick); width:0; }
+  main { max-width:1960px; margin:0 auto; padding:16px 20px 60px; }
+  details { background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 16px; margin-bottom:14px; }
+  details summary { cursor:pointer; font-weight:600; }
+  details li { margin:3px 0; }
+  .meta { display:flex; flex-wrap:wrap; gap:8px 24px; margin:8px 0 10px; }
+  .meta .task { font-size:18px; font-weight:600; }
+  .meta span { color:var(--muted); }
+  img { width:100%; height:auto; border:1px solid var(--line); border-radius:6px; background:#000; image-rendering:auto; }
+  .actions { color:var(--muted); font-size:13px; margin:6px 0 12px; }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .btns button { font-size:15px; padding:9px 18px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+  .btns button.sel { background:var(--pick); color:#fff; border-color:var(--pick); }
+  .btns .nav { margin-left:auto; }
+  textarea { width:100%; height:48px; margin-top:10px; border:1px solid var(--line); border-radius:6px; padding:6px 8px; font:inherit; }
+  .done { color:#1b7f5a; font-weight:600; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 5px; font-size:12px; background:#fff; }
+</style>
+</head>
+<body>
+<header>
+  <b>Φ 片段人工标注</b>
+  <span id="pos"></span>
+  <div class="bar"><div id="prog"></div></div>
+  <span id="cnt"></span>
+  <button onclick="exportLabels()">导出结果</button>
+</header>
+<main>
+<details open>
+  <summary>标注说明（第一次请完整读一遍；之后可以折叠）</summary>
+  <ol>
+    <li>每条是智能体在 Minecraft 里执行任务时的一小段（约 0.5–1 秒），图片是这一段的 <b>起点 | 中点 | 终点</b> 三帧，下面附有这段时间按了哪些键。</li>
+    <li>问题只有一个：<b>和起点相比，终点时智能体离完成任务是更近了（推进）、差不多（没变）、还是更远了（倒退）？</b></li>
+    <li><b>算推进</b>：找到 / 走近 / 准星对准目标方块或生物；目标方块出现裂纹或被破坏；命中目标生物（目标闪红、出现伤害粒子）；打开<b>正确</b>的工作站；把<b>正确的原料按正确的形状</b>放进合成格；产物出现；熔炉输入槽放入正确物品、燃料槽放入燃料；熔炉点火、烧制箭头前进。</li>
+    <li><b>算倒退</b>：离开目标或丢失目标视野；把已经放对的原料拿出来；往格子里放错误的物品；关闭界面或打开错误的工作站；受到伤害。</li>
+    <li><b>算没变</b>：只是移动光标、浏览配方书、原地乱转，任务状态没有实质变化。</li>
+    <li><b>特别注意：配方书的「幽灵预览」</b>。缺材料时点击配方书，合成格会出现<b>红底、半透明</b>的预览物品，产物格也可能显示预览产物。这<b>不算</b>真的放进去了。判断方法：看背包里对应物品的数量有没有减少。没减少就是预览，不算推进。</li>
+    <li>熔炼任务（例如 cooked xxx、terracotta、glass、smooth xxx）需要用<b>熔炉</b>；合成任务用工作台（2×2 的小配方也可以直接在背包界面合成）。</li>
+    <li>如果三帧画面看不出来、确实无法判断，就选「不确定」，不要猜。可以在备注里写原因。</li>
+    <li>快捷键：<kbd>1</kbd> 推进，<kbd>2</kbd> 没变，<kbd>3</kbd> 倒退，<kbd>4</kbd> 不确定，<kbd>←</kbd>/<kbd>→</kbd> 上一条 / 下一条。选择后自动跳到下一条。进度自动保存在浏览器里，关掉页面再打开也不会丢。</li>
+    <li>全部标完后点右上角 <b>「导出结果」</b>，会下载 <code>human_labels.json</code>，把它放回这个文件夹即可。</li>
+  </ol>
+</details>
+
+<div class="meta">
+  <div class="task" id="task"></div>
+  <span id="len"></span>
+  <span id="where"></span>
+</div>
+<img id="img" alt="segment frames">
+<div class="actions" id="acts"></div>
+<div class="btns">
+  <button data-l="PROGRESS" onclick="setLabel('PROGRESS')">推进 <kbd>1</kbd></button>
+  <button data-l="NO_CHANGE" onclick="setLabel('NO_CHANGE')">没变 <kbd>2</kbd></button>
+  <button data-l="REGRESS" onclick="setLabel('REGRESS')">倒退 <kbd>3</kbd></button>
+  <button data-l="UNSURE" onclick="setLabel('UNSURE')">不确定 <kbd>4</kbd></button>
+  <span class="nav">
+    <button onclick="go(-1)">← 上一条</button>
+    <button onclick="go(1)">下一条 →</button>
+  </span>
+</div>
+<textarea id="note" placeholder="备注（可选）：比如为什么不确定、看到了什么" oninput="saveNote()"></textarea>
+<p id="fin"></p>
+</main>
+<script>
+const ITEMS = __ITEMS_JSON__;
+const KEY = "phi_human_labels_v1";
+let state = JSON.parse(localStorage.getItem(KEY) || "{}");
+let idx = Math.max(0, ITEMS.findIndex(it => !state[it.hid]));
+if (idx < 0) idx = 0;
+
+function render() {
+  const it = ITEMS[idx];
+  document.getElementById("task").textContent = "任务：" + it.task;
+  document.getElementById("len").textContent = it.n_steps + " 步（约 " + it.seconds + " 秒）";
+  document.getElementById("where").textContent = it.gui ? "在界面（GUI）里：鼠标移动 = 光标移动" : "在 3D 世界里：鼠标移动 = 转视角";
+  document.getElementById("img").src = it.image;
+  document.getElementById("acts").textContent = "按键：" + it.actions;
+  const s = state[it.hid] || {};
+  document.querySelectorAll(".btns button[data-l]").forEach(b => b.classList.toggle("sel", b.dataset.l === s.label));
+  document.getElementById("note").value = s.note || "";
+  const n = ITEMS.filter(x => state[x.hid] && state[x.hid].label).length;
+  document.getElementById("pos").textContent = "第 " + (idx + 1) + " / " + ITEMS.length + " 条";
+  document.getElementById("cnt").textContent = "已标 " + n;
+  document.getElementById("prog").style.width = (100 * n / ITEMS.length) + "%";
+  document.getElementById("fin").innerHTML = n === ITEMS.length ? '<span class="done">全部标完了，请点右上角「导出结果」。</span>' : "";
+}
+function persist() { localStorage.setItem(KEY, JSON.stringify(state)); }
+function setLabel(l) {
+  const it = ITEMS[idx];
+  state[it.hid] = Object.assign(state[it.hid] || {}, { label: l, t: new Date().toISOString() });
+  persist();
+  if (idx < ITEMS.length - 1) idx++;
+  render();
+}
+function saveNote() {
+  const it = ITEMS[idx];
+  state[it.hid] = Object.assign(state[it.hid] || {}, { note: document.getElementById("note").value });
+  persist();
+}
+function go(d) { idx = Math.min(ITEMS.length - 1, Math.max(0, idx + d)); render(); }
+function exportLabels() {
+  const out = ITEMS.map(it => Object.assign({ hid: it.hid }, state[it.hid] || {}));
+  const blob = new Blob([JSON.stringify(out, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "human_labels.json"; a.click();
+}
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") return;
+  const m = { "1": "PROGRESS", "2": "NO_CHANGE", "3": "REGRESS", "4": "UNSURE" };
+  if (m[e.key]) setLabel(m[e.key]);
+  if (e.key === "ArrowRight") go(1);
+  if (e.key === "ArrowLeft") go(-1);
+});
+render();
+</script>
+</body>
+</html>
