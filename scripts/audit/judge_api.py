@@ -90,6 +90,7 @@ def main():
         b64 = base64.b64encode(open(root / it["image"], "rb").read()).decode("ascii")
         text = build_prompt(it)
         last = None
+        raw, ans = None, None  # 400/401/403/404 会提前跳出循环，先初始化（Codex 执行时发现并修复）
         for attempt in range(4):
             try:
                 raw = call(base, key, a.model, b64, text, max_tokens=not a.no_max_tokens)
