@@ -129,10 +129,11 @@ def main():
         for c in pool:
             if len(got) >= n:
                 break
-            if per_traj[c["key"]] >= a.cap_per_traj or c.get("part"):
+            # 每部分分别限额：A、B 各自每条轨迹最多 cap 个片段；同一片段不会同时进入两部分
+            if per_traj[(part, c["key"])] >= a.cap_per_traj or c.get("part"):
                 continue
             c["part"] = part
-            per_traj[c["key"]] += 1
+            per_traj[(part, c["key"])] += 1
             got.append(c)
         return got
 
