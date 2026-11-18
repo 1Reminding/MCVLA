@@ -33,7 +33,7 @@ def load_key(key_file: str) -> str:
     return m.group(0)
 
 
-def call(base: str, key: str, model: str, img_b64: str, text: str, timeout: int = 150) -> str:
+def call(base: str, key: str, model: str, img_b64: str, text: str, timeout: int = 150, max_tokens: bool = True) -> str:
     body = {
         "model": model,
         "messages": [
@@ -43,8 +43,9 @@ def call(base: str, key: str, model: str, img_b64: str, text: str, timeout: int 
                 {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{img_b64}"}},
             ]},
         ],
-        "max_completion_tokens": 4096,
     }
+    if max_tokens:
+        body["max_completion_tokens"] = 4096
     req = Request(f"{base}/chat/completions", data=json.dumps(body).encode("utf-8"), method="POST",
                   headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
                            "X-Client-Request-Id": str(uuid4())})
@@ -59,6 +60,7 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--key-file", default=str(Path(__file__).resolve().parents[2] / "API" / "APIKEY.md"))
     ap.add_argument("--limit", type=int, default=0, help="只跑前 N 条（用于连通性测试）")
+    ap.add_argument("--no-max-tokens", action="store_true", help="不发送 max_completion_tokens（个别模型返回 400 时使用）")
     ap.add_argument("--only-disagree", nargs=2, default=None, metavar=("JUDGE_A", "JUDGE_B"),
                     help="只评这两个评审结果文件中标签不一致的条目（用于第三方裁决）")
     a = ap.parse_args()
@@ -90,7 +92,7 @@ def main():
         last = None
         for attempt in range(4):
             try:
-                raw = call(base, key, a.model, b64, text)
+                raw = call(base, key, a.model, b64, text, max_tokens=not a.no_max_tokens)
                 ans = parse_answer(raw)
                 break
             except HTTPError as e:

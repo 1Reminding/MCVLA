@@ -52,7 +52,7 @@
 python3 scripts/audit/judge_api.py --audit outputs/audit_v3 --model ciyuan/gpt-6.1-sol --limit 3 --workers 1
 python3 scripts/audit/judge_api.py --audit outputs/audit_v3 --model ciyuan/claude-opus-5-5 --limit 3 --workers 1
 ```
-检查 `outputs/audit_v3/judge_gpt-6_1-sol.jsonl` 和 `judge_claude-opus-5-5.jsonl`：每行的 `label` 应为 `PROGRESS` / `NO_CHANGE` / `REGRESS` 之一，`raw` 里是模型原始回复。如果 `label` 是 null，看 `reason` 和 `raw` 排查（常见原因：网关地址、key、模型名、图片过大）。冒烟测试的结果会保留，正式运行会自动跳过它们。
+检查 `outputs/audit_v3/judge_gpt-6_1-sol.jsonl` 和 `judge_claude-opus-5-5.jsonl`：每行的 `label` 应为 `PROGRESS` / `NO_CHANGE` / `REGRESS` 之一，`raw` 里是模型原始回复。如果 `label` 是 null，看 `reason` 和 `raw` 排查。常见原因：网关地址、key、模型名、图片过大。如果某个模型一直返回 `http 400`，先加 `--no-max-tokens` 再试一次（个别模型不接受 `max_completion_tokens`），并在运行日志里注明。冒烟测试的结果会保留，正式运行会自动跳过它们。
 
 **4.2 正式运行（两个主评审，全部条目）**
 ```bash
@@ -95,6 +95,15 @@ python3 scripts/audit/report.py outputs/audit_v3 \
 - 每个模型的开始和结束时间、条目数、失败和重试情况、拒答条目；
 - 4.4 的终端输出（结论部分）；
 - 任何偏离本文的操作及原因。
+
+**可选：离线自检**（不花钱、不需要 key，用来确认脚本本身没问题）：
+```bash
+T=/tmp/mcvla_audit_test; rm -rf $T; mkdir -p $T; cp outputs/audit_v3/items.jsonl outputs/audit_v3/key.jsonl $T/; ln -s $PWD/outputs/audit_v3/img $T/img
+python3 scripts/audit/mock_gateway.py --port 18999 --fail-rate 0.1 &
+CIYUAN_BASE_URL=http://127.0.0.1:18999/v1 CIYUAN_API_KEY=dummy python3 scripts/audit/judge_api.py --audit $T --model ciyuan/gpt-6.1-sol --limit 20
+kill %1
+```
+假网关返回的标签是随机的，只用于检验流程，结果不能用于分析，不要写进正式目录。
 
 ## 5. 不要做的事
 
