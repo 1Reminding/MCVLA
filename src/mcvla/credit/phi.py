@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 import numpy as np
 
 from mcvla.state import gui_parser as gp
-from mcvla.state.raycast import REACH, nearest_target, raycast, voxel_map
+from mcvla.state.raycast import REACH, eye_origin, raycast, view_dir, visible_target, voxel_map
 
 EVENT_LAG = 4
 PRE_DONE_CAP = 0.95  # 未完成时 Φ 的上限，Φ=1 只留给真正完成
@@ -184,17 +184,21 @@ def decode_attack(rows, mapper, transformer) -> np.ndarray:
 
 # ---------------------------------------------------------------- 各任务族：先算分量，再按权重组合
 # 每个 components_* 返回 dict：分量数组（长度 T）、done（布尔数组）、phase（离散阶段）、diag（诊断量）
+# v2：负权重项（wrong）表示「在错误的工作站里做了错误的操作」，允许 Φ 低于 0（解决下限效应）
 DEFAULT_WEIGHTS = {
     "mine": {"seen": 0.1, "approach": 0.3, "aim": 0.1, "prog": 0.5},
-    "kill": {"hit": 0.9, "health": 0.1},
-    "craft": {"station": 0.2, "grid": 0.6, "res": 0.2},
-    "smelt": {"station": 0.2, "inp": 0.25, "fuel": 0.25, "arrow": 0.2, "res": 0.1},
+    "kill": {"seen": 0.05, "approach": 0.15, "aim": 0.1, "hit": 0.6, "health": 0.1},
+    "craft": {"station": 0.2, "grid": 0.6, "res": 0.2, "wrong": -0.1},
+    "smelt": {"station": 0.15, "inp": 0.2, "fuel": 0.2, "lit": 0.15, "arrow": 0.2, "res": 0.1, "wrong": -0.1},
 }
+GUI_HOLD = 8  # isGuiOpen 为真但单帧检测失败（提示框遮挡等）时，沿用上一帧解析结果的最大帧数
+MOB_DMAX, MOB_REACH, MOB_AIM_DEG = 16.0, 3.0, 20.0
 
 
 def combine(fam: str, comp: dict, weights: dict | None = None) -> np.ndarray:
     w = (weights or DEFAULT_WEIGHTS)[fam]
-    tot = sum(w.values()) or 1.0
+    w = {k: v for k, v in w.items() if k in comp}
+    tot = sum(v for v in w.values() if v > 0) or 1.0
     phi = sum(w[k] * comp[k] for k in w) / tot
     if fam in ("craft", "smelt"):
         # 单帧解析噪声（光标遮挡、悬停高亮）会让 Φ 跳动：5 帧滑动中值去掉孤立跳变
@@ -220,7 +224,8 @@ def components_mine(rows, target: str, attack: np.ndarray, t_break: dict) -> dic
         pos = r["player_pos"]
         fx, fy, fz = (math.floor(pos[k]) for k in ("x", "y", "z"))
         hit = raycast(pos, vmap) if vmap else None
-        nt = nearest_target(pos, vmap, targets) if vmap else None
+        # v2：只有视线可达、在视野内的目标才算「看得见」（墙后、地下的不算）
+        nt = visible_target(pos, vmap, targets) if vmap else None
         aim = hit is not None and hit.block in targets
         cell = (hit.cell[0] + fx, hit.cell[1] + fy, hit.cell[2] + fz) if aim else None
         # 检测真实破坏：上一步攻击中的目标方块这一步消失
@@ -321,36 +326,109 @@ def components_kill(rows, target: str, attack: np.ndarray | None = None) -> dict
         health = np.concatenate([health[EVENT_LAG:], np.repeat(health[-1:], EVENT_LAG)])
     done = done_mask(stat_series(rows, "kill_entity", {target}))
     hit_frac = np.minimum(1.0, eff / hp)
+    # v2：被动生物在 info["mobs"] 里有相对坐标（敌对生物没有），用来给出接近和瞄准项
+    seen, approach, aim = np.zeros(T), np.zeros(T), np.zeros(T)
+    tname = target.replace("_", "")
+    n_with_pos = 0
+    for i, r in enumerate(rows):
+        mobs = [m for m in (r.get("mobs") or []) if tname in str(m.get("name", "")).lower().replace("_", "")]
+        if not mobs:
+            continue
+        n_with_pos += 1
+        pos = r["player_pos"]
+        d = view_dir(float(pos["pitch"]), float(pos["yaw"]))
+        best = None
+        for m in mobs:
+            vx, vy, vz = float(m["x"]), float(m["y"]) + 0.5 - 1.62, float(m["z"])
+            dist = math.sqrt(vx * vx + vy * vy + vz * vz) or 1e-6
+            ang = math.degrees(math.acos(max(-1.0, min(1.0, (vx * d[0] + vy * d[1] + vz * d[2]) / dist))))
+            if best is None or dist < best[0]:
+                best = (dist, ang)
+        dist, ang = best
+        seen[i] = ang <= 40.0
+        approach[i] = min(1.0, max(0.0, (MOB_DMAX - dist) / (MOB_DMAX - MOB_REACH)))
+        aim[i] = ang <= MOB_AIM_DEG and dist <= MOB_REACH + 2
     phase = np.floor(hit_frac * 4).astype(int)
     phase[done] = 99
     first_hit = int(np.argmax(hits > 0)) if hits[-1] > 0 else None
-    return {"hit": hit_frac, "health": health / 20.0, "done": done, "phase": phase,
+    if n_with_pos:
+        phase = phase * 10 + (aim > 0) * 2 + (approach > 0.5)
+        phase[done] = 99
+    return {"hit": hit_frac, "health": health / 20.0, "seen": seen, "approach": approach, "aim": aim,
+            "done": done, "phase": phase,
             "diag": {"weapon": weapon, "need_hits": need, "hits": int(hits[-1]),
                      "mean_cooldown_mult": float(np.mean(mults)) if mults else None,
                      "eff_damage_frac": float(eff[-1] / hp),
                      "health_lost": float(20 - health.min()),
                      "first_hit_step": first_hit,
                      "hits_ge_need_but_alive": bool(hits[-1] >= need and not done.any()),
-                     "eff_dmg_ge_hp_but_alive": bool(eff[-1] >= hp and not done.any())}}
+                     "eff_dmg_ge_hp_but_alive": bool(eff[-1] >= hp and not done.any()),
+                     "frac_steps_mob_pos": n_with_pos / max(T, 1)}}
+
+
+def _inv_counts(inv) -> dict:
+    out = {}
+    for st in (inv or {}).values():
+        t = st.get("type", "none")
+        if t not in ("none", "air"):
+            out[t] = out.get(t, 0) + int(st.get("quantity", 0))
+    return out
+
+
+def _conserve(names: list, missing: dict) -> list:
+    """背包守恒：某种物品在格子里出现的格数，不能超过它离开背包的数量（每格至少 1 个）。
+    超出的部分（以及幽灵预览、未知图标）一律按空格处理。"""
+    budget = dict(missing)
+    out = []
+    for n in names:
+        if n in ("empty", "ghost", "unknown"):
+            out.append("empty" if n != "unknown" else "unknown")
+            continue
+        if budget.get(n, 0) > 0:
+            budget[n] -= 1
+            out.append(n)
+        else:
+            out.append("empty")
+    return out
 
 
 def components_gui(rows, target: str, recipes: list, frames: dict, is_smelt: bool) -> dict:
-    """frames: step -> RGB ndarray（缺失的步沿用上一次解析）。"""
+    """frames: step -> RGB ndarray（缺失的步沿用上一次解析）。
+
+    v2 相对 v1 的改动：
+      - 幽灵配方（配方书预览）：红底格子按空格处理；
+      - 背包守恒：格子/输入槽/燃料槽里的物品必须真的离开了背包才算数，产物只在配方确实摆齐时才算；
+      - GUI 检测滞回：isGuiOpen 为真但单帧检测失败（提示框遮挡等）时，沿用上一帧结果最多 GUI_HOLD 帧；
+      - 熔炼增加「熔炉在烧」（火焰图标）；
+      - 错误工作站里放了物品 → wrong=1（负权重，允许 Φ 低于 0）。
+    """
     T = len(rows)
     bank = gp.IconBank()
-    keys = ("station", "inp", "fuel", "arrow", "res") if is_smelt else ("station", "grid", "res")
+    keys = ("station", "inp", "fuel", "lit", "arrow", "res", "wrong") if is_smelt else ("station", "grid", "res", "wrong")
     c = {k: np.zeros(T) for k in keys}
     gui_open, wrong_station, recipe_book = np.zeros(T, bool), np.zeros(T, bool), np.zeros(T, bool)
     phase = np.zeros(T, dtype=int)
     needs_3x3 = any(r.kind == "shaped" and (r.h > 2 or r.w > 2) for r in recipes) or \
         any(r.kind == "shapeless" and len(r.ingredients) > 4 for r in recipes)
-    last = None
+    last, hold = None, 0
+    base = {}  # 每种物品在背包里出现过的最大数量（基准）
+    n_ghost = 0
     for i, r in enumerate(rows):
+        inv = _inv_counts(r["inventory"])
+        for k, v in inv.items():
+            base[k] = max(base.get(k, 0), v)
+        missing = {k: base[k] - inv.get(k, 0) for k in base if base[k] - inv.get(k, 0) > 0}
         img = frames.get(r["step"])
         if img is not None:
-            last = gp.parse(img, bank, r["inventory"])
+            p_now = gp.parse(img, bank, r["inventory"])
+            if p_now is not None:
+                last, hold = p_now, 0
+            elif r["isGuiOpen"] and last is not None and hold < GUI_HOLD:
+                hold += 1
+            else:
+                last, hold = None, 0
         elif not r["isGuiOpen"]:
-            last = None
+            last, hold = None, 0
         p = last
         if p is None:
             continue
@@ -359,22 +437,30 @@ def components_gui(rows, target: str, recipes: list, frames: dict, is_smelt: boo
         if is_smelt:
             if p["layout"] != "furnace":
                 wrong_station[i] = True
+                grid = _conserve(p.get("grid", []), missing)
+                c["wrong"][i] = any(g not in ("empty", "unknown") for g in grid)
                 continue
             ing = recipes[0].ingredients[0] if recipes else {}
-            inp = ing_ok(ing, p.get("input", "empty"))
-            fuel = p.get("fuel", "empty")
-            fuel_ok = fuel not in ("empty", "unknown") and is_fuel(fuel)
-            c["station"][i], c["inp"][i], c["fuel"][i] = 1, inp, fuel_ok
-            c["arrow"][i] = p.get("arrow_progress", 0.0) if (inp and fuel_ok) else 0.0
-            c["res"][i] = p["result_filled"]
-            phase[i] = 1 + inp + 2 * fuel_ok + 4 * p["result_filled"]
+            inp_name, fuel_name = _conserve([p.get("input", "empty"), p.get("fuel", "empty")], missing)
+            inp = ing_ok(ing, inp_name)
+            fuel_ok = fuel_name not in ("empty", "unknown") and is_fuel(fuel_name)
+            lit = bool(p.get("lit")) and inp
+            c["station"][i], c["inp"][i], c["fuel"][i], c["lit"][i] = 1, inp, fuel_ok, lit
+            c["arrow"][i] = p.get("arrow_progress", 0.0) if inp and (fuel_ok or lit) else 0.0
+            c["res"][i] = p["result_filled"] and (inp or c["res"][i - 1] > 0 if i else inp)
+            phase[i] = 1 + inp + 2 * fuel_ok + 4 * lit + 8 * c["res"][i]
         else:
+            n_ghost += sum(g == "ghost" for g in p.get("grid", []))
             if p["layout"] == "furnace" or (p["layout"] == "inventory" and needs_3x3):
                 wrong_station[i] = True
+                grid = _conserve(p.get("grid", []), missing)
+                c["wrong"][i] = any(g not in ("empty", "unknown") for g in grid)
                 continue
-            g = grid_progress(p["grid"], p["grid_shape"], [x for x in recipes if x.kind != "smelting"])
+            grid = _conserve(p["grid"], missing)
+            g = grid_progress(grid, p["grid_shape"], [x for x in recipes if x.kind != "smelting"])
             c["station"][i], c["grid"][i] = 1, g
-            c["res"][i] = p["result_filled"] and g > 0
+            # 产物只在配方确实摆齐（守恒后进度满）时才算：排除幽灵预览产物
+            c["res"][i] = p["result_filled"] and g >= 0.999
             phase[i] = 1 + int(round(g * 10)) + 20 * c["res"][i]
     done = done_mask(stat_series(rows, "craft_item", {target}))
     phase[done] = 99
@@ -382,11 +468,13 @@ def components_gui(rows, target: str, recipes: list, frames: dict, is_smelt: boo
     n_pre = max(int(pre.sum()), 1)
     diag = {"frac_no_gui": float((~gui_open & pre).sum() / n_pre),
             "frac_wrong_station": float((wrong_station & pre).sum() / n_pre),
-            "frac_recipe_book": float((recipe_book & pre).sum() / n_pre)}
+            "frac_recipe_book": float((recipe_book & pre).sum() / n_pre),
+            "ghost_slot_frames": int(n_ghost)}
     if is_smelt:
         ok = c["inp"].astype(bool) & c["fuel"].astype(bool)
         diag["first_loaded_step"] = int(np.argmax(ok)) if ok.any() else None
         diag["steps_result_ready_before_done"] = int((c["res"].astype(bool) & pre).sum())
+        diag["frac_lit"] = float(c["lit"][pre].mean()) if pre.any() else 0.0
     else:
         sm = median_filter(c["grid"], GUI_SMOOTH)
         diag["steps_grid_complete_before_done"] = int(((sm >= 0.999) & pre).sum())

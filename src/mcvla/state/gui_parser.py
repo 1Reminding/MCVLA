@@ -119,6 +119,15 @@ def is_empty(patch: np.ndarray) -> bool:
     return abs(m - 139) < 14 or abs(m - 197) < 14
 
 
+def is_ghost(patch: np.ndarray) -> bool:
+    """配方书「幽灵配方」预览：缺材料时点击配方，格子背景变成偏红色（≈(179,92,92)），里面画半透明的预览物品。
+
+    用格子左上角 2x2 像素（物品图标从不画到这里）判断背景色是否偏红。
+    """
+    c = patch[1:3, 1:3].reshape(-1, 3).mean(axis=0)
+    return bool(c[0] - c[1] > 40 and c[0] - c[2] > 40)
+
+
 class IconBank:
     """按物品名存模板；用背包槽里已知物品的截图持续补充。"""
 
@@ -144,6 +153,8 @@ class IconBank:
     def classify(self, patch: np.ndarray, max_dist: float = 40.0) -> str:
         if is_empty(patch):
             return "empty"
+        if is_ghost(patch):
+            return "ghost"  # 预览物品，不是真的放进去了
         best, best_d = "unknown", max_dist
         for name, temps in self.bank.items():
             for t in temps:
@@ -169,7 +180,14 @@ def parse(img: np.ndarray, bank: IconBank, inventory: dict | None = None) -> dic
     for k in ("input", "fuel"):
         if k in lay:
             out[k] = bank.classify(crop(img, lay[k], o))
-    out["result_filled"] = not is_empty(crop(img, lay["result"], o))
+    rp = crop(img, lay["result"], o)
+    out["result_filled"] = not is_empty(rp) and not is_ghost(rp)
+    if "fuel" in lay:
+        # 熔炉燃烧时，燃料槽上方的火焰图标（56,36,14x14）是橙黄色；熄灭时是灰色
+        ox, oy = o
+        fl = img[oy + 36: oy + 50, ox + 56: ox + 70].astype(np.float32)
+        hot = (fl[..., 0] > 180) & (fl[..., 1] > 80) & (fl[..., 2] < 90)
+        out["lit"] = bool(hot.mean() > 0.04)
     if "arrow" in lay:
         ox, oy = o
         x, y, w, h = lay["arrow"]

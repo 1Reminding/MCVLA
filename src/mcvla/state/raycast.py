@@ -70,6 +70,59 @@ def raycast(pos: dict, vmap: dict, max_dist: float = REACH) -> Hit | None:
     return None
 
 
+def _first_hit_along(origin, direction, vmap, max_dist):
+    """沿任意方向做体素遍历，返回第一个非透过方块的格子坐标（没有则 None）。"""
+    ox, oy, oz = origin
+    dx, dy, dz = direction
+    cell = [math.floor(ox), math.floor(oy), math.floor(oz)]
+    step, t_max, t_delta = [], [], []
+    for o, d, c in ((ox, dx, cell[0]), (oy, dy, cell[1]), (oz, dz, cell[2])):
+        if abs(d) < 1e-12:
+            step.append(0); t_max.append(math.inf); t_delta.append(math.inf)
+        else:
+            s = 1 if d > 0 else -1
+            step.append(s)
+            t_max.append(((c + (1 if s > 0 else 0)) - o) / d)
+            t_delta.append(abs(1.0 / d))
+    t = 0.0
+    while t <= max_dist:
+        b = vmap.get(tuple(cell))
+        if b is not None and b not in PASS_THROUGH:
+            return tuple(cell)
+        i = min(range(3), key=lambda k: t_max[k])
+        t = t_max[i]
+        cell[i] += step[i]
+        t_max[i] += t_delta[i]
+    return None
+
+
+def visible_target(pos: dict, vmap: dict, targets: set[str], fov_deg: float = 40.0, max_check: int = 24):
+    """画面中「看得见」的最近目标方块：在视野锥内（与视线夹角 ≤ fov_deg），且从眼睛到方块中心的射线
+    第一个碰到的就是它（不被其他方块遮挡）。返回 (距离, 夹角, 格子) 或 None。
+
+    与只看 voxels 的 nearest_target 不同：墙后、地下的目标不算看得见。策略只看像素，
+    以可见性定义进度与它能感知到的信息一致。
+    """
+    ox, oy, oz = eye_origin(pos)
+    d = view_dir(float(pos["pitch"]), float(pos["yaw"]))
+    cands = []
+    for (x, y, z), b in vmap.items():
+        if b not in targets:
+            continue
+        vx, vy, vz = x + 0.5 - ox, y + 0.5 - oy, z + 0.5 - oz
+        dist = math.sqrt(vx * vx + vy * vy + vz * vz)
+        if dist < 1e-6:
+            continue
+        ang = math.degrees(math.acos(max(-1.0, min(1.0, (vx * d[0] + vy * d[1] + vz * d[2]) / dist))))
+        if ang <= fov_deg:
+            cands.append((dist, ang, (x, y, z), (vx / dist, vy / dist, vz / dist)))
+    cands.sort()
+    for dist, ang, cell, u in cands[:max_check]:
+        if _first_hit_along((ox, oy, oz), u, vmap, dist + 0.9) == cell:
+            return dist, ang, cell
+    return None
+
+
 def nearest_target(pos: dict, vmap: dict, targets: set[str]):
     """到最近目标方块中心的距离（米）和与视线的夹角（度）；视野范围内没有则返回 None。"""
     ox, oy, oz = eye_origin(pos)
