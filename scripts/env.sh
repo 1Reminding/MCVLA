@@ -11,7 +11,8 @@ export OPENHA_ROOT="$GROW_ROOT/third_party/OpenHA"
 
 export MINESTUDIO_DIR="$MCVLA_ROOT/runtime/minestudio"
 export PATH="$MCVLA_ROOT/scripts/bin:$PY_ENV/bin:$V2A_RENDER/usr/bin:$JAVA_HOME/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
-export PYTHONPATH="$MCVLA_ROOT:$GROW_ROOT:$OPENHA_ROOT"
+export PYTHONPATH="$MCVLA_ROOT/src:$MCVLA_ROOT:$GROW_ROOT:$OPENHA_ROOT"
+export GROW_MODEL="$MCVLA_ROOT/assets/models/GROW-b7d0a0b886b8"
 unset PYTHONHOME
 export PYTHONDONTWRITEBYTECODE=1
 export LD_LIBRARY_PATH="$V2A_RENDER/usr/lib/x86_64-linux-gnu"
