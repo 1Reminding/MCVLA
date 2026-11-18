@@ -4,7 +4,8 @@
 每个片段拼成一张图：起点 | 中点 | 终点三帧（取自 _records 中逐步保存的原始 PNG），并附动作摘要。
 评审者只看到 items.jsonl（不含我们的标签）；我们的标签单独存在 key.jsonl。
 
-用法：python scripts/audit/build_audit.py --probe outputs/probe_v3 --phi outputs/phi_v2 --out outputs/audit_v1 --per-cell 10
+用法：python scripts/audit/build_audit.py --probe outputs/probe_v3 --phi outputs/phi_v2 --out outputs/audit_v3         --per-cell 25 --natural 240 --cap-per-traj 2 --seed 2
+两部分：A = 按「任务族 × Φ 标签」分层（估计精确率）；B = 按自然分布随机抽（估计整体一致率、召回率）。
 """
 import argparse
 import base64
@@ -78,6 +79,8 @@ def main():
     ap.add_argument("--out", default="outputs/audit_v1")
     ap.add_argument("--per-cell", type=int, default=10)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--natural", type=int, default=0, help="B 部分：按自然分布随机抽取的片段数")
+    ap.add_argument("--cap-per-traj", type=int, default=2, help="每条轨迹最多贡献的片段数")
     a = ap.parse_args()
     out = Path(a.out)
     (out / "img").mkdir(parents=True, exist_ok=True)
@@ -116,16 +119,37 @@ def main():
     print("candidate segments:", Counter((c["fam"], c["label"]) for c in cands))
 
     rng = random.Random(a.seed)
+    per_traj = Counter()
+
+    def take(pool, n, part):
+        """随机抽 n 个，但每条轨迹总共最多贡献 cap 个片段（避免样本聚集在少数轨迹上）。"""
+        pool = pool[:]
+        rng.shuffle(pool)
+        got = []
+        for c in pool:
+            if len(got) >= n:
+                break
+            if per_traj[c["key"]] >= a.cap_per_traj or c.get("part"):
+                continue
+            c["part"] = part
+            per_traj[c["key"]] += 1
+            got.append(c)
+        return got
+
     chosen = []
+    # A 部分：按「任务族 × Φ 标签」分层，估计每类标签的精确率
     for fam in ("mine", "kill", "craft", "smelt"):
         for lab in ("progress", "neutral", "regress"):
-            pool = [c for c in cands if c["fam"] == fam and c["label"] == lab]
-            chosen += rng.sample(pool, min(a.per_cell, len(pool)))
+            chosen += take([c for c in cands if c["fam"] == fam and c["label"] == lab], a.per_cell, "A")
+    # B 部分：从全部候选片段中按自然分布随机抽（与 A 不重复），估计整体一致率和召回率
+    if a.natural:
+        chosen += take(cands, a.natural, "B")
     rng.shuffle(chosen)
 
     items, keys = [], []
     ep_cache = {}
-    for n, c in enumerate(chosen):
+    # 编号按打乱后的顺序分配（评审看到的顺序是随机的），但按轨迹顺序处理，避免反复读取大的 episode 文件
+    for n, c in sorted(enumerate(chosen), key=lambda x: x[1]["key"]):
         d = c["dir"]
         rows = [json.loads(l) for l in open(d / "steps.jsonl")]
         worker, rep = d.parent.parent, int(d.parent.name[3:])
@@ -153,15 +177,19 @@ def main():
         items.append({"id": iid, "image": f"img/{iid}.png", "task": instr, "n_steps": e - s,
                       "seconds": round((e - s) / 20, 1), "gui": gui,
                       "actions": action_summary(rows, s, e, mapper, tr, gui)})
-        keys.append({"id": iid, "label": c["label"], "dphi": round(c["dphi"], 3), "fam": c["fam"],
+        keys.append({"id": iid, "part": c["part"], "label": c["label"], "dphi": round(c["dphi"], 3), "fam": c["fam"],
                      "task": c["task"], "traj": c["key"], "s": s, "e": e, "success": c["success"]})
+    order = {it["id"]: i for i, it in enumerate(sorted(items, key=lambda x: x["id"]))}
+    items.sort(key=lambda x: order[x["id"]])
+    keys.sort(key=lambda x: order[x["id"]])
     with open(out / "items.jsonl", "w") as f:
         for it in items:
             f.write(json.dumps(it) + "\n")
     with open(out / "key.jsonl", "w") as f:
         for k in keys:
             f.write(json.dumps(k) + "\n")
-    print("audit items:", len(items), Counter((k["fam"], k["label"]) for k in keys))
+    print("audit items:", len(items), Counter((k["part"], k["fam"], k["label"]) for k in keys))
+    print("distinct trajectories:", len({k["traj"] for k in keys}), "tasks:", len({k["task"] for k in keys}))
 
 
 if __name__ == "__main__":
