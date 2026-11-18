@@ -37,4 +37,5 @@
 - [强模型评审结果 audit_v3（Φ v1 未达标，问题清单）](docs/audit_v3_results_20261118.md)
 - [Φ v2：修复与留出测试集评估](docs/phi_v2_20261118.md)
 - [人工标注说明（60 条）](docs/human_labeling_guide.md)
+- [人工标注结果与决定：转向 RL 训练](docs/human_audit_v1_results_20261118.md)
 - [Φ 标注与动机统计 v1](docs/phi_motivation_v1_20261117.md)
