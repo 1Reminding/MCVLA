@@ -186,8 +186,9 @@ def parse(img: np.ndarray, bank: IconBank, inventory: dict | None = None) -> dic
         # 熔炉燃烧时，燃料槽上方的火焰图标（56,36,14x14）是橙黄色；熄灭时是灰色
         ox, oy = o
         fl = img[oy + 36: oy + 50, ox + 56: ox + 70].astype(np.float32)
-        hot = (fl[..., 0] > 180) & (fl[..., 1] > 80) & (fl[..., 2] < 90)
-        out["lit"] = bool(hot.mean() > 0.04)
+        # 火焰是淡黄到橙色（例如 (255,224,139)），界面底色 198 是中性灰：用「红明显高于蓝」判断，至少 6 个像素
+        hot = (fl[..., 0] > 190) & (fl[..., 0] - fl[..., 2] > 60) & (fl[..., 1] > 110)
+        out["lit"] = bool(hot.sum() >= 6)
     if "arrow" in lay:
         ox, oy = o
         x, y, w, h = lay["arrow"]

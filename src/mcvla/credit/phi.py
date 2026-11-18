@@ -208,8 +208,22 @@ def combine(fam: str, comp: dict, weights: dict | None = None) -> np.ndarray:
     return phi
 
 
+def block_aliases(target: str) -> set[str]:
+    """任务名与 voxels 方块名不一致的情况：同一物品对应多种方块状态（墙上的火把、植物的茎等）。"""
+    a = {target}
+    special = {"kelp": ["kelp_plant"], "bamboo": ["bamboo_sapling"], "twisting_vines": ["twisting_vines_plant"],
+               "weeping_vines": ["weeping_vines_plant"], "sugar_cane": [], "torch": ["wall_torch"],
+               "redstone_torch": ["redstone_wall_torch"], "soul_torch": ["soul_wall_torch"]}
+    a.update(special.get(target, []))
+    for suf, wall in (("_sign", "_wall_sign"), ("_banner", "_wall_banner"), ("_head", "_wall_head"),
+                      ("_skull", "_wall_skull"), ("_coral_fan", "_coral_wall_fan")):
+        if target.endswith(suf):
+            a.add(target[: -len(suf)] + wall)
+    return a
+
+
 def components_mine(rows, target: str, attack: np.ndarray, t_break: dict) -> dict:
-    targets = {target}
+    targets = block_aliases(target)
     T = len(rows)
     c = {k: np.zeros(T) for k in ("seen", "approach", "aim", "prog")}
     phase = np.zeros(T, dtype=int)
@@ -325,7 +339,8 @@ def components_kill(rows, target: str, attack: np.ndarray | None = None) -> dict
     if EVENT_LAG:
         health = np.concatenate([health[EVENT_LAG:], np.repeat(health[-1:], EVENT_LAG)])
     done = done_mask(stat_series(rows, "kill_entity", {target}))
-    hit_frac = np.minimum(1.0, eff / hp)
+    # v2：平滑饱和。伤害估计偏高时（例如马的血量 15–30 不定），线性截断会让后续命中看不出进展
+    hit_frac = 1.0 - np.exp(-1.2 * eff / hp)
     # v2：被动生物在 info["mobs"] 里有相对坐标（敌对生物没有），用来给出接近和瞄准项
     seen, approach, aim = np.zeros(T), np.zeros(T), np.zeros(T)
     tname = target.replace("_", "")
@@ -448,6 +463,8 @@ def components_gui(rows, target: str, recipes: list, frames: dict, is_smelt: boo
             c["station"][i], c["inp"][i], c["fuel"][i], c["lit"][i] = 1, inp, fuel_ok, lit
             c["arrow"][i] = p.get("arrow_progress", 0.0) if inp and (fuel_ok or lit) else 0.0
             c["res"][i] = p["result_filled"] and (inp or c["res"][i - 1] > 0 if i else inp)
+            if c["res"][i]:
+                c["arrow"][i] = 1.0  # 产物出现后箭头会归零开始烤下一份，这里视为已完成，避免假倒退
             phase[i] = 1 + inp + 2 * fuel_ok + 4 * lit + 8 * c["res"][i]
         else:
             n_ghost += sum(g == "ghost" for g in p.get("grid", []))
