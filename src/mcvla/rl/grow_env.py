@@ -244,15 +244,26 @@ class GrowMultiProcessEnv:
         self.is_train = is_train
         self._workers = [GrowWorker.remote(i) for i in range(self.num_processes)]
         ray.get([w.ready.remote() for w in self._workers])
+        # 任务轮换：每次 rollout 每个 env 恰好 reset 一次，用累计 reset 次数推出当前是第几轮，
+        # 第 r 轮使用 tasks[r*env_num : (r+1)*env_num]（循环），这样任务数多于每轮的 env_num 时也能全部覆盖。
+        import threading
+
+        self._reset_count = 0
+        self._lock = threading.Lock()
+        if is_train:
+            random.Random(0).shuffle(self.tasks)
 
     def shuffle_tasks(self):
         random.shuffle(self.tasks)
 
-    def _task_for(self, env_id: int) -> str:
-        return self.tasks[(env_id // self.group_n) % len(self.tasks)]
+    def _task_for(self, env_id: int, round_idx: int = 0) -> str:
+        return self.tasks[(round_idx * self.env_num + env_id // self.group_n) % len(self.tasks)]
 
     def reset_single(self, env_id: int, env_kwargs: dict | None = None):
-        kw = env_kwargs or {"task_name": self._task_for(env_id), "max_steps": self.max_steps}
+        with self._lock:
+            round_idx = self._reset_count // self.num_processes if self.is_train else 0
+            self._reset_count += 1
+        kw = env_kwargs or {"task_name": self._task_for(env_id, round_idx), "max_steps": self.max_steps}
         return ray.get(self._workers[env_id].reset.remote(kw), timeout=1800)
 
     def step_single(self, env_id: int, action: dict):
