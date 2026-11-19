@@ -21,6 +21,8 @@ P="$VENV/bin/pip"
 ABI=$("$VENV/bin/python" -c "import torch;print('TRUE' if torch._C._GLIBCXX_USE_CXX11_ABI else 'FALSE')")
 FA=https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1+cu12torch2.6cxx11abi${ABI}-cp310-cp310-linux_x86_64.whl
 "$P" install -q "$FA"
+# deepspeed 0.16.3（基础环境自带）在没有 GPU 的 Ray 进程里导入会因 triton 报「0 active drivers」；0.16.7 已修复
+DS_BUILD_OPS=0 "$P" install -q --no-deps "deepspeed==0.16.7"
 "$P" install -q --no-deps -e "$MTRL"
 "$VENV/bin/python" - <<'EOF'
 import torch, vllm, transformers, verl, flash_attn, ray, hydra, tensordict, minestudio
