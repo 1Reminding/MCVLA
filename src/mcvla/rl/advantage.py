@@ -105,6 +105,15 @@ def phi_seg_advantage(step_rewards, response_mask, uid, traj_uid, turn_idx, phi_
     extra = np.array([seg_adv.get((t, int(k)), 0.0) for t, k in zip(traj_uid, turn_idx)], dtype=np.float32)
     covered = float(np.mean([(t, int(k)) in seg_adv for t, k in zip(traj_uid, turn_idx)])) if len(traj_uid) else 0.0
     adv = adv_out + lam * torch.tensor(extra, device=response_mask.device).unsqueeze(-1) * response_mask
+    # 诊断：哪些轮没有拿到片段优势（没有 Φ 的局 / 轮序号超出 Φ 长度）
+    all_traj = set(traj_uid.tolist())
+    max_turn = defaultdict(int)
+    for t, k in zip(traj_uid, turn_idx):
+        max_turn[t] = max(max_turn[t], int(k))
+    len_mismatch = [int(max_turn[t] + 1 - (len(phis[t]) - 1)) for t in phis if max_turn[t] + 1 != len(phis[t]) - 1]
     stats = {"phi_seg/coverage": covered, "phi_seg/n_segments": len(seg_vals),
-             "phi_seg/abs_seg_adv_mean": float(np.abs(extra).mean()) if len(extra) else 0.0}
+             "phi_seg/abs_seg_adv_mean": float(np.abs(extra).mean()) if len(extra) else 0.0,
+             "phi_seg/n_traj": len(all_traj), "phi_seg/n_traj_with_phi": len(phis),
+             "phi_seg/n_traj_turn_len_mismatch": len(len_mismatch),
+             "phi_seg/turn_len_mismatch_examples": len_mismatch[:5]}
     return adv, adv, stats
