@@ -1,7 +1,8 @@
 """给 MTRL（CrossAgent 的 verl-agent）打 MCVLA 补丁。可重复执行：已打过的补丁会跳过。
 
 改动（全部带 "MCVLA patch" 标记）：
-  env_manager.py   make_envs 支持 env.env_name=minecraft_grow（GROW 环境与提示词）
+  env_manager.py   make_envs 支持 env.env_name=minecraft_grow（GROW 环境与提示词）；
+                   mix_action_system_prompt 导入失败时用空字符串（旧版 OpenHA 没有）
   rollout_loop.py  1) 构造提示词时按 env.add_generation_prompt 决定是否加 assistant 起始符（GROW 评测时有）
                    2) env.disable_openha_format_penalty=True 时不扣 OpenHA 格式分（GROW 输出没有 Motion/Action 标签）
                    3) 把 info 中的 phi_traj / phase_traj 与轮序号 turn_idx 写入 batch
@@ -32,6 +33,12 @@ def patch(rel: str, edits: list[tuple[str, str]]):
 
 
 patch("agent_system/environments/env_manager.py", [(
+    "from openagents.agents.utils.system_prompt import mix_action_system_prompt\n",
+    "try:  # " + TAG + ": GROW 子模块里的 OpenHA 版本较旧，没有这个提示词；GROW 环境不使用它\n"
+    "    from openagents.agents.utils.system_prompt import mix_action_system_prompt\n"
+    "except ImportError:\n"
+    "    mix_action_system_prompt = \"\"\n",
+), (
     "    # check if config.env.rollout.n is an integer\n",
     f"    if str(config.env.env_name).lower() == \"minecraft_grow\":  # {TAG}\n"
     "        from mcvla.rl.grow_manager import build_grow_envs\n"
