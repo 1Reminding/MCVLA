@@ -25,6 +25,17 @@ mkdir -p "$OUT"
 python scripts/rl/patch_mtrl.py "$MTRL" > "$OUT/patch.log"
 python scripts/rl/prepare_dummy_data.py --out "$OUT/data" --train "$N_TASKS" --val "$VAL_N" > /dev/null
 
+# main_ppo 用 ray.init(address='auto') 连接已启动的集群：为本次实验单独起一个 Ray 头节点（独立端口与临时目录），
+# 只登记本次可见的 GPU；退出时只关闭这个头节点（按它的进程组），不影响同机其他实验。
+RAY_PORT=${RAY_PORT:-$((6380 + RANDOM % 500))}
+RAY_TMP=/tmp/ray_mcvla_$EXP
+rm -rf "$RAY_TMP"
+ray start --head --port=$RAY_PORT --num-cpus=${RAY_CPUS:-64} --num-gpus=$N_GPUS --include-dashboard=false \
+    --disable-usage-stats --temp-dir="$RAY_TMP" > "$OUT/ray_start.log" 2>&1
+export RAY_ADDRESS=127.0.0.1:$RAY_PORT
+cleanup() { pkill -f "ray_mcvla_$EXP" >/dev/null 2>&1 || true; }
+trap cleanup EXIT
+
 # MTRL 会导入 OpenHA 的 system_prompt 模块，它用相对路径读取 openagents/assets/...，所以要在 OpenHA 根目录运行
 cd "$OPENHA_ROOT"
 python3 -m verl.trainer.main_ppo \
