@@ -115,6 +115,8 @@ class GrowWorker:
         time.sleep(random.random() * float(env_kwargs.get("reset_jitter", 3.0)))
         for attempt in range(5):
             try:
+                if env_kwargs.get("seed") is not None:
+                    random.seed(int(env_kwargs["seed"]) + attempt)  # gen_task_config 用 random 选出生点等
                 self.task_config = gen_task_config(self.task_name, difficulty="zero")
                 self.env = self._make_env(self.task_config)
                 break
@@ -263,7 +265,9 @@ class GrowMultiProcessEnv:
         with self._lock:
             round_idx = self._reset_count // self.num_processes if self.is_train else 0
             self._reset_count += 1
-        kw = env_kwargs or {"task_name": self._task_for(env_id, round_idx), "max_steps": self.max_steps}
+        # 配对设计：同一轮、同一位置的 env 用同一个随机种子生成任务配置（出生点等），不同对照组面对相同的初始条件
+        seed = (round_idx * 100003 + env_id) if self.is_train else (10_000_019 + env_id)
+        kw = env_kwargs or {"task_name": self._task_for(env_id, round_idx), "max_steps": self.max_steps, "seed": seed}
         return ray.get(self._workers[env_id].reset.remote(kw), timeout=1800)
 
     def step_single(self, env_id: int, action: dict):

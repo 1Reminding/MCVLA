@@ -94,6 +94,14 @@ patch("verl/trainer/ppo/ray_trainer.py", [
      "                            gigpo_mode=self.config.algorithm.gigpo.mode,\n"
      f"                            phi_cfg=self.config.algorithm.get(\"phi\", None),  # {TAG}\n"
      "                        )\n"),
+    ("                    # update critic\n                    if self.use_critic:\n",
+     f"                    # {TAG}: 优势已在全部样本上算好；更新时随机抽取固定行数，各对照组更新量相同\n"
+     "                    _mur = int(self.config.algorithm.get(\"max_update_rows\", 0) or 0)\n"
+     "                    if _mur and len(batch) > _mur:\n"
+     "                        _idx = np.sort(np.random.RandomState(self.global_steps).choice(len(batch), _mur, replace=False))\n"
+     "                        metrics[\"mcvla/rows_before_subsample\"] = len(batch)\n"
+     "                        batch = batch.select_idxs(_idx)\n"
+     "                    # update critic\n                    if self.use_critic:\n"),
     ("    else:\n        raise NotImplementedError\n    return data",
      f"    elif adv_estimator == AdvantageEstimator.GROW:  # {TAG}\n"
      "        from mcvla.rl.advantage import grow_advantage\n"

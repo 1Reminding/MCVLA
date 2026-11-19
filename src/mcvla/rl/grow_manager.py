@@ -16,8 +16,12 @@ class GrowEnvironmentManager(EnvironmentManagerBase):
         self._task_text = {}
 
     def make_obs_view(self, env_id: int, img, info: dict):
+        import hashlib
+
         self._task_text[env_id] = info.get("task_description", self._task_text.get(env_id, ""))
-        return {"text": grow_chat(self._task_text[env_id]), "image": [img], "anchor": img}
+        # anchor 只用于 GiGPO 判断「状态完全相同」：用画面字节的 MD5 代替整张图（语义相同，避免巨大元组哈希）
+        anchor = hashlib.md5(np.ascontiguousarray(img).tobytes()).hexdigest() if img is not None else ""
+        return {"text": grow_chat(self._task_text[env_id]), "image": [img], "anchor": anchor}
 
     def reset_one(self, env_id: int):
         obs, info = self.envs.reset_single(env_id)
@@ -60,6 +64,9 @@ def build_grow_envs(config):
     val_tasks = tasks
     if config.env.get("val_task_path"):
         val_tasks = json.load(open(config.env.val_task_path))
+    # 验证时每个任务重复 val_repeat 局（data.val_batch_size 应等于 len(val_tasks) * val_repeat）
+    rep = int(config.env.get("val_repeat", 1))
+    val_tasks = [t for t in val_tasks for _ in range(rep)]
     envs = GrowMultiProcessEnv(config.data.train_batch_size, group_n, tasks, max_steps, is_train=True)
     val_envs = GrowMultiProcessEnv(config.data.val_batch_size, 1, val_tasks, max_steps, is_train=False)
     return GrowEnvironmentManager(envs, grow_projection, config), GrowEnvironmentManager(val_envs, grow_projection, config)

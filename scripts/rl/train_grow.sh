@@ -19,6 +19,14 @@ EXP=${1:?experiment name}; ADV=${2:?grow|phi_seg|gigpo}; shift 2
 TASKS=${TASKS:-"mine_block:oak_log,kill_entity:sheep,craft_item:crafting_table,craft_item:cooked_cod"}
 N_TASKS=${N_TASKS:-4}; GROUP_N=${GROUP_N:-8}; MAX_STEPS=${MAX_STEPS:-600}
 N_GPUS=${N_GPUS:-8}; EPOCHS=${EPOCHS:-30}; SAVE_FREQ=${SAVE_FREQ:-10}; TEST_FREQ=${TEST_FREQ:-1000}
+TASK_PATH=${TASK_PATH:-null}            # 训练任务列表（json）；为 null 时用 TASKS
+VAL_TASK_PATH=${VAL_TASK_PATH:-null}    # 验证（留出）任务列表（json）；为 null 时用训练任务
+VAL_REPEAT=${VAL_REPEAT:-1}             # 验证时每个任务的局数
+MAX_UPDATE_ROWS=${MAX_UPDATE_ROWS:-0}   # 每步更新时随机抽取的行数（0 = 全部）
+VAL_BEFORE=${VAL_BEFORE:-False}
+if [ "$VAL_TASK_PATH" != "null" ]; then
+  VAL_N=$(( $(python -c "import json,sys;print(len(json.load(open(sys.argv[1]))))" "$VAL_TASK_PATH") * VAL_REPEAT ))
+fi
 VAL_N=${VAL_N:-$N_TASKS}
 OUT=$ROOT/outputs/rl_runs/$EXP
 mkdir -p "$OUT"
@@ -75,6 +83,10 @@ python3 -m verl.trainer.main_ppo \
     env.env_name=minecraft_grow \
     env.seed=0 \
     "env.tasks='$TASKS'" \
+    env.task_path=$TASK_PATH \
+    +env.val_task_path=$VAL_TASK_PATH \
+    +env.val_repeat=$VAL_REPEAT \
+    +algorithm.max_update_rows=$MAX_UPDATE_ROWS \
     env.max_steps=$MAX_STEPS \
     env.maximum_history_length=0 \
     env.rollout.n=$GROUP_N \
@@ -93,4 +105,4 @@ python3 -m verl.trainer.main_ppo \
     trainer.save_freq=$SAVE_FREQ \
     trainer.test_freq=$TEST_FREQ \
     trainer.total_epochs=$EPOCHS \
-    trainer.val_before_train=False "$@" 2>&1 | tee "$OUT/train.log"
+    trainer.val_before_train=$VAL_BEFORE "$@" 2>&1 | tee -a "$OUT/train.log"
