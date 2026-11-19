@@ -35,6 +35,7 @@ python3 -m verl.trainer.main_ppo \
     algorithm.gamma=0.995 \
     algorithm.use_kl_in_reward=False \
     algorithm.filter_groups.enable=False \
+    algorithm.filter_groups.max_num_gen_batches=${GEN_BATCHES:-1} \
     algorithm.dynamic_rollouts=True \
     data.train_files=$OUT/data/train.parquet \
     data.val_files=$OUT/data/test.parquet \
