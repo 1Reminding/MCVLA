@@ -70,6 +70,11 @@ _mp = MTRL / "verl/trainer/main_ppo.py"
 if "\nimport os\n" not in _mp.read_text(encoding="utf-8"):
     _mp.write_text("import os  # " + TAG + "\n" + _mp.read_text(encoding="utf-8"), encoding="utf-8")
 
+patch("verl/workers/rollout/vllm_rollout/vllm_rollout_spmd.py", [(
+    "            enable_sleep_mode=False,  #TRUE?\n",
+    f"            enable_sleep_mode=True,  # {TAG}: 后面会调用 sleep()/wake_up() 在 FSDP 与 vLLM 之间切换显存\n",
+)])
+
 patch("verl/trainer/ppo/ray_trainer.py", [
     ("    GiGPO = 'gigpo'\n",
      "    GiGPO = 'gigpo'\n"
