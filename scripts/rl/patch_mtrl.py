@@ -62,6 +62,14 @@ patch("agent_system/multi_turn_rollout/rollout_loop.py", [
      "                    ntb[\"turn_idx\"] = _to_singleton_field(int(episode_lengths[env_id]) - 1)\n"),
 ])
 
+patch("verl/trainer/main_ppo.py", [(
+    "            address='auto',\n",
+    f"            address=os.environ.get(\"RAY_ADDRESS\") or None,  # {TAG}: 未指定时在进程内启动本地集群\n",
+)])
+_mp = MTRL / "verl/trainer/main_ppo.py"
+if "\nimport os\n" not in _mp.read_text(encoding="utf-8"):
+    _mp.write_text("import os  # " + TAG + "\n" + _mp.read_text(encoding="utf-8"), encoding="utf-8")
+
 patch("verl/trainer/ppo/ray_trainer.py", [
     ("    GiGPO = 'gigpo'\n",
      "    GiGPO = 'gigpo'\n"
