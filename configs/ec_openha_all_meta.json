@@ -1,0 +1,96 @@
+{
+  "source_commit": "606efc69e945bd02c700e584136bcc105d22f122",
+  "records": 798,
+  "unique_task_names": 788,
+  "scheduled_episodes_per_model": 2394,
+  "four_public_baselines_scheduled_episodes": 9576,
+  "source_family_counts": {
+    "mine_block": 153,
+    "kill_entity": 49,
+    "smelt_item": 45,
+    "craft_item": 551
+  },
+  "actual_dispatch_counts": {
+    "mine_block": 153,
+    "kill_entity": 49,
+    "smelt_item": 35,
+    "craft_item": 561
+  },
+  "report_category_counts": {
+    "mine": 153,
+    "kill": 49,
+    "smelt": 35,
+    "craft3x3": 379,
+    "craft2x2": 182
+  },
+  "report_group_counts": {
+    "collection": 153,
+    "combat": 49,
+    "gui": 596
+  },
+  "seen": {
+    "records": 509,
+    "unique_task_names": 506,
+    "scheduled_episodes": 1527
+  },
+  "unseen": {
+    "records": 289,
+    "unique_task_names": 282,
+    "scheduled_episodes": 867
+  },
+  "duplicate_names": {
+    "craft_item:iron_ingot": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:redstone": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:lime_dye": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:dried_kelp": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:diamond": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:gold_ingot": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:coal": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:gold_nugget": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:iron_nugget": {
+      "records": 2,
+      "episodes": 6
+    },
+    "craft_item:lapis_lazuli": {
+      "records": 2,
+      "episodes": 6
+    }
+  },
+  "retained_known_issue_records": [
+    "openha606efc6_0103",
+    "openha606efc6_0126",
+    "openha606efc6_0626"
+  ],
+  "manifest_entries_sha256": "8b1e707b0fe5aebec5dba20416435da101d490d4983831b8bbab65e450875730",
+  "aggregation": {
+    "primary": "Compatibility score: mean of 798 record-level success fractions, each using 3 episodes.",
+    "diagnostic": "Also report the 788-name unweighted result, explicitly labeled secondary; do not replace compatibility score.",
+    "confidence_intervals": "Paired bootstrap clustered by task_name; retain duplicate record weights within each cluster. Do not treat 2394 trials as independent tasks.",
+    "pass_at_8": "Not estimable from 3 episodes; this suite supplies success rate/pass@1 and optional pass@3, not the clean 8-repeat experiment metric."
+  },
+  "runtime_estimate": "2394/2200 = 1.0882 times one previous 275-task x 8-episode evaluation only if inference and rollout cost match. OpenHA/Jarvis/CrossAgent history and action rates differ; measure the 5x2 smoke before estimating full GPU hours."
+}

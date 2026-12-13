@@ -1,0 +1,59 @@
+{
+ "seed": 20261124,
+ "smelt_test": [
+  "craft_item:baked_potato",
+  "craft_item:brick",
+  "craft_item:cooked_beef",
+  "craft_item:cooked_cod",
+  "craft_item:cooked_porkchop",
+  "craft_item:cracked_nether_bricks",
+  "craft_item:cyan_glazed_terracotta",
+  "craft_item:gray_glazed_terracotta",
+  "craft_item:green_dye",
+  "craft_item:light_gray_glazed_terracotta",
+  "craft_item:lime_glazed_terracotta",
+  "craft_item:netherite_scrap",
+  "craft_item:pink_glazed_terracotta",
+  "craft_item:smooth_quartz",
+  "craft_item:smooth_sandstone",
+  "craft_item:sponge",
+  "craft_item:terracotta"
+ ],
+ "counts": {
+  "test": {
+   "craft3x3": 45,
+   "craft2x2": 25,
+   "smelt": 17,
+   "mine": 30,
+   "kill": 20
+  },
+  "train_pool_distinct": {
+   "craft3x3": 250,
+   "mine": 103,
+   "craft2x2": 110,
+   "smelt": 18,
+   "kill": 26
+  },
+  "eval_trained": {
+   "craft3x3": 45,
+   "kill": 20,
+   "craft2x2": 25,
+   "mine": 30,
+   "smelt": 18
+  },
+  "val": {
+   "mine": 7,
+   "craft3x3": 17,
+   "craft2x2": 6,
+   "kill": 2
+  }
+ },
+ "train_pool_entries": 753,
+ "train_pool_entries_by_family": {
+  "smelt": 25,
+  "craft3x3": 358,
+  "kill": 43,
+  "craft2x2": 168,
+  "mine": 159
+ }
+}

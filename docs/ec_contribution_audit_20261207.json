@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-12-07T04:11:30.849804-08:00",
+  "purpose": "EC contribution and nearest-work audit; analysis only; frozen experiments and queue unchanged",
+  "assessment": "Strong full-All empirical result; alternating RL and successful-trajectory SFT has direct prior art. Competitive ICML case needs a clear reliability/experience-use finding and matched closest-method controls; no acceptance prediction.",
+  "nearest_work": [
+    {
+      "name": "iRe-VLA",
+      "venue": "ICRA 2025; verified author homepage and arXiv metadata",
+      "paper": "https://arxiv.org/html/2501.16664v1",
+      "author_page": "https://robert-gyj.github.io/",
+      "overlap": "Alternates online RL and SL on accumulated successes; explicitly exploration and consolidation.",
+      "difference": "iRe-VLA freezes VLM in RL and trains action heads task by task; SL uses original expert plus collected-success data. EC trains the autoregressive language policy in both phases (vision encoder frozen), uses only online self-successes during adaptation, and caps recent samples across 506 training tasks. These are design differences, not proof of novelty or superiority.",
+      "code": "No official code link found in the inspected paper or author publication entry; not a proof that none exists."
+    },
+    {
+      "name": "Self-Imitation Learning",
+      "venue": "ICML 2018",
+      "paper": "https://proceedings.mlr.press/v80/oh18b.html",
+      "relation": "Direct conceptual ancestor for reusing past successful behavior; success replay itself is not an EC invention."
+    },
+    {
+      "name": "ReST-EM",
+      "venue": "TMLR 2024",
+      "paper": "https://arxiv.org/html/2312.06585v4",
+      "relation": "Iterative generation, binary filtering, supervised improvement. EC additionally interleaves gradient-based online RL with a bounded accumulated success buffer; broad self-training idea already established."
+    },
+    {
+      "name": "ReLIFT",
+      "venue": "ICLR 2026",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/file/82c4ad0c3d3d4898a77be5df7b2ede3a-Paper-Conference.pdf",
+      "code": "https://github.com/TheRoadQaQ/ReLIFT",
+      "relation": "Alternates RL and targeted FT; obtains stronger-model or expert demonstrations for all-fail questions. EC uses its own successful rollouts to improve execution reliability. Different data source and bottleneck, not first alternating RL/FT."
+    },
+    {
+      "name": "PRISM",
+      "venue": "arXiv metadata identifies ACL 2026 Main; direct anthology page not confirmed in this audit",
+      "paper": "https://arxiv.org/html/2601.07224v2",
+      "code_link_from_paper": "https://github.com/zy125413/PRISM",
+      "relation": "Uses expert reference trajectories and gradient-concentration diagnostics to allocate SFT versus RL data. Consolidation/adaptation terminology and complementarity alone are not novel to EC."
+    }
+  ],
+  "official_review_criteria": "https://icml.cc/Conferences/2026/ReviewerInstructions",
+  "full_all_results": "outputs/eval/ec_phase2_all/analysis.json",
+  "macro_confidence_and_families": "outputs/eval/ec_phase2_all/contribution_evidence_20261207.json",
+  "claims_supported_now": [
+    "Same-protocol EC0 vs e4 three-category macro +5.1187 pp; 95% task-cluster stratified bootstrap [2.0406,8.1191].",
+    "EC0 vs released GROW macro +10.5073 pp.",
+    "GUI effect is spread across smelting, 2x2 and 3x3 crafting.",
+    "Posttraining uses no additional expert demonstrations; nominal 9600 training episodes; ~13.68% more training-plus-diagnostic GPU hours than e4."
+  ],
+  "claims_not_yet_established": [
+    "First alternating RL and successful-trajectory imitation algorithm.",
+    "A novel fine-grained causal action credit estimator.",
+    "Superiority over ordinary matched-budget successful-experience replay.",
+    "Periodic timing alone causes the gain: current end-only e4bF has less cumulative SFT training.",
+    "Full two-seed matched-baseline confirmation before e4b completes."
+  ],
+  "suggested_priority_without_launching": [
+    "Complete planned e4b paired replication, e4c compute control, and e4bF end-only comparison.",
+    "Use the already planned data-recipe ablation slot for a conventional success-replay control matched in RL, timing and cumulative SFT samples, to test task caps/recency. This is a proposed use of the later gated ablation budget, not authorization to run.",
+    "Frame the paper around reliable execution and experience utilization; keep task-OOD claims distinct from world/layout OOD."
+  ],
+  "disk_free_TiB": 142.97
+}

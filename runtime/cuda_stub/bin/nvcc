@@ -1,0 +1,3 @@
+#!/bin/sh
+case "$*" in *-V*|*--version*) echo "nvcc: NVIDIA (R) Cuda compiler driver"; echo "Cuda compilation tools, release 12.4, V12.4.131"; exit 0;; esac
+echo "cuda_stub: nvcc is a version-only stub (scripts/env.sh); no CUDA toolkit on this machine" >&2; exit 1

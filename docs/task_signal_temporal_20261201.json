@@ -1,0 +1,63 @@
+{
+  "purpose": "Past-call-only predictive audit; not a counterfactual training improvement estimate.",
+  "source": "outputs/rl_runs/c0g/episodes.jsonl",
+  "group_identity": "(call, env_id // group_size)",
+  "group_size": 8,
+  "groups": 1200,
+  "distinct_tasks": 507,
+  "repeat_visits": 692,
+  "tasks_with_repeat_visits": 405,
+  "brier": {
+    "task": 0.1813663205594805,
+    "global": 0.2261987129459942,
+    "family": 0.2227707655755114
+  },
+  "brier_difference_ci95_task_cluster": {
+    "global": [
+      -0.054915549126180234,
+      -0.0349922067381819
+    ],
+    "family": [
+      -0.05117751755686011,
+      -0.03161805683680337
+    ]
+  },
+  "pearson_previous_estimate_next_rate": 0.7257390504044234,
+  "learnability_quartiles": [
+    {
+      "quartile_low_to_high": 1,
+      "n": 173,
+      "mean_score": 0.30229776195620967,
+      "next_group_mixed_rate": 0.3583815028901734,
+      "next_success_rate": 0.6697976878612717
+    },
+    {
+      "quartile_low_to_high": 2,
+      "n": 173,
+      "mean_score": 0.4140334600956003,
+      "next_group_mixed_rate": 0.7861271676300579,
+      "next_success_rate": 0.7117052023121387
+    },
+    {
+      "quartile_low_to_high": 3,
+      "n": 173,
+      "mean_score": 0.4716226339004159,
+      "next_group_mixed_rate": 0.8670520231213873,
+      "next_success_rate": 0.6423410404624278
+    },
+    {
+      "quartile_low_to_high": 4,
+      "n": 173,
+      "mean_score": 0.49541230288864757,
+      "next_group_mixed_rate": 0.9075144508670521,
+      "next_success_rate": 0.6192196531791907
+    }
+  ],
+  "limitations": [
+    "Historical policy changes over time; this is observational and not a scheduler experiment.",
+    "No independent training seeds are added by task-cluster bootstrap.",
+    "Tied scores can straddle quartiles; quartiles are descriptive.",
+    "Mixed terminal outcomes do not capture all e4 discounted-advantage information.",
+    "Repeated world/spawn conditions limit extrapolation to new initializations."
+  ]
+}

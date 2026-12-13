@@ -1,0 +1,62 @@
+[
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": false,
+    "split": "unused_candidate",
+    "task": "mine_block:carrots"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": false,
+    "split": "unused_candidate",
+    "task": "mine_block:cocoa"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": true,
+    "split": "static_review",
+    "task": "mine_block:cracked_stone_bricks_stairs"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": false,
+    "split": "unused_candidate",
+    "task": "mine_block:kelp_plant"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": true,
+    "split": "static_review",
+    "task": "mine_block:mossy_stone_bricks_stairs"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": false,
+    "split": "train",
+    "task": "mine_block:potted_cactus"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": false,
+    "split": "train",
+    "task": "mine_block:potted_dead_bush"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": true,
+    "split": "static_review",
+    "task": "mine_block:sand_slab"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": false,
+    "split": "train",
+    "task": "mine_block:wall_torch"
+  },
+  {
+    "issue": "Target absent from item constants; item table is not a complete block registry.",
+    "quarantined": false,
+    "split": "unused_candidate",
+    "task": "mine_block:wheat"
+  }
+]

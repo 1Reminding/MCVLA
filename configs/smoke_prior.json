@@ -1,0 +1,84 @@
+{
+"tasks": {
+"craft_item:acacia_boat": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+},
+"craft_item:activator_rail": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+},
+"craft_item:bowl": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+},
+"craft_item:cauldron": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+},
+"craft_item:chest": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+},
+"craft_item:chiseled_nether_bricks": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+},
+"craft_item:chiseled_polished_blackstone": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+},
+"craft_item:chiseled_quartz_block": {
+"plain": [
+0,
+8
+],
+"hint": [
+4,
+8
+]
+}
+}
+}

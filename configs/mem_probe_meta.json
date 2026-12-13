@@ -1,0 +1,69 @@
+{
+ "what": "memory probe collection: every unique clean train-pool task (test tasks never included), minus 3 infeasible configs",
+ "n_tasks": 506,
+ "episodes_per_task": 8,
+ "n_episodes": 4048,
+ "seed_base": 80000001,
+ "policy": "outputs/rl_runs/c0g/hf/step_150",
+ "family_tasks": {
+  "craft3x3": 250,
+  "craft2x2": 110,
+  "mine": 102,
+  "kill": 26,
+  "smelt": 18
+ },
+ "family_share_sample": {
+  "craft3x3": 0.494,
+  "craft2x2": 0.217,
+  "mine": 0.202,
+  "kill": 0.051,
+  "smelt": 0.036
+ },
+ "family_share_benchmark": {
+  "craft3x3": 0.475,
+  "craft2x2": 0.228,
+  "mine": 0.192,
+  "kill": 0.061,
+  "smelt": 0.044
+ },
+ "grow_prior_strata": {
+  "craft3x3": {
+   "zero": 35,
+   "mixed": 159,
+   "all": 56
+  },
+  "craft2x2": {
+   "mixed": 75,
+   "all": 18,
+   "zero": 17
+  },
+  "mine": {
+   "all": 22,
+   "mixed": 56,
+   "zero": 24
+  },
+  "kill": {
+   "mixed": 17,
+   "zero": 6,
+   "all": 3
+  },
+  "smelt": {
+   "zero": 6,
+   "mixed": 11,
+   "all": 1
+  }
+ },
+ "grow_prior_success": {
+  "craft3x3": 0.554,
+  "craft2x2": 0.555,
+  "mine": 0.507,
+  "kill": 0.442,
+  "smelt": 0.306
+ },
+ "overlap_with_eval_trained_set": 137,
+ "excluded_infeasible": [
+  "craft_item:oak_planks",
+  "mine_block:sand_stone",
+  "mine_block:wheat"
+ ]
+}

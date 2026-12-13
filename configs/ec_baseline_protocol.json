@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "audited_date_utc": "2026-12-02",
+  "status": "CPU-only preparation; no GPU smoke or full evaluation launched",
+  "manifest_path": "configs/ec_openha_all_manifest.json",
+  "manifest_entries_sha256": "8b1e707b0fe5aebec5dba20416435da101d490d4983831b8bbab65e450875730",
+  "common_environment": {
+    "maximum_environment_steps": 600,
+    "difficulty": "zero",
+    "pythonhashseed": "0",
+    "record_key": "model_id/record_id/repeat_index",
+    "same_reset_and_inference_seed_plan": true,
+    "seed_separation": "Environment/config RNG and policy instruction/sampling RNG must be independently seeded. Persist and compare effective initial configs; matching integers alone are insufficient.",
+    "retries": "Infrastructure failures keep original trial identity and seed, report attempt count; never replace with next seed or count as success."
+  },
+  "baseline_policy": "Compare our measured results for reproducible released checkpoints only; identify public text-action variants and disclose official recipe/history settings. No copied paper scores.",
+  "baselines": [
+    {
+      "id": "grow_public",
+      "local_path": "assets/models/GROW-b7d0a0b886b8",
+      "hf_repo": "sys555/GROW",
+      "weight_revision": "b7d0a0b886b8fa3fee52efc3c202f230c6f4cc5c",
+      "revision_evidence": "Consistent local Hugging Face download metadata for all cached files; no complete payload SHA256 pass yet.",
+      "adapter": "GROW VLLM_AGENT; own system prompt and OneActionTokenizer/ActionFromLLMConverter",
+      "parameters": {
+        "history_num": 0,
+        "action_chunk_len": 4,
+        "temperature": 1.0,
+        "top_p": 0.99,
+        "top_k": -1,
+        "max_tokens": 1024,
+        "minimum_image_limit": 1
+      },
+      "prompt_contract": "Official reserved-special-token 178/179 four-action 200ms system prompt; user Your observation plus current image. Local GROW wrapper byte-identical to fetched official wrapper.",
+      "sources": [
+        {
+          "local_path": "third_party/GROW/jarvisvla/evaluate/agent_wrapper.py",
+          "sha256": "370252d1422deb0839fa5fddcdf0873ed4c86992764941eb32a5b45127cabace",
+          "upstream_url": "https://github.com/wuxiongbin123/GROW/blob/f7101ceebef7bf9949368bfb23f40e0db0bd825b/jarvisvla/evaluate/agent_wrapper.py"
+        },
+        {
+          "local_path": "configs/ec_baseline_sources/grow_agent_wrapper.py.txt",
+          "sha256": "370252d1422deb0839fa5fddcdf0873ed4c86992764941eb32a5b45127cabace",
+          "upstream_url": "https://github.com/wuxiongbin123/GROW/blob/f7101ceebef7bf9949368bfb23f40e0db0bd825b/jarvisvla/evaluate/agent_wrapper.py"
+        }
+      ],
+      "pending": [
+        "GPU smoke with shared manifest environment before formal run."
+      ],
+      "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8",
+      "status": "CPU metadata and interface audited; GPU smoke pending",
+      "local_metadata_sha256": {
+        "config.json": "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e",
+        "generation_config.json": "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff",
+        "preprocessor_config.json": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e",
+        "tokenizer_config.json": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63",
+        "model.safetensors.index.json": "8e5041cbce8dcfc0b284eb465527e8cb2f9f57219c8e24e820b3dbcb851f61b8"
+      },
+      "shards": [
+        {
+          "file": "model-00001-of-00004.safetensors",
+          "bytes": 4949745256
+        },
+        {
+          "file": "model-00002-of-00004.safetensors",
+          "bytes": 4991370256
+        },
+        {
+          "file": "model-00003-of-00004.safetensors",
+          "bytes": 4928255120
+        },
+        {
+          "file": "model-00004-of-00004.safetensors",
+          "bytes": 1713460464
+        }
+      ]
+    },
+    {
+      "id": "openha_public_text",
+      "local_path": "assets/models/minecraft-openha-qwen2vl-7b-2509",
+      "hf_repo": "CraftJarvis/minecraft-openha-qwen2vl-7b-2509",
+      "weight_revision": "e27c299fdc9b8e20a489633873c45dd8467c6063",
+      "revision_evidence": "Consistent local Hugging Face download metadata for all cached files; no complete payload SHA256 pass yet.",
+      "adapter": "openagents.agents.openha.OpenHA from vendored OpenHA",
+      "parameters": {
+        "output_mode": "text_action",
+        "raw_action_type": "text",
+        "system_message_tag": "text_action",
+        "maximum_history_length": 15,
+        "action_chunk_len": 1,
+        "temperature": 0.8,
+        "top_p": 0.99,
+        "top_k": -1,
+        "max_tokens": 1024,
+        "minimum_image_limit": 16,
+        "server_image_limit": 25,
+        "max_model_len": 32768
+      },
+      "prompt_contract": "Use official get_system_prompt(text_action), reset(task_name, instruction), get_action and text-action parser. Keep prior observations plus exact model responses. CLI history default is 15; constructor default 0 is not the evaluation recipe.",
+      "sources": [
+        {
+          "local_path": "third_party/GROW/third_party/OpenHA/examples/rollout_openha.py",
+          "sha256": "741ee7bcf81fa616a80f655debb1b3f0a3129e1c1b97478ee98445d94c53faef",
+          "upstream_url": "https://github.com/CraftJarvis/OpenHA/blob/2127a3448831aad52dadc19f70c7d1b5d21a5fe0/examples/rollout_openha.py"
+        },
+        {
+          "local_path": "third_party/GROW/third_party/OpenHA/openagents/agents/openha.py",
+          "sha256": "864cd5ab36bfc70426399a2361985df9b2b6a7e8a161ed40e3fba4c43d5e631e",
+          "upstream_url": "https://github.com/CraftJarvis/OpenHA/blob/2127a3448831aad52dadc19f70c7d1b5d21a5fe0/openagents/agents/openha.py"
+        },
+        {
+          "local_path": "third_party/GROW/third_party/OpenHA/openagents/assets/system_prompt/text_action.txt",
+          "sha256": "c8dace5e493b81992644de94a5ad500481b2df57b3b09a10123863dc406e2a79",
+          "upstream_url": "https://github.com/CraftJarvis/OpenHA/blob/2127a3448831aad52dadc19f70c7d1b5d21a5fe0/openagents/assets/system_prompt/text_action.txt"
+        }
+      ],
+      "pending": [
+        "GPU smoke; verify online message image count and no context truncation.",
+        "This reproduces the released text_action example; do not label it full hybrid OpenHA without auditing optional grounding/motion policies."
+      ],
+      "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/minecraft-openha-qwen2vl-7b-2509",
+      "status": "CPU metadata and interface audited; GPU smoke pending",
+      "local_metadata_sha256": {
+        "config.json": "a76189f782e5dcafc62c9e72125e8476c63162688c0fa0c00b076a95c71241f9",
+        "generation_config.json": "89ab915ca779ebc94fdcdfd41d1857a94269bc6cbba1659ca1a0bcd4b3aa8c2d",
+        "preprocessor_config.json": "517da9a2ae3828109f7c14d79947a40972b4a9cde4f5c4bf543abc8257c424b3",
+        "tokenizer_config.json": "2f8e98f39e86fa5e4f3c253bfada74886c0474ff43862ae7687a84071822aaef",
+        "model.safetensors.index.json": "9cd6fcc418eaad2a4fa689d5af523903894058b95a1d79382b4086de21cff734"
+      },
+      "shards": [
+        {
+          "file": "model-00001-of-00004.safetensors",
+          "bytes": 4966659480
+        },
+        {
+          "file": "model-00002-of-00004.safetensors",
+          "bytes": 4991495688
+        },
+        {
+          "file": "model-00003-of-00004.safetensors",
+          "bytes": 4932750920
+        },
+        {
+          "file": "model-00004-of-00004.safetensors",
+          "bytes": 1691924368
+        }
+      ]
+    },
+    {
+      "id": "jarvisvla_public",
+      "local_path": "assets/models/JarvisVLA-Qwen2-VL-7B",
+      "hf_repo": "CraftJarvis/JarvisVLA-Qwen2-VL-7B",
+      "weight_revision": "27e83fb89ddf9fe2a3340b9db0a85ba9c3b9c971",
+      "revision_evidence": "Local cache revision matches public Hugging Face API on 2026-12-02; old limuyu011 repository redirects to CraftJarvis. No complete payload SHA256 pass yet.",
+      "adapter": "Original CraftJarvis/JarvisVLA VLLM_AGENT, NOT the modified GROW fork; original wrapper archived as text for audit, not installed as a package.",
+      "parameters": {
+        "action_chunk_len": 1,
+        "top_p": 0.99,
+        "top_k": -1,
+        "max_tokens": 1024,
+        "family_overrides": {
+          "collection": {
+            "history_num": 2,
+            "temperature": 0.6,
+            "instruction_type": "normal",
+            "minimum_image_limit": 3
+          },
+          "combat": {
+            "history_num": 2,
+            "temperature": 0.9,
+            "instruction_type": "normal",
+            "minimum_image_limit": 3
+          },
+          "gui": {
+            "history_num": 4,
+            "temperature": 0.9,
+            "instruction_type": "recipe",
+            "minimum_image_limit": 5
+          }
+        }
+      },
+      "prompt_contract": "Original user-message instruction and observation template; padded image/null-action history at first step. GUI authors recipe mode supplies explicit crafting ingredients/layout; report this information advantage. Decode with original OneActionTokenizer and original processor assets.",
+      "sources": [
+        {
+          "local_path": "configs/ec_baseline_sources/jarvis_agent_wrapper.py.txt",
+          "sha256": "45b738cea0dfc07d6b188dbe192ab4cc6b0babfa78457a59697dfeb5cb4af04c",
+          "upstream_url": "https://github.com/CraftJarvis/JarvisVLA/blob/0aafd2ed0ba9270f40d710440ca70cdc3fa48a11/jarvisvla/evaluate/agent_wrapper.py"
+        }
+      ],
+      "parameter_sources": [
+        "https://github.com/CraftJarvis/JarvisVLA/blob/0aafd2ed0ba9270f40d710440ca70cdc3fa48a11/scripts/evaluate/rollout-mine.sh",
+        "https://github.com/CraftJarvis/JarvisVLA/blob/0aafd2ed0ba9270f40d710440ca70cdc3fa48a11/scripts/evaluate/rollout-kill.sh",
+        "https://github.com/CraftJarvis/JarvisVLA/blob/0aafd2ed0ba9270f40d710440ca70cdc3fa48a11/scripts/evaluate/rollout-gui.sh"
+      ],
+      "pending": [
+        "Install/import original wrapper and matching processor/action mapping/prompt assets in an isolated module or process; GROW shares jarvisvla namespace.",
+        "Record recipe expansion and tokenizer/image formatting; run GPU smoke before formal use.",
+        "Existing example frame caps 500/300/400 become the shared 600-environment-step cap; disclose common evaluation protocol."
+      ],
+      "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/JarvisVLA-Qwen2-VL-7B",
+      "status": "CPU metadata and interface audited; GPU smoke pending",
+      "local_metadata_sha256": {
+        "config.json": "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e",
+        "generation_config.json": "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff",
+        "preprocessor_config.json": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e",
+        "tokenizer_config.json": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63",
+        "model.safetensors.index.json": "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a"
+      },
+      "shards": [
+        {
+          "file": "model-00001-of-00004.safetensors",
+          "bytes": 4966659480
+        },
+        {
+          "file": "model-00002-of-00004.safetensors",
+          "bytes": 4991495688
+        },
+        {
+          "file": "model-00003-of-00004.safetensors",
+          "bytes": 4932750920
+        },
+        {
+          "file": "model-00004-of-00004.safetensors",
+          "bytes": 1691924368
+        }
+      ]
+    },
+    {
+      "id": "crossagent_public_text",
+      "local_path": "assets/models/CrossAgent-qwen2vl-7b",
+      "hf_repo": "CraftJarvis/CrossAgent-qwen2vl-7b",
+      "weight_revision": null,
+      "upstream_head_observed": "811f58e9c1f41969b63fb548196092ac448c0c67",
+      "revision_evidence": "Local cache has no download metadata. Public Hugging Face API confirms repo/head, but gated payload access and equality to local weights have NOT been established; do not assign observed head to local weights.",
+      "adapter": "Official CrossAgent example uses OpenHA text_action API",
+      "parameters": {
+        "output_mode": "text_action",
+        "raw_action_type": "text",
+        "system_message_tag": "text_action",
+        "maximum_history_length": 3,
+        "action_chunk_len": 1,
+        "temperature": 0.8,
+        "top_p": 0.99,
+        "top_k": -1,
+        "max_tokens": 1024,
+        "minimum_image_limit": 4,
+        "server_image_limit": 5,
+        "max_model_len": 32768
+      },
+      "prompt_contract": "Use OpenHA text_action wrapper and parser with three prior observation/response pairs. Author example is text-action mode; no claim of reproducing the complete cross-level paper pipeline.",
+      "sources": [
+        {
+          "local_path": "third_party/GROW/third_party/OpenHA/CrossAgent/examples/rollout_online.sh",
+          "sha256": "fefd14d5c328011a1d31486cdba0bfc2e9d314684b195f1f51e2b32f5f8fb639",
+          "upstream_url": "https://github.com/CraftJarvis/OpenHA/blob/2127a3448831aad52dadc19f70c7d1b5d21a5fe0/CrossAgent/examples/rollout_online.sh"
+        },
+        {
+          "local_path": "third_party/GROW/third_party/OpenHA/CrossAgent/examples/deployee.sh",
+          "sha256": "277e6f9fbaaf603dc54a70b78291c1865ee954583c42e4f6208f9c27e1ab730b",
+          "upstream_url": "https://github.com/CraftJarvis/OpenHA/blob/2127a3448831aad52dadc19f70c7d1b5d21a5fe0/CrossAgent/examples/deployee.sh"
+        }
+      ],
+      "pending": [
+        "Confirm local checkpoint provenance/version before labeling paper-equivalent; config path suggests MTRL global_step_140, which is not proof of final published checkpoint.",
+        "GPU smoke; confirm text-action example output covers intended action semantics."
+      ],
+      "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/CrossAgent-qwen2vl-7b",
+      "status": "CPU metadata and interface audited; GPU smoke pending",
+      "local_metadata_sha256": {
+        "config.json": "6b31f288e027595e607862f79ea8637267ce07366e95baaaf8692667846428ee",
+        "generation_config.json": "f6f80fcf21be1ab4926b6d256f8c8b50ad5ae1605899e357e25ff07b51bb438b",
+        "preprocessor_config.json": "7c2800302f448889521d2848fcc318c2028b74e879e80ebaed91f2cbb0e8c8f0",
+        "tokenizer_config.json": "2f8e98f39e86fa5e4f3c253bfada74886c0474ff43862ae7687a84071822aaef",
+        "model.safetensors.index.json": "9cd6fcc418eaad2a4fa689d5af523903894058b95a1d79382b4086de21cff734"
+      },
+      "shards": [
+        {
+          "file": "model-00001-of-00004.safetensors",
+          "bytes": 4966659480
+        },
+        {
+          "file": "model-00002-of-00004.safetensors",
+          "bytes": 4991495688
+        },
+        {
+          "file": "model-00003-of-00004.safetensors",
+          "bytes": 4932750920
+        },
+        {
+          "file": "model-00004-of-00004.safetensors",
+          "bytes": 1691924368
+        }
+      ]
+    }
+  ],
+  "smoke": {
+    "status": "planned; not launched",
+    "models": 4,
+    "tasks_per_model": 5,
+    "episodes_per_task": 2,
+    "episodes_per_model": 10,
+    "total_episodes": 40,
+    "seed_policy": "Dedicated smoke seeds, identical across models; excluded from formal metric.",
+    "tasks": [
+      {
+        "record_id": "openha606efc6_0000",
+        "task_name": "mine_block:oak_log",
+        "report_category": "mine",
+        "episodes": [
+          {
+            "trial_id": "ec_interface_smoke_0_0",
+            "reset_seed": 1300000019,
+            "inference_seed": 2100000019
+          },
+          {
+            "trial_id": "ec_interface_smoke_0_1",
+            "reset_seed": 1300000020,
+            "inference_seed": 2100000020
+          }
+        ]
+      },
+      {
+        "record_id": "openha606efc6_0153",
+        "task_name": "kill_entity:sheep",
+        "report_category": "kill",
+        "episodes": [
+          {
+            "trial_id": "ec_interface_smoke_1_0",
+            "reset_seed": 1300000021,
+            "inference_seed": 2100000021
+          },
+          {
+            "trial_id": "ec_interface_smoke_1_1",
+            "reset_seed": 1300000022,
+            "inference_seed": 2100000022
+          }
+        ]
+      },
+      {
+        "record_id": "openha606efc6_0709",
+        "task_name": "craft_item:crafting_table",
+        "report_category": "craft2x2",
+        "episodes": [
+          {
+            "trial_id": "ec_interface_smoke_2_0",
+            "reset_seed": 1300000023,
+            "inference_seed": 2100000023
+          },
+          {
+            "trial_id": "ec_interface_smoke_2_1",
+            "reset_seed": 1300000024,
+            "inference_seed": 2100000024
+          }
+        ]
+      },
+      {
+        "record_id": "openha606efc6_0331",
+        "task_name": "craft_item:chest",
+        "report_category": "craft3x3",
+        "episodes": [
+          {
+            "trial_id": "ec_interface_smoke_3_0",
+            "reset_seed": 1300000025,
+            "inference_seed": 2100000025
+          },
+          {
+            "trial_id": "ec_interface_smoke_3_1",
+            "reset_seed": 1300000026,
+            "inference_seed": 2100000026
+          }
+        ]
+      },
+      {
+        "record_id": "openha606efc6_0202",
+        "task_name": "craft_item:green_dye",
+        "report_category": "smelt",
+        "episodes": [
+          {
+            "trial_id": "ec_interface_smoke_4_0",
+            "reset_seed": 1300000027,
+            "inference_seed": 2100000027
+          },
+          {
+            "trial_id": "ec_interface_smoke_4_1",
+            "reset_seed": 1300000028,
+            "inference_seed": 2100000028
+          }
+        ]
+      }
+    ],
+    "checks": [
+      "Verify correct instruction, observation order/image count, action parser and reserved tokens with captured requests/responses.",
+      "Reset history and queued actions every episode; stop on terminal/truncation or 600 actual environment steps.",
+      "Record invalid/empty actions, inference calls, environment steps, context length, throughput and peak memory.",
+      "Compare actual initial task config hashes across models.",
+      "Freeze adapter/config/source hashes after interface correction; estimate full runtime from measured smoke.",
+      "Use the same shared environment budget; do not copy example scripts blindly because some perform extra render/no-op steps and ignore terminated/truncated."
+    ]
+  },
+  "implementation_contract": {
+    "launcher_ready": false,
+    "required_result_fields": [
+      "model_id",
+      "checkpoint_revision_or_local_fingerprint",
+      "manifest_entries_sha256",
+      "record_id",
+      "trial_id",
+      "task_name",
+      "source_family",
+      "actual_dispatch_family",
+      "reset_seed",
+      "inference_seed",
+      "initial_task_config_sha256",
+      "success",
+      "environment_steps",
+      "policy_calls",
+      "invalid_action_count",
+      "attempt_count",
+      "runtime_seconds",
+      "adapter_sha256",
+      "prompt_token_count_max"
+    ],
+    "aggregation": "Primary 798-record compatibility aggregate; paired CI clusters by task_name including record weights. Report collection/GUI/combat and EC-pool seen/unseen. Three repetitions cannot estimate pass@8.",
+    "missing_work": [
+      "Implement manifest-driven execution adapter preserving record_id, direct fixed task dispatch and independent RNG.",
+      "Complete Jarvis original helper imports and full prompt/token/image equivalence checks.",
+      "Resolve CrossAgent weight revision or label explicitly as unverified local public checkpoint.",
+      "Run 5x2 smoke on GPUs only after parent schedules availability."
+    ]
+  },
+  "sources_snapshot_note": "configs/ec_baseline_sources contains non-executable verbatim upstream wrappers for audit. GROW snapshot matches local wrapper; original Jarvis wrapper differs materially. Full upstream repos/licenses retain attribution; these files are reference artifacts, not an installed adapter."
+}

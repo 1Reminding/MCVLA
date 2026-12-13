@@ -1,0 +1,122 @@
+{
+  "status": "ec1_launch_accepted",
+  "created_utc": "2026-12-05T08:58:08.148454+00:00",
+  "arms": [
+    "ec1"
+  ],
+  "initial_model": "assets/models/GROW-b7d0a0b886b8",
+  "train_pool": "configs/ec_train_pool_tasks.json",
+  "weighted_entries": 752,
+  "unique_tasks": 506,
+  "updates_per_arm": 150,
+  "episodes_per_update": 64,
+  "episodes_per_arm": 9600,
+  "train_sequence": 1,
+  "max_environment_steps": 600,
+  "rl_lr": 2e-06,
+  "max_update_rows": 4096,
+  "ppo_mini_batch": 256,
+  "top_p": 0.99,
+  "sampling_temperature": 1.0,
+  "trajectory_normalization": true,
+  "collection": "ec0 training episodes only; all success and failed episode material retained; no additional collection",
+  "consolidation": {
+    "after_updates": [
+      25,
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "data": "cumulative successful training episodes from valid complete groups only; at most600rows/task; newest episodes first",
+    "seed": 0,
+    "lr": 3e-06,
+    "epochs": 1,
+    "effective_batch": 64,
+    "scheduler": "cosine",
+    "warmup_ratio": 0.03,
+    "freeze_visual": true,
+    "max_len": 1536,
+    "allow_truncation": false,
+    "reset_rl_optimizer_between_segments": true
+  },
+  "evaluation": {
+    "names": [
+      "ec1"
+    ],
+    "scored_per_model": 2200,
+    "raw_per_model": 2392,
+    "unseen_tasks": 137,
+    "trained_tasks": 138,
+    "repeats": 8,
+    "scoring": "Paired union-invalid exclusion; nominal2200 scored before exclusions; task-mean weighted pass1, complete8-task coverage for pass8",
+    "reference": "e4"
+  },
+  "decision": {
+    "continue_if_unseen_ec1_minus_e4_pp_at_least": 3.0,
+    "otherwise": "Stop subsequent queue for user interpretation",
+    "repeat_confirmation": "ec1-e4b plus ec0-e4; ec1-e4 is only the continuation gate"
+  },
+  "cost": "RL and SFT allocated GPU-hours measured separately;10percent overhead not assumed",
+  "resume": "Environment faults use section7 exclusion policy; unexpected process/code failure does not auto-resume or recollect previously scheduled slots",
+  "sources": {
+    "runbook": "docs/codex_runbook_ec.md",
+    "plan": "docs/plan_20261201.md"
+  },
+  "sha256": {
+    "train_pool": "d996c28e59983145f359636eaae9181a846c2f1c44a364ca6032e0449f188c99",
+    "paired_schedule": "ec39168f6afc6a3d368f3a79e436f53b0ae1ca0d9ad88ab0aef30af762418a38"
+  },
+  "paired_initialization": {
+    "enabled": true,
+    "pythonhashseed": 0,
+    "task_config_and_callback_rng_streams": "Each seeded independently from assigned reset seed; no world seed change",
+    "retry": "same assigned seed; record count",
+    "cross_arm_gate": "same task,reset seed,callback seed,and requested task_config_sha256; observed state differences reported"
+  },
+  "diagnostic_validation_episodes_by_arm": {
+    "ec1": 832
+  },
+  "ec_section8_health": {
+    "entropy_stop": "Mean actor/entropy_loss across the first5 local updates of any segment <0.30; stop before update6",
+    "consolidation_stop": "Two consecutive post-SFT validations each have at least7 fewer wins than the preceding pre-SFT validation out of64 paired valid episodes",
+    "post_sft_measurement": "SFT1..5 use next segment initial validation before RL; SFT6 uses64 validation-only episodes",
+    "incomplete_validation": "Union-exclude invalid pairs; incomplete64-slot comparisons reported as inconclusive and break the consecutive-drop streak",
+    "additional_validation_episodes": 384,
+    "additional_training_episodes": 0,
+    "checkpoint_selection": "None; fixed final checkpoint and section5 decision rule remain unchanged"
+  },
+  "terminal_protocol": {
+    "version": 2,
+    "done_on_death": false,
+    "death_behavior": "MineStudio default respawn and continue",
+    "infrastructure_errors": "End episode, rebuild process without step replay, exclude whole8-episode group from training metrics/update/consolidation",
+    "per_iteration_max_excluded_groups": 2,
+    "cumulative_max_excluded_groups": 36,
+    "evaluation": "One complete same-seed fresh-process retry; persistent invalid pair union removed from every compared model"
+  },
+  "active_free_space_minimum_GiB": 1200,
+  "execution_order": [
+    "six(RL25 + SFT)",
+    "final_post_SFT_diagnostic64",
+    "ec1_development_evaluation",
+    "analysis_and_gate"
+  ],
+  "source_phase1_plan_sha256": "63e7718c997222584272f68ecf28d76f32675a608d79a6343ee5dd865a0f0b8d",
+  "source_phase2_runbook_sha256": "05828df05a21c7c65050c4fd50a680e943cffc64b9cecc5e10a5b092e7a5331f",
+  "later_phase2_decisions": {
+    "All_records": 798,
+    "interact_added": false,
+    "extended_updates": 250,
+    "e4c_training_GPU_hours": 207.1988,
+    "e4b_save_training_frames": true,
+    "e4bF_terminal_consolidation": true,
+    "mechanism_ablations_require_further_confirmation": true
+  },
+  "outputs": {
+    "audit": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit",
+    "frames": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1_frames",
+    "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6"
+  }
+}

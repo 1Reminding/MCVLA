@@ -1,0 +1,7 @@
+* -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zst binary
+*.parquet binary
+*.npz binary

@@ -1,0 +1,44 @@
+# 大文件只在本地或远端各自保存，不进 git
+paper/*.pdf
+assets/
+outputs/
+runs/
+wandb/
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+third_party/
+runtime/
+
+# 本地 API 凭据，绝不进 git / 不同步到远端
+API/
+.claude/
+.venv-rl/
+
+# 迁移归档只显式纳入筛选过的文件
+chat_backups/
+logs/
+.venv-*/
+.env
+.env.*
+*.pem
+*.key
+*.sqlite*
+*.bundle
+*.tgz
+*.tar
+*.tar.gz
+*.safetensors
+*.pth
+.aws/
+.ssh/
+.codex/
+.cache/
+--help

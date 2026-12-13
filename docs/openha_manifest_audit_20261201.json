@@ -1,0 +1,47 @@
+{
+  "audited_utc": "2026-12-02",
+  "commit": "606efc69e945bd02c700e584136bcc105d22f122",
+  "repository": "https://github.com/CraftJarvis/OpenHA",
+  "family_counts": {
+    "raw": {
+      "mine_block": 153,
+      "kill_entity": 61,
+      "craft_item": 551,
+      "smelt_item": 45,
+      "interact_block": 13
+    },
+    "enumerated": {
+      "mine_block": 153,
+      "kill_entity": 49,
+      "craft_item": 551,
+      "smelt_item": 45,
+      "interact_block": 13
+    }
+  },
+  "raw_entries": 823,
+  "enumerated_entries": 811,
+  "enumerated_unique_task_names": 801,
+  "without_interact_entries": 798,
+  "without_interact_unique_task_names": 788,
+  "craft_smelt_collisions": [
+    "craft_item:iron_ingot",
+    "craft_item:redstone",
+    "craft_item:lime_dye",
+    "craft_item:dried_kelp",
+    "craft_item:diamond",
+    "craft_item:gold_ingot",
+    "craft_item:coal",
+    "craft_item:gold_nugget",
+    "craft_item:iron_nugget",
+    "craft_item:lapis_lazuli"
+  ],
+  "dispatch": "gen_task_config checks membership in craft_item before smelt_item. Therefore each of the 10 same-name craft/smelt collisions dispatches to craft_item, even if originally supplied from smelt task list. List concatenation repeats those craft names; it does not distinguish the smelting variant.",
+  "smelt_alias_bug": "task_name_pattern.replace('smelt_item','craft_item') result is discarded; choose_available_task('smelt_item*') rewrites names to smelt_item but dispatch may then KeyError looking up smelt_item against craft_item-keyed map.",
+  "defaults": "All inspected spawn entries contain exactly one seed-position configuration; random reset seed is not new world seed. maximum_steps=600 in family configs; launcher can override.",
+  "source_links": [
+    "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/task_manager.py",
+    "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/craft_item.py",
+    "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/smelt_item.py",
+    "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/kill_entity.py"
+  ]
+}

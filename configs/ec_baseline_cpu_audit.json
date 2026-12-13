@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "records": 798,
+  "unique_task_names": 788,
+  "scheduled_episodes": 2394,
+  "seen": {
+    "records": 509,
+    "unique_task_names": 506,
+    "scheduled_episodes": 1527
+  },
+  "unseen": {
+    "records": 289,
+    "unique_task_names": 282,
+    "scheduled_episodes": 867
+  },
+  "entries_sha256": "8b1e707b0fe5aebec5dba20416435da101d490d4983831b8bbab65e450875730",
+  "baseline_source_checks": "pass",
+  "gpu_smoke_status": "planned; not launched",
+  "model_header_checks": [
+    {
+      "id": "grow_public",
+      "shards": 4,
+      "tensors": 730,
+      "payload_hash_verified": false
+    },
+    {
+      "id": "openha_public_text",
+      "shards": 4,
+      "tensors": 730,
+      "payload_hash_verified": false
+    },
+    {
+      "id": "jarvisvla_public",
+      "shards": 4,
+      "tensors": 730,
+      "payload_hash_verified": false
+    },
+    {
+      "id": "crossagent_public_text",
+      "shards": 4,
+      "tensors": 730,
+      "payload_hash_verified": false
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+diff --git a/CrossAgent/MTRL/agent_system/environments/env_manager.py b/CrossAgent/MTRL/agent_system/environments/env_manager.py
+index 4b93c01..8ffddcd 100755
+--- a/CrossAgent/MTRL/agent_system/environments/env_manager.py
++++ b/CrossAgent/MTRL/agent_system/environments/env_manager.py
+@@ -5,7 +5,10 @@ import numpy as np
+ from functools import partial
+ import os
+ from agent_system.environments.prompts import *
+-from openagents.agents.utils.system_prompt import mix_action_system_prompt
++try:  # MCVLA patch: GROW 子模块里的 OpenHA 版本较旧，没有这个提示词；GROW 环境不使用它
++    from openagents.agents.utils.system_prompt import mix_action_system_prompt
++except ImportError:
++    mix_action_system_prompt = ""
+ from agent_system.environments.base import EnvironmentManagerBase, to_numpy
+ from agent_system.memory import SimpleMemory
+ from datetime import datetime
+@@ -743,6 +746,9 @@ def make_envs(config):
+     """
+     Create enviroments 
+     """ 
++    if str(config.env.env_name).lower() == "minecraft_grow":  # MCVLA patch
++        from mcvla.rl.grow_manager import build_grow_envs
++        return build_grow_envs(config)
+     # check if config.env.rollout.n is an integer
+     if not isinstance(config.env.rollout.n, int):
+         raise ValueError("config.env.rollout.n should be an integer")
+diff --git a/CrossAgent/MTRL/agent_system/multi_turn_rollout/inference_batcher.py b/CrossAgent/MTRL/agent_system/multi_turn_rollout/inference_batcher.py
+index 8b3da6c..a8424c5 100644
+--- a/CrossAgent/MTRL/agent_system/multi_turn_rollout/inference_batcher.py
++++ b/CrossAgent/MTRL/agent_system/multi_turn_rollout/inference_batcher.py
+@@ -130,6 +130,7 @@ class InferenceBatcher:
+ 
+         self.q: Queue[_Req] = Queue()
+         self._stop = False
++        self._mcvla_error = None  # MCVLA strict rollout: visible to collector
+         self._th = threading.Thread(target=self._loop, daemon=True)
+         self._th.start()
+ 
+@@ -210,6 +211,13 @@ class InferenceBatcher:
+                     req.done_event.set()
+                 
+         except Exception as e:
++            if (__import__('os').environ.get('MCVLA_STRICT_EPISODE_BUDGET', '') == '1'
++                    or __import__('os').environ.get('MCVLA_INFRA_POLICY') == 'exclude_group'):  # MCVLA EC7
++                self._mcvla_error = e  # MCVLA strict rollout: do not strand requests
++                for req in locals().get('batch_reqs', []):
++                    req.result = None
++                    req.done_event.set()
++                return
+             breakpoint()
+     
+     # def _loop(self):
+diff --git a/CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py b/CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py
+index 4d003b4..e37d224 100755
+--- a/CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py
++++ b/CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py
+@@ -88,7 +88,7 @@ class TrajectoryCollector:
+         # Apply chat template
+         prompt_with_chat_template = self.tokenizer.apply_chat_template(
+             chat,
+-            #add_generation_prompt=True,
++            add_generation_prompt=bool(self.config.env.get("add_generation_prompt", False)),  # MCVLA patch
+             tokenize=False
+         )
+ 
+@@ -167,6 +167,33 @@ class TrajectoryCollector:
+         
+         return row_dict
+ 
++    def _mcvla_swap_prompt(self, out, env_id, ob, gen_batch):  # MCVLA patch
++        """把一步的推理输出改成不带提示的提示词；带提示的版本存到 hint_* 里。ob 没有 plain_text 时只复制一份。"""
++        import torch
++        hinted = bool(ob is not None and ob.get('plain_text') is not None)
++        for k in ('input_ids', 'attention_mask', 'position_ids'):
++            out.batch['hint_' + k] = out.batch[k].clone()
++        if hinted:
++            row = self.preprocess_single_sample(item=env_id, gen_batch=gen_batch,
++                obs={'text': {env_id: ob['plain_text']}, 'image': {env_id: ob['image']}, 'anchor': {env_id: ob.get('anchor')}})
++            b = collate_fn([row])
++            p_ids, p_mask, p_pos = b['input_ids'], b['attention_mask'], b['position_ids']
++            resp = out.batch['responses']
++            R = resp.size(1)
++            assert p_ids.size(1) == out.batch['prompts'].size(1), (p_ids.shape, out.batch['prompts'].shape)
++            d = torch.arange(1, R + 1, device=p_pos.device).unsqueeze(0)
++            if p_pos.dim() == 3:
++                d = d.view(1, 1, -1).expand(1, p_pos.size(1), -1)
++            dev = out.batch['input_ids'].device
++            out.batch['prompts'] = p_ids.to(dev, out.batch['prompts'].dtype)
++            out.batch['input_ids'] = torch.cat([p_ids.to(dev, resp.dtype), resp], dim=-1)
++            am = out.batch['attention_mask']
++            out.batch['attention_mask'] = torch.cat([p_mask.to(dev, am.dtype), am[:, -R:]], dim=-1)
++            pp = out.batch['position_ids']
++            out.batch['position_ids'] = torch.cat([p_pos, p_pos[..., -1:] + d], dim=-1).to(dev, pp.dtype)
++            assert out.batch['position_ids'].shape == pp.shape, (out.batch['position_ids'].shape, pp.shape)
++        return out, hinted
++
+     def preprocess_batch(
+         self,
+         gen_batch: DataProto, 
+@@ -217,6 +244,7 @@ class TrajectoryCollector:
+             episode_lengths: np.ndarray,
+             success: Dict[str, np.ndarray],
+             traj_uid: np.ndarray,
++            excluded_env_ids=None,  # MCVLA EC7
+             ) -> DataProto:
+         """
+         Collect and organize trajectory data, handling batch size adjustments to meet parallel training requirements.
+@@ -233,13 +261,17 @@ class TrajectoryCollector:
+         """
+         batch_size = len(total_batch_list)
+ 
+-        episode_rewards_mean = np.mean(episode_rewards)
+-        episode_rewards_min = np.min(episode_rewards)
+-        episode_rewards_max = np.max(episode_rewards)
++        _mc_stat_rewards, _mc_stat_lengths = episode_rewards, episode_lengths
++        if excluded_env_ids:  # MCVLA EC7: a whole invalid group has no outcome label
++            _mc_keep = np.asarray([i for i in range(batch_size) if i not in excluded_env_ids], dtype=np.int64)
++            _mc_stat_rewards, _mc_stat_lengths = episode_rewards[_mc_keep], episode_lengths[_mc_keep]
++        episode_rewards_mean = np.mean(_mc_stat_rewards)
++        episode_rewards_min = np.min(_mc_stat_rewards) if len(_mc_stat_rewards) else np.nan
++        episode_rewards_max = np.max(_mc_stat_rewards) if len(_mc_stat_rewards) else np.nan
+ 
+-        episode_lengths_mean = np.mean(episode_lengths)
+-        episode_lengths_min = np.min(episode_lengths)
+-        episode_lengths_max = np.max(episode_lengths)
++        episode_lengths_mean = np.mean(_mc_stat_lengths)
++        episode_lengths_min = np.min(_mc_stat_lengths) if len(_mc_stat_lengths) else np.nan
++        episode_lengths_max = np.max(_mc_stat_lengths) if len(_mc_stat_lengths) else np.nan
+ 
+         success_rate = {}
+         for key, value in success.items():
+@@ -486,6 +518,8 @@ class TrajectoryCollector:
+             if isinstance(resp, torch.Tensor):
+                 resp = resp.detach().cpu().numpy()  # 转为 numpy 数组
+                 if len(resp.shape) > 1 and resp.shape[0] > 1:
++                    if _mc_strict:  # MCVLA strict rollout: malformed decode must not enter debugger
++                        raise ValueError(f'Expected one response row, got {resp.shape}')
+                     breakpoint()
+                 resp = resp.flatten()
+                 return tokenizer.decode(resp, skip_special_tokens=False)
+@@ -542,24 +576,25 @@ class TrajectoryCollector:
+ 
+         # ========= 初始化 =========
+         # 从 env 侧初始 obs：异步版本逐一 reset_one，因此这里只确定 env 个数
++        _grp_n = int(getattr(getattr(envs, "envs", None), "group_n", 0) or self.config.env.rollout.n)  # MCVLA patch
+         if hasattr(envs, "num_envs"):
+-            num_envs = envs.num_envs * self.config.env.rollout.n if getattr(self.config.env.rollout, "n", 0) > 0 else envs.num_envs
++            num_envs = envs.num_envs * _grp_n if _grp_n > 0 else envs.num_envs
+         else:
+             num_envs = len(gen_batch.batch["input_ids"]) * self.config.env.rollout.n if getattr(self.config.env.rollout, "n", 0) > 0 else envs.num_envs
+ 
+         # —— 根据同步版的做法，必要时对 gen_batch 做 repeat（与 obs 数量/分组一致）
+         # 异步初始时未拿到 obs（逐个 reset），以 num_envs 对齐
+-        if getattr(self.config.env.rollout, "n", 0) > 0:
+-            gen_batch = gen_batch.repeat(repeat_times=self.config.env.rollout.n, interleave=True)
++        if _grp_n > 0:  # MCVLA patch
++            gen_batch = gen_batch.repeat(repeat_times=_grp_n, interleave=True)
+         assert len(gen_batch.batch) == num_envs, \
+             f"gen_batch size {len(gen_batch.batch)} does not match env size {num_envs}"
+ 
+         batch_size = num_envs
+         # —— uid / traj_uid（与同步版一致）
+-        if getattr(self.config.env.rollout, "n", 0) > 0:
++        if _grp_n > 0:  # MCVLA patch
+             uid_batch = []
+             for i in range(batch_size):
+-                if i % self.config.env.rollout.n == 0:
++                if i % _grp_n == 0:
+                     uid = str(uuid.uuid4())
+                 uid_batch.append(uid)
+             uid_batch = np.array(uid_batch, dtype=object)
+@@ -602,6 +637,8 @@ class TrajectoryCollector:
+         # ========= 异步 reset =========
+         executor = ThreadPoolExecutor(max_workers=min(batch_size, getattr(self.config.env, "reset_max_workers", 8)))
+         reset_futures = {}  # env_id -> Future
++        step_executor = ThreadPoolExecutor(max_workers=max(1, batch_size))  # MCVLA patch
++        step_futures = {}  # MCVLA patch: env_id -> (Future, 推理输出, 文本动作)
+ 
+         def _reset_job(eid: int):
+             ret = envs.reset_one(eid)  # -> (obs_i, info_i)
+@@ -613,6 +650,8 @@ class TrajectoryCollector:
+         # ========= 状态表 =========
+         # pending: env_id -> req（等待推理完成）
+         pending: dict[int, _Req] = {}
++        _mc_obs = {}  # MCVLA patch: 每个 env 最近一次送去推理的观测（提示词替换用）
++        _mc_swap = __import__('os').environ.get('MCVLA_PROMPT_SWAP', '') == '1'
+         
+         
+         actor_rollout_wg.enter_sharding_manager()
+@@ -621,9 +660,47 @@ class TrajectoryCollector:
+         pbar = tqdm(desc="async rollout", unit="step", total=0)
+         total_batch_list_flat_num = 0
+         breakflagtime = -999
++        # MCVLA strict rollout: infrastructure failures must not become training labels.
++        _mc_strict = __import__('os').environ.get('MCVLA_STRICT_EPISODE_BUDGET', '') == '1'
++        _mc_exclude_group = __import__('os').environ.get('MCVLA_INFRA_POLICY') == 'exclude_group'  # MCVLA EC7
++        _mc_strict = _mc_strict or _mc_exclude_group
++        _mc_eval = not bool(getattr(getattr(envs, 'envs', None), 'is_train', True))
++        _mc_retries = np.zeros(batch_size, dtype=np.int32)
++        def _mc_abort(stage, env_id, cause):
++            for batcher in batchers:
++                batcher.stop()
++            executor.shutdown(wait=False, cancel_futures=True)
++            step_executor.shutdown(wait=False, cancel_futures=True)
++            raise RuntimeError(f'MCVLA strict rollout aborted before reward/update: stage={stage}, env_id={env_id}, cause={cause!r}') from cause
++        def _mc_check_info(info, stage, env_id):
++            if _mc_exclude_group and isinstance(info, dict) and info.get('infra_error', False):
++                return  # MCVLA EC7: manager already rebuilt the failed process
++            if _mc_strict and isinstance(info, dict) and 'error' in info:
++                _mc_abort(stage, env_id, RuntimeError(f'Environment error metadata: {info["error"]!r}'))
++        def _mc_retry_eval(info, env_id):  # MCVLA EC7: a retry is a new complete trajectory
++            nonlocal total_batch_list_flat_num, breakflagtime
++            if not (_mc_exclude_group and _mc_eval and isinstance(info, dict)
++                    and info.get('infra_error', False) and _mc_retries[env_id] == 0):
++                return False
++            _mc_retries[env_id] += 1
++            total_batch_list[env_id].clear()
++            total_infos[env_id].clear()
++            episode_rewards[env_id] = 0
++            episode_lengths[env_id] = 0
++            is_done[env_id] = False
++            _mc_obs.pop(env_id, None)
++            traj_uid[env_id] = str(uuid.uuid4())
++            total_batch_list_flat_num = sum(len(rows) for rows in total_batch_list)
++            breakflagtime = time.time()
++            reset_futures[env_id] = executor.submit(envs.retry_episode, env_id)
++            return True
+         # ========= 主循环 =========
+         while True:
+             any_event = False
++            if _mc_strict:
++                for batcher in batchers:
++                    if getattr(batcher, '_mcvla_error', None) is not None:
++                        _mc_abort('inference_batcher', None, batcher._mcvla_error)
+ 
+             # 1) 处理“reset 完成”的环境：立刻提交首条推理请求（enter）
+             finished_resets = []
+@@ -633,13 +710,24 @@ class TrajectoryCollector:
+                     print("Resetting_Done: ", env_id)
+                     try:
+                         obs_i, info_i = fut.result()
+-                    except Exception:
++                    except Exception as e:
++                        if _mc_strict:  # MCVLA strict rollout: no hidden reset retry
++                            _mc_abort('reset', env_id, e)
+                         print(f"Exception during env {env_id} reset; retrying...")
+                         time.sleep(random.randint(1,10))
+                         reset_futures[env_id] = executor.submit(envs.reset_one, env_id)
+                         continue
+ 
+ 
++                    _mc_check_info(info_i, 'reset_info', env_id)  # MCVLA strict rollout
++                    if _mc_exclude_group and isinstance(info_i, dict) and info_i.get('infra_error', False):
++                        any_event = True
++                        if _mc_retry_eval(info_i, env_id):
++                            continue
++                        total_infos[env_id].append(info_i)
++                        is_done[env_id] = True
++                        finished_resets.append(env_id)
++                        continue  # MCVLA EC7: never infer from a reset-error placeholder
+                     # 提交到 batcher：附加 meta（对齐同步版）
+                     req = batchers[env_id%num_batchers].submit(
+                         env_id=env_id,
+@@ -653,6 +741,7 @@ class TrajectoryCollector:
+                         # 可选：pop keys 与同步版一致的裁剪由 preprocess_fn 内部完成
+                     )
+                     pending[env_id] = req
++                    _mc_obs[env_id] = obs_i  # MCVLA patch
+                     finished_resets.append(env_id)
+                     any_event = True
+             
+@@ -665,11 +754,30 @@ class TrajectoryCollector:
+                 if req.done_event.is_set():
+                     finished_envs.append(env_id)
+ 
++            # MCVLA patch: 推理完成 → 解码动作并把环境单步提交到线程池
+             for env_id in finished_envs:
+                 req = pending.pop(env_id)
++                try:
++                    _out = req.result
++                    if _out is None:
++                        raise RuntimeError("Inference result is None")
++                    _ta = _decode_action(self.tokenizer, _out.batch['responses'])
++                    step_futures[env_id] = (step_executor.submit(envs.step_one, env_id, _ta), _out, _ta)
++                except Exception as e:
++                    if _mc_strict:  # MCVLA strict rollout
++                        _mc_abort('inference', env_id, e)
++                    import traceback
++                    traceback.print_exc()
++                    is_done[env_id] = True
++                    total_infos[env_id].append({"error": str(e), "stage": "inference"})
++                any_event = True
++            # MCVLA patch: 环境单步完成 → 原来的记账逻辑
++            finished_envs = [e for e, (f, _, _) in list(step_futures.items()) if f.done()]
++            for env_id in finished_envs:
++                _fut, _out, _ta = step_futures.pop(env_id)
+ 
+                 try:
+-                    out = req.result  # 期望为 dict
++                    out = _out  # 期望为 dict
+                     if out is None:
+                         raise RuntimeError("Inference result is None")
+ 
+@@ -680,9 +788,15 @@ class TrajectoryCollector:
+                     except Exception as e:
+                         import traceback
+                         traceback.print_exc()
++                        if _mc_strict:  # MCVLA strict rollout
++                            raise
+                         breakpoint()        
+                     # —— 环境单步
+-                    next_obs, reward, done, info = envs.step_one(env_id, text_action)
++                    next_obs, reward, done, info = _fut.result()  # MCVLA patch: 已在线程池中执行
++                    _mc_check_info(info, 'step_info', env_id)  # MCVLA strict rollout
++                    if _mc_retry_eval(info, env_id):
++                        any_event = True
++                        continue
+ 
+                     # —— 与同步版一致的统计/惩罚/分布
+                     # 统计 active_masks：仅当前 env（1 个）为 True, 只用到了env_id这一项
+@@ -717,7 +831,7 @@ class TrajectoryCollector:
+                     else:
+                         # 无任何片段：轻惩罚
+                         try:
+-                            reward = float(reward) - 0.1
++                            reward = float(reward) - (0.0 if self.config.env.get("disable_openha_format_penalty", False) else 0.1)  # MCVLA patch
+                         except Exception:
+                             pass
+ 
+@@ -758,9 +872,20 @@ class TrajectoryCollector:
+                     ntb["active_masks"] = _to_singleton_field(active_masks[env_id])
+                     ntb["length_per_rewards"] = _to_singleton_field(length_per_rewards)
+                     ntb["action_dist"] = _to_singleton_field(action_dist[env_id].copy())
++                    # MCVLA patch: Φ 轨迹（只在一局最后一步非空）与轮序号
++                    _phi = np.empty(1, dtype=object); _phi[0] = info.get("phi_traj") if isinstance(info, dict) else None
++                    _pha = np.empty(1, dtype=object); _pha[0] = info.get("phase_traj") if isinstance(info, dict) else None
++                    ntb["phi_traj"] = _phi
++                    ntb["phase_traj"] = _pha
++                    ntb["turn_idx"] = _to_singleton_field(int(episode_lengths[env_id]) - 1)
++                    _ms = np.empty(1, dtype=object); _ms[0] = info.get("ms_traj") if isinstance(info, dict) else None  # MCVLA patch
++                    ntb["ms_traj"] = _ms
+                     ntb["is_action_valid"] = _to_singleton_field(is_action_valid)
+ 
+ 
++                    if _mc_swap:  # MCVLA patch: 带提示的局用不带提示的提示词训练
++                        out, _hinted = self._mcvla_swap_prompt(out, env_id, _mc_obs.get(env_id), gen_batch)
++                        out.non_tensor_batch['mc_hinted'] = _to_singleton_field(_hinted)
+                     batch_list = to_list_of_dict(out)
+                     total_batch_list[env_id].append(batch_list[0])
+                     total_infos[env_id].append(info)
+@@ -780,8 +905,11 @@ class TrajectoryCollector:
+                             },
+                         )
+                         pending[env_id] = req2
++                        _mc_obs[env_id] = next_obs  # MCVLA patch
+ 
+                 except Exception as e:
++                    if _mc_strict:  # MCVLA strict rollout
++                        _mc_abort('inference/step', env_id, e)
+                     import traceback
+                     traceback.print_exc()
+                     is_done[env_id] = True
+@@ -800,13 +928,15 @@ class TrajectoryCollector:
+                 total_batch_list_flat_num = len(total_batch_list_flat)
+ 
+             #if time.time() - breakflagtime > getattr(self.config.env, "rollout_done_wait", 10) and breakflagtime > 0 and finished_ratio > 0.8: #10s没增长40条, 0.5完成就跳出
+-            if (time.time() - breakflagtime)*finished_ratio > getattr(self.config.env, "rollout_done_wait", 20) and breakflagtime > 0 and finished_ratio > 0.5:
++            if not _mc_exclude_group and (time.time() - breakflagtime)*finished_ratio > getattr(self.config.env, "rollout_done_wait", 20) and breakflagtime > 0 and finished_ratio > 0.5:  # MCVLA EC7: finite worker timeouts finish every slot
++                if _mc_strict and (not is_done.all() or pending or reset_futures or step_futures):  # MCVLA strict rollout: incomplete trajectories are not failures
++                    _mc_abort('unfinished_rollout', None, RuntimeError(f'Premature finished-ratio exit; unfinished={np.flatnonzero(~is_done).tolist()}'))
+                 is_done[:] = True
+                 print("Rollout breaked due to env finished ratio.")
+                 break
+ 
+             # 3) 退出条件：所有 env 都 done，且无 pending，无未处理的 reset
+-            if is_done.all() and (not pending) and (not reset_futures):
++            if is_done.all() and (not pending) and (not reset_futures) and (not step_futures):  # MCVLA patch
+                 print("All environments are done.")
+                 break
+ 
+@@ -837,6 +967,7 @@ class TrajectoryCollector:
+             
+         envs.envs.shuffle_tasks()
+         executor.shutdown(wait=True, cancel_futures=True)
++        step_executor.shutdown(wait=True)  # MCVLA patch
+         actor_rollout_wg.exit_sharding_manager()
+ 
+         # ========= success 计算（与同步版保持一致的输入） =========
+@@ -951,6 +1082,9 @@ class TrajectoryCollector:
+                 actor_rollout_wg=actor_rollout_wg,
+                 envs=envs,
+             )
++        elif str(self.config.env.env_name).lower() == "minecraft_grow":  # MCVLA patch
++            total_batch_list, total_episode_rewards, total_episode_lengths, total_success, total_traj_uid, finished_ratio = \
++                self.async_dynamic_multi_turn_loop(gen_batch=gen_batch, actor_rollout_wg=actor_rollout_wg, envs=envs)
+         else:
+             # Vanilla Sampling   
+             print('3333')
+@@ -973,10 +1107,20 @@ class TrajectoryCollector:
+             episode_lengths=total_episode_lengths,
+             success=total_success,
+             traj_uid=total_traj_uid,
++            excluded_env_ids=getattr(envs, '_mcvla_infra_excluded_env_ids', set()),  # MCVLA EC7
+         )
+ 
+         gen_batch_output.meta_info['avg_length'] = np.mean(total_episode_lengths)
+         gen_batch_output.meta_info['traj_level_batch_size'] = len(total_batch_list)
+         gen_batch_output.meta_info['step_level_batch_size'] = gen_batch_output.batch['input_ids'].shape[0]
++        if __import__('os').environ.get('MCVLA_INFRA_POLICY') == 'exclude_group':  # MCVLA EC7
++            _mc_excluded = getattr(envs, '_mcvla_infra_excluded_env_ids', set())
++            gen_batch_output.meta_info['mcvla_valid_trajectories'] = len(total_batch_list) - len(_mc_excluded)
++            gen_batch_output.meta_info['mcvla_infra_stats'] = dict(getattr(envs, '_mcvla_infra_stats', {}))
++            _mc_valid_lengths = [v for i, v in enumerate(total_episode_lengths) if i not in _mc_excluded]
++            gen_batch_output.meta_info['avg_length'] = np.mean(_mc_valid_lengths)
++            if not is_train:
++                from mcvla.rl.trajectory_weighting import discard_infra_rows
++                gen_batch_output = discard_infra_rows(gen_batch_output)
+         
+         return gen_batch_output, finished_ratio
+\ No newline at end of file
+diff --git a/CrossAgent/MTRL/agent_system/multi_turn_rollout/utils.py b/CrossAgent/MTRL/agent_system/multi_turn_rollout/utils.py
+index a680c42..a84caf6 100755
+--- a/CrossAgent/MTRL/agent_system/multi_turn_rollout/utils.py
++++ b/CrossAgent/MTRL/agent_system/multi_turn_rollout/utils.py
+@@ -57,6 +57,10 @@ def process_image(image, max_pixels: int = 2048 * 2048, min_pixels: int = 256 *
+         width, height = int(image.width * resize_factor), int(image.height * resize_factor)
+         image = image.resize((width, height))
+ 
++    # MCVLA patch: preserve the memprobe history size; legacy path is unchanged.
++    import os
++    if os.environ.get('MCVLA_HISTORY', '') == '1':
++        min_pixels = 0
+     if (image.width * image.height) < min_pixels:
+         resize_factor = math.sqrt(min_pixels / (image.width * image.height))
+         width, height = int(image.width * resize_factor), int(image.height * resize_factor)
+@@ -98,8 +102,13 @@ def adjust_batch(config, data: DataProto, mode="copy") -> DataProto:
+         del data
+     elif mode == "copy":
+         to_add = size_divisor - remainder
+-        dup_indices = np.random.choice(bs, to_add, replace=False)
++        dup_indices = np.random.choice(bs, to_add, replace=bool(to_add > bs))  # MCVLA patch: 小批量时允许重复抽样
+         dup_proto = data.select_idxs(dup_indices)
++        if 'mcvla_loss_weight' in dup_proto.batch:  # MCVLA e4: padding is not data
++            dup_proto.batch['mcvla_loss_weight'] = torch.zeros_like(dup_proto.batch['mcvla_loss_weight'])
++            dup_proto.batch['mcvla_real_row'] = torch.zeros_like(dup_proto.batch['mcvla_real_row'])
++            dup_proto.batch['advantages'] = torch.zeros_like(dup_proto.batch['advantages'])
++            dup_proto.batch['returns'] = torch.zeros_like(dup_proto.batch['returns'])
+ 
+         adjusted_batch = DataProto.concat([data, dup_proto])
+     else:
+diff --git a/CrossAgent/MTRL/verl/trainer/main_ppo.py b/CrossAgent/MTRL/verl/trainer/main_ppo.py
+index ed8f91a..bbe04de 100755
+--- a/CrossAgent/MTRL/verl/trainer/main_ppo.py
++++ b/CrossAgent/MTRL/verl/trainer/main_ppo.py
+@@ -1,3 +1,4 @@
++import os  # MCVLA patch
+ # Copyright 2024 Bytedance Ltd. and/or its affiliates
+ #
+ # Licensed under the Apache License, Version 2.0 (the "License");
+@@ -39,8 +40,12 @@ def run_ppo(config) -> None:
+                 "RAY_IGNORE_VERSION_MISMATCH": True,
+                 "env_vars": {"RAY_IGNORE_VERSION_MISMATCH": "true", "RAY_DEBUG": "legacy", "TOKENIZERS_PARALLELISM": "true", "NCCL_DEBUG": "WARN", "VLLM_LOGGING_LEVEL": "WARN", "VLLM_ALLOW_RUNTIME_LORA_UPDATING": "true", "RAY_ENABLE_RECORD_ACTOR_TASK_LOGGING": "1" }
+             },
+-            address='auto',
++            address=os.environ.get("RAY_ADDRESS") or None,  # MCVLA patch: 未指定时在进程内启动本地集群
+             num_cpus=config.ray_init.num_cpus,
++            # MCVLA patch: /dev/shm 只有 16GB，每个本地集群默认都按 16GB 分配对象存储，两个实验同时跑会 SIGBUS；
++            # 设置 MCVLA_PLASMA_DIR 时把对象存储放到磁盘目录（由页缓存支撑），大小由 MCVLA_OBJ_STORE_GB 给出
++            object_store_memory=int(float(os.environ["MCVLA_OBJ_STORE_GB"]) * 2**30) if os.environ.get("MCVLA_OBJ_STORE_GB") else None,
++            _plasma_directory=os.environ.get("MCVLA_PLASMA_DIR") or None,
+         )
+         
+     print(f"Ray version: {ray.__version__}")
+diff --git a/CrossAgent/MTRL/verl/trainer/ppo/core_algos.py b/CrossAgent/MTRL/verl/trainer/ppo/core_algos.py
+index 971ad29..818977d 100755
+--- a/CrossAgent/MTRL/verl/trainer/ppo/core_algos.py
++++ b/CrossAgent/MTRL/verl/trainer/ppo/core_algos.py
+@@ -439,6 +439,7 @@ def compute_policy_loss(
+     cliprange_high=None,
+     clip_ratio_c=3.0,
+     loss_agg_mode: str = "token-mean",
++    row_weights=None,  # MCVLA e4
+ ):
+     """
+     Compute the clipped policy objective and related metrics for PPO.
+@@ -488,7 +489,11 @@ def compute_policy_loss(
+     pg_clipfrac_lower = verl_F.masked_mean(torch.gt(clip_pg_losses1, pg_losses3) * (advantages < 0).float(), response_mask)
+ 
+     pg_losses = torch.where(advantages < 0, clip_pg_losses2, clip_pg_losses1)
+-    pg_loss = agg_loss(loss_mat=pg_losses, loss_mask=response_mask, loss_agg_mode=loss_agg_mode)
++    if row_weights is not None:  # MCVLA e4
++        from mcvla.rl.trajectory_weighting import aggregate_trajectory_loss
++        pg_loss = aggregate_trajectory_loss(pg_losses, response_mask, row_weights)
++    else:
++        pg_loss = agg_loss(loss_mat=pg_losses, loss_mask=response_mask, loss_agg_mode=loss_agg_mode)
+ 
+     return pg_loss, pg_clipfrac, ppo_kl, pg_clipfrac_lower
+ 
+diff --git a/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py b/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py
+index 09aca2e..f293f6d 100755
+--- a/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py
++++ b/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py
+@@ -100,6 +100,10 @@ class AdvantageEstimator(str, Enum):
+     RLOO = "rloo"
+     GRPO_PASSK = "grpo_passk"
+     GiGPO = 'gigpo'
++    GROW = 'grow'  # MCVLA patch
++    PHI_SEG = 'phi_seg'  # MCVLA patch
++    PHI_PBRS = 'phi_pbrs'  # MCVLA patch
++    MSV = 'msv'  # MCVLA patch
+ 
+ 
+ @dataclass
+@@ -415,6 +419,54 @@ def compute_advantage(data: DataProto, adv_estimator, gamma=1.0, lam=1.0, num_re
+             )
+         data.batch['advantages'] = advantages
+         data.batch['returns'] = returns
++    elif adv_estimator == AdvantageEstimator.GROW:  # MCVLA patch
++        if data.meta_info.get('mcvla_traj_norm', False):  # MCVLA e4: already computed on real rows
++            return data
++        from mcvla.rl.advantage import grow_advantage
++        advantages, returns = grow_advantage(data.batch['step_rewards'], data.batch['response_mask'],
++                                             data.non_tensor_batch['uid'])
++        data.batch['advantages'] = advantages
++        data.batch['returns'] = returns
++    elif adv_estimator == AdvantageEstimator.MSV:  # MCVLA patch
++        from mcvla.rl.advantage import msv_advantage
++        mc = kwargs.get('msv_cfg') or {}
++        _fr = str(mc.get('fixed_rho', '') or '')
++        _fr = {k: float(v) for k, v in (x.split(':') for x in _fr.split(',') if ':' in x)} or None
++        advantages, returns, stats = msv_advantage(
++            data.batch['step_rewards'], data.batch['response_mask'], data.non_tensor_batch['uid'],
++            data.non_tensor_batch['traj_uid'], data.non_tensor_batch['turn_idx'],
++            data.non_tensor_batch['ms_traj'], gamma=float(gamma),
++            gae_lambda=float(mc.get('gae_lambda', 0.95)), beta=float(mc.get('beta', 1.0)),
++            kappa=float(mc.get('kappa', 4.0)), sigma_floor=float(mc.get('sigma_floor', 0.25)),
++            rho_min=float(mc.get('rho_min', 0.1)), fixed_rho=_fr, renorm=bool(mc.get('renorm', True)),
++            value_mode=str(mc.get('value_mode', 'shrink')))  # MCVLA patch
++        print('[msv]', stats)
++        data.batch['advantages'] = advantages
++        data.batch['returns'] = returns
++    elif adv_estimator == AdvantageEstimator.PHI_PBRS:  # MCVLA patch
++        from mcvla.rl.advantage import phi_pbrs_advantage
++        pc = kwargs.get('phi_cfg') or {}
++        advantages, returns, stats = phi_pbrs_advantage(
++            data.batch['step_rewards'], data.batch['response_mask'], data.non_tensor_batch['uid'],
++            data.non_tensor_batch['traj_uid'], data.non_tensor_batch['turn_idx'],
++            data.non_tensor_batch['phi_traj'], data.non_tensor_batch['phase_traj'],
++            lam=float(pc.get('lam', 1.0)))
++        print('[phi_pbrs]', stats)
++        data.batch['advantages'] = advantages
++        data.batch['returns'] = returns
++    elif adv_estimator == AdvantageEstimator.PHI_SEG:  # MCVLA patch
++        from mcvla.rl.advantage import phi_seg_advantage
++        pc = kwargs.get('phi_cfg') or {}
++        advantages, returns, stats = phi_seg_advantage(
++            data.batch['step_rewards'], data.batch['response_mask'], data.non_tensor_batch['uid'],
++            data.non_tensor_batch['traj_uid'], data.non_tensor_batch['turn_idx'],
++            data.non_tensor_batch['phi_traj'], data.non_tensor_batch['phase_traj'],
++            lam=float(pc.get('lam', 0.3)), time_cost=float(pc.get('time_cost', 0.002)),
++            max_seg_turns=int(pc.get('max_seg_turns', 5)),
++            renorm=bool(pc.get('renorm', False)))  # MCVLA patch
++        print('[phi_seg]', stats)
++        data.batch['advantages'] = advantages
++        data.batch['returns'] = returns
+     else:
+         raise NotImplementedError
+     return data
+@@ -509,7 +561,7 @@ class RayPPOTrainer:
+             AdvantageEstimator.REMAX,
+             AdvantageEstimator.RLOO,
+             AdvantageEstimator.REINFORCE_PLUS_PLUS_BASELINE,
+-            AdvantageEstimator.GiGPO
++            AdvantageEstimator.GiGPO, AdvantageEstimator.GROW, AdvantageEstimator.PHI_SEG, AdvantageEstimator.PHI_PBRS, AdvantageEstimator.MSV  # MCVLA patch
+         ]:
+             self.use_critic = False
+         else:
+@@ -1071,6 +1123,9 @@ class RayPPOTrainer:
+             assert val_metrics, f"{val_metrics=}"
+             pprint(f"Initial validation metrics: {val_metrics}")
+             logger.log(data=val_metrics, step=self.global_steps)
++            if __import__('os').environ.get('MCVLA_EC_HEALTH_STAGE'):  # MCVLA EC8
++                from mcvla.rl.ec_health import after_initial_validation
++                after_initial_validation()
+             if self.config.trainer.get("val_only", False):
+                 return
+ 
+@@ -1145,13 +1200,25 @@ class RayPPOTrainer:
+                     del batch
+                     batch = gen_batch_output
+                     
+-                    if self.config.algorithm.adv_estimator == AdvantageEstimator.GiGPO:
++                    if self.config.algorithm.adv_estimator in (AdvantageEstimator.GiGPO, AdvantageEstimator.GROW, AdvantageEstimator.PHI_SEG, AdvantageEstimator.PHI_PBRS, AdvantageEstimator.MSV):  # MCVLA patch
+                         step_rewards_tensor = core_gigpo.compute_step_discounted_returns(
+                             batch=batch,
+                             gamma=self.config.algorithm.gamma
+                         )
+                         batch.batch['step_rewards'] = step_rewards_tensor
+                     
++                    from mcvla.rl.trajectory_weighting import enabled as _traj_norm_enabled
++                    if _traj_norm_enabled():  # MCVLA e4: statistics precede padding
++                        if self.config.algorithm.adv_estimator != AdvantageEstimator.GROW:
++                            raise ValueError('MCVLA_TRAJ_NORM only supports GROW')
++                        from mcvla.rl.trajectory_weighting import prepare_trajectory_batch
++                        batch.batch['response_mask'] = compute_response_mask(batch)
++                        metrics.update(prepare_trajectory_batch(batch))
++                        metrics.update(batch.meta_info.get('mcvla_infra_stats', {}))
++                        from mcvla.rl.trajectory_weighting import discard_infra_rows
++                        batch = discard_infra_rows(batch)  # MCVLA EC7
++                        metrics['mcvla/infra_valid_rows'] = len(batch)
++                        metrics['mcvla/infra_excluded_rows'] = batch.meta_info.get('mcvla_infra_excluded_rows', 0)
+                     batch = adjust_batch(self.config, batch)
+ 
+                     if batch.batch == None:
+@@ -1178,6 +1245,9 @@ class RayPPOTrainer:
+                             reward_tensor, reward_extra_infos_dict = compute_reward(batch, self.reward_fn)
+ 
+                     # recompute old_log_probs
++                    _mc_hint = None  # MCVLA patch: 带提示的提示词（循环内特权提示）
++                    if 'hint_input_ids' in batch.batch.keys():
++                        _mc_hint = batch.pop(batch_keys=['hint_input_ids', 'hint_attention_mask', 'hint_position_ids'])
+                     with _timer("old_log_prob", timing_raw):
+                         old_log_prob = self.actor_rollout_wg.compute_log_prob(batch)
+                         entropys = old_log_prob.batch["entropys"]
+@@ -1188,6 +1258,11 @@ class RayPPOTrainer:
+                         metrics.update(old_log_prob_metrics)
+                         old_log_prob.batch.pop("entropys")
+                         batch = batch.union(old_log_prob)
++                        if _mc_hint is not None:  # MCVLA patch: 反事实量 Δ = log π(a|s,h) − log π(a|s)
++                            from mcvla.rl.advantage import compute_hint_delta
++                            metrics.update(compute_hint_delta(batch, _mc_hint, self.actor_rollout_wg,
++                                                              pad_dataproto_to_divisor, unpad_dataproto))
++                            del _mc_hint
+ 
+                         if "rollout_log_probs" in batch.batch.keys():
+                             # TODO: we may want to add diff of probs too.
+@@ -1270,9 +1345,26 @@ class RayPPOTrainer:
+                             pf_ppo_reweight_method=self.config.algorithm.pf_ppo.reweight_method,
+                             pf_ppo_weight_pow=self.config.algorithm.pf_ppo.weight_pow,
+                             step_advantage_w=self.config.algorithm.gigpo.step_advantage_w,
++                            msv_cfg=self.config.algorithm.get("msv", None),  # MCVLA patch
+                             gigpo_mode=self.config.algorithm.gigpo.mode,
++                            phi_cfg=self.config.algorithm.get("phi", None),  # MCVLA patch
+                         )
+ 
++                    if __import__('os').environ.get('MCVLA_DELTA_W', '') == '1':  # MCVLA patch: 反事实信用加权
++                        from mcvla.rl.advantage import apply_delta_weights
++                        metrics.update(apply_delta_weights(batch, float(__import__('os').environ.get('MCVLA_DELTA_WMAX', 5.0))))
++                    # MCVLA patch: 优势已在全部样本上算好；更新时随机抽取固定行数，各对照组更新量相同
++                    _mur = int(self.config.algorithm.get("max_update_rows", 0) or 0)
++                    if _traj_norm_enabled():  # MCVLA e4: only real rows can enter uniform sampling
++                        from mcvla.rl.trajectory_weighting import prepare_actor_sample
++                        _sample_seed = self.global_steps + int(__import__("os").environ.get("MCVLA_SEGMENT_BASE_ROUND", "0"))
++                        batch, _sample_stats = prepare_actor_sample(batch, _mur, _sample_seed,
++                            lambda value: adjust_batch(self.config, value))
++                        metrics.update(_sample_stats)
++                    elif _mur and len(batch) > _mur:
++                        _idx = np.sort(np.random.RandomState(self.global_steps).choice(len(batch), _mur, replace=False))
++                        metrics["mcvla/rows_before_subsample"] = len(batch)
++                        batch = batch.select_idxs(_idx)
+                     # update critic
+                     if self.use_critic:
+                         with _timer("update_critic", timing_raw):
+@@ -1369,6 +1461,9 @@ class RayPPOTrainer:
+ 
+                 # TODO: make a canonical logger that supports various backend
+                 logger.log(data=metrics, step=self.global_steps)
++                if __import__('os').environ.get('MCVLA_EC_HEALTH_STAGE'):  # MCVLA EC8
++                    from mcvla.rl.ec_health import after_update
++                    after_update(metrics, self.global_steps)
+ 
+                 progress_bar.update(1)
+                 self.global_steps += 1
+diff --git a/CrossAgent/MTRL/verl/workers/actor/dp_actor.py b/CrossAgent/MTRL/verl/workers/actor/dp_actor.py
+index 6f05f49..401140f 100755
+--- a/CrossAgent/MTRL/verl/workers/actor/dp_actor.py
++++ b/CrossAgent/MTRL/verl/workers/actor/dp_actor.py
+@@ -279,9 +279,10 @@ class DataParallelPPOActor(BasePPOActor):
+         has_multi_modal_inputs = "multi_modal_inputs" in data.non_tensor_batch.keys()
+ 
+         if has_multi_modal_inputs:
+-            num_micro_batches = data.batch.batch_size[0] // micro_batch_size
+-            non_tensor_select_keys = ["multi_modal_inputs"]
+-            micro_batches = data.select(select_keys, non_tensor_select_keys).chunk(num_micro_batches)
++            # MCVLA patch: hinted subsets can have a partial final micro-batch.
++            selected = data.select(select_keys, ["multi_modal_inputs"])
++            micro_batches = [selected.slice(start, start + micro_batch_size)
++                             for start in range(0, len(selected), micro_batch_size)]
+         elif use_dynamic_bsz:
+             # split using dynamic bsz
+             max_token_len = data.meta_info["max_token_len"] * self.ulysses_sequence_parallel_size
+@@ -321,6 +322,8 @@ class DataParallelPPOActor(BasePPOActor):
+         multi_turn = data.meta_info.get("multi_turn", False)
+ 
+         select_keys = ["responses", "input_ids", "attention_mask", "position_ids", "old_log_probs", "advantages"]
++        if "mcvla_loss_weight" in data.batch:  # MCVLA e4
++            select_keys.append("mcvla_loss_weight")
+         if multi_turn:
+             select_keys.append("loss_mask")
+         if self.config.use_kl_loss:
+@@ -398,10 +401,15 @@ class DataParallelPPOActor(BasePPOActor):
+                         cliprange_high=clip_ratio_high,
+                         clip_ratio_c=clip_ratio_c,
+                         loss_agg_mode=loss_agg_mode,
++                        row_weights=data.get("mcvla_loss_weight"),  # MCVLA e4
+                     )
+ 
+                     if entropy_coeff != 0:
+-                        entropy_loss = agg_loss(loss_mat=entropy, loss_mask=response_mask, loss_agg_mode=loss_agg_mode)
++                        if "mcvla_loss_weight" in data:  # MCVLA e4
++                            from mcvla.rl.trajectory_weighting import aggregate_trajectory_loss
++                            entropy_loss = aggregate_trajectory_loss(entropy, response_mask, data["mcvla_loss_weight"])
++                        else:
++                            entropy_loss = agg_loss(loss_mat=entropy, loss_mask=response_mask, loss_agg_mode=loss_agg_mode)
+ 
+                         # compute policy loss
+                         policy_loss = pg_loss - entropy_loss * entropy_coeff
+@@ -412,13 +420,19 @@ class DataParallelPPOActor(BasePPOActor):
+                         ref_log_prob = data["ref_log_prob"]
+                         # compute kl loss
+                         kld = kl_penalty(logprob=log_prob, ref_logprob=ref_log_prob, kl_penalty=self.config.kl_loss_type)
+-                        kl_loss = agg_loss(loss_mat=kld, loss_mask=response_mask, loss_agg_mode=loss_agg_mode)
++                        if "mcvla_loss_weight" in data:  # MCVLA e4
++                            from mcvla.rl.trajectory_weighting import aggregate_trajectory_loss
++                            kl_loss = aggregate_trajectory_loss(kld, response_mask, data["mcvla_loss_weight"])
++                        else:
++                            kl_loss = agg_loss(loss_mat=kld, loss_mask=response_mask, loss_agg_mode=loss_agg_mode)
+ 
+                         policy_loss = policy_loss + kl_loss * self.config.kl_loss_coef
+                         metrics["actor/kl_loss"] = kl_loss.detach().item()
+                         metrics["actor/kl_coef"] = self.config.kl_loss_coef
+ 
+-                    if self.config.use_dynamic_bsz:
++                    if "mcvla_loss_weight" in data:  # MCVLA e4: row-count accumulation
++                        loss = policy_loss * (responses.size(0) / self.config.ppo_mini_batch_size)
++                    elif self.config.use_dynamic_bsz:
+                         # relative to the dynamic bsz
+                         loss = policy_loss * (len(data) / self.config.ppo_mini_batch_size)
+                     else:
+diff --git a/CrossAgent/MTRL/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd.py b/CrossAgent/MTRL/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd.py
+index e1454e5..5055c5a 100755
+--- a/CrossAgent/MTRL/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd.py
++++ b/CrossAgent/MTRL/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd.py
+@@ -185,7 +185,7 @@ class vLLMRollout(BaseRollout):
+         engine_kwargs = {key: val for key, val in engine_kwargs.items() if val is not None}
+         self.inference_engine = LLM(
+             model=model_path,
+-            enable_sleep_mode=False,  #TRUE?
++            enable_sleep_mode=True,  # MCVLA patch: 后面会调用 sleep()/wake_up() 在 FSDP 与 vLLM 之间切换显存
+             tensor_parallel_size=tensor_parallel_size,
+             distributed_executor_backend="external_launcher",
+             dtype=config.dtype,

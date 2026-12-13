@@ -1,0 +1,162 @@
+{
+"craft_item:oak_planks": [
+"craft2x2",
+0.0
+],
+"craft_item:purpur_pillar": [
+"craft2x2",
+0.0
+],
+"craft_item:brown_wool": [
+"craft2x2",
+0.375
+],
+"craft_item:iron_nugget": [
+"craft2x2",
+0.375
+],
+"craft_item:jungle_wood": [
+"craft2x2",
+0.375
+],
+"craft_item:light_blue_wool": [
+"craft2x2",
+0.375
+],
+"craft_item:polished_andesite": [
+"craft2x2",
+0.375
+],
+"craft_item:coal": [
+"craft2x2",
+0.5
+],
+"craft_item:granite": [
+"craft2x2",
+0.5
+],
+"craft_item:oak_wood": [
+"craft2x2",
+0.5
+],
+"craft_item:polished_blackstone_bricks": [
+"craft2x2",
+0.5
+],
+"craft_item:snow_block": [
+"craft2x2",
+0.5
+],
+"craft_item:jungle_boat": [
+"craft3x3",
+0.0
+],
+"craft_item:quartz_stairs": [
+"craft3x3",
+0.0
+],
+"craft_item:green_terracotta": [
+"craft3x3",
+0.125
+],
+"craft_item:iron_ingot": [
+"craft3x3",
+0.125
+],
+"craft_item:white_stained_glass": [
+"craft3x3",
+0.125
+],
+"craft_item:crimson_fence_gate": [
+"craft3x3",
+0.25
+],
+"craft_item:green_stained_glass": [
+"craft3x3",
+0.25
+],
+"craft_item:lime_concrete_powder": [
+"craft3x3",
+0.25
+],
+"craft_item:orange_stained_glass": [
+"craft3x3",
+0.25
+],
+"craft_item:black_terracotta": [
+"craft3x3",
+0.5
+],
+"craft_item:blackstone_wall": [
+"craft3x3",
+0.5
+],
+"craft_item:golden_boots": [
+"craft3x3",
+0.5
+],
+"craft_item:quartz_slab": [
+"craft3x3",
+0.5
+],
+"craft_item:warped_door": [
+"craft3x3",
+0.5
+],
+"craft_item:warped_sign": [
+"craft3x3",
+0.5
+],
+"craft_item:cyan_glazed_terracotta": [
+"smelt",
+0.0
+],
+"craft_item:popped_chorus_fruit": [
+"smelt",
+0.0
+],
+"craft_item:sponge": [
+"smelt",
+0.0
+],
+"craft_item:brick": [
+"smelt",
+0.125
+],
+"craft_item:cracked_nether_bricks": [
+"smelt",
+0.125
+],
+"craft_item:light_blue_glazed_terracotta": [
+"smelt",
+0.125
+],
+"craft_item:pink_glazed_terracotta": [
+"smelt",
+0.125
+],
+"craft_item:smooth_sandstone": [
+"smelt",
+0.125
+],
+"craft_item:cracked_polished_blackstone_bricks": [
+"smelt",
+0.25
+],
+"craft_item:light_gray_glazed_terracotta": [
+"smelt",
+0.25
+],
+"craft_item:cooked_rabbit": [
+"smelt",
+0.375
+],
+"craft_item:blue_glazed_terracotta": [
+"smelt",
+0.5
+],
+"craft_item:smooth_quartz": [
+"smelt",
+0.5
+]
+}

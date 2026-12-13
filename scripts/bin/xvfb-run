@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# MineStudio 的 Xvfb 使用 24 位色、字体和键盘布局目录。
+# xvfb-run -a 的显示号探测不是原子的：并发启动会耗尽其 10 次重试，
+# 随后客户端误连到别人的 X server，报认证 / GLFW 错误。
+# 仅串行分配和启动 X server；服务就绪后、运行游戏前释放锁。
+set -euo pipefail
+mkdir -p "$MCVLA_ROOT/logs"
+xvfb_options=()
+while (( $# )); do
+  case "$1" in
+    -a|--auto-servernum|-l|--listen-tcp)
+      xvfb_options+=("$1"); shift ;;
+    -e|--error-file|-f|--auth-file|-n|--server-num|-p|--xauth-protocol|-s|--server-args|-w|--wait)
+      (( $# >= 2 )) || { echo "xvfb-run: missing argument for $1" >&2; exit 2; }
+      xvfb_options+=("$1" "$2"); shift 2 ;;
+    --error-file=*|--auth-file=*|--server-num=*|--xauth-protocol=*|--server-args=*|--wait=*)
+      xvfb_options+=("$1"); shift ;;
+    -h|--help)
+      exec "$V2A_RENDER/usr/bin/xvfb-run" --help ;;
+    --) shift; break ;;
+    -*) echo "xvfb-run: unsupported option $1" >&2; exit 2 ;;
+    *) break ;;
+  esac
+done
+(( $# )) || { echo "xvfb-run: missing command" >&2; exit 2; }
+exec {xvfb_lock_fd}>/tmp/mcvla-xvfb-start.lock
+flock -x "$xvfb_lock_fd"
+exec "$V2A_RENDER/usr/bin/xvfb-run" \
+  -e "$MCVLA_ROOT/logs/xvfb_server.log" \
+  -s "-screen 0 1280x1024x24 -fp $V2A_RENDER/usr/share/fonts/X11/misc -xkbdir $XKB_CONFIG_ROOT" \
+  "${xvfb_options[@]}" -- bash -c 'flock -u "$1"; shift; exec "$@"' mcvla-xvfb "$xvfb_lock_fd" "$@"

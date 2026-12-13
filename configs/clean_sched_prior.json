@@ -1,0 +1,5075 @@
+{
+"source": "plain = rl5_v1 training episodes on train-split tasks (v1 policy); hint = round-1 collection (GROW policy)",
+"tasks": {
+"craft_item:acacia_boat": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:acacia_button": {
+"plain": [
+22,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:acacia_fence_gate": {
+"plain": [
+9,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:acacia_planks": {
+"plain": [
+23,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:acacia_pressure_plate": {
+"plain": [
+16,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:acacia_sign": {
+"plain": [
+13,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:acacia_trapdoor": {
+"plain": [
+12,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:acacia_wood": {
+"plain": [
+11,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:activator_rail": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:andesite": {
+"plain": [
+14,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:andesite_wall": {
+"plain": [
+17,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:arrow": {
+"plain": [
+4,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:beacon": {
+"plain": [
+13,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:beehive": {
+"plain": [
+18,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:birch_button": {
+"plain": [
+18,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:birch_door": {
+"plain": [
+10,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:birch_fence": {
+"plain": [
+11,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:birch_fence_gate": {
+"plain": [
+7,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:birch_pressure_plate": {
+"plain": [
+14,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:birch_slab": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:birch_stairs": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:birch_trapdoor": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:birch_wood": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:black_banner": {
+"plain": [
+15,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:black_carpet": {
+"plain": [
+7,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:black_concrete_powder": {
+"plain": [
+8,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:black_stained_glass": {
+"plain": [
+18,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:black_stained_glass_pane": {
+"plain": [
+13,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:black_wool": {
+"plain": [
+6,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:blackstone_stairs": {
+"plain": [
+20,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:blast_furnace": {
+"plain": [
+9,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:blaze_powder": {
+"plain": [
+15,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:blue_bed": {
+"plain": [
+24,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:blue_carpet": {
+"plain": [
+2,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:blue_concrete_powder": {
+"plain": [
+4,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:blue_glazed_terracotta": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:blue_stained_glass": {
+"plain": [
+2,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:blue_stained_glass_pane": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:blue_terracotta": {
+"plain": [
+10,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:blue_wool": {
+"plain": [
+2,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:bone_meal": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:bookshelf": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:bow": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:bowl": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:brewing_stand": {
+"plain": [
+14,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:brick_slab": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:bricks": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:brown_concrete_powder": {
+"plain": [
+4,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:brown_glazed_terracotta": {
+"plain": [
+15,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:brown_stained_glass": {
+"plain": [
+12,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:brown_terracotta": {
+"plain": [
+4,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:bucket": {
+"plain": [
+19,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:campfire": {
+"plain": [
+11,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cartography_table": {
+"plain": [
+23,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cauldron": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:charcoal": {
+"plain": [
+2,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:chest": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:chest_minecart": {
+"plain": [
+23,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:chiseled_nether_bricks": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:chiseled_polished_blackstone": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:chiseled_quartz_block": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:chiseled_red_sandstone": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:chiseled_sandstone": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:chiseled_stone_bricks": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:clay": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:clock": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:coal_block": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:cobblestone_slab": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:cobblestone_stairs": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:cobblestone_wall": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:compass": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:composter": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:cooked_chicken": {
+"plain": [
+19,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:cooked_rabbit": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cooked_salmon": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cookie": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:cracked_polished_blackstone_bricks": {
+"plain": [
+11,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:crafting_table": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:creeper_banner_pattern": {
+"plain": [
+23,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:crimson_door": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:crimson_fence": {
+"plain": [
+17,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:crimson_hyphae": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:crimson_sign": {
+"plain": [
+11,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:crimson_slab": {
+"plain": [
+16,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:crimson_stairs": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:crimson_trapdoor": {
+"plain": [
+9,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:cut_red_sandstone": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cut_red_sandstone_slab": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cut_sandstone": {
+"plain": [
+6,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:cyan_banner": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cyan_carpet": {
+"plain": [
+15,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cyan_concrete_powder": {
+"plain": [
+5,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:cyan_dye": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:cyan_stained_glass": {
+"plain": [
+14,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:cyan_wool": {
+"plain": [
+6,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:dark_oak_boat": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:dark_oak_door": {
+"plain": [
+21,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:dark_oak_fence_gate": {
+"plain": [
+15,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:dark_oak_planks": {
+"plain": [
+22,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:dark_oak_sign": {
+"plain": [
+10,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:dark_oak_slab": {
+"plain": [
+9,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:dark_oak_trapdoor": {
+"plain": [
+22,
+32
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:dark_oak_wood": {
+"plain": [
+4,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:dark_prismarine": {
+"plain": [
+3,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:dark_prismarine_slab": {
+"plain": [
+7,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:daylight_detector": {
+"plain": [
+19,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:detector_rail": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:diamond_block": {
+"plain": [
+23,
+32
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:diamond_boots": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:diamond_leggings": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:diamond_sword": {
+"plain": [
+21,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:diorite": {
+"plain": [
+10,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:diorite_slab": {
+"plain": [
+11,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:diorite_stairs": {
+"plain": [
+22,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:diorite_wall": {
+"plain": [
+12,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:dispenser": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:dried_kelp": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:dried_kelp_block": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:dropper": {
+"plain": [
+23,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:emerald": {
+"plain": [
+12,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:emerald_block": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:enchanting_table": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:end_stone_brick_slab": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:end_stone_brick_wall": {
+"plain": [
+11,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:ender_chest": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:ender_eye": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:fermented_spider_eye": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:fire_charge": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:fishing_rod": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:fletching_table": {
+"plain": [
+13,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:flint_and_steel": {
+"plain": [
+17,
+32
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:flower_banner_pattern": {
+"plain": [
+16,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:furnace": {
+"plain": [
+20,
+32
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:glass_bottle": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:glass_pane": {
+"plain": [
+32,
+32
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:glistering_melon_slice": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:gold_ingot": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:golden_axe": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:golden_chestplate": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:golden_helmet": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:golden_hoe": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:golden_pickaxe": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:golden_shovel": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:granite_stairs": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:granite_wall": {
+"plain": [
+8,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:gray_banner": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:gray_bed": {
+"plain": [
+5,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:gray_carpet": {
+"plain": [
+23,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:gray_concrete_powder": {
+"plain": [
+12,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:gray_dye": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:gray_stained_glass": {
+"plain": [
+17,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:gray_stained_glass_pane": {
+"plain": [
+16,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:gray_terracotta": {
+"plain": [
+16,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:gray_wool": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:green_banner": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:green_bed": {
+"plain": [
+16,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:green_carpet": {
+"plain": [
+8,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:green_concrete_powder": {
+"plain": [
+11,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:green_glazed_terracotta": {
+"plain": [
+4,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:green_wool": {
+"plain": [
+4,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:grindstone": {
+"plain": [
+5,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:hay_block": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:heavy_weighted_pressure_plate": {
+"plain": [
+12,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:hopper_minecart": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:iron_axe": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:iron_bars": {
+"plain": [
+13,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:iron_block": {
+"plain": [
+29,
+32
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:iron_boots": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:iron_door": {
+"plain": [
+4,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:iron_helmet": {
+"plain": [
+5,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:iron_hoe": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:iron_sword": {
+"plain": [
+3,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:iron_trapdoor": {
+"plain": [
+4,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:jukebox": {
+"plain": [
+15,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:jungle_button": {
+"plain": [
+22,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:jungle_door": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:jungle_fence": {
+"plain": [
+20,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:jungle_fence_gate": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:jungle_planks": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:jungle_pressure_plate": {
+"plain": [
+5,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:jungle_sign": {
+"plain": [
+7,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:jungle_slab": {
+"plain": [
+20,
+32
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:jungle_stairs": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:jungle_trapdoor": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:ladder": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:lantern": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:leather": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:leather_boots": {
+"plain": [
+21,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:leather_chestplate": {
+"plain": [
+31,
+32
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:leather_helmet": {
+"plain": [
+14,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:leather_horse_armor": {
+"plain": [
+1,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:lectern": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:lever": {
+"plain": [
+20,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:light_blue_banner": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:light_blue_bed": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:light_blue_carpet": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:light_blue_concrete_powder": {
+"plain": [
+10,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:light_blue_dye": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:light_blue_glazed_terracotta": {
+"plain": [
+4,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:light_blue_stained_glass": {
+"plain": [
+5,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:light_blue_stained_glass_pane": {
+"plain": [
+9,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:light_blue_terracotta": {
+"plain": [
+12,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:light_gray_carpet": {
+"plain": [
+4,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:light_gray_concrete_powder": {
+"plain": [
+4,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:light_gray_stained_glass": {
+"plain": [
+8,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:light_gray_stained_glass_pane": {
+"plain": [
+9,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:light_gray_terracotta": {
+"plain": [
+4,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:light_gray_wool": {
+"plain": [
+4,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:light_weighted_pressure_plate": {
+"plain": [
+27,
+32
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:lime_carpet": {
+"plain": [
+18,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:lime_stained_glass": {
+"plain": [
+11,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:lime_terracotta": {
+"plain": [
+13,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:lime_wool": {
+"plain": [
+21,
+32
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:lodestone": {
+"plain": [
+14,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:magenta_banner": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:magenta_bed": {
+"plain": [
+17,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:magenta_carpet": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:magenta_concrete_powder": {
+"plain": [
+13,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:magenta_dye": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:magenta_glazed_terracotta": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:magenta_stained_glass": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:magenta_stained_glass_pane": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:magenta_terracotta": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:magenta_wool": {
+"plain": [
+10,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:magma_block": {
+"plain": [
+23,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:melon": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:mossy_cobblestone_slab": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:mossy_cobblestone_wall": {
+"plain": [
+6,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:mossy_stone_brick_slab": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:mossy_stone_brick_wall": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:mossy_stone_bricks": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:mushroom_stew": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:nether_brick": {
+"plain": [
+3,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:nether_brick_fence": {
+"plain": [
+5,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:nether_brick_wall": {
+"plain": [
+17,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:netherite_block": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:netherite_ingot": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:oak_boat": {
+"plain": [
+1,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:oak_button": {
+"plain": [
+15,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:oak_door": {
+"plain": [
+5,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:oak_fence_gate": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:oak_sign": {
+"plain": [
+4,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:oak_slab": {
+"plain": [
+12,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:observer": {
+"plain": [
+4,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:orange_carpet": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:orange_concrete_powder": {
+"plain": [
+8,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:orange_glazed_terracotta": {
+"plain": [
+9,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:orange_terracotta": {
+"plain": [
+16,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:orange_wool": {
+"plain": [
+14,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:painting": {
+"plain": [
+22,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:pink_banner": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:pink_bed": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:pink_carpet": {
+"plain": [
+3,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:pink_concrete_powder": {
+"plain": [
+4,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:pink_stained_glass": {
+"plain": [
+15,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:pink_terracotta": {
+"plain": [
+11,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:pink_wool": {
+"plain": [
+2,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:piston": {
+"plain": [
+1,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:polished_basalt": {
+"plain": [
+22,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:polished_blackstone": {
+"plain": [
+19,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:polished_blackstone_brick_slab": {
+"plain": [
+20,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:polished_blackstone_brick_wall": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:polished_blackstone_pressure_plate": {
+"plain": [
+16,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:polished_blackstone_stairs": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:polished_blackstone_wall": {
+"plain": [
+11,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:polished_diorite_slab": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:polished_granite": {
+"plain": [
+17,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:polished_granite_slab": {
+"plain": [
+23,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:popped_chorus_fruit": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:powered_rail": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:prismarine": {
+"plain": [
+17,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:prismarine_bricks": {
+"plain": [
+9,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:prismarine_slab": {
+"plain": [
+13,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:prismarine_wall": {
+"plain": [
+17,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:pumpkin_pie": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:purple_banner": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:purple_carpet": {
+"plain": [
+5,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:purple_concrete_powder": {
+"plain": [
+6,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:purple_dye": {
+"plain": [
+22,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:purple_glazed_terracotta": {
+"plain": [
+6,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:purple_stained_glass": {
+"plain": [
+18,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:purple_wool": {
+"plain": [
+12,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:purpur_block": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:purpur_stairs": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:quartz": {
+"plain": [
+14,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:quartz_block": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:quartz_bricks": {
+"plain": [
+14,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:rabbit_stew": {
+"plain": [
+12,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:rail": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:red_banner": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:red_bed": {
+"plain": [
+16,
+32
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:red_carpet": {
+"plain": [
+4,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:red_concrete_powder": {
+"plain": [
+2,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:red_nether_brick_slab": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:red_nether_brick_wall": {
+"plain": [
+11,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:red_nether_bricks": {
+"plain": [
+16,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:red_sandstone": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:red_sandstone_stairs": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:red_sandstone_wall": {
+"plain": [
+7,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:red_stained_glass": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:red_stained_glass_pane": {
+"plain": [
+13,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:red_terracotta": {
+"plain": [
+12,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:red_wool": {
+"plain": [
+2,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:redstone": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:redstone_torch": {
+"plain": [
+22,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:respawn_anchor": {
+"plain": [
+29,
+32
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:sandstone": {
+"plain": [
+27,
+32
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:sandstone_stairs": {
+"plain": [
+20,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:sandstone_wall": {
+"plain": [
+14,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:scaffolding": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:sea_lantern": {
+"plain": [
+12,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:shears": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:shield": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:shulker_box": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:slime_ball": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:slime_block": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:smooth_quartz_slab": {
+"plain": [
+23,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:smooth_quartz_stairs": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:smooth_red_sandstone": {
+"plain": [
+4,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:smooth_red_sandstone_stairs": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:smooth_sandstone_stairs": {
+"plain": [
+5,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:smooth_stone": {
+"plain": [
+8,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:snow": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:soul_torch": {
+"plain": [
+21,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:spectral_arrow": {
+"plain": [
+12,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:spruce_boat": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:spruce_button": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:spruce_door": {
+"plain": [
+16,
+32
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:spruce_fence": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:spruce_fence_gate": {
+"plain": [
+16,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:spruce_pressure_plate": {
+"plain": [
+5,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:spruce_sign": {
+"plain": [
+10,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:spruce_slab": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:spruce_wood": {
+"plain": [
+20,
+32
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:sticky_piston": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:stone_axe": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:stone_bricks": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:stone_pressure_plate": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:stone_shovel": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:stone_stairs": {
+"plain": [
+7,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:stone_sword": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:stonecutter": {
+"plain": [
+11,
+24
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:stripped_acacia_wood": {
+"plain": [
+10,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:stripped_dark_oak_wood": {
+"plain": [
+12,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:stripped_jungle_wood": {
+"plain": [
+19,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:stripped_oak_wood": {
+"plain": [
+5,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:sugar": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:target": {
+"plain": [
+4,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:tnt": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:tnt_minecart": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:torch": {
+"plain": [
+1,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:trapped_chest": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:tripwire_hook": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:warped_button": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:warped_fence": {
+"plain": [
+5,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:warped_hyphae": {
+"plain": [
+21,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:warped_pressure_plate": {
+"plain": [
+5,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:warped_slab": {
+"plain": [
+2,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:warped_stairs": {
+"plain": [
+7,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:white_banner": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:white_bed": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:white_carpet": {
+"plain": [
+6,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:white_concrete_powder": {
+"plain": [
+5,
+8
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:white_glazed_terracotta": {
+"plain": [
+13,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:white_stained_glass_pane": {
+"plain": [
+15,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:white_terracotta": {
+"plain": [
+3,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:white_wool": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:wooden_axe": {
+"plain": [
+8,
+8
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:wooden_hoe": {
+"plain": [
+16,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:wooden_sword": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:writable_book": {
+"plain": [
+11,
+24
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:yellow_banner": {
+"plain": [
+8,
+8
+],
+"hint": [
+1,
+2
+]
+},
+"craft_item:yellow_carpet": {
+"plain": [
+24,
+24
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:yellow_concrete_powder": {
+"plain": [
+10,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:yellow_dye": {
+"plain": [
+14,
+16
+],
+"hint": [
+2,
+2
+]
+},
+"craft_item:yellow_stained_glass": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:yellow_terracotta": {
+"plain": [
+9,
+16
+],
+"hint": [
+0,
+2
+]
+},
+"craft_item:yellow_wool": {
+"plain": [
+6,
+16
+],
+"hint": [
+1,
+2
+]
+},
+"kill_entity:bat": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:bee": {
+"plain": [
+17,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:cat": {
+"plain": [
+2,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:cod": {
+"plain": [
+11,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:dolphin": {
+"plain": [
+3,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:ghast": {
+"plain": [
+3,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:horse": {
+"plain": [
+28,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:husk": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:mooshroom": {
+"plain": [
+16,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:parrot": {
+"plain": [
+7,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:pillager": {
+"plain": [
+23,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:pufferfish": {
+"plain": [
+7,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:rabbit": {
+"plain": [
+10,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:ravager": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:salmon": {
+"plain": [
+19,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:sheep": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:silverfish": {
+"plain": [
+6,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:skeleton": {
+"plain": [
+7,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:stray": {
+"plain": [
+17,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:turtle": {
+"plain": [
+7,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:vex": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:villager": {
+"plain": [
+22,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:witch": {
+"plain": [
+10,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:wither": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:wolf": {
+"plain": [
+29,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"kill_entity:zombie_villager": {
+"plain": [
+21,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:acacia_door": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:acacia_leaves": {
+"plain": [
+12,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:acacia_pressure_plate": {
+"plain": [
+2,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:acacia_slab": {
+"plain": [
+13,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:allium": {
+"plain": [
+27,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:andesite": {
+"plain": [
+12,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:azure_bluet": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:bee_nest": {
+"plain": [
+27,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:bell": {
+"plain": [
+15,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:blue_orchid": {
+"plain": [
+7,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:campfire": {
+"plain": [
+24,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:carrots": {
+"plain": [
+15,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:clay": {
+"plain": [
+15,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:coal_ore": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:cobblestone": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:cobweb": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:cocoa": {
+"plain": [
+14,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:cracked_stone_bricks": {
+"plain": [
+15,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:cracked_stone_bricks_stairs": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:crafting_table": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:crying_obsidian": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:cut_sandstone": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:cyan_bed": {
+"plain": [
+14,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:dark_oak_leaves": {
+"plain": [
+5,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:dark_oak_slab": {
+"plain": [
+13,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:dark_oak_stairs": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:dead_bush": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:diamond_ore": {
+"plain": [
+24,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:diorite": {
+"plain": [
+22,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:dirt": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:farmland": {
+"plain": [
+23,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:flower_pot": {
+"plain": [
+1,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:glass": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:gold_block": {
+"plain": [
+2,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:gold_ore": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:green_bed": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:grindstone": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:hay_block": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:iron_ore": {
+"plain": [
+13,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:jungle_door": {
+"plain": [
+16,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:kelp": {
+"plain": [
+6,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:kelp_plant": {
+"plain": [
+21,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:large_fern": {
+"plain": [
+5,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:light_blue_terracotta": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:lilac": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:lily_of_the_valley": {
+"plain": [
+7,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:lime_bed": {
+"plain": [
+21,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:mossy_stone_bricks": {
+"plain": [
+13,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:mossy_stone_bricks_stairs": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:netherrack": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:oak_door": {
+"plain": [
+23,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:oak_fence": {
+"plain": [
+18,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:oak_slab": {
+"plain": [
+1,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:oak_stairs": {
+"plain": [
+21,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:oak_trapdoor": {
+"plain": [
+12,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:obsidian": {
+"plain": [
+19,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:orange_bed": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:orange_terracotta": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:oxeye_daisy": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:pink_tulip": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:poppy": {
+"plain": [
+24,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:potted_cactus": {
+"plain": [
+6,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:potted_dead_bush": {
+"plain": [
+15,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:prismarine_bricks": {
+"plain": [
+3,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:pumpkin": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:rail": {
+"plain": [
+24,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:red_carpet": {
+"plain": [
+22,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:red_mushroom_block": {
+"plain": [
+12,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:red_tulip": {
+"plain": [
+13,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:sand_slab": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:sandstone_stairs": {
+"plain": [
+5,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:sea_pickle": {
+"plain": [
+22,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:smoker": {
+"plain": [
+13,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:smooth_stone": {
+"plain": [
+13,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:snow": {
+"plain": [
+6,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:spruce_door": {
+"plain": [
+12,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:spruce_fence": {
+"plain": [
+3,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:spruce_leaves": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:spruce_log": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:spruce_pressure_plate": {
+"plain": [
+6,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:spruce_stairs": {
+"plain": [
+5,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:spruce_trapdoor": {
+"plain": [
+17,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:stone_brick_slab": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:stone_brick_stairs": {
+"plain": [
+15,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:stone_pressure_plate": {
+"plain": [
+6,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:stone_slab": {
+"plain": [
+18,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:stripped_oak_log": {
+"plain": [
+7,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:stripped_oak_wood": {
+"plain": [
+4,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:sugar_cane": {
+"plain": [
+8,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:tall_grass": {
+"plain": [
+21,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:terracotta": {
+"plain": [
+14,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:torch": {
+"plain": [
+23,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:wall_torch": {
+"plain": [
+16,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:wheat": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:white_bed": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:white_carpet": {
+"plain": [
+10,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:white_glazed_terracotta": {
+"plain": [
+15,
+24
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:white_stained_glass_pane": {
+"plain": [
+9,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:white_terracotta": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:white_wool": {
+"plain": [
+3,
+32
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:yellow_glazed_terracotta": {
+"plain": [
+0,
+16
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:yellow_terracotta": {
+"plain": [
+0,
+8
+],
+"hint": [
+0,
+0
+]
+},
+"mine_block:yellow_wool": {
+"plain": [
+7,
+8
+],
+"hint": [
+0,
+0
+]
+}
+}
+}

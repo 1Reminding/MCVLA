@@ -1,0 +1,142 @@
+[
+  {
+    "reason": null,
+    "recipe_audit": {
+      "compatible_recipes": [],
+      "minimum_inventory": {
+        "blaze_powder": 1,
+        "gunpowder": 1,
+        "oak_planks": 1
+      },
+      "rejected_recipes": [
+        {
+          "fits_configured_grid": true,
+          "height": 0,
+          "ingredient_option_sets": [
+            [
+              "gunpowder"
+            ],
+            [
+              "blaze_powder"
+            ],
+            [
+              "charcoal",
+              "coal"
+            ]
+          ],
+          "ingredient_units": 3,
+          "kind": "crafting_shapeless",
+          "minimum_stock_matches": false,
+          "path": "third_party/GROW/third_party/OpenHA/openagents/assets/recipes/fire_charge.json",
+          "unresolved_tags": [],
+          "uses_material_tag": true,
+          "width": 0
+        }
+      ],
+      "scope": "One direct recipe from minimum initial stock; no runtime reachability proof.",
+      "status": "minimum_inventory_no_direct_recipe",
+      "unresolved_inventory_items": [],
+      "unresolved_tags": []
+    },
+    "status": "minimum_inventory_no_direct_recipe",
+    "task": "craft_item:fire_charge"
+  },
+  {
+    "reason": null,
+    "recipe_audit": {
+      "compatible_recipes": [],
+      "minimum_inventory": {
+        "red_sandstone": 6
+      },
+      "rejected_recipes": [
+        {
+          "fits_configured_grid": true,
+          "height": 3,
+          "ingredient_option_sets": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "ingredient_units": 6,
+          "kind": "crafting_shaped",
+          "minimum_stock_matches": false,
+          "path": "third_party/GROW/third_party/OpenHA/openagents/assets/recipes/red_sandstone_stairs.json",
+          "unresolved_tags": [
+            "minecraft:red_sandstone"
+          ],
+          "uses_material_tag": true,
+          "width": 3
+        }
+      ],
+      "scope": "One direct recipe from minimum initial stock; no runtime reachability proof.",
+      "status": "unresolved_material_tag",
+      "unresolved_inventory_items": [],
+      "unresolved_tags": [
+        "minecraft:red_sandstone"
+      ]
+    },
+    "status": "unresolved_material_tag",
+    "task": "craft_item:red_sandstone_stairs"
+  },
+  {
+    "reason": null,
+    "recipe_audit": {
+      "compatible_recipes": [],
+      "minimum_inventory": {
+        "sandstone": 6
+      },
+      "rejected_recipes": [
+        {
+          "fits_configured_grid": true,
+          "height": 3,
+          "ingredient_option_sets": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "ingredient_units": 6,
+          "kind": "crafting_shaped",
+          "minimum_stock_matches": false,
+          "path": "third_party/GROW/third_party/OpenHA/openagents/assets/recipes/sandstone_stairs.json",
+          "unresolved_tags": [
+            "minecraft:sandstone"
+          ],
+          "uses_material_tag": true,
+          "width": 3
+        }
+      ],
+      "scope": "One direct recipe from minimum initial stock; no runtime reachability proof.",
+      "status": "unresolved_material_tag",
+      "unresolved_inventory_items": [],
+      "unresolved_tags": [
+        "minecraft:sandstone"
+      ]
+    },
+    "status": "unresolved_material_tag",
+    "task": "craft_item:sandstone_stairs"
+  },
+  {
+    "reason": "Target ID and block existence require actual version registry verification.",
+    "recipe_audit": null,
+    "status": "target_name_review_required",
+    "task": "mine_block:cracked_stone_bricks_stairs"
+  },
+  {
+    "reason": "Suspected pluralization mismatch; verify against the actual block registry.",
+    "recipe_audit": null,
+    "status": "target_name_review_required",
+    "task": "mine_block:mossy_stone_bricks_stairs"
+  },
+  {
+    "reason": "Suspected noncanonical target ID; do not silently rewrite to sandstone_slab.",
+    "recipe_audit": null,
+    "status": "target_name_review_required",
+    "task": "mine_block:sand_slab"
+  }
+]

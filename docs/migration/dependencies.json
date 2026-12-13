@@ -1,0 +1,33 @@
+[
+  {
+    "name": "GROW",
+    "path": "third_party/GROW",
+    "url": "https://github.com/wuxiongbin123/GROW.git",
+    "revision": "f7101ceebef7bf9949368bfb23f40e0db0bd825b",
+    "modified": {}
+  },
+  {
+    "name": "OpenHA",
+    "path": "third_party/GROW/third_party/OpenHA",
+    "url": "https://github.com/CraftJarvis/OpenHA.git",
+    "revision": "2127a3448831aad52dadc19f70c7d1b5d21a5fe0",
+    "modified": {
+      "CrossAgent/MTRL/agent_system/environments/env_manager.py": "ab34ed2021bf58b3bc80cb65cf162562c0b7f5c115e08c804055a32b520038e0",
+      "CrossAgent/MTRL/agent_system/multi_turn_rollout/inference_batcher.py": "e76792b72c384e67faf668da6b9dbc7dac395045e04aa30031fa407bb3a68a3a",
+      "CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py": "6dda91555c0b80994e27e0dedd847a3a0f4f4225c0f575d14fd9ed03d9595347",
+      "CrossAgent/MTRL/agent_system/multi_turn_rollout/utils.py": "753efa07b2a44f02ff29f8f8f3e64638ca34160526eaeaf888ec29e79d442ed0",
+      "CrossAgent/MTRL/verl/trainer/main_ppo.py": "816abacde48cf2542f4e7d9397b7009adb08e6d6dab56da0c737dc4f0c0f41a2",
+      "CrossAgent/MTRL/verl/trainer/ppo/core_algos.py": "3f06be18aca729580b17fec08bcc783356e818759dab005311c05583dbaf7c8e",
+      "CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py": "077a984674eedeeebda8a96a6cd65d1b8fed0512610d641f56ba81f26007633b",
+      "CrossAgent/MTRL/verl/workers/actor/dp_actor.py": "390820e7b4c88cbb09fa54e8337061ec3da178ddb7c8b595428e8219abec2019",
+      "CrossAgent/MTRL/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd.py": "8b1029d3a9716a732f37d1bef3d65f7753d04b44adf0326a1e02522097e88111"
+    }
+  },
+  {
+    "name": "SAM2",
+    "path": "third_party/GROW/third_party/OpenHA/external/SAM2",
+    "url": "https://github.com/zhwang4ai/SAM2.git",
+    "revision": "577ef5b9c88238c9bde19f64faca65afd988769b",
+    "modified": {}
+  }
+]

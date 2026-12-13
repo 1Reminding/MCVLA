@@ -1,0 +1,46 @@
+{
+  "status": "preparation_only_not_runnable",
+  "created_utc": "2026-12-01T17:02:23.637574+00:00",
+  "source_plan": "docs/next_experiments_20261130.md#8",
+  "arms": [
+    "e4",
+    "trajectory_rloo"
+  ],
+  "not_queued": [
+    "pos",
+    "history_rl",
+    "semantic_critic"
+  ],
+  "initial_model": "assets/models/GROW-b7d0a0b886b8",
+  "train_pool": "configs/objective_probe_train_pool_tasks.json",
+  "train_pool_rows": 752,
+  "unique_train_tasks": 506,
+  "excluded": [
+    "mine_block:wheat"
+  ],
+  "source_pool_sha256": "e5f2fef2f4fe557b5765e9dc8a4c1f378e0025fc488e9f18bb9c005aa38dfaed",
+  "prepared_pool_sha256": "23720515db59424c9f288d53137ae2167802bd41ed9a7ba63963cadf53a36405",
+  "updates_per_arm": 150,
+  "tasks_per_update": 8,
+  "episodes_per_task_group": 8,
+  "episodes_per_arm": 9600,
+  "first_stage_train_episodes": 19200,
+  "max_environment_steps": 600,
+  "eval_unseen_tasks": 137,
+  "eval_trained_tasks": 138,
+  "eval_episodes_per_task": 8,
+  "eval_scored_episodes_per_model": 2200,
+  "eval_raw_episodes_with_existing_runner": 2392,
+  "training_seeds_first_stage": [
+    0
+  ],
+  "paired_confirmation_requires_new_e4_and_rloo_seed_1": true,
+  "ready_to_launch": false,
+  "remaining_acceptance": [
+    "Implement and verify trajectory/token aggregation and RLOO without padding contamination",
+    "Freeze common rollout/logprob contract and loss scale; do not silently mix old and new controls",
+    "Pass CPU numerical checks and bounded GPU smoke/throughput checks",
+    "Verify disk headroom against measured checkpoint and temporary-world growth before starting"
+  ],
+  "c0gb_stop_record": "outputs/rl_runs/_launch/memprobe_audit/c0gb_stop_result.json"
+}

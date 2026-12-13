@@ -1,0 +1,746 @@
+{
+  "as_of": "2026-12-01 America/Los_Angeles",
+  "created_utc": "2026-12-02T07:28:33.976317+00:00",
+  "verification": "Primary-source publication and source-code audit; external methods have NOT been installed or reproduced in our environment. Unverified fields remain explicit.",
+  "comparison_policy": "Only rerun accessible implementations/released checkpoints under matched protocols for numerical comparison; no copied scores from unavailable code. Training adaptations must be labeled.",
+  "sections": {
+    "minecraft": {
+      "date": "2026-12-01 America/Los_Angeles",
+      "scope": "Recent Minecraft native VLA and nearby planning/recovery work; status checked on primary sources; no new experiments.",
+      "papers": [
+        {
+          "name": "OpenHA",
+          "status": "ICML 2026 accepted (official PMLR)",
+          "method": "Compare action representations; Chain-of-Action and mixed-space generalist training.",
+          "data": "VPT and contractor trajectories annotated into motion, grounding, text, and CoA forms; public dataset links.",
+          "benchmark": "OpenHA broad atomic tasks; paper says 800+/nearly1000; All >=3 runs per task with different world seeds stated; Mini 10 tasks per family, >10 runs each. Actual released manifest requires canonicalization audit.",
+          "baselines": [
+            "VPT",
+            "STEVE-1",
+            "ROCKET-1",
+            "JARVIS-VLA",
+            "LatentHA",
+            "MotionHA",
+            "GroundingHA",
+            "TextVLA"
+          ],
+          "code": "Official inference/evaluation, datasets and named OpenHA 7B weights verified. CrossAgent includes actual SFT/RL code; do not assume this is original OpenHA full training reproduction.",
+          "links": [
+            "https://proceedings.mlr.press/v306/wang26do.html",
+            "https://arxiv.org/html/2509.13347v1",
+            "https://github.com/CraftJarvis/OpenHA"
+          ]
+        },
+        {
+          "name": "DeepHA",
+          "status": "ICML 2026 accepted (official PMLR)",
+          "method": "Longer hierarchical action chains; compress historical context and reuse KV cache.",
+          "data": "Minecraft action hierarchy training. Exact final training quantities not independently reverified in this pass.",
+          "benchmark": "800+ Minecraft tasks; primary abstract verified. Final table protocol not fully reverified.",
+          "baselines": [],
+          "code": "Separate exact DeepHA checkpoint/training artifact not verified; do not copy paper scores.",
+          "links": [
+            "https://proceedings.mlr.press/v306/wang26dn.html"
+          ]
+        },
+        {
+          "name": "CrossHA",
+          "status": "CVPR 2026 accepted (CVF); author project says Highlight",
+          "method": "Mixed-action SFT, single-turn GRPO warmup, multi-turn RL for adaptive action-space choice.",
+          "data": "VPT + contractor trajectories, SAM grounding and MineCLIP motion annotation. MTRL uses 30 tasks (10/family), >80 iterations with >6400 environment interactions per iteration, NOT episodes.",
+          "benchmark": "OpenHA 800+; Mine/Craft/Kill, FT coverage and ASR; MC1.16.5, RGB640x360, native20Hz environment.",
+          "baselines": [
+            "VPT",
+            "STEVE-1",
+            "ROCKET-1",
+            "JARVIS-VLA",
+            "OpenHA",
+            "Game-TARS",
+            "single-action SFT/RL variants"
+          ],
+          "code": "CrossAgent/SFT, STRL, MTRL code and Minecraft GRPO launch scripts verified. Exact final CrossHA released checkpoint needs separate matching; root README only names original OpenHA variants.",
+          "links": [
+            "https://openaccess.thecvf.com/content/CVPR2026/html/He_Training_One_Model_to_Master_Cross-Level_Agentic_Actions_via_Reinforcement_CVPR_2026_paper.html",
+            "https://arxiv.org/html/2512.09706v2",
+            "https://github.com/CraftJarvis/OpenHA/tree/main/CrossAgent"
+          ]
+        },
+        {
+          "name": "3A-VLA",
+          "status": "NeurIPS 2026 accepted (official downloads entry poster153557 and author page)",
+          "method": "Compact intent and scene semantic auxiliary targets; abstraction-aligned imitation reweighting. Only actions decoded at inference.",
+          "data": "50h Minecraft and200h GameForPeace separately; paper Qwen2-VL-7B; zero-shot intent labels and SegFormer scene abstraction.",
+          "benchmark": "MCU/OpenHA Mini30 and All, GameForPeace6tasks.",
+          "baselines": [
+            "VPT",
+            "STEVE-1",
+            "ROCKET-1",
+            "JARVIS-VLA",
+            "OpenHA",
+            "Vanilla IL",
+            "IL+CoT",
+            "IL+caption"
+          ],
+          "code": "Author code link github.com/zhouzheyuan/3a-vla returns404 at audit. Model link is AceAction/3A-VLA_Qwen3.5-4B_GameForPeace, not verified paper MC7B checkpoint; dataset GameForPeace. Mechanism reference, not currently assured MC numerical baseline.",
+          "links": [
+            "https://neurips.cc/virtual/2026/poster/153557",
+            "https://neurips.cc/Downloads/2026",
+            "https://3a-vla.github.io/"
+          ]
+        },
+        {
+          "name": "XENON",
+          "status": "ICLR2026 accepted (official conference slides and author repo)",
+          "method": "Correct dependency graph and failure-aware action memory from success/failure; avoids relying only on free-form LLM self-correction.",
+          "data": "400 exploration episodes for learned knowledge; Qwen2.5-VL-7B planner; no VLA policy posttraining.",
+          "benchmark": "MineRL+STEVE-1, Mineflayer scripted executor, MC-TextWorld;67long-horizon goals/7groups, empty inventory;15runs forTextWorld experiments.",
+          "baselines": [
+            "LLM self-correction",
+            "DECKARD",
+            "ADAM",
+            "RAND",
+            "DEPS",
+            "JARVIS-1",
+            "Optimus-1",
+            "Optimus-2"
+          ],
+          "code": "Runnable agent/environment/docker code verified, external STEVE-1 checkpoints. Not same native-VLA track. Paper itself copies several prior planning rows; we should rerun any desired numerical comparator.",
+          "links": [
+            "https://iclr.cc/media/iclr-2026/Slides/10009899_fSf5DUq.pdf",
+            "https://arxiv.org/html/2505.24157v3",
+            "https://github.com/ml-postech/XENON"
+          ]
+        },
+        {
+          "name": "MineEvolve",
+          "status": "NeurIPS2026 accepted (official downloads entry)",
+          "method": "Typed execution feedback -> successful skills and failure remedies -> curated knowledge -> local repair.",
+          "data": "External knowledge accumulation, no model parameter updates; relies on inventory/GUI/progress state.",
+          "benchmark": "70MCU tech-tree tasks/7groups, empty inventory; STEVE-1 for most methods, native GOAP forOptimus2;8A40 hardware reported; trial count/horizon not precisely established here.",
+          "baselines": [
+            "DEPS",
+            "JARVIS-1",
+            "Optimus-1",
+            "Optimus-2",
+            "static store",
+            "text reflection"
+          ],
+          "code": "Minimal end-to-end code and70-task configs verified; proprietary planner APIs default, so not fully open-weight reproducibility. Mechanism reference outside our atomic native-control protocol.",
+          "links": [
+            "https://neurips.cc/Downloads/2026",
+            "https://arxiv.org/html/2603.13131v2",
+            "https://github.com/xzw-ustc/MC-MineEvolve"
+          ]
+        },
+        {
+          "name": "GROW",
+          "status": "2026-05 preprint; no acceptance verified",
+          "method": "State-action GRPO with discounted terminal outcomes and trajectory normalization.",
+          "data": "Minecraft cold-start SFT,8RLtasks per paper; our project uses releasedcheckpoint.",
+          "benchmark": "OpenHA broad atomic tasks; local275task eval is our ownsubset.",
+          "baselines": [
+            "OpenHA",
+            "JARVIS-VLA",
+            "VPT",
+            "STEVE-1",
+            "ROCKET-1",
+            "PPO",
+            "GRPO"
+          ],
+          "code": "Official weights sys555/GROW and evaluation code verified; no full author training code in releasedrepo.",
+          "links": [
+            "https://arxiv.org/abs/2605.20246",
+            "https://github.com/wuxiongbin123/GROW"
+          ]
+        },
+        {
+          "name": "HiSTEVE1.0",
+          "status": "2026-10 preprint; no acceptance verified",
+          "method": "GUI/nonGUI regime-specific normalization and mouse tokens; world knowledge+IL+branch-basedRL; completion detector and planning harness.",
+          "data": "World knowledge, VPT-style imitation, environmentverifiedRL; exact datahours not independently reverified.",
+          "benchmark": "MineStudioBench20atomic tasks 3trials each;OpenHA;LongBench14goals49diagnosticnodes.",
+          "baselines": [
+            "VPT",
+            "STEVE-1",
+            "ROCKET-1",
+            "JARVIS-VLA",
+            "OpenHA variants"
+          ],
+          "code": "Public harness+LongBench configs exist; README requires users to provideVLA, detector, model/envadapters; core trainedpolicy not verifiedreleased.",
+          "links": [
+            "https://arxiv.org/abs/2610.31162",
+            "https://github.com/Andytonglove/HiSTEVE-1.0"
+          ]
+        },
+        {
+          "name": "GameScaling",
+          "status": "2026-10preprint; no acceptance verified (separate surveyTMLR acceptance not thispaper)",
+          "method": "Controlled scaling by dataamount, worlddiversity, modelsize. Earlyinterface vs laterworld-specific phase.",
+          "data": "120configurations,0.8/2/9/27B,Qwen3.5,50–1600h;VPT+D2E+OpenP2P with15%general multimodal.",
+          "benchmark": "ReleasedMC/OpenHA30tasks×5rollouts600steps;ViZDoom4maps×10;OGA7games×10;GameWorld34games170tasks100steps. Distinguishpausedvsrealtime.",
+          "baselines": [
+            "baseQwen3.5",
+            "GPT/Qwenfrontiermodels",
+            "VPT",
+            "STEVE-1",
+            "ROCKET-1",
+            "JARVIS-VLA",
+            "OpenHA",
+            "GameWAM"
+          ],
+          "code": "8checkpoints, inference and4benchmark evaluationcode verified; README explicitly no trainingcode. ReleasedViZDoomrealtimelegacy doesnot reproduceupdatedrealtimepaperprotocol.",
+          "links": [
+            "https://arxiv.org/html/2610.28698v1",
+            "https://github.com/THUSI-Lab/GameScaling",
+            "https://github.com/THUSI-Lab/GameScaling/blob/main/evaluation/README.md"
+          ]
+        },
+        {
+          "name": "Gamer",
+          "status": "2026-11preprint; no acceptance verified",
+          "method": "Repeat-aware actionloss, keyremapping, sparse reasoning, segmentTA-GRPO, realtime serving.",
+          "data": "CPTmixedgames; HSR-specificSFTandRL;64H200,32environments,128rollouts/iteration,group8.",
+          "benchmark": "MCU,ViZDoom,OGA,GameWorld;HSRquests/minigames. Milestone success not necessarilywholequestcompletion.",
+          "baselines": [
+            "baseQwen",
+            "frontierVLMs",
+            "CPT",
+            "SFT",
+            "RL"
+          ],
+          "code": "OfficialStreaming-vLLM directoryComingSoon; HSRdata andfinetunedweights expresslywithheld. GameScalingCPTweights are separate artifact, not finalGamer reproduction.",
+          "links": [
+            "https://arxiv.org/html/2611.18397v3",
+            "https://github.com/RainBowLuoCS/Gamer"
+          ]
+        },
+        {
+          "name": "Script2Play",
+          "status": "2026-11preprint; no acceptance verified",
+          "method": "Skill-targeted synthetic environments and privileged scripted teachers; native-actionBC.",
+          "data": "150.3hsynthetic:26.9hMC+123.4hRoblox;Qwen3.5-4B;singleframe480p,4×50msactionchunks;separate7BMC-onlycomparison.",
+          "benchmark": "OpenHA,OmniGameArena,ViZDoom; oneunified4Bcheckpoint crossengine.",
+          "baselines": [
+            "OpenHA",
+            "GROW",
+            "HiSTEVE",
+            "Game-TARS",
+            "GameScaling",
+            "Open-P2P",
+            "NitroGen",
+            "generalVLMs"
+          ],
+          "code": "No official releasedcode/weights verified; ideas only, no directnumericalpapercomparison.",
+          "links": [
+            "https://arxiv.org/abs/2611.11136",
+            "https://arxiv.org/html/2611.11136v2"
+          ]
+        }
+      ],
+      "protocol_audit": "/tmp/mcvla_openha_official_manifest_audit_20261201.json",
+      "main_findings": [
+        "Action abstraction usefulness is task/stage dependent (OpenHA/CrossHA), not uniformly helped by morereasoning.",
+        "Learning/control data distribution is imbalanced across tasks, temporal repetitions and GUI/nonGUI regimes (Gamer,HiSTEVE,3A).",
+        "Longhorizon recovery and knowledge correction matter, but structured privilegedfeedbackplanning results do not directly transfer to singleframe nativeVLA (XENON,MineEvolve).",
+        "GameScaling shows time-budget sensitivity and limited distant-world gains from more same-distributiondata. Timeoutfailure is not alwayslackofcompetence.",
+        "Script2Play suggests targetedinstruction-grounded supervision may matter more than rawhumanplay scale; claimnotindependentlyreproduced."
+      ],
+      "promising_directions": [
+        "Recovery-oriented closed-loop training combining success consolidation and hard-state coverage; replay asonecomponent, notwholeproblem.",
+        "Task-distribution/initialization diversity and budget allocation withfulltaskcoverage retained; improveunseen reliabilityandnewtaskcoverage.",
+        "Control-transition andGUI/nonGUI-aware training, a low-risk representation/dataweighting route anchored inrecentnativeVLA papers.",
+        "Lightweight progress/completion supervision fromauditedobservables, beforeexpensivecritic/bootstrap."
+      ],
+      "comparison_policy": "Prioritize rerun OpenHA/GROW and one stronger recent accessiblecheckpoint suchasGameScaling; CrossHA finalcheckpointmapping requiresverification. Keepplanningstackcomparisonsseparate. Nocode or unavailablecoreweights = qualitative relatedworkonly. Alwaysrecordexactprotocol."
+    },
+    "vla": {
+      "date": "2026-12-01",
+      "scope": "Recent VLA RL, long-horizon control, exploration, verification and multi-task adaptation",
+      "papers": [
+        {
+          "name": "What Can RL Bring to VLA Generalization? An Empirical Study (RL4VLA)",
+          "venue": "NeurIPS 2025",
+          "venue_source": "https://papers.neurips.cc/paper_files/paper/2025/hash/8c0fabe372177d2aded596be2d3b4544-Abstract-Conference.html",
+          "paper": "https://arxiv.org/html/2505.19789v2",
+          "code": "https://github.com/gen-robot/RL4VLA",
+          "code_status": "Training, evaluation, model links verified; PPO/GRPO implementations and warmup/data collection present.",
+          "finding": "RL improves execution recovery more than visual robustness; PPO outperformed GRPO variants and DPO in their setting. Not a universal PPO superiority result.",
+          "data_bench": "ManiSkill pick-place; 16 train objects and 16 table appearances; ~16k motion-planner SFT trajectories; visual/semantic/execution OOD splits, including pose shifts and mid-episode disturbances.",
+          "baselines": [
+            "SFT at multiple data scales",
+            "PPO",
+            "GRPO",
+            "GRPO(same initial state)",
+            "DPO"
+          ],
+          "scale": "Paper states ~42 h on one NVIDIA A100 for main convergence; 2 training seeds for algorithm/design comparisons, OOD results averaged over 3 evaluation seeds.",
+          "mc_transfer": "Add execution/recovery and initialization generalization axes; baseline lightweight shared-backbone critic is available. Pure RL does not automatically solve unseen visual layouts."
+        },
+        {
+          "name": "SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning",
+          "venue": "ICLR 2026",
+          "venue_source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/cbfbcb4da14235bd69b134070898ae9d-Abstract-Conference.html",
+          "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/file/cbfbcb4da14235bd69b134070898ae9d-Paper-Conference.pdf",
+          "code": "https://github.com/PRIME-RL/SimpleVLA-RL",
+          "code_status": "Full veRL-based training code, env wrappers, train/eval seeds and checkpoint instructions verified.",
+          "finding": "Sparse binary outcome RL can learn new behaviors, but near-zero initial competence prevents reward discovery. Exploration changes: action-token temperature 1.0->1.6, upper clipping 1.2->1.28, dynamic sampling filters all-success/all-fail groups.",
+          "data_bench": "LIBERO Spatial/Object/Goal/Long: 10 tasks each, 50 demos/task and 50 eval scenarios/task; one-demo SFT condition; final paper also LIBERO-90, 4500 training scenarios. RoboTwin1.0: 4 tasks,50 demos/task; RoboTwin2.0:12 tasks,1000 demos/task,100 eval scenarios/task.",
+          "baselines": [
+            "OpenVLA/OpenVLA-OFT SFT",
+            "pi0",
+            "UniVLA",
+            "RDT",
+            "Diffusion Policy",
+            "DP3",
+            "exploration ablations"
+          ],
+          "scale": "8 A800 80GB; batch64 x8 rollouts; LIBERO max512 env steps, action chunk8; RoboTwin chunks25 max200/400/800; LIBERO ~1-2 days, RoboTwin single-task ~12-24h. Discarded rollout costs must be counted.",
+          "mc_transfer": "Directly usable stronger sparse-RL baseline. Token sampling diversity is not map/initialization diversity. Do not copy temperature 1.6 without testing MC valid actions and behavior."
+        },
+        {
+          "name": "SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models",
+          "venue": "CVPR 2026",
+          "venue_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Fei_SRPO_Self-Referential_Policy_Optimization_for_Vision-Language-Action_Models_CVPR_2026_paper.html",
+          "paper": "https://arxiv.org/html/2511.15605v2",
+          "code": "https://github.com/sii-research/siiRL",
+          "code_status": "Verified docs/examples/embodied_srpo_example.rst, examples/embodied_srpo_trainer launchers, one-shot checkpoints and V-JEPA2 dependency.",
+          "finding": "Use current-batch successful trajectories as references to assign failed trajectories progress rewards via V-JEPA2 latent distance; success clustering handles multiple strategies. Reference similarity is not causal action value.",
+          "data_bench": "LIBERO four 10-task suites; one-demo-per-task OpenVLA-AC-PD SFT;50 eval trials/task. LIBERO-Plus seven perturbation dimensions. Real X-ARM experiments use offline AWR-style training, not same online protocol.",
+          "baselines": [
+            "SimpleVLA-RL",
+            "RIPT-VLA",
+            "RLinf",
+            "VLA-RL(PPO)",
+            "GRAPE(DPO)",
+            "TGRPO",
+            "World-Env",
+            "SFT backbones"
+          ],
+          "scale": "Paper RL batch64 x8/group,200 updates main claim, roughly102400 retained trajectories if fixed batch; raw interactions larger under filtering. SFT 8 A100. Docs support8 GPU/node with16 env/GPU.",
+          "mc_transfer": "Strong open-source progress-reward comparator. First test frozen representations on existing MC successes/failures; waiting, backtracking and GUI changes can break visual-distance progress. No-success tasks still lack references."
+        },
+        {
+          "name": "DyGRO-VLA: Cross-Task Scaling of Vision-Language-Action Models via Dynamic Grouped Residual Optimization",
+          "venue": "ICML 2026",
+          "venue_source": "https://proceedings.mlr.press/v306/lin26af.html",
+          "paper": "https://arxiv.org/html/2605.17486v1",
+          "code": "https://github.com/EDEM-AI/DyGRO-VLA",
+          "code_status": "Repository audited: project HTML/CSS/JS, PDF and videos only. No training code verified; idea source, not numerical baseline.",
+          "finding": "RL task specialization can damage shared cross-task representations; compact representation plus task-routed residual experts.",
+          "data_bench": "LIBERO four-suite joint mixed training; RoboTwin2 four representative tasks and real transfer. Must not mix joint four-suite protocol with per-suite RL scores.",
+          "baselines": [
+            "OpenVLA",
+            "Octo",
+            "SpatialVLA",
+            "pi0/pi0-FAST",
+            "Diffusion Policy",
+            "MT-ACT",
+            "TGRPO",
+            "GRAPE",
+            "VLA-RL",
+            "RIPT-VLA",
+            "SimpleVLA-RL",
+            "RLinf"
+          ],
+          "scale": "GPU/wall-clock not verified; offline/online replay mixing, critic/policy warmup, difficulty-aware sampling.",
+          "mc_transfer": "Multi-task interference is plausible at506 tasks, but measure before using MoE. Simple LoRA/frozen-backbone or task-balanced updates are lower-cost baselines."
+        },
+        {
+          "name": "Prompt Driven Exploration: Language as an Exploration Space for VLA Reinforcement Learning",
+          "venue": "NeurIPS 2026 accepted",
+          "venue_source": "https://neurips.cc/Downloads/2026",
+          "paper": "https://arxiv.org/html/2607.08837v5",
+          "project": "https://xinyunsunshine.github.io/prompt-rl/",
+          "code_status": "No implementation link verified on paper/project page; use for ideas, not paper-score comparison. Official NeurIPS Downloads contains title and poster150317.",
+          "finding": "Per-episode prompt changes induce global strategy changes; VLM diagnoses failed rollout and rewrites goal-preserving instruction, then transfers behavior to canonical prompt. Local action noise may not escape a wrong strategy.",
+          "data_bench": "LIBERO-PRO, LIBERO90 case study, ManiSkill12 shifted variants; starting checkpoints fixed; evaluate canonical prompt; real robot3 tasks.",
+          "baselines": [
+            "PPO/action noise",
+            "parameter noise",
+            "RND",
+            "Robometer dense reward",
+            "random paraphrases",
+            "prompt-only",
+            "mixed-backprop ablations"
+          ],
+          "scale": "8 H200,15.00M PPO envsteps plus60K prompt bootstrap steps and10 VLM calls per10-task suite;72.5h versus72h PPO. Real robot128 train rollouts/task,20 eval/task.",
+          "mc_transfer": "Promising for zero-success tasks and semantic action strategy changes. Preserve original goal/reward and evaluate original prompt. MC prompt schema may limit paraphrase responsiveness, so frozen-policy probe first."
+        },
+        {
+          "name": "Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment (CoVer-VLA)",
+          "venue": "ECCV 2026",
+          "venue_source": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
+          "paper": "https://arxiv.org/html/2602.12281v2",
+          "code": "https://github.com/cover-vla/cover-vla",
+          "code_status": "Verified released verifier checkpoint, SIMPLER evaluator and PolaRiS evaluation repo link; complete verifier training recipe/code not confirmed. Re-evaluation feasible.",
+          "finding": "Joint prompt rephrasing and action-candidate verification beats either sampling dimension alone; instruction-action alignment is a separate bottleneck.",
+          "data_bench": "BridgeV2 with16x synthetic instruction augmentation for verifier; SIMPLER4 ID+3 OOD variants under red-teaming instructions; PolaRiS; WidowX real2 tasks.",
+          "baselines": [
+            "pi0",
+            "pi0 with rephrase training",
+            "RoboMonkey verifier",
+            "random rephrase",
+            "CoVer with/without instruction augmentation"
+          ],
+          "scale": "Paper verifier1B,2k updates,batch32768,8 H200; deployment ensemble3 verifiers,8 prompts x5 action candidates. Released checkpoint size/architecture should be reconciled with paper before exact reproduction.",
+          "mc_transfer": "Useful alternative for high pass8/low pass1; verifier must see proposed actions rather than choose trajectories after observing success. Extra inference latency and candidate budget must be compared fairly."
+        },
+        {
+          "name": "Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning",
+          "venue": "RLC 2026; ICRA26 RL4IL workshop best paper (separate distinction)",
+          "venue_source": "https://arxiv.org/abs/2603.11653",
+          "paper": "https://arxiv.org/html/2603.11653v3",
+          "code": "https://github.com/UT-Austin-RobIn/continual-vla-rl",
+          "code_status": "Public training framework and LIBERO configs verified; authors confirm RLC acceptance.",
+          "finding": "Large pretrained VLA + LoRA + on-policy RL can have little forgetting; naive sequential finetuning often beats more complex retention methods. This qualifies rather than universally contradicts DyGRO due different settings.",
+          "data_bench": "LIBERO-Spatial/Object/Long, RoboCasa, ManiSkill; sequential tasks and held-out task retention; visual/lighting/robot pose perturbations.",
+          "baselines": [
+            "Sequential finetuning",
+            "multitask oracle",
+            "EWC",
+            "Expert Replay",
+            "Dark Experience Replay",
+            "Dynamic Weight Expansion",
+            "SLCA",
+            "RETAIN"
+          ],
+          "scale": "Three independent random seeds; exactGPU/time not verified.",
+          "mc_transfer": "Do not assume RL necessarily forgets, or replay necessarily improves generalization. Include cheap LoRA/frozen-representation adaptation and actual retention measurements if using this story."
+        },
+        {
+          "name": "StructRL: Online Structured Reinforcement Learning for Long-Horizon Vision-Language-Action Tasks",
+          "venue": "2026-09-28 preprint; acceptance not verified",
+          "paper": "https://arxiv.org/html/2609.36352v1",
+          "code": "https://github.com/amazon-science/StructRL",
+          "code_status": "Full reward code, predicates, configs, Slurm launchers, tests, pinned dependencies and reproduction guide verified.",
+          "finding": "Verifiable intermediate events with prerequisite gating and demonstration-relative reward pacing improve long tasks. Excessively dense rewards hurt; timing and total intermediate reward budget both matter.",
+          "data_bench": "RoboCasa365 Composite-Seen16 tasks x100 eval episodes across10 heldout scenarios; LIBERO-Long10 x50 official initial scenarios; GR00T-N1.5 andpi0.5; joint policy per benchmark.",
+          "baselines": [
+            "SFT",
+            "Sparse-RL(PPO)",
+            "SimpleVLA-RL(GRPO)",
+            "PolicyTrim",
+            "Robometer",
+            "PPO/GRPO same structured reward"
+          ],
+          "scale": "100 updates x512 rollouts=51200 trajectories per main training.256 envs x2 rollout epochs; GRPO groups8. Official launchers4nodes x8GPUs.",
+          "mc_transfer": "Near old event-credit direction, but relies on reliable simulator predicates. Cannot claim camera-only supervision. MC waiting/recovery invalidates naive speed reward. Sparse causal milestones plus capped budget are more defensible than reward every frame."
+        }
+      ],
+      "method_recommendation": {
+        "first": "Keep exploration, useful credit and experience consolidation as three separable levers. Run inexpensive probes before choosing the full-training candidate.",
+        "baseline_minimum": "Same-backbone SFT; standard PPO or explicitly defined GRPO; SimpleVLA-RL-style sparse outcome exploration; successful self-SFT/RL+BC if replay component. SRPO or verified-event reward if progress component.",
+        "dagger_note": "DAgger requires querying an expert on learner-visited states. Self-success SFT is not DAgger. Without reliable expert/scripted controller it is not a free baseline.",
+        "external_benchmark": "LIBERO-Long10x50 is a small standard transfer validation, but saturated full-demo setting should be paired with limited-demo or clearly separated LIBERO-PRO perturbation. A paper about broad multi-task generalization benefits from all four suites or specified seen/unseen split; not only easiest tasks.",
+        "progress_caution": "Latent similarity can penalize waiting/recovery or reward visually similar failure. Evaluate temporal ordering, state aliasing and failure discrimination before RL reward use.",
+        "scale_caution": "Our 9600episodes/506tasks is much less per-task interaction than common10-task suites with~50k-100k episodes; increases should be cost-controlled and measured rather than wholesale adopting published budgets."
+      },
+      "independent_route_ranking": {
+        "rank1": "Coverage-guaranteed adaptive practice allocation, with successful-behavior consolidation as a separable second factor.",
+        "rank2": "Prompt/behavior-level exploration; first run a frozen-policy probe because GROW may be sensitive to fixed prompt schema.",
+        "rank3": "SRPO-style reference progress credit; promising but higher risk from representation transfer, GUI aliasing, waiting and recovery.",
+        "first_full_runs_maximum": 3,
+        "arms": [
+          "shared e4 + fixed task schedule",
+          "shared e4 + adaptive task practice",
+          "shared e4 + adaptive task practice + success BC"
+        ],
+        "episodes_per_arm": 9600,
+        "common_first_sweep": "Each of506tasks gets1group x8episodes=4048episodes in each arm; remaining5552episodes are static/adaptive according to arm.",
+        "adaptive_rule": "Mixture with nonzero original-task-distribution floor; smooth success/uncertainty estimates. No task removed on0/8 failure, no official test performance used for allocation.",
+        "two_arm_option": "Fixed versus adaptive practice first; follow with success consolidation only if useful signal. Existing A remains practical non-budget-matched reference.",
+        "interpretation_limit": "Task allocation is not novel by itself. Contribution would require full-task budget efficiency, successful/generalized behavior gains, honest baselines and an appropriate second benchmark.",
+        "scale_reason": "Many recent robotics RL papers spend~50k-100krollouts across10-40tasks; our9600/506 is much lower per task. Improve allocation before mirroring large total budgets."
+      }
+    },
+    "agent_rl": {
+      "as_of": "2026-12-01 America/Los_Angeles",
+      "scope": "Recent environment-interactive agent RL; avoids relying on math-only replay work.",
+      "papers": [
+        {
+          "name": "RAGEN-2: Reasoning Collapse in Agentic RL",
+          "status": "ICML 2026; official PMLR verified; author project labels Oral",
+          "paper": "https://proceedings.mlr.press/v306/wang26bn.html",
+          "details": "https://arxiv.org/html/2604.06268v1",
+          "code": "https://github.com/mll-lab-nu/RAGEN",
+          "code_audit": "Real train.py, config, ragen, scripts and gradient_analysis directories; not installed or rerun.",
+          "finding": "Stable entropy can coexist with input-agnostic template collapse; score-based input/output distinguishability proxies track this better. Reward-variance filtering targets stronger task signals.",
+          "benches": [
+            "Sokoban",
+            "FrozenLake",
+            "MetaMathQA",
+            "Countdown",
+            "SearchQA",
+            "WebShop",
+            "DeepCoder"
+          ],
+          "baselines": [
+            "PPO",
+            "GRPO",
+            "DAPO",
+            "Dr.GRPO",
+            "KL/entropy/length-based filtering ablations"
+          ],
+          "scale": "v1 main Qwen2.5-3B; up to 400 iterations, 128 trajectories/iteration (8 tasks x16), 512 fixed validation prompts/environment; other model/modality settings.",
+          "caveat": "v1 enumerates seven environments; current project says eight. Sokoban has shaped rewards (+/- box goal, terminal bonus, step cost), not our pure terminal setup. MI proxy is not exact MI.",
+          "mc_space": "Cheap frozen-state action sensitivity tests; condition task/observation swaps within comparable situations. Diagnose before claiming entropy implies indecision. Reward variance may reflect random environment outcomes, not useful controllable signal."
+        },
+        {
+          "name": "AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL",
+          "status": "ICLR 2026 accepted; author repo labels Oral",
+          "paper": "https://openreview.net/pdf?id=ZgCCDwcGwn",
+          "code": "https://github.com/WooooDyy/AgentGym-RL",
+          "code_audit": "Training/evaluation implementation, environment submodule, examples, and RoundScheduler/StepRoundsScheduler documented; public dataset IDs.",
+          "finding": "Long horizons enable exploration but can destabilize RL; short horizons stabilize but cap ability. ScalingInter-RL gradually grows interaction horizon.",
+          "benches": [
+            "WebArena",
+            "Search-R1 RAG environment",
+            "TextCraft",
+            "BabyAI",
+            "ScienceWorld"
+          ],
+          "data": "AgentGym-RL-Data-ID; 27 task categories across five scenarios, not 27 episodes.",
+          "baselines": [
+            "Base Qwen2.5",
+            "fixed-horizon AgentGym-RL",
+            "PPO",
+            "GRPO",
+            "RLOO",
+            "REINFORCE++"
+          ],
+          "scale": "Qwen2.5-3B/7B; specific per-environment task IDs/horizon schedule should be copied from released configs, not inferred from 27-task headline.",
+          "mc_space": "Interaction horizon, task sampling and initialization curriculum are real method axes. Do not silently lower all long tasks horizons; compare at fixed evaluation deadline and actual real-step budget."
+        },
+        {
+          "name": "Group-in-Group Policy Optimization for LLM Agent Training (GiGPO)",
+          "status": "NeurIPS 2025 main conference verified",
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/420c9f777c0b4f78d515e53cf74d58b2-Abstract-Conference.html",
+          "details": "https://arxiv.org/html/2505.10978v3",
+          "code": "https://github.com/langfengQ/verl-agent",
+          "code_audit": "Full trainer, environment wrappers, advantage implementation and training scripts.",
+          "finding": "Repeated anchor states across rollouts permit local group-relative credit without learned critic or extra rollouts.",
+          "benches": [
+            "ALFWorld six categories",
+            "WebShop",
+            "search QA seven datasets",
+            "visual Sokoban 6x6",
+            "Gym Cards EZPoints"
+          ],
+          "baselines": [
+            "PPO",
+            "RLOO",
+            "GRPO",
+            "ReAct",
+            "Reflexion",
+            "DAPO ablation; Search-R1/ZeroSearch/StepSearch for QA"
+          ],
+          "scale": "Main ALFWorld/WebShop: 150 iterations x16 tasks x8 trajectories=19200 episodes; Qwen2.5 1.5B on2 H100 and7B on4 H100. ALFWorld max50 turns, WebShop15; train temp1/eval0.4; recent2-step history; success10/failure0 and invalid-action -0.1.",
+          "mc_space": "Good reproducible algorithm baseline. Must first measure anchor availability and correctness for MC images; fixed location alone does not imply same task state."
+        },
+        {
+          "name": "Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks (HGPO)",
+          "status": "ICLR 2026 conference PDF verified",
+          "paper": "https://openreview.net/pdf?id=T8Dev99qnz",
+          "details": "https://arxiv.org/html/2602.22817v1",
+          "code": "https://github.com/langfengQ/verl-agent/tree/master/recipe/hgpo",
+          "code_audit": "core_hgpo.py, trainer and per-environment train/eval shell scripts.",
+          "finding": "Same observation can hide different historical context; exact-history groups lower bias but lose sample coverage, so aggregate hierarchical groups.",
+          "benches": [
+            "ALFWorld in-/out-of-distribution",
+            "WebShop"
+          ],
+          "baselines": [
+            "PPO",
+            "RLOO",
+            "GRPO",
+            "GiGPO",
+            "base Qwen2.5",
+            "ReAct",
+            "Reflexion"
+          ],
+          "scale": "Qwen2.5 1.5B/7B; 16x8 rollout environments; ALFWorld50 turns, WebShop30; history2/4; evaluation three random seeds.",
+          "caveat": "WebShop30 differs from GiGPO15. Paper total ALFWorld count differs from GiGPO, so pin task manifests and wrapper versions; do not transfer scores.",
+          "mc_space": "Useful warning for graph/anchor methods; historical context for advantage grouping does not imply actor history will help, and our failed memory-SFT is not a test of this algorithm."
+        },
+        {
+          "name": "Beyond Trajectory-Level Attribution: Graph-Based Credit Assignment for Agentic Reinforcement Learning (GraphGPO)",
+          "status": "ICML 2026 official PMLR verified",
+          "paper": "https://proceedings.mlr.press/v306/cheng26e.html",
+          "details": "https://arxiv.org/html/2605.26684v1",
+          "code": "https://github.com/langfengQ/verl-agent/tree/master/recipe/GraphGPO",
+          "code_audit": "Dedicated trainer/config/scripts; per-group ComplexGraph, reverse Dijkstra, optional string similarity merge.",
+          "finding": "Build a shared transition graph; distance to successful states recovers useful transitions inside failed episodes and discounts detours in success.",
+          "benches": [
+            "ALFWorld",
+            "WebShop",
+            "visual Sokoban"
+          ],
+          "baselines": [
+            "PPO",
+            "RLOO",
+            "GRPO",
+            "GiGPO",
+            "ReAct",
+            "Reflexion"
+          ],
+          "scale": "150 training iterations (paper calls epochs);16x8 trajectories;1.5B/3B-VL on2 H100,7B on4 H100; recent2 turns.",
+          "caveat": "Graph node matching/state sufficiency and empirically unseen paths matter. Theoretical deterministic-state assumptions do not carry directly to partially observed stochastic MC; observed absence of success path is not impossibility.",
+          "mc_space": "Potential larger method payoff than merely changing positive/negative mass, but requires reliable resource/GUI/remaining-budget state representation and conservative fallback."
+        },
+        {
+          "name": "StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction",
+          "status": "NeurIPS 2026 Poster verified through official conference-hosted slides",
+          "paper": "https://nips.cc/media/neurips-2026/Slides/152317.pdf",
+          "details": "https://arxiv.org/html/2605.06642v1",
+          "code": "https://github.com/xxyQwQ/StraTA",
+          "code_audit": "rllm and agentgym implementation, per-environment examples/tutorials, model checkpoint links.",
+          "finding": "Sample a compact strategy at episode start; condition actions on it; hierarchical rollout separates strategy selection from execution. Diversity selection and self-judgment are extra components.",
+          "benches": [
+            "ALFWorld",
+            "WebShop",
+            "ScienceWorld via AgentGym"
+          ],
+          "baselines": [
+            "PPO",
+            "RLOO",
+            "GRPO",
+            "GiGPO",
+            "AgentGym-RL",
+            "ScalingInter-RL",
+            "base model",
+            "ReAct"
+          ],
+          "scale": "Qwen2.5-1.5B/7B,150 updates x16 tasks x4 strategies x8 rollouts=76800 episodes nominal,8 H100. Main strategy sampling is 4x the GiGPO episodes/update. Eval temp0.7/top_p0.8/top_k20.",
+          "mc_space": "Broader strategy/execution separation is worth considering for compositional tasks; cannot transplant 32 rollouts/task into our9600-episode budget. A2strategies x4rollouts design preserves8 but tests an adaptation, not exact reproduction."
+        },
+        {
+          "name": "Contextual Credit Policy Optimization (CCPO)",
+          "status": "2026-10-13 preprint; acceptance not verified",
+          "paper": "https://arxiv.org/abs/2610.19103",
+          "details": "https://arxiv.org/html/2610.19103v1",
+          "code": "https://github.com/phai-lab/CCPO",
+          "code_audit": "Core advantage/context/verl adapter and unit tests public; no complete end-to-end launch recipes verified. Treat as method code, not proven end-to-end reproducibility.",
+          "finding": "Context-weighted peer returns plus short realized-future progress, without separate critic.",
+          "benches": [
+            "ALFWorld",
+            "WebShop"
+          ],
+          "baselines": [
+            "PPO",
+            "RLOO",
+            "GRPO",
+            "GiGPO",
+            "HGPO",
+            "G2PO"
+          ],
+          "scale": "150x16x8 episodes;Qwen2.5-1.5B/7B;8 H200;history2/future2;ALFWorld50/WebShop15, HGPO row retains30.",
+          "mc_space": "Useful current idea for local progress; requires peer availability, representation quality and explicit same-budget comparisons. No need to adopt its reported rankings."
+        },
+        {
+          "name": "Learning to Act with World Models by Valuing What Comes Next (WM-PPO)",
+          "status": "2026-11-09 preprint; acceptance not verified",
+          "paper": "https://arxiv.org/abs/2611.12200",
+          "details": "https://arxiv.org/html/2611.12200v1",
+          "code": null,
+          "code_audit": "Paper explicitly says code/configs/evaluation scripts will be released upon publication; no verified public implementation. Ideas only, exclude numerical baseline.",
+          "finding": "Value predicted successors of candidate actions, calibrate comparisons with real branches, train policy/critic auxiliary channels; inference policy only.",
+          "benches": [
+            "ALFWorld",
+            "ScienceWorld"
+          ],
+          "baselines": [
+            "PPO",
+            "GRPO",
+            "GiGPO",
+            "CAPO",
+            "SO-PPO",
+            "turn-ratio PPO",
+            "success-BC VAPO-lite",
+            "PaW",
+            "teacher OPD/OCSD"
+          ],
+          "scale": "Qwen3-4B three LoRA adapters;64 tasks per iteration,1chain+3branches each,4 candidate actions;40-step limit; main post-warmup real steps about102k ALFWorld/128k ScienceWorld, excluding prefix-replay calls.",
+          "mc_space": "Interesting conceptual successor-value route, but saved-state/prefix replay and accurate dynamics are major extra requirements in our MC setup. Not the next cheap implementation."
+        }
+      ],
+      "secondary_reading": [
+        {
+          "name": "SPA / Why Do LLM Agents Fail in Exploring New Environments? A World-Modeling Perspective",
+          "status": "Findings of EMNLP2026 (October), not main-track ICML/ICLR",
+          "paper": "https://aclanthology.org/2026.findings-emnlp.1023/",
+          "code": "https://github.com/shiqichen17/SPA",
+          "finding": "Pass@k can fall while pass@1 rises; state/transition prediction self-experience SFT helps exploration, but ground-truth state abstraction matters."
+        }
+      ],
+      "shared_baseline_set": [
+        "Base/SFT checkpoint",
+        "PPO",
+        "GRPO",
+        "RLOO",
+        "GiGPO",
+        "nearest reproducible method for claimed mechanism"
+      ],
+      "configuration_warnings": [
+        "Same benchmark name does not mean same horizon: WebShop15 vs30; train/eval sampling also differs.",
+        "Distinguish training seeds from evaluation seeds.",
+        "Use interaction count and actual environment steps, optimization tokens and GPU hours; update counts alone can hide4x rollout budgets.",
+        "Text-state symbolic actions are a separate regime from pixel-only MC keyboard/mouse actions.",
+        "Code availability is audited at file/recipe level; no paper was rerun in this survey."
+      ],
+      "candidate_directions": [
+        "Training-signal and interaction-budget allocation, with exploration coverage floor; informed by RAGEN2/AgentGymRL.",
+        "Consequence-grounded credit using reliable state/transition equivalence; graph/context methods, with fallback where uncertain.",
+        "Strategy/execution separation and action abstraction for compositional tasks; match rollout budget.",
+        "Experience reuse remains one tool in the above routes; success-only replay cannot unlock never-successful tasks by itself."
+      ]
+    }
+  },
+  "openha_manifest_audit": {
+    "audited_utc": "2026-12-02",
+    "commit": "606efc69e945bd02c700e584136bcc105d22f122",
+    "repository": "https://github.com/CraftJarvis/OpenHA",
+    "family_counts": {
+      "raw": {
+        "mine_block": 153,
+        "kill_entity": 61,
+        "craft_item": 551,
+        "smelt_item": 45,
+        "interact_block": 13
+      },
+      "enumerated": {
+        "mine_block": 153,
+        "kill_entity": 49,
+        "craft_item": 551,
+        "smelt_item": 45,
+        "interact_block": 13
+      }
+    },
+    "raw_entries": 823,
+    "enumerated_entries": 811,
+    "enumerated_unique_task_names": 801,
+    "without_interact_entries": 798,
+    "without_interact_unique_task_names": 788,
+    "craft_smelt_collisions": [
+      "craft_item:iron_ingot",
+      "craft_item:redstone",
+      "craft_item:lime_dye",
+      "craft_item:dried_kelp",
+      "craft_item:diamond",
+      "craft_item:gold_ingot",
+      "craft_item:coal",
+      "craft_item:gold_nugget",
+      "craft_item:iron_nugget",
+      "craft_item:lapis_lazuli"
+    ],
+    "dispatch": "gen_task_config checks membership in craft_item before smelt_item. Therefore each of the 10 same-name craft/smelt collisions dispatches to craft_item, even if originally supplied from smelt task list. List concatenation repeats those craft names; it does not distinguish the smelting variant.",
+    "smelt_alias_bug": "task_name_pattern.replace('smelt_item','craft_item') result is discarded; choose_available_task('smelt_item*') rewrites names to smelt_item but dispatch may then KeyError looking up smelt_item against craft_item-keyed map.",
+    "defaults": "All inspected spawn entries contain exactly one seed-position configuration; random reset seed is not new world seed. maximum_steps=600 in family configs; launcher can override.",
+    "source_links": [
+      "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/task_manager.py",
+      "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/craft_item.py",
+      "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/smelt_item.py",
+      "https://github.com/CraftJarvis/OpenHA/blob/606efc69e945bd02c700e584136bcc105d22f122/openagents/envs/tasks/kill_entity.py"
+    ]
+  },
+  "local_temporal_audit": "docs/task_signal_temporal_20261201.json"
+}
