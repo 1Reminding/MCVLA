@@ -1,0 +1,17 @@
+[
+"kill_entity:enderman",
+"kill_entity:pig",
+"kill_entity:squid",
+"mine_block:acacia_leaves",
+"mine_block:blast_furnace",
+"mine_block:cobblestone",
+"mine_block:dark_oak_log",
+"mine_block:gold_ore",
+"mine_block:ladder",
+"mine_block:netherrack",
+"mine_block:peony",
+"mine_block:red_tulip",
+"mine_block:spruce_fence",
+"mine_block:stripped_oak_wood",
+"mine_block:white_terracotta"
+]

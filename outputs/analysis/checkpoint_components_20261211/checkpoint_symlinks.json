@@ -1,0 +1,7 @@
+[
+  {
+    "path": "outputs/rl_runs/e4L/ckpt/global_step_150",
+    "target": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+    "counted_bytes": 0
+  }
+]

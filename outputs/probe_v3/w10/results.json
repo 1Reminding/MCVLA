@@ -1,0 +1,182 @@
+[
+ {
+  "task": "kill_entity:pillager",
+  "success": true,
+  "steps": 124,
+  "env_start_sec": 67.6,
+  "loop_sec": 20.6,
+  "model_calls": 31,
+  "model_sec": 12.7
+ },
+ {
+  "task": "kill_entity:pillager",
+  "success": true,
+  "steps": 357,
+  "env_start_sec": 55.3,
+  "loop_sec": 49.7,
+  "model_calls": 90,
+  "model_sec": 25.1
+ },
+ {
+  "task": "kill_entity:pillager",
+  "success": true,
+  "steps": 204,
+  "env_start_sec": 52.5,
+  "loop_sec": 24.5,
+  "model_calls": 51,
+  "model_sec": 10.2
+ },
+ {
+  "task": "kill_entity:pillager",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 51.3,
+  "loop_sec": 96.1,
+  "model_calls": 150,
+  "model_sec": 45.9
+ },
+ {
+  "task": "craft_item:cooked_cod",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.2,
+  "loop_sec": 85.1,
+  "model_calls": 150,
+  "model_sec": 33.9
+ },
+ {
+  "task": "craft_item:cooked_cod",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.6,
+  "loop_sec": 79.5,
+  "model_calls": 150,
+  "model_sec": 32.1
+ },
+ {
+  "task": "craft_item:cooked_cod",
+  "success": true,
+  "steps": 446,
+  "env_start_sec": 62.8,
+  "loop_sec": 63.7,
+  "model_calls": 112,
+  "model_sec": 26.6
+ },
+ {
+  "task": "craft_item:cooked_cod",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.5,
+  "loop_sec": 79.5,
+  "model_calls": 150,
+  "model_sec": 32.9
+ },
+ {
+  "task": "mine_block:bee_nest",
+  "success": true,
+  "steps": 186,
+  "env_start_sec": 57.7,
+  "loop_sec": 28.6,
+  "model_calls": 47,
+  "model_sec": 13.5
+ },
+ {
+  "task": "mine_block:bee_nest",
+  "success": true,
+  "steps": 49,
+  "env_start_sec": 61.4,
+  "loop_sec": 7.2,
+  "model_calls": 13,
+  "model_sec": 3.2
+ },
+ {
+  "task": "mine_block:bee_nest",
+  "success": true,
+  "steps": 251,
+  "env_start_sec": 55.4,
+  "loop_sec": 42.5,
+  "model_calls": 63,
+  "model_sec": 19.4
+ },
+ {
+  "task": "mine_block:bee_nest",
+  "success": true,
+  "steps": 165,
+  "env_start_sec": 55.5,
+  "loop_sec": 24.6,
+  "model_calls": 42,
+  "model_sec": 10.4
+ },
+ {
+  "task": "mine_block:crying_obsidian",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.4,
+  "loop_sec": 79.8,
+  "model_calls": 150,
+  "model_sec": 33.2
+ },
+ {
+  "task": "mine_block:crying_obsidian",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 62.9,
+  "loop_sec": 79.9,
+  "model_calls": 150,
+  "model_sec": 30.9
+ },
+ {
+  "task": "mine_block:crying_obsidian",
+  "success": true,
+  "steps": 548,
+  "env_start_sec": 60.6,
+  "loop_sec": 75.1,
+  "model_calls": 137,
+  "model_sec": 30.0
+ },
+ {
+  "task": "mine_block:crying_obsidian",
+  "success": true,
+  "steps": 318,
+  "env_start_sec": 59.3,
+  "loop_sec": 42.9,
+  "model_calls": 80,
+  "model_sec": 21.5
+ },
+ {
+  "task": "craft_item:gray_banner",
+  "success": true,
+  "steps": 233,
+  "env_start_sec": 57.5,
+  "loop_sec": 27.2,
+  "model_calls": 59,
+  "model_sec": 10.8
+ },
+ {
+  "task": "craft_item:gray_banner",
+  "success": true,
+  "steps": 354,
+  "env_start_sec": 54.9,
+  "loop_sec": 47.1,
+  "model_calls": 89,
+  "model_sec": 19.0
+ },
+ {
+  "task": "craft_item:gray_banner",
+  "success": true,
+  "steps": 278,
+  "env_start_sec": 54.0,
+  "loop_sec": 34.8,
+  "model_calls": 70,
+  "model_sec": 15.0
+ },
+ {
+  "task": "craft_item:gray_banner",
+  "success": true,
+  "steps": 240,
+  "env_start_sec": 55.8,
+  "loop_sec": 31.8,
+  "model_calls": 60,
+  "model_sec": 15.2
+ }
+]

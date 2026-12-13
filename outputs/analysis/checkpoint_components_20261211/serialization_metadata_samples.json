@@ -1,0 +1,84 @@
+[
+  {
+    "path": "outputs/rl_runs/e4/ckpt/global_step_150/actor/model_world_size_8_rank_0.pt",
+    "pickle_bytes_read": 239562,
+    "tensor_payload_bytes_read": 0,
+    "pickle_executed": false,
+    "globals": [
+      "collections OrderedDict",
+      "torch BFloat16Storage",
+      "torch IntStorage",
+      "torch Size",
+      "torch bfloat16",
+      "torch device",
+      "torch._tensor _rebuild_from_type_v2",
+      "torch._utils _rebuild_tensor_v2",
+      "torch._utils _rebuild_wrapper_subclass",
+      "torch.distributed.device_mesh DeviceMesh",
+      "torch.distributed.tensor DTensor",
+      "torch.distributed.tensor._dtensor_spec DTensorSpec",
+      "torch.distributed.tensor._dtensor_spec TensorMeta",
+      "torch.distributed.tensor.placement_types Shard",
+      "torch.serialization _get_layout"
+    ],
+    "selected_keys": [
+      "cpu",
+      "cuda"
+    ]
+  },
+  {
+    "path": "outputs/rl_runs/e4/ckpt/global_step_150/actor/optim_world_size_8_rank_0.pt",
+    "pickle_bytes_read": 15520,
+    "tensor_payload_bytes_read": 0,
+    "pickle_executed": false,
+    "globals": [
+      "collections OrderedDict",
+      "torch BFloat16Storage",
+      "torch FloatStorage",
+      "torch._utils _rebuild_tensor_v2"
+    ],
+    "selected_keys": [
+      "betas",
+      "cpu",
+      "eps",
+      "exp_avg",
+      "exp_avg_sq",
+      "lr",
+      "param_groups",
+      "state",
+      "step",
+      "weight_decay"
+    ]
+  },
+  {
+    "path": "outputs/rl_runs/e4/ckpt/global_step_150/actor/extra_state_world_size_8_rank_0.pt",
+    "pickle_bytes_read": 8139,
+    "tensor_payload_bytes_read": 0,
+    "pickle_executed": false,
+    "globals": [
+      "_codecs encode",
+      "collections OrderedDict",
+      "numpy dtype",
+      "numpy ndarray",
+      "numpy.core.multiarray _reconstruct",
+      "torch ByteStorage",
+      "torch._utils _rebuild_tensor_v2"
+    ],
+    "selected_keys": [
+      "cpu",
+      "cuda",
+      "lr_scheduler",
+      "numpy",
+      "random",
+      "rng"
+    ]
+  },
+  {
+    "path": "outputs/rl_runs/e4/ckpt/global_step_150/data.pt",
+    "pickle_bytes_read": 700,
+    "tensor_payload_bytes_read": 0,
+    "pickle_executed": false,
+    "globals": [],
+    "selected_keys": []
+  }
+]

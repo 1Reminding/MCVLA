@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:sand",
+ "success": true,
+ "steps": 109,
+ "env_start_sec": 47.5,
+ "loop_sec": 14.4,
+ "model_calls": 28,
+ "model_sec": 6.8
+}

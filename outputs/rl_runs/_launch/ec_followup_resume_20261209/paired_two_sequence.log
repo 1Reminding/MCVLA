@@ -1,0 +1,67 @@
+  unseen: mean method - mean baseline: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.765 -> 0.822   +5.7 [ +1.7, +10.3]
+    craft2x2    25 tasks   200 eps  0.705 -> 0.807  +10.3 [ +5.5, +15.0]
+    mine        30 tasks   240 eps  0.688 -> 0.702   +1.5 [ -2.5,  +5.2]
+    kill        20 tasks   160 eps  0.459 -> 0.528   +6.9 [ -0.3, +14.1]
+    smelt       17 tasks   136 eps  0.272 -> 0.684  +41.2 [+32.4, +49.3]
+    all        137 tasks  1096 eps  0.631 -> 0.733  +10.2 [ +7.1, +13.5]
+    weighted by benchmark category counts (798 categorized tasks): 0.696 -> 0.772 (+7.5 [+5.1, +10.1])
+    paper gather   30 tasks  0.688 -> 0.702   +1.5 [ -2.5,  +5.2]
+    paper GUI      87 tasks  0.652 -> 0.791  +13.9 [ +9.8, +18.2]
+    paper combat   20 tasks  0.459 -> 0.528   +6.9 [ -0.3, +14.1]
+  method run1-run0: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.811 -> 0.833   +2.2 [ -1.9,  +6.4]
+    craft2x2    25 tasks   200 eps  0.805 -> 0.810   +0.5 [ -3.5,  +4.5]
+    mine        30 tasks   240 eps  0.683 -> 0.721   +3.7 [ +0.0,  +7.9]
+    kill        20 tasks   160 eps  0.519 -> 0.537   +1.9 [ -5.0,  +8.8]
+    smelt       17 tasks   136 eps  0.699 -> 0.669   -2.9 [-11.8,  +5.9]
+    all        137 tasks  1096 eps  0.725 -> 0.741   +1.6 [ -0.7,  +3.9]
+    weighted by benchmark category counts (798 categorized tasks): 0.762 -> 0.781 (+1.9 [-0.5, +4.3])
+    paper gather   30 tasks  0.683 -> 0.721   +3.7 [ +0.0,  +7.9]
+    paper GUI      87 tasks  0.787 -> 0.795   +0.7 [ -2.3,  +3.7]
+    paper combat   20 tasks  0.519 -> 0.537   +1.9 [ -5.0,  +8.8]
+  baseline run1-run0: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.753 -> 0.778   +2.5 [ -1.9,  +7.5]
+    craft2x2    25 tasks   200 eps  0.710 -> 0.700   -1.0 [ -7.0,  +5.5]
+    mine        30 tasks   240 eps  0.679 -> 0.696   +1.7 [ -3.3,  +7.1]
+    kill        20 tasks   160 eps  0.463 -> 0.456   -0.6 [ -7.5,  +6.2]
+    smelt       17 tasks   136 eps  0.213 -> 0.331  +11.8 [ -0.7, +25.0]
+    all        137 tasks  1096 eps  0.620 -> 0.643   +2.4 [ -0.6,  +5.6]
+    weighted by benchmark category counts (798 categorized tasks): 0.687 -> 0.705 (+1.8 [-1.1, +4.8])
+    paper gather   30 tasks  0.679 -> 0.696   +1.7 [ -3.3,  +7.1]
+    paper GUI      87 tasks  0.635 -> 0.668   +3.3 [ -0.6,  +7.5]
+    paper combat   20 tasks  0.463 -> 0.456   -0.6 [ -7.5,  +6.2]
+  trained: mean method - mean baseline: 1104 paired episodes
+    craft3x3    45 tasks   360 eps  0.750 -> 0.801   +5.1 [ +1.5,  +9.0]
+    craft2x2    25 tasks   200 eps  0.677 -> 0.780  +10.3 [ +5.8, +15.0]
+    mine        30 tasks   240 eps  0.558 -> 0.608   +5.0 [ +0.2,  +9.8]
+    kill        20 tasks   160 eps  0.559 -> 0.619   +5.9 [ -1.2, +14.1]
+    smelt       18 tasks   144 eps  0.351 -> 0.788  +43.8 [+35.8, +52.1]
+    all        138 tasks  1104 eps  0.615 -> 0.727  +11.2 [ +8.2, +14.5]
+    weighted by benchmark category counts (798 categorized tasks): 0.667 -> 0.748 (+8.0 [+5.7, +10.4])
+    paper gather   30 tasks  0.558 -> 0.608   +5.0 [ +0.2,  +9.8]
+    paper GUI      88 tasks  0.648 -> 0.793  +14.5 [+10.4, +18.8]
+    paper combat   20 tasks  0.559 -> 0.619   +5.9 [ -1.2, +14.1]
+  method run1-run0: 1104 paired episodes
+    craft3x3    45 tasks   360 eps  0.772 -> 0.831   +5.8 [ +1.7, +10.3]
+    craft2x2    25 tasks   200 eps  0.795 -> 0.765   -3.0 [ -8.0,  +2.0]
+    mine        30 tasks   240 eps  0.596 -> 0.621   +2.5 [ -5.8, +11.2]
+    kill        20 tasks   160 eps  0.600 -> 0.637   +3.7 [ -3.8, +11.2]
+    smelt       18 tasks   144 eps  0.799 -> 0.778   -2.1 [ -9.7,  +5.6]
+    all        138 tasks  1104 eps  0.716 -> 0.738   +2.2 [ -0.7,  +5.1]
+    weighted by benchmark category counts (798 categorized tasks): 0.734 -> 0.761 (+2.7 [-0.2, +5.6])
+    paper gather   30 tasks  0.596 -> 0.621   +2.5 [ -5.8, +11.2]
+    paper GUI      88 tasks  0.784 -> 0.801   +1.7 [ -1.6,  +4.8]
+    paper combat   20 tasks  0.600 -> 0.637   +3.7 [ -3.8, +11.2]
+  baseline run1-run0: 1104 paired episodes
+    craft3x3    45 tasks   360 eps  0.744 -> 0.756   +1.1 [ -3.6,  +5.8]
+    craft2x2    25 tasks   200 eps  0.695 -> 0.660   -3.5 [ -9.5,  +2.0]
+    mine        30 tasks   240 eps  0.558 -> 0.558   +0.0 [ -7.5,  +6.7]
+    kill        20 tasks   160 eps  0.525 -> 0.594   +6.9 [ -1.2, +14.4]
+    smelt       18 tasks   144 eps  0.333 -> 0.368   +3.5 [ -7.6, +15.3]
+    all        138 tasks  1104 eps  0.610 -> 0.621   +1.2 [ -2.0,  +4.3]
+    weighted by benchmark category counts (798 categorized tasks): 0.666 -> 0.669 (+0.3 [-2.7, +3.2])
+    paper gather   30 tasks  0.558 -> 0.558   +0.0 [ -7.5,  +6.7]
+    paper GUI      88 tasks  0.646 -> 0.649   +0.3 [ -3.6,  +4.1]
+    paper combat   20 tasks  0.525 -> 0.594   +6.9 [ -1.2, +14.4]
+{"unseen_mean_gain_pp": 7.549963552672512, "ci95_pp": [5.082680058500008, 10.091916973295167], "confirmed": true, "rule": "Mean paired improvement >= 3pp and task-cluster CI excludes zero"}

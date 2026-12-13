@@ -1,0 +1,17 @@
+{
+  "issue": "One validation Minecraft socket timeout; MineStudio random-observation fallback then raises np.dtype TypeError. Nested stack traces belong to one failed episode.",
+  "episodes": [
+    {
+      "split": "val",
+      "call": 1,
+      "round": 0,
+      "task": "mine_block:gold_ore",
+      "seed": 10000072,
+      "steps": 88,
+      "won": 0.0
+    }
+  ],
+  "impact": "Initial 64-episode validation has one invalid early failure; do not treat its 33/64 as a fully clean baseline. No short failed training episodes at this inspection. Completed ma/mb final evaluations passed strict full-episode checks.",
+  "action": "Preserve raw result and mark diagnostic limitation; continue unchanged c0gb training and strict full final evaluation.",
+  "disk_free_GiB": 6992.2
+}

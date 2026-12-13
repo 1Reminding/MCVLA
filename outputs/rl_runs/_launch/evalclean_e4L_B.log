@@ -1,0 +1,40 @@
+2026-12-10 15:15:41 start eval_r2_grow_s0_atlas_e4L_c1 (64 episodes, try 1)
+2026-12-10 15:27:46 eval_r2_grow_s0_atlas_e4L_c1 exited with 64/64 val episodes
+2026-12-10 15:27:46 start eval_r2_grow_s0_atlas_e4L_c3 (64 episodes, try 1)
+2026-12-10 15:39:35 eval_r2_grow_s0_atlas_e4L_c3 exited with 64/64 val episodes
+2026-12-10 15:39:35 start eval_r2_grow_s0_atlas_e4L_c5 (64 episodes, try 1)
+2026-12-10 15:51:15 eval_r2_grow_s0_atlas_e4L_c5 exited with 64/64 val episodes
+2026-12-10 15:51:15 start eval_r2_grow_s0_atlas_e4L_c7 (64 episodes, try 1)
+2026-12-10 16:03:06 eval_r2_grow_s0_atlas_e4L_c7 exited with 64/64 val episodes
+2026-12-10 16:03:06 start eval_r2_grow_s0_atlas_e4L_c9 (64 episodes, try 1)
+2026-12-10 16:13:42 eval_r2_grow_s0_atlas_e4L_c9 exited with 64/64 val episodes
+2026-12-10 16:13:42 start eval_r2_grow_s0_atlas_e4L_c11 (64 episodes, try 1)
+2026-12-10 16:24:26 eval_r2_grow_s0_atlas_e4L_c11 exited with 64/64 val episodes
+2026-12-10 16:24:27 start eval_r2_grow_s0_atlas_e4L_c13 (64 episodes, try 1)
+2026-12-10 16:35:21 eval_r2_grow_s0_atlas_e4L_c13 exited with 64/64 val episodes
+2026-12-10 16:35:21 probe queue done
+2026-12-10 16:35:21 start eval_r2_grow_s0_r4probe2_e4L_c4 (56 episodes, try 1)
+2026-12-10 16:45:34 eval_r2_grow_s0_r4probe2_e4L_c4 exited with 56/56 val episodes
+2026-12-10 16:45:34 start eval_r2_grow_s0_r4probe2_e4L_c5 (56 episodes, try 1)
+2026-12-10 16:56:12 eval_r2_grow_s0_r4probe2_e4L_c5 exited with 56/56 val episodes
+2026-12-10 16:56:12 start eval_r2_grow_s0_r4probe2_e4L_c6 (56 episodes, try 1)
+2026-12-10 17:06:08 eval_r2_grow_s0_r4probe2_e4L_c6 exited with 56/56 val episodes
+2026-12-10 17:06:08 start eval_r2_grow_s0_r4probe2_e4L_c7 (56 episodes, try 1)
+2026-12-10 17:15:28 eval_r2_grow_s0_r4probe2_e4L_c7 exited with 56/56 val episodes
+2026-12-10 17:15:28 probe queue done
+2026-12-10 17:15:29 start eval_r2_grow_s0_etr_e4L_c1 (64 episodes, try 1)
+2026-12-10 17:25:15 eval_r2_grow_s0_etr_e4L_c1 exited with 64/64 val episodes
+2026-12-10 17:25:15 start eval_r2_grow_s0_etr_e4L_c3 (64 episodes, try 1)
+2026-12-10 17:36:21 eval_r2_grow_s0_etr_e4L_c3 exited with 64/64 val episodes
+2026-12-10 17:36:21 start eval_r2_grow_s0_etr_e4L_c5 (64 episodes, try 1)
+2026-12-10 17:47:03 eval_r2_grow_s0_etr_e4L_c5 exited with 64/64 val episodes
+2026-12-10 17:47:03 start eval_r2_grow_s0_etr_e4L_c7 (64 episodes, try 1)
+2026-12-10 17:57:24 eval_r2_grow_s0_etr_e4L_c7 exited with 64/64 val episodes
+2026-12-10 17:57:24 start eval_r2_grow_s0_etr_e4L_c9 (64 episodes, try 1)
+2026-12-10 18:08:54 eval_r2_grow_s0_etr_e4L_c9 exited with 64/64 val episodes
+2026-12-10 18:08:54 start eval_r2_grow_s0_etr_e4L_c11 (64 episodes, try 1)
+2026-12-10 18:19:11 eval_r2_grow_s0_etr_e4L_c11 exited with 64/64 val episodes
+2026-12-10 18:19:11 start eval_r2_grow_s0_etr_e4L_c13 (64 episodes, try 1)
+2026-12-10 18:29:40 eval_r2_grow_s0_etr_e4L_c13 exited with 64/64 val episodes
+2026-12-10 18:29:40 probe queue done
+2026-12-10 18:29:40 eval slot 4,5,6,7 done

@@ -1,0 +1,210 @@
+{
+  "accepted": true,
+  "minecraft_launched": true,
+  "GPU_model_loaded": false,
+  "task": "kill_entity:sheep",
+  "controlled_command": "/kill @p",
+  "returned_transition_count": 5,
+  "terminal": {
+    "terminal_protocol_version": 1,
+    "terminal_reason": "death",
+    "last_health": 20.0,
+    "environment_terminated": true,
+    "environment_truncated": true,
+    "initial_deaths": 0.0,
+    "last_deaths": 1.0,
+    "done_on_death_enabled": true
+  },
+  "returned_transitions": [
+    {
+      "action": {
+        "chat": "/kill @p"
+      },
+      "health": 20.0,
+      "terminated": false,
+      "truncated": false,
+      "health_related": {
+        "health": 20.0,
+        "custom": {
+          "time_since_rest": 85,
+          "play_one_minute": 85,
+          "time_since_death": 85
+        }
+      },
+      "info_keys": [
+        "isGuiOpen",
+        "location_stats",
+        "voxels",
+        "mobs",
+        "health",
+        "food_level",
+        "pov",
+        "inventory",
+        "equipped_items",
+        "use_item",
+        "pickup",
+        "break_item",
+        "craft_item",
+        "mine_block",
+        "damage_dealt",
+        "custom",
+        "kill_entity",
+        "player_pos",
+        "is_gui_open"
+      ]
+    },
+    {
+      "action": {
+        "chat": ""
+      },
+      "health": 20.0,
+      "terminated": false,
+      "truncated": false,
+      "health_related": {
+        "health": 20.0,
+        "custom": {
+          "time_since_rest": 86,
+          "play_one_minute": 86,
+          "time_since_death": 86
+        }
+      },
+      "info_keys": [
+        "isGuiOpen",
+        "location_stats",
+        "voxels",
+        "mobs",
+        "health",
+        "food_level",
+        "pov",
+        "inventory",
+        "equipped_items",
+        "use_item",
+        "pickup",
+        "break_item",
+        "craft_item",
+        "mine_block",
+        "damage_dealt",
+        "custom",
+        "kill_entity",
+        "player_pos",
+        "is_gui_open"
+      ]
+    },
+    {
+      "action": {
+        "chat": ""
+      },
+      "health": 20.0,
+      "terminated": false,
+      "truncated": false,
+      "health_related": {
+        "health": 20.0,
+        "custom": {
+          "time_since_rest": 87,
+          "play_one_minute": 87,
+          "time_since_death": 87
+        }
+      },
+      "info_keys": [
+        "isGuiOpen",
+        "location_stats",
+        "voxels",
+        "mobs",
+        "health",
+        "food_level",
+        "pov",
+        "inventory",
+        "equipped_items",
+        "use_item",
+        "pickup",
+        "break_item",
+        "craft_item",
+        "mine_block",
+        "damage_dealt",
+        "custom",
+        "kill_entity",
+        "player_pos",
+        "is_gui_open"
+      ]
+    },
+    {
+      "action": {
+        "chat": ""
+      },
+      "health": 20.0,
+      "terminated": false,
+      "truncated": false,
+      "health_related": {
+        "health": 20.0,
+        "custom": {
+          "time_since_rest": 88,
+          "play_one_minute": 88,
+          "time_since_death": 88
+        }
+      },
+      "info_keys": [
+        "isGuiOpen",
+        "location_stats",
+        "voxels",
+        "mobs",
+        "health",
+        "food_level",
+        "pov",
+        "inventory",
+        "equipped_items",
+        "use_item",
+        "pickup",
+        "break_item",
+        "craft_item",
+        "mine_block",
+        "damage_dealt",
+        "custom",
+        "kill_entity",
+        "player_pos",
+        "is_gui_open"
+      ]
+    },
+    {
+      "action": {
+        "chat": ""
+      },
+      "health": 20.0,
+      "terminated": true,
+      "truncated": true,
+      "health_related": {
+        "health": 20.0,
+        "custom": {
+          "time_since_rest": 4,
+          "play_one_minute": 92,
+          "time_since_death": 0,
+          "deaths": 1
+        }
+      },
+      "info_keys": [
+        "isGuiOpen",
+        "location_stats",
+        "voxels",
+        "mobs",
+        "health",
+        "food_level",
+        "pov",
+        "inventory",
+        "equipped_items",
+        "use_item",
+        "pickup",
+        "break_item",
+        "craft_item",
+        "mine_block",
+        "damage_dealt",
+        "custom",
+        "kill_entity",
+        "player_pos",
+        "is_gui_open"
+      ]
+    }
+  ],
+  "metadata": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/recovery_20261202/terminal_frames_final_core/kill_entity__sheep_r0000_e0000_s700027/meta.json",
+  "no_step_after_death": true,
+  "done_on_death_handler": true,
+  "test_override": false
+}

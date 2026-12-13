@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:stripped_dark_oak_wood",
+ "success": true,
+ "steps": 135,
+ "env_start_sec": 52.4,
+ "loop_sec": 18.9,
+ "model_calls": 34,
+ "model_sec": 8.7
+}

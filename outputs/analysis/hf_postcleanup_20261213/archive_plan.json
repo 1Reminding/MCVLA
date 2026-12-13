@@ -1,0 +1,10 @@
+{
+  "planned_only": true,
+  "total_files": 3923942,
+  "total_source_bytes": 165588139790,
+  "total_tar_bytes_estimate": 168831805440,
+  "parts": 65,
+  "roots": 31,
+  "oversized_parts": [],
+  "format": "GNU tar, regular files only, uncompressed, root/member paths, whole episodes in each frame shard, no directory headers, no hardlink coalescing. Separate link maps. 1-based inclusive data records after TSV header. 10,240-byte block rounding. Does not include control manifests or HF server-side overhead."
+}

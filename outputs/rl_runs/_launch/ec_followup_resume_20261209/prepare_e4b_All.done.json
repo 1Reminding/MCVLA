@@ -1,0 +1,15 @@
+{
+  "name": "prepare_e4b_All",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/eval/run_ec_all_extension.py",
+    "--prepare",
+    "--model",
+    "e4b"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.084611929021776,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-09T05:45:32.962190+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/prepare_e4b_All.log"
+}

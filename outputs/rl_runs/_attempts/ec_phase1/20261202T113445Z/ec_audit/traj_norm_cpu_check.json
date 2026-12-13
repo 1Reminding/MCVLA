@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "equal_lengths": "pass",
+    "variable_lengths_and_response_tokens": "pass",
+    "microbatch_value_and_gradient_invariance": "pass",
+    "enumerated_uniform_subsampling": "pass",
+    "real_dataproto_padding_and_sampling": "pass",
+    "zero_padding_gradient": "pass",
+    "actual_clipped_token_ppo": "pass",
+    "legacy_mode": "bit-exact vs saved original function",
+    "duplicate_turn_rejected": "pass",
+    "synthetic_stats": {
+      "mcvla/traj_norm_real_rows": 6,
+      "mcvla/traj_norm_trajectories": 2,
+      "mcvla/traj_norm_weight_min": 0.75,
+      "mcvla/traj_norm_weight_max": 1.5,
+      "mcvla/traj_norm_weight_mean": 1.0,
+      "mcvla/row_positive_credit_fraction": 0.500000010536784,
+      "mcvla/traj_positive_credit_fraction": 0.6666666760326968
+    },
+    "sampling_stats": {
+      "mcvla/rows_before_subsample": 6,
+      "mcvla/real_actor_rows": 4,
+      "mcvla/actor_padding_rows": 4,
+      "mcvla/actor_padding_scale": 2.0,
+      "mcvla/actor_sampling_seed": 26,
+      "mcvla/actor_weight_mean": 0.9375
+    }
+  },
+  "historical_credit": {
+    "groups": 1200,
+    "unweighted_positive_fraction": 0.5000000000000001,
+    "inverse_length_positive_fraction": 0.7562285510710285,
+    "per_iteration_inverse_length_fraction_quantiles": {
+      "min": 0.6720510666059789,
+      "p10": 0.7108703891857204,
+      "median": 0.7535411737700439,
+      "p90": 0.797145986284314,
+      "max": 0.8817918365661958
+    },
+    "interpretation": "Unpadded offline advantage mass, not optimizer gradients; one iteration need not equal76%."
+  }
+}

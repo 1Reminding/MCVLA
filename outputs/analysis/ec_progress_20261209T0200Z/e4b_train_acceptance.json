@@ -1,0 +1,11 @@
+{
+  "training_slots": 9600,
+  "retained_training_slots": 9576,
+  "excluded_groups": 3,
+  "train_sequence": 1,
+  "paired_configurations": 9600,
+  "schedule_mismatches": 0,
+  "observed_state_mismatches": 755,
+  "training_success_rate": 0.676796157059315,
+  "diagnostic_validation_slots": 448
+}

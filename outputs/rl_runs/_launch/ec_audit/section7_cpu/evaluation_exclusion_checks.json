@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "completed_utc": "2026-12-02T14:36:06.161389+00:00",
+  "script": "scripts/rl/check_ec_eval_exclusion.py",
+  "sha256": "8de3f621c12c3a0e38d82a4be3572eeab5da5388cb1c62e1620a9fac34aec70b",
+  "cases": [
+    "union2pairs applied to3models; all retain identical14pairs",
+    "successful retry retained",
+    "task-equal pass1 despite6vs8validtrials",
+    "pass8 only complete8trials",
+    "no-fault original8episode estimand preserved"
+  ]
+}

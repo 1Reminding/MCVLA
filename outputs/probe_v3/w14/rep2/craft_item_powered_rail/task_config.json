@@ -1,0 +1,720 @@
+{
+ "task_name": "craft_item:powered_rail",
+ "task_description": "Combine gold, sticks, and redstone in the crafting table to make a powered_rail.",
+ "seed": 1,
+ "init_actions": [
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 1,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    30.0,
+    -30.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 1,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 1,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  },
+  {
+   "attack": 0,
+   "back": 0,
+   "forward": 0,
+   "jump": 0,
+   "left": 0,
+   "right": 0,
+   "sneak": 0,
+   "sprint": 0,
+   "use": 0,
+   "drop": 0,
+   "inventory": 0,
+   "hotbar.1": 0,
+   "hotbar.2": 0,
+   "hotbar.3": 0,
+   "hotbar.4": 0,
+   "hotbar.5": 0,
+   "hotbar.6": 0,
+   "hotbar.7": 0,
+   "hotbar.8": 0,
+   "hotbar.9": 0,
+   "camera": [
+    0.0,
+    0.0
+   ],
+   "voxels": [
+    -8,
+    8,
+    -4,
+    4,
+    -8,
+    8
+   ],
+   "mobs": [
+    -16,
+    16,
+    -8,
+    8,
+    -16,
+    16
+   ]
+  }
+ ],
+ "maximum_steps": 600,
+ "callback": {
+  "init_inventory": {
+   "init_inventory": [
+    {
+     "quantity": ">=1",
+     "slot": "random",
+     "type": "redstone"
+    },
+    {
+     "quantity": ">=1",
+     "slot": "random",
+     "type": "stick"
+    },
+    {
+     "quantity": ">=6",
+     "slot": "random",
+     "type": "gold_ingot"
+    }
+   ],
+   "inventory_distraction_level": "zero",
+   "equip_distraction_level": "zero",
+   "forbidden_slots": [
+    0
+   ]
+  },
+  "commands": [
+   "/tp @s -1838 72 30501"
+  ]
+ },
+ "rewards": [
+  {
+   "event": "craft_item",
+   "identity": "craft powered_rail",
+   "objects": [
+    "powered_rail"
+   ],
+   "reward": 1.0,
+   "max_reward_times": 1
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "sft_ec1_s2",
+  "command": [
+    "bash",
+    "scripts/sft/run_rft.sh",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2_data.jsonl",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2",
+    "--lr",
+    "3e-6",
+    "--epochs",
+    "1",
+    "--per-device-bs",
+    "4",
+    "--grad-accum",
+    "2",
+    "--max-len",
+    "1536",
+    "--seed",
+    "0"
+  ],
+  "returncode": 0,
+  "wall_seconds": 1503.0219337530434,
+  "allocated_GPU_hours": 3.3400487416734297,
+  "completed_utc": "2026-12-05T17:34:53.739279+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/sft_ec1_s2.log"
+}

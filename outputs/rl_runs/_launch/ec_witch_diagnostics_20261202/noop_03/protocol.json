@@ -1,0 +1,23 @@
+{
+  "task": "kill_entity:witch",
+  "assigned_seed": 700027,
+  "max_steps": 600,
+  "mode": "noop",
+  "paired_init": true,
+  "repeat": 2,
+  "started_utc": "2026-12-02T14:29:33.938177+00:00",
+  "death_behavior": "MineStudio default respawn",
+  "policy_model": null,
+  "policy_sampling": {
+    "temperature": 1.0,
+    "top_p": 0.99,
+    "max_tokens": 64,
+    "seed_base": 902000
+  },
+  "run_tag": "ec_witch_diag_3060493_noop_2",
+  "source_hashes": {
+    "scripts/audit/reproduce_ec_witch.py": "10e34f3a056126cbb8f2452101334b3f664d7d3e60e99cc9b1f8722a88bfdc61",
+    "src/mcvla/rl/grow_env.py": "e499ef3a319a7aa949e3790fd9eccd9e2f92dbc0d5b620501b52332d0653518c",
+    "src/mcvla/rl/paired_init.py": "dd02ff48df73c44e31ad2e903686ead71de9b41f6d02e630ab1cd01b8a626f37"
+  }
+}

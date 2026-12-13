@@ -1,0 +1,27 @@
+2026-11-24 12:26:21 start eval_r2_grow_s0_atlas_r50_c0 (64 episodes, try 1)
+2026-11-24 12:39:42 eval_r2_grow_s0_atlas_r50_c0 exited with 64/64 val episodes
+2026-11-24 12:39:43 start eval_r2_grow_s0_atlas_r50_c2 (64 episodes, try 1)
+2026-11-24 12:52:48 eval_r2_grow_s0_atlas_r50_c2 exited with 64/64 val episodes
+2026-11-24 12:52:48 start eval_r2_grow_s0_atlas_r50_c4 (64 episodes, try 1)
+2026-11-24 13:05:54 eval_r2_grow_s0_atlas_r50_c4 exited with 64/64 val episodes
+2026-11-24 13:05:54 start eval_r2_grow_s0_atlas_r50_c6 (64 episodes, try 1)
+2026-11-24 13:17:15 eval_r2_grow_s0_atlas_r50_c6 exited with 64/64 val episodes
+2026-11-24 13:17:16 start eval_r2_grow_s0_atlas_r50_c8 (64 episodes, try 1)
+2026-11-24 13:30:21 eval_r2_grow_s0_atlas_r50_c8 exited with 64/64 val episodes
+2026-11-24 13:30:21 start eval_r2_grow_s0_atlas_r50_c10 (64 episodes, try 1)
+2026-11-24 13:43:18 eval_r2_grow_s0_atlas_r50_c10 exited with 64/64 val episodes
+2026-11-24 13:43:18 start eval_r2_grow_s0_atlas_r50_c12 (64 episodes, try 1)
+2026-11-24 13:55:30 eval_r2_grow_s0_atlas_r50_c12 exited with 64/64 val episodes
+2026-11-24 13:55:30 start eval_r2_grow_s0_atlas_r50_c14 (64 episodes, try 1)
+2026-11-24 14:08:11 eval_r2_grow_s0_atlas_r50_c14 exited with 64/64 val episodes
+2026-11-24 14:08:11 probe queue done
+2026-11-24 14:08:11 start eval_r2_grow_s0_r4probe2_r50_c0 (64 episodes, try 1)
+2026-11-24 14:20:06 eval_r2_grow_s0_r4probe2_r50_c0 exited with 64/64 val episodes
+2026-11-24 14:20:06 start eval_r2_grow_s0_r4probe2_r50_c1 (64 episodes, try 1)
+2026-11-24 14:33:08 eval_r2_grow_s0_r4probe2_r50_c1 exited with 64/64 val episodes
+2026-11-24 14:33:08 start eval_r2_grow_s0_r4probe2_r50_c2 (64 episodes, try 1)
+2026-11-24 14:45:44 eval_r2_grow_s0_r4probe2_r50_c2 exited with 64/64 val episodes
+2026-11-24 14:45:44 start eval_r2_grow_s0_r4probe2_r50_c3 (56 episodes, try 1)
+2026-11-24 14:55:03 eval_r2_grow_s0_r4probe2_r50_c3 exited with 56/56 val episodes
+2026-11-24 14:55:03 probe queue done
+2026-11-24 14:55:03 eval slot 0,1,2,3 done

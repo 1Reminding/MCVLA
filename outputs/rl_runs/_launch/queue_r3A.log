@@ -1,0 +1,13 @@
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_msv/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 09:15:00 launch msv on 0,1,2,3 (try 1, ckpt step 0)
+r3_msv: pid 4144756 gpus 0,1,2,3 adv msv lam 0.3
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_msv/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 09:17:00 msv running (ckpt step 0); waiting
+2026-11-21 18:25:43 msv complete (step 60)
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_msvnogate/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 18:26:13 launch msvnogate on 0,1,2,3 (try 1, ckpt step 0)
+r3_msvnogate: pid 427644 gpus 0,1,2,3 adv msv lam 0.3
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_msvnogate/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 18:28:13 msvnogate running (ckpt step 0); waiting
+2026-11-22 02:20:58 msvnogate complete (step 60)
+2026-11-22 02:21:28 queue on 0,1,2,3 done

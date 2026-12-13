@@ -1,0 +1,7 @@
+{
+  "accepted": true,
+  "scheduled_episodes": 9600,
+  "retained_episodes": 9592,
+  "frames": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+  "GPU_interactions": 0
+}

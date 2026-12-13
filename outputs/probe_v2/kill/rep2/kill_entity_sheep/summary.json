@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:sheep",
+ "success": true,
+ "steps": 73,
+ "env_start_sec": 46.8,
+ "loop_sec": 8.0,
+ "model_calls": 19,
+ "model_sec": 3.7
+}

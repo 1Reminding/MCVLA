@@ -1,0 +1,22 @@
+{
+  "pid": 3077841,
+  "proc_start_ticks": "63447848",
+  "started_utc": "2026-12-02T14:56:45.574667+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/pipeline.log",
+  "attempt": 3,
+  "fresh_e4_step": 0,
+  "command": [
+    "bash",
+    "-c",
+    "source scripts/env.sh\nexport PATH=\"$PWD/.venv-rl/bin:$PATH\"\nunset MCVLA_FAULT_INJECTION_FILE\nexec python scripts/rl/run_ec_pipeline.py --run"
+  ],
+  "protocol": "section7",
+  "queue": [
+    "e4",
+    "ec0 six RL/SFT stages",
+    "e4 eval",
+    "ec0 eval",
+    "analysis"
+  ],
+  "diagnostics": "remaining witch trials run CPU-only in a separate process"
+}

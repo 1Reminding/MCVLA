@@ -1,0 +1,8 @@
+{
+  "processes_observed": 4322,
+  "file_descriptors_observed": 9867,
+  "references": [],
+  "permission_denied_counts": {},
+  "permission_denied_pids": {},
+  "limitation": "Point-in-time check in visible PID namespace; repeat immediately before any deletion."
+}

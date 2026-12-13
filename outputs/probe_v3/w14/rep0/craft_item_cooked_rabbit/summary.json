@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:cooked_rabbit",
+ "success": true,
+ "steps": 471,
+ "env_start_sec": 70.5,
+ "loop_sec": 61.4,
+ "model_calls": 118,
+ "model_sec": 24.7
+}

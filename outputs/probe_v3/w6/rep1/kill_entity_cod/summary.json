@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:cod",
+ "success": true,
+ "steps": 29,
+ "env_start_sec": 59.3,
+ "loop_sec": 4.3,
+ "model_calls": 8,
+ "model_sec": 1.8
+}

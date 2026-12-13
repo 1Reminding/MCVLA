@@ -1,0 +1,255 @@
+{
+  "observed_utc": "2026-12-10T16:43:33.139100+00:00",
+  "observed_client_time": "2026-12-10T08:43:33.139100-08:00",
+  "phase": "updated_step3_complete",
+  "next_ecL_started": false,
+  "GPU_idle": true,
+  "free_disk_TiB": 80.66455459594727,
+  "complete": {
+    "phase": "updated_step3_complete",
+    "utc": "2026-12-10T10:57:07.758151+00:00",
+    "e4c_update": 172,
+    "e4L_update": 250,
+    "e4c": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/hf/step_172",
+    "e4L": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/hf/step_250",
+    "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/report.md",
+    "metrics": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/paper_metrics.json",
+    "next_planned_stage": "ecL; not launched by this queue"
+  },
+  "e4c_checkpoint": {
+    "global_step": 172,
+    "checkpoint": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/ckpt/global_step_172",
+    "previous_boundary_GPU_hours": 206.76145053188858,
+    "selection_boundary": {
+      "elapsed_wall_seconds": 11125.455193231115,
+      "cumulative_GPU_hours": 207.91861887280442,
+      "target_GPU_hours": 207.1988,
+      "reached": true
+    },
+    "after_checkpoint": {
+      "elapsed_wall_seconds": 11138.477530618198,
+      "cumulative_GPU_hours": 207.94755740033128,
+      "target_GPU_hours": 207.1988,
+      "reached": true
+    },
+    "rule": "First complete update boundary reaching cumulative207.1988GPUh; no scores used",
+    "utc": "2026-12-09T16:30:38.691434+00:00"
+  },
+  "training": {
+    "command": [
+      "bash",
+      "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/train_e4L.sh",
+      "e4L",
+      "grow",
+      "trainer.resume_mode=resume_path",
+      "trainer.resume_from_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+      "trainer.del_local_ckpt_after_load=False",
+      "trainer.total_training_steps=250"
+    ],
+    "returncode": 0,
+    "wall_seconds": 50896.951945570065,
+    "allocated_GPU_hours": 113.10433765682237,
+    "cumulative_GPU_hours": 296.29972276689097,
+    "completed_utc": "2026-12-10T03:33:17.168541+00:00",
+    "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/train_e4L.log"
+  },
+  "evaluations": {
+    "e4c": {
+      "name": "e4c",
+      "scheduled_episodes": 2392,
+      "executed_episode_attempts": 2393,
+      "full_episode_retries": 1,
+      "invalid_episodes": 0,
+      "nominal_scored_unseen": 1096,
+      "nominal_scored_trained": 1104,
+      "scoring": "analyze_clean.py removes union of invalid task/seed pairs from all compared models"
+    },
+    "e4L": {
+      "name": "e4L",
+      "scheduled_episodes": 2392,
+      "executed_episode_attempts": 2394,
+      "full_episode_retries": 2,
+      "invalid_episodes": 1,
+      "nominal_scored_unseen": 1096,
+      "nominal_scored_trained": 1104,
+      "scoring": "analyze_clean.py removes union of invalid task/seed pairs from all compared models"
+    }
+  },
+  "exclusions": {
+    "policy": "union_of_invalid_task_seed_pairs_across_all_compared_models",
+    "invalid_pairs_by_model": {
+      "e4": 0,
+      "ec0": 0,
+      "ec1": 0,
+      "e4b": 0,
+      "ebf": 0,
+      "e4c": 0,
+      "e4L": 1
+    },
+    "union_invalid_pairs": 1,
+    "excluded_task_seed_pairs": [
+      [
+        "mine_block:cracked_stone_bricks_stairs",
+        60000047
+      ]
+    ],
+    "note": "An invalid episode requires a failed full-episode retry. Earlier logs without validity fields cannot retrospectively identify infrastructure failures."
+  },
+  "development_weighted_ASR_percent": {
+    "e4": {
+      "unseen": 68.74198158795679,
+      "trained": 66.59788359788364
+    },
+    "e4c": {
+      "unseen": 69.35281627270795,
+      "trained": 63.796957671957735
+    },
+    "e4L": {
+      "unseen": 69.73662813078447,
+      "trained": 67.95347744360906
+    },
+    "e4b": {
+      "unseen": 70.49842232214525,
+      "trained": 66.90178571428571
+    },
+    "ebf": {
+      "unseen": 74.83138299179318,
+      "trained": 70.62444305207467
+    },
+    "ec0": {
+      "unseen": 76.23288101790419,
+      "trained": 73.41805903648012
+    },
+    "ec1": {
+      "unseen": 78.10744999754287,
+      "trained": 76.12252854358115
+    }
+  },
+  "comparisons": {
+    "ec0-e4c": {
+      "unseen": {
+        "delta_pp": 6.880064745196335,
+        "ci95_pp": [
+          3.703402603731551,
+          10.089833447999084
+        ]
+      },
+      "trained": {
+        "delta_pp": 9.62110136452241,
+        "ci95_pp": [
+          6.44853235519354,
+          12.82831471038708
+        ]
+      }
+    },
+    "ec0-e4L": {
+      "unseen": {
+        "delta_pp": 6.49625288711978,
+        "ci95_pp": [
+          3.5115663955640732,
+          9.521622172260717
+        ]
+      },
+      "trained": {
+        "delta_pp": 5.464581592871054,
+        "ci95_pp": [
+          2.3377528021442497,
+          8.742415065441381
+        ]
+      }
+    },
+    "e4c-e4": {
+      "unseen": {
+        "delta_pp": 0.6108346847510937,
+        "ci95_pp": [
+          -2.036418968172064,
+          3.347426854513734
+        ]
+      },
+      "trained": {
+        "delta_pp": -2.8009259259259234,
+        "ci95_pp": [
+          -5.878540100250626,
+          0.2006056808688377
+        ]
+      }
+    },
+    "e4L-e4": {
+      "unseen": {
+        "delta_pp": 0.9946465428276485,
+        "ci95_pp": [
+          -1.785722860050453,
+          3.748371567194127
+        ]
+      },
+      "trained": {
+        "delta_pp": 1.3555938457254335,
+        "ci95_pp": [
+          -1.968089059454191,
+          4.576335804789752
+        ]
+      }
+    },
+    "e4L-e4c": {
+      "unseen": {
+        "delta_pp": 0.3838118580765548,
+        "ci95_pp": [
+          -2.167328093518109,
+          2.9167044961259356
+        ]
+      },
+      "trained": {
+        "delta_pp": 4.156519771651357,
+        "ci95_pp": [
+          0.8156197786132002,
+          7.298297827903092
+        ]
+      }
+    }
+  },
+  "windows": [
+    {
+      "first_update": 151,
+      "last_update": 175,
+      "success_percent": 65.1875,
+      "entropy_mean": 0.47104039788246155
+    },
+    {
+      "first_update": 176,
+      "last_update": 200,
+      "success_percent": 64.6875,
+      "entropy_mean": 0.44969503045082093
+    },
+    {
+      "first_update": 201,
+      "last_update": 225,
+      "success_percent": 69.375,
+      "entropy_mean": 0.44032647252082824
+    },
+    {
+      "first_update": 226,
+      "last_update": 250,
+      "success_percent": 70.5625,
+      "entropy_mean": 0.4480011034011841
+    }
+  ],
+  "verification": {
+    "new_training_slots": 6400,
+    "new_diagnostic_slots": 256,
+    "complete_checkpoints": [
+      172,
+      175,
+      200,
+      225,
+      250
+    ],
+    "task_seed_schedule_mismatches": 0,
+    "new_infra_errors": 0,
+    "frozen_files_unchanged": 1596,
+    "status_latest_update_cache": 249,
+    "authoritative_last_update": 250,
+    "status_cache_note": "Controller poll cache stopped at249; updates.jsonl, final boundary and checkpoint independently verify250."
+  },
+  "source_audit": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3",
+  "figure": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/continuation_curves.png"
+}

@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-02T14:59:57.749904+00:00",
+  "attempt2": {
+    "started_utc": "2026-12-02T11:53:35.097936+00:00",
+    "stopped_utc": "2026-12-02T13:07:42.778765+00:00",
+    "allocated_GPU_hours": 9.883735175555556,
+    "completed_optimizer_updates": 7,
+    "logged_train_episodes": 448,
+    "diagnostic_validation_episodes": 64,
+    "uncommitted_failed_rollout_round": 7,
+    "partial_failed_rollout_not_in_optimizer": true,
+    "training_episode_note": "448 committed log rows plus failed round7 partial collection; all preserve evidence, not reused"
+  },
+  "fault_smoke": {
+    "scheduled_training_episodes": 128,
+    "optimizer_updates": 2,
+    "actual_observed_env_steps_lower_bound": 9347,
+    "allocated_GPU_hours_from_launch_to_last_log": 1.5294864199999998,
+    "timing_note": "Last cleanup log write is the completion-time proxy; no GPU usage inferred from wall time",
+    "kept_out_of_formal_training": true
+  },
+  "diagnosis": {
+    "GPU_pilot_and_completed_trials": "outputs/rl_runs/_launch/ec_witch_diagnostics_20261202*",
+    "remaining_trials": "CPU-only; separately logged per trial",
+    "not_used_in_training": true
+  },
+  "disk_free_GiB": 42916.02734375
+}

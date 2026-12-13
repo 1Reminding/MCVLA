@@ -1,0 +1,3508 @@
+{
+  "snapshot_client_time": "2026-12-04T01:24:31.693521-08:00",
+  "cutoff_round_exclusive": 109,
+  "primary_rounds": [
+    25,
+    99
+  ],
+  "status_at_read": {
+    "phase": "train_ec0s5",
+    "completed_local_updates": 9,
+    "observed_utc": "2026-12-04T09:24:14.014128+00:00",
+    "disk_free_GiB": 100107.0
+  },
+  "note": "Paired on-policy training diagnostics; not held-out evaluation. Confidence intervals condition on these two training runs. Primary comparison fixes completed stages2-4; current partial stage is secondary.",
+  "pair_checks": {
+    "task": 0,
+    "seed": 0,
+    "task_config_sha256": 0,
+    "callback_rng_seed": 0,
+    "initial_state_sha256": 534
+  },
+  "excluded_groups": {
+    "e4": [
+      [
+        7,
+        6
+      ]
+    ],
+    "ec0": [
+      [
+        7,
+        6
+      ]
+    ]
+  },
+  "stage": {
+    "1": {
+      "groups": 199,
+      "tasks": 180,
+      "episodes": 1592,
+      "e4": 0.5873115577889447,
+      "ec": 0.5810301507537688,
+      "delta": -0.00628140703517588,
+      "ci95_task": [
+        -0.035102469369710745,
+        0.022236618193069293
+      ],
+      "ci95_round": [
+        -0.0414572864321608,
+        0.028266331658291458
+      ],
+      "ci95_group": [
+        -0.035804020100502515,
+        0.02198492462311558
+      ]
+    },
+    "2": {
+      "groups": 200,
+      "tasks": 191,
+      "episodes": 1600,
+      "e4": 0.65,
+      "ec": 0.681875,
+      "delta": 0.031875,
+      "ci95_task": [
+        0.004845189195917349,
+        0.05994897959183673
+      ],
+      "ci95_round": [
+        0.003125,
+        0.058125
+      ],
+      "ci95_group": [
+        0.004375,
+        0.059375
+      ]
+    },
+    "3": {
+      "groups": 200,
+      "tasks": 185,
+      "episodes": 1600,
+      "e4": 0.636875,
+      "ec": 0.6975,
+      "delta": 0.060625,
+      "ci95_task": [
+        0.029973825467687072,
+        0.09170854271356783
+      ],
+      "ci95_round": [
+        0.033125,
+        0.08875
+      ],
+      "ci95_group": [
+        0.029375,
+        0.091875
+      ]
+    },
+    "4": {
+      "groups": 200,
+      "tasks": 187,
+      "episodes": 1600,
+      "e4": 0.67,
+      "ec": 0.694375,
+      "delta": 0.024375,
+      "ci95_task": [
+        -0.006127450980392157,
+        0.05534825870646766
+      ],
+      "ci95_round": [
+        0.00125,
+        0.048125
+      ],
+      "ci95_group": [
+        -0.004375,
+        0.0525
+      ]
+    },
+    "5": {
+      "groups": 72,
+      "tasks": 70,
+      "episodes": 576,
+      "e4": 0.6805555555555556,
+      "ec": 0.7430555555555556,
+      "delta": 0.0625,
+      "ci95_task": [
+        0.014084507042253521,
+        0.11284722222222222
+      ],
+      "ci95_round": [
+        0.006944444444444444,
+        0.1111111111111111
+      ],
+      "ci95_group": [
+        0.013888888888888888,
+        0.11284722222222222
+      ]
+    }
+  },
+  "primary": {
+    "groups": 600,
+    "tasks": 449,
+    "episodes": 4800,
+    "e4": 0.6522916666666667,
+    "ec": 0.69125,
+    "delta": 0.03895833333333333,
+    "ci95_task": [
+      0.021010142172318842,
+      0.05724015936781893
+    ],
+    "ci95_round": [
+      0.023541666666666666,
+      0.05479166666666667
+    ],
+    "ci95_group": [
+      0.022083333333333333,
+      0.05625
+    ]
+  },
+  "primary_weighted": {
+    "e4": 0.6492046186584434,
+    "ec": 0.6905158974174416,
+    "delta": 0.04131127875899822,
+    "ci95_task": [
+      0.023723220463902923,
+      0.05851377565108311
+    ],
+    "families": {
+      "craft3x3": {
+        "groups": 299,
+        "tasks": 225,
+        "episodes": 2392,
+        "e4": 0.6826923076923077,
+        "ec": 0.7186454849498328,
+        "delta": 0.03595317725752508,
+        "ci95_task": [
+          0.009014197892271663,
+          0.06332264254385964
+        ],
+        "ci95_round": [
+          0.012369085859599812,
+          0.06026058631921824
+        ],
+        "ci95_group": [
+          0.010033444816053512,
+          0.06020066889632107
+        ],
+        "contribution_pp": 1.7075506491982462
+      },
+      "craft2x2": {
+        "groups": 130,
+        "tasks": 95,
+        "episodes": 1040,
+        "e4": 0.7067307692307693,
+        "ec": 0.7451923076923077,
+        "delta": 0.038461538461538464,
+        "ci95_task": [
+          0.001922709923664122,
+          0.07369594139955955
+        ],
+        "ci95_round": [
+          0.004561217338411086,
+          0.07200121527777775
+        ],
+        "ci95_group": [
+          0.004807692307692308,
+          0.07211538461538461
+        ],
+        "contribution_pp": 0.8771929824561404
+      },
+      "mine": {
+        "groups": 122,
+        "tasks": 90,
+        "episodes": 976,
+        "e4": 0.5829918032786885,
+        "ec": 0.5973360655737705,
+        "delta": 0.014344262295081968,
+        "ci95_task": [
+          -0.023958333333333335,
+          0.05165289256198347
+        ],
+        "ci95_round": [
+          -0.017276422764227643,
+          0.04807692307692308
+        ],
+        "ci95_group": [
+          -0.020491803278688523,
+          0.04815573770491803
+        ],
+        "contribution_pp": 0.27502157031924074
+      },
+      "kill": {
+        "groups": 29,
+        "tasks": 23,
+        "episodes": 232,
+        "e4": 0.5344827586206896,
+        "ec": 0.6120689655172413,
+        "delta": 0.07758620689655173,
+        "ci95_task": [
+          0.02403846153846154,
+          0.1336206896551724
+        ],
+        "ci95_round": [
+          0.01953125,
+          0.14224137931034483
+        ],
+        "ci95_group": [
+          0.01293103448275862,
+          0.15086206896551724
+        ],
+        "contribution_pp": 0.47640653357531765
+      },
+      "smelt": {
+        "groups": 20,
+        "tasks": 16,
+        "episodes": 160,
+        "e4": 0.4375,
+        "ec": 0.61875,
+        "delta": 0.18125,
+        "ci95_task": [
+          0.08748641304347825,
+          0.2777777777777778
+        ],
+        "ci95_round": [
+          0.08552631578947369,
+          0.2777777777777778
+        ],
+        "ci95_group": [
+          0.075,
+          0.2875
+        ],
+        "contribution_pp": 0.7949561403508772
+      }
+    }
+  },
+  "primary_weighted_task_equal": {
+    "e4": 0.6437178856832522,
+    "ec": 0.6827480313559612,
+    "delta": 0.039030145672709,
+    "ci95_task": [
+      0.021543843891118828,
+      0.05629829603566505
+    ],
+    "families": {
+      "craft3x3": {
+        "groups": 225,
+        "tasks": 225,
+        "episodes": 1800,
+        "e4": 0.6830555555555555,
+        "ec": 0.7127777777777777,
+        "delta": 0.029722222222222223,
+        "ci95_task": [
+          0.0033333333333333335,
+          0.05638888888888889
+        ],
+        "ci95_round": [
+          0.0033333333333333335,
+          0.05638888888888889
+        ],
+        "ci95_group": [
+          0.0033333333333333335,
+          0.05638888888888889
+        ],
+        "contribution_pp": 1.4116193260930103
+      },
+      "craft2x2": {
+        "groups": 95,
+        "tasks": 95,
+        "episodes": 760,
+        "e4": 0.6947368421052632,
+        "ec": 0.7381578947368421,
+        "delta": 0.04342105263157895,
+        "ci95_task": [
+          0.006578947368421052,
+          0.07894736842105263
+        ],
+        "ci95_round": [
+          0.006578947368421052,
+          0.07894736842105263
+        ],
+        "ci95_group": [
+          0.006578947368421052,
+          0.07894736842105263
+        ],
+        "contribution_pp": 0.9903047091412743
+      },
+      "mine": {
+        "groups": 90,
+        "tasks": 90,
+        "episodes": 720,
+        "e4": 0.5604166666666667,
+        "ec": 0.575,
+        "delta": 0.014583333333333334,
+        "ci95_task": [
+          -0.022222222222222223,
+          0.05138888888888889
+        ],
+        "ci95_round": [
+          -0.022222222222222223,
+          0.05138888888888889
+        ],
+        "ci95_group": [
+          -0.022222222222222223,
+          0.05138888888888889
+        ],
+        "contribution_pp": 0.27960526315789475
+      },
+      "kill": {
+        "groups": 23,
+        "tasks": 23,
+        "episodes": 184,
+        "e4": 0.5461956521739131,
+        "ec": 0.6195652173913043,
+        "delta": 0.07336956521739131,
+        "ci95_task": [
+          0.019021739130434784,
+          0.1331521739130435
+        ],
+        "ci95_round": [
+          0.019021739130434784,
+          0.1331521739130435
+        ],
+        "ci95_group": [
+          0.019021739130434784,
+          0.1331521739130435
+        ],
+        "contribution_pp": 0.4505148741418765
+      },
+      "smelt": {
+        "groups": 16,
+        "tasks": 16,
+        "episodes": 128,
+        "e4": 0.453125,
+        "ec": 0.62890625,
+        "delta": 0.17578125,
+        "ci95_task": [
+          0.078125,
+          0.27734375
+        ],
+        "ci95_round": [
+          0.078125,
+          0.27734375
+        ],
+        "ci95_group": [
+          0.078125,
+          0.27734375
+        ],
+        "contribution_pp": 0.7709703947368421
+      }
+    }
+  },
+  "latest": {
+    "groups": 672,
+    "tasks": 481,
+    "episodes": 5376,
+    "e4": 0.6553199404761905,
+    "ec": 0.6968005952380952,
+    "delta": 0.04148065476190476,
+    "ci95_task": [
+      0.02418597268651688,
+      0.0586849933952428
+    ],
+    "ci95_round": [
+      0.026227678571428572,
+      0.05617559523809524
+    ],
+    "ci95_group": [
+      0.025664992559523807,
+      0.057291666666666664
+    ]
+  },
+  "latest_weighted": {
+    "e4": 0.6524733215420645,
+    "ec": 0.6963649707659024,
+    "delta": 0.04389164922383799,
+    "ci95_task": [
+      0.0266936882285399,
+      0.0606591893538824
+    ],
+    "families": {
+      "craft3x3": {
+        "groups": 333,
+        "tasks": 241,
+        "episodes": 2664,
+        "e4": 0.6884384384384384,
+        "ec": 0.7267267267267268,
+        "delta": 0.038288288288288286,
+        "ci95_task": [
+          0.012929449797160243,
+          0.06382215647144691
+        ],
+        "ci95_round": [
+          0.016719629499333432,
+          0.06103864186327888
+        ],
+        "ci95_group": [
+          0.01539039039039039,
+          0.06156156156156156
+        ],
+        "contribution_pp": 1.8184537921380024
+      },
+      "craft2x2": {
+        "groups": 144,
+        "tasks": 101,
+        "episodes": 1152,
+        "e4": 0.6953125,
+        "ec": 0.7395833333333334,
+        "delta": 0.044270833333333336,
+        "ci95_task": [
+          0.008928571428571428,
+          0.07969829053594008
+        ],
+        "ci95_round": [
+          0.010790622468912287,
+          0.08053737882177478
+        ],
+        "ci95_group": [
+          0.011284722222222222,
+          0.0763888888888889
+        ],
+        "contribution_pp": 1.00968567251462
+      },
+      "mine": {
+        "groups": 137,
+        "tasks": 96,
+        "episodes": 1096,
+        "e4": 0.5958029197080292,
+        "ec": 0.6094890510948905,
+        "delta": 0.013686131386861315,
+        "ci95_task": [
+          -0.024305555555555556,
+          0.052158273381294966
+        ],
+        "ci95_round": [
+          -0.018581430087111907,
+          0.04722276902887138
+        ],
+        "ci95_group": [
+          -0.020095802919708035,
+          0.048357664233576646
+        ],
+        "contribution_pp": 0.2624032709511004
+      },
+      "kill": {
+        "groups": 36,
+        "tasks": 25,
+        "episodes": 288,
+        "e4": 0.5659722222222222,
+        "ec": 0.6354166666666666,
+        "delta": 0.06944444444444445,
+        "ci95_task": [
+          0.016891891891891893,
+          0.12162384423897579
+        ],
+        "ci95_round": [
+          0.010714285714285714,
+          0.12867925579322634
+        ],
+        "ci95_group": [
+          0.013888888888888888,
+          0.13194444444444445
+        ],
+        "contribution_pp": 0.42641325536062386
+      },
+      "smelt": {
+        "groups": 22,
+        "tasks": 18,
+        "episodes": 176,
+        "e4": 0.4090909090909091,
+        "ec": 0.6079545454545454,
+        "delta": 0.19886363636363635,
+        "ci95_task": [
+          0.10416666666666667,
+          0.29
+        ],
+        "ci95_round": [
+          0.10625,
+          0.2897727272727273
+        ],
+        "ci95_group": [
+          0.09659090909090909,
+          0.29545454545454547
+        ],
+        "contribution_pp": 0.8722089314194578
+      }
+    }
+  },
+  "difficulty": {
+    "zero_observed": {
+      "groups": 70,
+      "tasks": 70,
+      "episodes": 560,
+      "e4": 0.2017857142857143,
+      "ec": 0.23035714285714284,
+      "delta": 0.02857142857142857,
+      "ci95_task": [
+        -0.0125,
+        0.07142857142857142
+      ],
+      "ci95_round": [
+        -0.009328358208955223,
+        0.07246669004207569
+      ],
+      "ci95_group": [
+        -0.0125,
+        0.07142857142857142
+      ]
+    },
+    "mixed_observed": {
+      "groups": 447,
+      "tasks": 296,
+      "episodes": 3576,
+      "e4": 0.6775727069351231,
+      "ec": 0.7253914988814317,
+      "delta": 0.047818791946308725,
+      "ci95_task": [
+        0.025677200902934537,
+        0.07102370018679949
+      ],
+      "ci95_round": [
+        0.028932011953670247,
+        0.06701673326673327
+      ],
+      "ci95_group": [
+        0.026845637583892617,
+        0.06767337807606263
+      ]
+    },
+    "all_observed": {
+      "groups": 83,
+      "tasks": 83,
+      "episodes": 664,
+      "e4": 0.8960843373493976,
+      "ec": 0.8960843373493976,
+      "delta": 0.0,
+      "ci95_task": [
+        -0.03614457831325301,
+        0.03614457831325301
+      ],
+      "ci95_round": [
+        -0.03879310344827586,
+        0.03823529411764706
+      ],
+      "ci95_group": [
+        -0.03614457831325301,
+        0.03614457831325301
+      ]
+    }
+  },
+  "exposure": {
+    "in_sft": {
+      "groups": 237,
+      "tasks": 215,
+      "episodes": 1896,
+      "e4": 0.6983122362869199,
+      "ec": 0.740506329113924,
+      "delta": 0.04219409282700422,
+      "ci95_task": [
+        0.013410584259564946,
+        0.07034711611917494
+      ],
+      "ci95_round": [
+        0.01670500705148578,
+        0.06742864814746813
+      ],
+      "ci95_group": [
+        0.014240506329113924,
+        0.07067510548523206
+      ]
+    },
+    "first_appearance_in_RL": {
+      "groups": 325,
+      "tasks": 325,
+      "episodes": 2600,
+      "e4": 0.625,
+      "ec": 0.6588461538461539,
+      "delta": 0.033846153846153845,
+      "ci95_task": [
+        0.011923076923076923,
+        0.05576923076923077
+      ],
+      "ci95_round": [
+        0.013177684026705112,
+        0.05483969315499605
+      ],
+      "ci95_group": [
+        0.011923076923076923,
+        0.05462499999999986
+      ]
+    },
+    "prior_RL_but_not_in_sft": {
+      "groups": 38,
+      "tasks": 38,
+      "episodes": 304,
+      "e4": 0.5986842105263158,
+      "ec": 0.6611842105263158,
+      "delta": 0.0625,
+      "ci95_task": [
+        -0.01644736842105263,
+        0.14144736842105263
+      ],
+      "ci95_round": [
+        -0.021875,
+        0.14583333333333334
+      ],
+      "ci95_group": [
+        -0.01644736842105263,
+        0.14144736842105263
+      ]
+    }
+  },
+  "timing": {
+    "first5": {
+      "groups": 120,
+      "tasks": 114,
+      "episodes": 960,
+      "e4": 0.671875,
+      "ec": 0.6927083333333334,
+      "delta": 0.020833333333333332,
+      "ci95_task": [
+        -0.01575922035480859,
+        0.05777310924369748
+      ],
+      "ci95_round": [
+        -0.017708333333333333,
+        0.052083333333333336
+      ],
+      "ci95_group": [
+        -0.014583333333333334,
+        0.057291666666666664
+      ]
+    },
+    "middle10": {
+      "groups": 240,
+      "tasks": 216,
+      "episodes": 1920,
+      "e4": 0.6578125,
+      "ec": 0.6869791666666667,
+      "delta": 0.029166666666666667,
+      "ci95_task": [
+        -0.0005274261603375527,
+        0.057334710743801656
+      ],
+      "ci95_round": [
+        0.008854166666666666,
+        0.051041666666666666
+      ],
+      "ci95_group": [
+        0.0010416666666666667,
+        0.05677083333333333
+      ]
+    },
+    "last10": {
+      "groups": 240,
+      "tasks": 216,
+      "episodes": 1920,
+      "e4": 0.6369791666666667,
+      "ec": 0.6947916666666667,
+      "delta": 0.0578125,
+      "ci95_task": [
+        0.029936974789915968,
+        0.0860042735042735
+      ],
+      "ci95_round": [
+        0.03177083333333333,
+        0.08333333333333333
+      ],
+      "ci95_group": [
+        0.03177083333333333,
+        0.08385416666666666
+      ]
+    }
+  },
+  "sft": {
+    "1": {
+      "samples": 43197,
+      "tasks": 164,
+      "stats": {
+        "episodes": 1592,
+        "episodes_plain": 1592,
+        "success_plain": 925,
+        "no_meta": 3,
+        "infra_excluded_episodes": 5,
+        "infra_excluded_success_episodes": 2,
+        "infra_excluded_samples": 145,
+        "capped_rows": 1353,
+        "partially_selected_episodes": 7,
+        "capped_tasks": 7,
+        "selected_success_episodes": 910,
+        "success_episodes_without_selected_rows": 15,
+        "infra_excluded_groups": 1
+      },
+      "family_rows": {
+        "craft2x2": 12559,
+        "craft3x3": 16589,
+        "smelt": 1987,
+        "mine": 8387,
+        "kill": 3675
+      },
+      "rows_by_generation": {
+        "1": 43197
+      },
+      "family_shares": {
+        "craft3x3": 0.38403129846980116,
+        "craft2x2": 0.29073778271639233,
+        "mine": 0.19415700164363267,
+        "kill": 0.0850753524550316,
+        "smelt": 0.04599856471514226
+      },
+      "per_task": {
+        "craft_item:iron_trapdoor": 352,
+        "craft_item:orange_wool": 260,
+        "craft_item:nether_brick_wall": 370,
+        "craft_item:white_stained_glass_pane": 215,
+        "craft_item:iron_bars": 191,
+        "craft_item:trapped_chest": 224,
+        "craft_item:yellow_wool": 402,
+        "craft_item:brown_glazed_terracotta": 180,
+        "craft_item:gray_bed": 353,
+        "craft_item:purple_dye": 372,
+        "craft_item:light_blue_stained_glass_pane": 600,
+        "mine_block:white_carpet": 107,
+        "craft_item:writable_book": 482,
+        "mine_block:orange_bed": 84,
+        "craft_item:diorite_wall": 195,
+        "craft_item:enchanting_table": 487,
+        "kill_entity:horse": 538,
+        "craft_item:red_bed": 600,
+        "craft_item:gray_banner": 220,
+        "mine_block:red_carpet": 157,
+        "craft_item:bricks": 171,
+        "craft_item:red_stained_glass_pane": 310,
+        "kill_entity:stray": 232,
+        "mine_block:sea_pickle": 408,
+        "mine_block:yellow_wool": 243,
+        "craft_item:warped_fence": 136,
+        "craft_item:glass_pane": 110,
+        "craft_item:diamond_sword": 490,
+        "mine_block:kelp_plant": 177,
+        "craft_item:polished_blackstone": 569,
+        "mine_block:iron_ore": 304,
+        "craft_item:lever": 258,
+        "craft_item:polished_blackstone_pressure_plate": 464,
+        "craft_item:lime_stained_glass": 141,
+        "craft_item:red_terracotta": 326,
+        "craft_item:magenta_carpet": 198,
+        "craft_item:smooth_stone": 600,
+        "craft_item:acacia_trapdoor": 551,
+        "mine_block:dark_oak_slab": 433,
+        "craft_item:lime_carpet": 454,
+        "craft_item:birch_slab": 351,
+        "craft_item:observer": 162,
+        "craft_item:red_sandstone": 452,
+        "craft_item:torch": 136,
+        "mine_block:campfire": 287,
+        "craft_item:beacon": 349,
+        "craft_item:prismarine_wall": 242,
+        "craft_item:purpur_block": 312,
+        "craft_item:cobblestone_slab": 592,
+        "craft_item:white_concrete_powder": 83,
+        "craft_item:pink_banner": 304,
+        "craft_item:dark_oak_door": 191,
+        "craft_item:leather_boots": 355,
+        "craft_item:golden_helmet": 481,
+        "mine_block:bell": 217,
+        "craft_item:black_banner": 242,
+        "craft_item:red_sandstone_stairs": 215,
+        "craft_item:red_wool": 214,
+        "craft_item:charcoal": 387,
+        "craft_item:white_carpet": 108,
+        "craft_item:sandstone": 264,
+        "kill_entity:salmon": 121,
+        "craft_item:magma_block": 348,
+        "craft_item:beehive": 493,
+        "mine_block:orange_terracotta": 119,
+        "craft_item:nether_brick": 220,
+        "craft_item:acacia_sign": 61,
+        "craft_item:cut_red_sandstone": 554,
+        "kill_entity:villager": 600,
+        "craft_item:jungle_button": 465,
+        "mine_block:smooth_stone": 231,
+        "craft_item:white_bed": 188,
+        "craft_item:light_weighted_pressure_plate": 177,
+        "mine_block:potted_dead_bush": 409,
+        "mine_block:tall_grass": 359,
+        "mine_block:stone_slab": 375,
+        "craft_item:cooked_rabbit": 600,
+        "mine_block:acacia_leaves": 146,
+        "craft_item:creeper_banner_pattern": 391,
+        "craft_item:cut_sandstone": 404,
+        "craft_item:redstone_torch": 409,
+        "craft_item:smooth_quartz_stairs": 169,
+        "mine_block:dead_bush": 198,
+        "craft_item:warped_hyphae": 275,
+        "craft_item:acacia_wood": 260,
+        "mine_block:spruce_log": 81,
+        "kill_entity:bee": 407,
+        "kill_entity:wolf": 167,
+        "mine_block:cracked_stone_bricks": 227,
+        "mine_block:andesite": 61,
+        "craft_item:pink_bed": 345,
+        "mine_block:spruce_door": 600,
+        "craft_item:clay": 186,
+        "mine_block:spruce_leaves": 87,
+        "craft_item:gray_stained_glass": 370,
+        "craft_item:light_blue_dye": 376,
+        "craft_item:orange_terracotta": 234,
+        "craft_item:flower_banner_pattern": 308,
+        "kill_entity:pillager": 600,
+        "craft_item:gray_terracotta": 347,
+        "craft_item:mossy_stone_brick_slab": 248,
+        "mine_block:acacia_slab": 600,
+        "craft_item:stone_sword": 142,
+        "kill_entity:silverfish": 131,
+        "craft_item:green_carpet": 189,
+        "mine_block:wall_torch": 161,
+        "kill_entity:sheep": 191,
+        "craft_item:gray_concrete_powder": 207,
+        "mine_block:netherrack": 82,
+        "craft_item:chest_minecart": 225,
+        "kill_entity:zombie_villager": 171,
+        "craft_item:iron_hoe": 398,
+        "craft_item:polished_diorite_slab": 166,
+        "craft_item:stripped_oak_wood": 494,
+        "craft_item:light_blue_stained_glass": 184,
+        "craft_item:oak_fence_gate": 152,
+        "craft_item:slime_block": 227,
+        "craft_item:lime_terracotta": 255,
+        "craft_item:flint_and_steel": 181,
+        "craft_item:cartography_table": 302,
+        "craft_item:pink_wool": 264,
+        "mine_block:large_fern": 375,
+        "craft_item:magenta_bed": 459,
+        "craft_item:granite_stairs": 182,
+        "mine_block:red_tulip": 321,
+        "craft_item:smooth_red_sandstone_stairs": 123,
+        "kill_entity:cod": 60,
+        "craft_item:gray_carpet": 158,
+        "craft_item:rail": 113,
+        "craft_item:red_carpet": 151,
+        "craft_item:jungle_sign": 274,
+        "craft_item:light_blue_banner": 263,
+        "mine_block:white_wool": 216,
+        "craft_item:furnace": 133,
+        "craft_item:spruce_door": 284,
+        "mine_block:oak_slab": 69,
+        "craft_item:mushroom_stew": 284,
+        "craft_item:yellow_dye": 229,
+        "mine_block:stone_brick_stairs": 156,
+        "craft_item:respawn_anchor": 157,
+        "mine_block:rail": 91,
+        "craft_item:black_stained_glass": 281,
+        "mine_block:white_glazed_terracotta": 162,
+        "craft_item:iron_door": 100,
+        "mine_block:spruce_trapdoor": 446,
+        "craft_item:oak_door": 113,
+        "craft_item:cyan_wool": 91,
+        "mine_block:prismarine_bricks": 133,
+        "craft_item:polished_blackstone_brick_slab": 239,
+        "kill_entity:rabbit": 56,
+        "mine_block:oak_door": 208,
+        "kill_entity:mooshroom": 357,
+        "craft_item:polished_granite_slab": 104,
+        "craft_item:jungle_fence": 95,
+        "craft_item:crimson_slab": 49,
+        "craft_item:melon": 131,
+        "craft_item:dark_prismarine": 41,
+        "craft_item:dried_kelp_block": 158,
+        "craft_item:golden_pickaxe": 179,
+        "craft_item:stone_pressure_plate": 28,
+        "craft_item:red_nether_brick_wall": 134,
+        "mine_block:jungle_door": 57,
+        "kill_entity:bat": 44,
+        "craft_item:purple_concrete_powder": 47
+      },
+      "overlap_with_earlier": {},
+      "prior_rows_fraction": 0.0,
+      "mean_episode_turns": 47.81318681318681,
+      "mean_row_weighted_episode_turns": 75.72905525846703,
+      "train_report": {
+        "samples": 43197,
+        "tasks": 164,
+        "success_episodes": 910,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "effective_batch_size": 64,
+        "gpu_count": 8,
+        "train_wall_seconds": 581.5222,
+        "train_gpu_hours": 1.2922715555555555,
+        "train_and_save_seconds": 641.7862870800309,
+        "metrics": {
+          "train_runtime": 581.5222,
+          "train_samples_per_second": 74.283,
+          "train_steps_per_second": 1.161,
+          "total_flos": 9.999639795959071e+17,
+          "train_loss": 0.5457657831686514,
+          "epoch": 1.0
+        },
+        "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1/sft_preflight.json"
+      },
+      "pipeline_cost": {
+        "name": "sft_ec1",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ],
+        "returncode": 0,
+        "wall_seconds": 750.9330189950997,
+        "allocated_GPU_hours": 1.6687400422113328,
+        "completed_utc": "2026-12-03T18:38:20.690850+00:00",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec1.log"
+      }
+    },
+    "2": {
+      "samples": 90589,
+      "tasks": 300,
+      "stats": {
+        "episodes": 3192,
+        "episodes_plain": 3192,
+        "success_plain": 2016,
+        "no_meta": 3,
+        "infra_excluded_episodes": 5,
+        "infra_excluded_success_episodes": 2,
+        "infra_excluded_samples": 145,
+        "capped_rows": 6056,
+        "partially_selected_episodes": 36,
+        "capped_tasks": 36,
+        "selected_success_episodes": 1953,
+        "success_episodes_without_selected_rows": 63,
+        "infra_excluded_groups": 1
+      },
+      "family_rows": {
+        "craft2x2": 24165,
+        "mine": 15669,
+        "craft3x3": 41906,
+        "kill": 4545,
+        "smelt": 4304
+      },
+      "rows_by_generation": {
+        "1": 39603,
+        "2": 50986
+      },
+      "family_shares": {
+        "craft3x3": 0.4625947962776938,
+        "craft2x2": 0.2667542416849728,
+        "mine": 0.17296802039982778,
+        "kill": 0.050171654395125234,
+        "smelt": 0.04751128724238042
+      },
+      "per_task": {
+        "craft_item:writable_book": 482,
+        "mine_block:large_fern": 375,
+        "mine_block:stone_slab": 600,
+        "craft_item:oak_slab": 302,
+        "craft_item:yellow_dye": 229,
+        "craft_item:red_wool": 214,
+        "craft_item:light_weighted_pressure_plate": 177,
+        "craft_item:magma_block": 570,
+        "craft_item:stripped_oak_wood": 494,
+        "mine_block:red_carpet": 157,
+        "craft_item:light_gray_concrete_powder": 265,
+        "mine_block:dark_oak_slab": 600,
+        "craft_item:yellow_stained_glass": 600,
+        "craft_item:heavy_weighted_pressure_plate": 600,
+        "mine_block:acacia_slab": 600,
+        "craft_item:magenta_bed": 600,
+        "craft_item:golden_helmet": 600,
+        "mine_block:andesite": 131,
+        "kill_entity:horse": 538,
+        "craft_item:purpur_block": 312,
+        "craft_item:iron_axe": 177,
+        "mine_block:lime_bed": 186,
+        "craft_item:dark_oak_sign": 526,
+        "craft_item:lime_carpet": 454,
+        "craft_item:light_blue_stained_glass_pane": 600,
+        "craft_item:light_blue_stained_glass": 184,
+        "craft_item:oak_fence_gate": 152,
+        "craft_item:gold_ingot": 244,
+        "craft_item:spruce_wood": 232,
+        "craft_item:bricks": 171,
+        "craft_item:diamond_sword": 490,
+        "craft_item:black_concrete_powder": 363,
+        "craft_item:brick_slab": 305,
+        "craft_item:green_banner": 371,
+        "craft_item:cooked_rabbit": 600,
+        "craft_item:cooked_chicken": 600,
+        "craft_item:polished_diorite_slab": 166,
+        "mine_block:tall_grass": 359,
+        "kill_entity:villager": 600,
+        "mine_block:wall_torch": 401,
+        "mine_block:spruce_door": 600,
+        "craft_item:gray_stained_glass": 370,
+        "craft_item:dark_oak_door": 191,
+        "mine_block:sandstone_stairs": 140,
+        "craft_item:beacon": 489,
+        "craft_item:blast_furnace": 358,
+        "craft_item:mossy_stone_brick_wall": 292,
+        "craft_item:cut_sandstone": 600,
+        "craft_item:green_glazed_terracotta": 382,
+        "craft_item:shulker_box": 142,
+        "craft_item:warped_stairs": 394,
+        "mine_block:red_tulip": 321,
+        "craft_item:magenta_carpet": 600,
+        "craft_item:gray_stained_glass_pane": 600,
+        "craft_item:nether_brick_wall": 370,
+        "mine_block:oak_trapdoor": 130,
+        "craft_item:cut_red_sandstone_slab": 297,
+        "mine_block:white_wool": 342,
+        "craft_item:birch_wood": 334,
+        "mine_block:kelp_plant": 290,
+        "kill_entity:pillager": 600,
+        "craft_item:light_gray_stained_glass": 339,
+        "craft_item:stripped_dark_oak_wood": 600,
+        "craft_item:polished_granite_slab": 104,
+        "craft_item:gray_concrete_powder": 207,
+        "craft_item:oak_door": 113,
+        "craft_item:hopper_minecart": 255,
+        "craft_item:respawn_anchor": 157,
+        "craft_item:leather_helmet": 381,
+        "craft_item:dark_oak_slab": 384,
+        "craft_item:red_stained_glass_pane": 600,
+        "craft_item:stone_pressure_plate": 383,
+        "craft_item:iron_boots": 51,
+        "mine_block:iron_ore": 600,
+        "craft_item:cut_red_sandstone": 554,
+        "craft_item:granite_stairs": 182,
+        "craft_item:birch_pressure_plate": 347,
+        "craft_item:wooden_axe": 186,
+        "craft_item:beehive": 600,
+        "craft_item:pink_banner": 304,
+        "mine_block:sea_pickle": 408,
+        "craft_item:creeper_banner_pattern": 600,
+        "mine_block:jungle_door": 57,
+        "craft_item:orange_terracotta": 234,
+        "craft_item:smooth_stone": 600,
+        "mine_block:dark_oak_leaves": 582,
+        "craft_item:polished_blackstone_brick_slab": 239,
+        "craft_item:red_bed": 600,
+        "craft_item:iron_bars": 191,
+        "mine_block:oak_door": 519,
+        "mine_block:bee_nest": 414,
+        "craft_item:charcoal": 387,
+        "craft_item:green_bed": 356,
+        "craft_item:campfire": 299,
+        "craft_item:jungle_button": 465,
+        "craft_item:diamond_boots": 297,
+        "craft_item:white_bed": 188,
+        "mine_block:coal_ore": 156,
+        "craft_item:pink_wool": 264,
+        "craft_item:cyan_banner": 217,
+        "mine_block:potted_dead_bush": 409,
+        "craft_item:diamond_block": 434,
+        "craft_item:mossy_stone_brick_slab": 567,
+        "craft_item:redstone_torch": 600,
+        "craft_item:enchanting_table": 600,
+        "craft_item:crimson_door": 507,
+        "craft_item:green_concrete_powder": 202,
+        "kill_entity:mooshroom": 600,
+        "kill_entity:bee": 600,
+        "craft_item:lever": 600,
+        "craft_item:dark_prismarine": 41,
+        "craft_item:black_wool": 265,
+        "craft_item:cobblestone_slab": 600,
+        "craft_item:dark_oak_planks": 284,
+        "craft_item:stone_axe": 195,
+        "craft_item:red_nether_brick_wall": 371,
+        "mine_block:oak_stairs": 600,
+        "craft_item:hay_block": 197,
+        "mine_block:rail": 91,
+        "mine_block:campfire": 287,
+        "craft_item:orange_carpet": 482,
+        "mine_block:white_carpet": 419,
+        "mine_block:spruce_leaves": 87,
+        "craft_item:polished_blackstone_pressure_plate": 600,
+        "craft_item:ender_eye": 345,
+        "craft_item:spruce_sign": 287,
+        "mine_block:oak_slab": 69,
+        "craft_item:light_blue_glazed_terracotta": 390,
+        "craft_item:blue_stained_glass_pane": 592,
+        "mine_block:spruce_trapdoor": 446,
+        "mine_block:carrots": 252,
+        "mine_block:smooth_stone": 231,
+        "craft_item:sea_lantern": 243,
+        "kill_entity:salmon": 121,
+        "craft_item:nether_brick_fence": 590,
+        "mine_block:diorite": 192,
+        "craft_item:birch_button": 421,
+        "craft_item:melon": 131,
+        "craft_item:red_carpet": 151,
+        "craft_item:flower_banner_pattern": 526,
+        "craft_item:jukebox": 268,
+        "craft_item:coal_block": 202,
+        "craft_item:blackstone_stairs": 180,
+        "craft_item:stone_bricks": 258,
+        "craft_item:purple_carpet": 230,
+        "craft_item:mossy_cobblestone_wall": 290,
+        "craft_item:shield": 169,
+        "craft_item:compass": 259,
+        "craft_item:black_banner": 552,
+        "craft_item:acacia_trapdoor": 551,
+        "craft_item:gray_dye": 316,
+        "craft_item:diorite_wall": 549,
+        "craft_item:iron_hoe": 398,
+        "craft_item:polished_blackstone": 569,
+        "craft_item:stone_sword": 142,
+        "mine_block:white_glazed_terracotta": 162,
+        "craft_item:bow": 425,
+        "craft_item:lime_wool": 470,
+        "craft_item:jungle_fence_gate": 385,
+        "craft_item:red_sandstone": 600,
+        "craft_item:light_blue_terracotta": 118,
+        "craft_item:yellow_wool": 402,
+        "craft_item:stripped_acacia_wood": 266,
+        "mine_block:torch": 371,
+        "mine_block:mossy_stone_bricks": 316,
+        "craft_item:flint_and_steel": 181,
+        "craft_item:spruce_fence_gate": 386,
+        "craft_item:diorite_slab": 257,
+        "craft_item:oak_button": 266,
+        "craft_item:trapped_chest": 224,
+        "craft_item:cookie": 301,
+        "craft_item:golden_axe": 127,
+        "mine_block:allium": 329,
+        "craft_item:leather": 315,
+        "craft_item:purple_stained_glass": 470,
+        "kill_entity:stray": 232,
+        "craft_item:purple_dye": 372,
+        "craft_item:gray_carpet": 514,
+        "craft_item:black_stained_glass": 600,
+        "craft_item:tnt_minecart": 401,
+        "craft_item:pink_bed": 540,
+        "craft_item:dark_oak_trapdoor": 380,
+        "craft_item:yellow_terracotta": 494,
+        "craft_item:light_gray_carpet": 296,
+        "craft_item:golden_pickaxe": 179,
+        "craft_item:purple_concrete_powder": 47,
+        "craft_item:observer": 162,
+        "craft_item:jungle_fence": 95,
+        "mine_block:yellow_wool": 243,
+        "mine_block:acacia_leaves": 522,
+        "kill_entity:zombie_villager": 171,
+        "craft_item:fishing_rod": 191,
+        "craft_item:birch_slab": 351,
+        "craft_item:spruce_door": 284,
+        "craft_item:cartography_table": 302,
+        "craft_item:green_carpet": 464,
+        "craft_item:yellow_carpet": 330,
+        "craft_item:blue_bed": 204,
+        "craft_item:leather_boots": 557,
+        "craft_item:white_stained_glass_pane": 215,
+        "craft_item:dropper": 545,
+        "craft_item:spruce_button": 210,
+        "craft_item:cracked_polished_blackstone_bricks": 345,
+        "craft_item:iron_trapdoor": 352,
+        "craft_item:red_banner": 401,
+        "craft_item:slime_block": 227,
+        "craft_item:magenta_glazed_terracotta": 600,
+        "craft_item:red_terracotta": 326,
+        "mine_block:diamond_ore": 50,
+        "craft_item:granite_wall": 156,
+        "craft_item:pink_carpet": 199,
+        "craft_item:light_blue_dye": 376,
+        "mine_block:white_stained_glass_pane": 264,
+        "craft_item:brown_stained_glass": 600,
+        "craft_item:gray_bed": 353,
+        "craft_item:white_carpet": 108,
+        "craft_item:jungle_sign": 334,
+        "craft_item:magenta_wool": 600,
+        "craft_item:leather_chestplate": 312,
+        "craft_item:warped_button": 247,
+        "mine_block:cocoa": 135,
+        "craft_item:sandstone": 264,
+        "mine_block:spruce_log": 81,
+        "mine_block:cracked_stone_bricks": 227,
+        "craft_item:acacia_wood": 260,
+        "craft_item:chest_minecart": 225,
+        "craft_item:magenta_stained_glass_pane": 344,
+        "craft_item:target": 212,
+        "kill_entity:bat": 44,
+        "craft_item:bucket": 246,
+        "kill_entity:pufferfish": 103,
+        "craft_item:red_sandstone_stairs": 215,
+        "craft_item:clay": 186,
+        "mine_block:oxeye_daisy": 227,
+        "craft_item:nether_brick": 220,
+        "mine_block:bell": 316,
+        "craft_item:painting": 228,
+        "craft_item:glass_bottle": 227,
+        "craft_item:glass_pane": 110,
+        "craft_item:quartz_bricks": 167,
+        "craft_item:prismarine_wall": 242,
+        "craft_item:warped_hyphae": 275,
+        "craft_item:furnace": 133,
+        "craft_item:orange_concrete_powder": 406,
+        "craft_item:smooth_quartz_stairs": 169,
+        "craft_item:mushroom_stew": 284,
+        "craft_item:green_wool": 231,
+        "craft_item:light_blue_carpet": 108,
+        "craft_item:light_blue_banner": 263,
+        "craft_item:polished_blackstone_wall": 191,
+        "kill_entity:wolf": 167,
+        "kill_entity:silverfish": 131,
+        "craft_item:quartz_block": 229,
+        "craft_item:gray_banner": 220,
+        "craft_item:dark_prismarine_slab": 240,
+        "craft_item:crimson_trapdoor": 123,
+        "craft_item:iron_door": 100,
+        "craft_item:gray_terracotta": 347,
+        "mine_block:stone_brick_stairs": 156,
+        "craft_item:warped_fence": 136,
+        "mine_block:orange_bed": 84,
+        "craft_item:andesite_wall": 109,
+        "mine_block:poppy": 208,
+        "mine_block:spruce_stairs": 91,
+        "craft_item:red_concrete_powder": 225,
+        "mine_block:prismarine_bricks": 133,
+        "kill_entity:sheep": 191,
+        "mine_block:red_mushroom_block": 114,
+        "kill_entity:husk": 251,
+        "craft_item:golden_chestplate": 196,
+        "mine_block:netherrack": 82,
+        "craft_item:andesite": 165,
+        "mine_block:orange_terracotta": 119,
+        "craft_item:orange_wool": 260,
+        "kill_entity:rabbit": 56,
+        "craft_item:light_gray_stained_glass_pane": 280,
+        "craft_item:jungle_pressure_plate": 118,
+        "craft_item:smooth_red_sandstone_stairs": 123,
+        "craft_item:birch_fence_gate": 36,
+        "craft_item:torch": 136,
+        "craft_item:polished_blackstone_stairs": 125,
+        "kill_entity:turtle": 77,
+        "mine_block:stripped_oak_wood": 21,
+        "craft_item:lime_terracotta": 255,
+        "kill_entity:cod": 60,
+        "craft_item:lime_stained_glass": 141,
+        "mine_block:dead_bush": 198,
+        "craft_item:rail": 113,
+        "craft_item:white_concrete_powder": 83,
+        "craft_item:cyan_wool": 91,
+        "mine_block:pumpkin": 42,
+        "mine_block:clay": 70,
+        "craft_item:dried_kelp_block": 158,
+        "craft_item:birch_fence": 71,
+        "craft_item:brown_glazed_terracotta": 180,
+        "craft_item:acacia_sign": 61,
+        "craft_item:crimson_slab": 49,
+        "mine_block:spruce_pressure_plate": 23,
+        "mine_block:sugar_cane": 34,
+        "kill_entity:ghast": 3
+      },
+      "overlap_with_earlier": {
+        "1": 39490
+      },
+      "prior_rows_fraction": 0.4371722836105929,
+      "mean_episode_turns": 47.30875576036866,
+      "mean_row_weighted_episode_turns": 73.7258828334566,
+      "train_report": {
+        "samples": 90589,
+        "tasks": 300,
+        "success_episodes": 1953,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "effective_batch_size": 64,
+        "gpu_count": 8,
+        "train_wall_seconds": 1256.4098,
+        "train_gpu_hours": 2.7920217777777774,
+        "train_and_save_seconds": 1318.2150866619777,
+        "metrics": {
+          "train_runtime": 1256.4098,
+          "train_samples_per_second": 72.101,
+          "train_steps_per_second": 1.126,
+          "total_flos": 2.092674405325865e+18,
+          "train_loss": 0.5252885259082376,
+          "epoch": 0.9996467679265277
+        },
+        "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2/sft_preflight.json"
+      },
+      "pipeline_cost": {
+        "name": "sft_ec2",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ],
+        "returncode": 0,
+        "wall_seconds": 1442.197411686997,
+        "allocated_GPU_hours": 3.2048831370822155,
+        "completed_utc": "2026-12-03T22:50:04.206813+00:00",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec2.log"
+      }
+    },
+    "3": {
+      "samples": 138634,
+      "tasks": 407,
+      "stats": {
+        "episodes": 4792,
+        "episodes_plain": 4792,
+        "success_plain": 3132,
+        "no_meta": 3,
+        "infra_excluded_episodes": 5,
+        "infra_excluded_success_episodes": 2,
+        "infra_excluded_samples": 145,
+        "capped_rows": 13103,
+        "partially_selected_episodes": 75,
+        "capped_tasks": 75,
+        "selected_success_episodes": 2988,
+        "success_episodes_without_selected_rows": 144,
+        "infra_excluded_groups": 1
+      },
+      "family_rows": {
+        "craft2x2": 35566,
+        "craft3x3": 67780,
+        "mine": 21825,
+        "kill": 6167,
+        "smelt": 7296
+      },
+      "rows_by_generation": {
+        "2": 46980,
+        "3": 53196,
+        "1": 38458
+      },
+      "family_shares": {
+        "craft3x3": 0.48891325360301224,
+        "craft2x2": 0.25654601324350446,
+        "mine": 0.1574289135421325,
+        "kill": 0.0444840371048949,
+        "smelt": 0.05262778250645585
+      },
+      "per_task": {
+        "craft_item:purple_carpet": 230,
+        "craft_item:crimson_door": 507,
+        "craft_item:leather_helmet": 381,
+        "craft_item:dark_oak_fence_gate": 447,
+        "craft_item:gray_dye": 316,
+        "craft_item:purpur_block": 312,
+        "mine_block:oak_door": 519,
+        "craft_item:oak_button": 266,
+        "craft_item:red_nether_bricks": 222,
+        "craft_item:black_stained_glass": 600,
+        "mine_block:clay": 70,
+        "craft_item:polished_blackstone": 569,
+        "craft_item:yellow_stained_glass": 600,
+        "craft_item:leather_chestplate": 600,
+        "craft_item:stripped_dark_oak_wood": 600,
+        "craft_item:cyan_dye": 446,
+        "craft_item:green_banner": 371,
+        "craft_item:stripped_acacia_wood": 506,
+        "craft_item:chest_minecart": 483,
+        "craft_item:diamond_boots": 297,
+        "craft_item:sticky_piston": 411,
+        "craft_item:heavy_weighted_pressure_plate": 600,
+        "craft_item:nether_brick_fence": 590,
+        "kill_entity:pillager": 600,
+        "kill_entity:mooshroom": 600,
+        "craft_item:blast_furnace": 600,
+        "craft_item:dark_oak_planks": 600,
+        "mine_block:white_glazed_terracotta": 371,
+        "mine_block:snow": 71,
+        "craft_item:dark_oak_sign": 526,
+        "craft_item:light_weighted_pressure_plate": 446,
+        "craft_item:writable_book": 600,
+        "craft_item:ender_eye": 345,
+        "craft_item:birch_pressure_plate": 544,
+        "craft_item:hopper_minecart": 255,
+        "craft_item:jungle_fence": 95,
+        "craft_item:white_stained_glass_pane": 215,
+        "craft_item:black_stained_glass_pane": 400,
+        "mine_block:obsidian": 600,
+        "craft_item:redstone_torch": 600,
+        "craft_item:dark_oak_trapdoor": 600,
+        "craft_item:white_carpet": 108,
+        "craft_item:black_concrete_powder": 363,
+        "craft_item:iron_axe": 177,
+        "craft_item:red_nether_brick_wall": 371,
+        "craft_item:leather": 525,
+        "craft_item:magenta_stained_glass": 447,
+        "mine_block:coal_ore": 156,
+        "craft_item:cooked_rabbit": 600,
+        "craft_item:pink_wool": 264,
+        "craft_item:yellow_wool": 600,
+        "craft_item:slime_ball": 279,
+        "craft_item:light_blue_dye": 376,
+        "craft_item:yellow_carpet": 600,
+        "mine_block:tall_grass": 359,
+        "craft_item:granite_stairs": 182,
+        "craft_item:daylight_detector": 600,
+        "craft_item:acacia_trapdoor": 600,
+        "craft_item:white_wool": 232,
+        "craft_item:polished_blackstone_wall": 515,
+        "craft_item:smooth_quartz_slab": 421,
+        "craft_item:light_gray_terracotta": 483,
+        "craft_item:gray_stained_glass_pane": 600,
+        "kill_entity:dolphin": 304,
+        "craft_item:light_gray_wool": 182,
+        "kill_entity:sheep": 191,
+        "kill_entity:zombie_villager": 432,
+        "craft_item:creeper_banner_pattern": 600,
+        "craft_item:golden_shovel": 431,
+        "craft_item:light_blue_banner": 263,
+        "craft_item:yellow_terracotta": 600,
+        "craft_item:orange_carpet": 482,
+        "craft_item:light_blue_carpet": 108,
+        "craft_item:blue_bed": 482,
+        "craft_item:jungle_button": 465,
+        "craft_item:tnt": 188,
+        "craft_item:beacon": 489,
+        "craft_item:orange_concrete_powder": 406,
+        "craft_item:jungle_pressure_plate": 118,
+        "mine_block:iron_ore": 600,
+        "craft_item:polished_blackstone_brick_slab": 600,
+        "craft_item:sea_lantern": 243,
+        "mine_block:dark_oak_leaves": 600,
+        "craft_item:coal_block": 202,
+        "craft_item:light_gray_stained_glass": 600,
+        "mine_block:dirt": 327,
+        "craft_item:jungle_stairs": 266,
+        "craft_item:birch_slab": 351,
+        "craft_item:white_glazed_terracotta": 434,
+        "craft_item:pumpkin_pie": 253,
+        "craft_item:lever": 600,
+        "craft_item:painting": 228,
+        "craft_item:purple_glazed_terracotta": 600,
+        "craft_item:dark_oak_door": 355,
+        "craft_item:nether_brick_wall": 370,
+        "craft_item:blue_stained_glass_pane": 592,
+        "craft_item:mossy_cobblestone_slab": 275,
+        "craft_item:warped_hyphae": 600,
+        "mine_block:potted_cactus": 329,
+        "mine_block:bee_nest": 600,
+        "craft_item:leather_boots": 557,
+        "craft_item:quartz_block": 229,
+        "craft_item:lime_terracotta": 255,
+        "craft_item:cooked_chicken": 600,
+        "craft_item:lantern": 140,
+        "craft_item:golden_hoe": 538,
+        "craft_item:crimson_fence": 600,
+        "craft_item:bricks": 171,
+        "craft_item:magenta_terracotta": 472,
+        "craft_item:gray_wool": 402,
+        "craft_item:light_blue_terracotta": 118,
+        "craft_item:red_stained_glass_pane": 600,
+        "craft_item:smooth_red_sandstone_stairs": 459,
+        "craft_item:brown_terracotta": 476,
+        "mine_block:stone_brick_stairs": 458,
+        "craft_item:red_bed": 600,
+        "craft_item:light_gray_carpet": 296,
+        "craft_item:spruce_sign": 600,
+        "craft_item:lodestone": 369,
+        "craft_item:oak_door": 113,
+        "craft_item:acacia_fence_gate": 305,
+        "mine_block:wall_torch": 401,
+        "craft_item:redstone": 283,
+        "craft_item:acacia_pressure_plate": 557,
+        "craft_item:soul_torch": 307,
+        "craft_item:golden_chestplate": 196,
+        "craft_item:mushroom_stew": 284,
+        "craft_item:stonecutter": 453,
+        "craft_item:prismarine_wall": 242,
+        "craft_item:magenta_carpet": 600,
+        "craft_item:gray_banner": 220,
+        "craft_item:magenta_banner": 385,
+        "mine_block:jungle_door": 57,
+        "kill_entity:bee": 600,
+        "craft_item:purple_stained_glass": 470,
+        "craft_item:mossy_stone_brick_slab": 567,
+        "craft_item:green_wool": 450,
+        "mine_block:stone_slab": 600,
+        "craft_item:pink_carpet": 199,
+        "craft_item:stripped_oak_wood": 494,
+        "craft_item:charcoal": 387,
+        "craft_item:white_terracotta": 600,
+        "craft_item:cobblestone_stairs": 139,
+        "craft_item:magenta_concrete_powder": 208,
+        "craft_item:magenta_bed": 600,
+        "craft_item:light_blue_concrete_powder": 319,
+        "craft_item:oak_slab": 600,
+        "craft_item:diamond_sword": 490,
+        "craft_item:cookie": 301,
+        "craft_item:dark_prismarine_slab": 240,
+        "craft_item:light_gray_stained_glass_pane": 280,
+        "craft_item:spruce_door": 363,
+        "craft_item:smooth_quartz_stairs": 169,
+        "craft_item:cracked_polished_blackstone_bricks": 600,
+        "craft_item:diorite_wall": 549,
+        "craft_item:hay_block": 197,
+        "craft_item:lime_wool": 600,
+        "craft_item:bookshelf": 292,
+        "craft_item:pink_stained_glass": 116,
+        "mine_block:bell": 316,
+        "mine_block:white_wool": 342,
+        "craft_item:spruce_button": 410,
+        "craft_item:magenta_wool": 600,
+        "craft_item:orange_wool": 600,
+        "mine_block:smoker": 450,
+        "craft_item:polished_blackstone_stairs": 378,
+        "craft_item:magenta_glazed_terracotta": 600,
+        "mine_block:campfire": 600,
+        "craft_item:spruce_fence_gate": 600,
+        "craft_item:red_sandstone_stairs": 215,
+        "craft_item:purple_wool": 379,
+        "mine_block:diorite": 600,
+        "craft_item:orange_glazed_terracotta": 396,
+        "craft_item:cut_sandstone": 600,
+        "craft_item:blaze_powder": 347,
+        "kill_entity:horse": 538,
+        "craft_item:spectral_arrow": 250,
+        "craft_item:cobblestone_wall": 363,
+        "craft_item:pink_banner": 304,
+        "craft_item:dark_oak_slab": 600,
+        "craft_item:sandstone_stairs": 338,
+        "craft_item:yellow_concrete_powder": 297,
+        "craft_item:magenta_stained_glass_pane": 600,
+        "craft_item:cartography_table": 302,
+        "craft_item:dispenser": 182,
+        "craft_item:cyan_carpet": 600,
+        "mine_block:acacia_leaves": 522,
+        "craft_item:acacia_wood": 564,
+        "mine_block:spruce_trapdoor": 446,
+        "craft_item:cobblestone_slab": 600,
+        "mine_block:oak_stairs": 600,
+        "craft_item:flower_banner_pattern": 526,
+        "craft_item:arrow": 34,
+        "craft_item:gray_stained_glass": 600,
+        "craft_item:golden_helmet": 600,
+        "craft_item:light_gray_concrete_powder": 600,
+        "craft_item:enchanting_table": 600,
+        "craft_item:cut_red_sandstone_slab": 297,
+        "kill_entity:witch": 350,
+        "mine_block:prismarine_bricks": 544,
+        "craft_item:polished_blackstone_pressure_plate": 600,
+        "craft_item:golden_axe": 127,
+        "craft_item:blue_terracotta": 174,
+        "craft_item:jungle_fence_gate": 385,
+        "mine_block:white_carpet": 419,
+        "craft_item:jungle_trapdoor": 441,
+        "craft_item:acacia_planks": 452,
+        "craft_item:magma_block": 570,
+        "craft_item:gray_concrete_powder": 207,
+        "craft_item:crimson_sign": 600,
+        "craft_item:red_sandstone": 600,
+        "kill_entity:pufferfish": 176,
+        "craft_item:dropper": 545,
+        "craft_item:crimson_hyphae": 395,
+        "craft_item:trapped_chest": 224,
+        "mine_block:mossy_stone_bricks": 316,
+        "craft_item:orange_terracotta": 234,
+        "craft_item:brown_glazed_terracotta": 600,
+        "craft_item:diorite_stairs": 165,
+        "craft_item:observer": 162,
+        "craft_item:iron_boots": 51,
+        "craft_item:beehive": 600,
+        "mine_block:spruce_door": 600,
+        "craft_item:warped_slab": 306,
+        "mine_block:sea_pickle": 408,
+        "craft_item:prismarine_slab": 250,
+        "mine_block:allium": 575,
+        "mine_block:yellow_wool": 243,
+        "mine_block:lime_bed": 186,
+        "craft_item:pink_concrete_powder": 316,
+        "kill_entity:parrot": 114,
+        "craft_item:tnt_minecart": 600,
+        "craft_item:compass": 259,
+        "craft_item:nether_brick": 220,
+        "craft_item:black_wool": 265,
+        "mine_block:smooth_stone": 231,
+        "mine_block:carrots": 252,
+        "craft_item:wooden_axe": 186,
+        "mine_block:poppy": 208,
+        "craft_item:iron_hoe": 398,
+        "craft_item:blackstone_stairs": 180,
+        "craft_item:black_carpet": 360,
+        "craft_item:light_blue_stained_glass_pane": 600,
+        "craft_item:smooth_stone": 600,
+        "craft_item:birch_button": 421,
+        "craft_item:black_banner": 552,
+        "craft_item:andesite_wall": 249,
+        "craft_item:stone_pressure_plate": 383,
+        "craft_item:quartz": 600,
+        "craft_item:purple_banner": 200,
+        "craft_item:birch_trapdoor": 416,
+        "craft_item:pink_bed": 540,
+        "craft_item:birch_fence_gate": 36,
+        "mine_block:oak_trapdoor": 526,
+        "mine_block:potted_dead_bush": 409,
+        "craft_item:green_bed": 549,
+        "craft_item:netherite_block": 176,
+        "mine_block:large_fern": 600,
+        "craft_item:wooden_hoe": 260,
+        "craft_item:red_banner": 401,
+        "craft_item:spruce_wood": 232,
+        "craft_item:green_carpet": 464,
+        "craft_item:brown_stained_glass": 600,
+        "craft_item:white_bed": 188,
+        "craft_item:sandstone": 264,
+        "craft_item:cyan_wool": 91,
+        "mine_block:cracked_stone_bricks": 227,
+        "craft_item:warped_stairs": 394,
+        "craft_item:jungle_slab": 600,
+        "craft_item:diorite": 182,
+        "craft_item:iron_block": 244,
+        "mine_block:lily_of_the_valley": 123,
+        "kill_entity:cod": 225,
+        "craft_item:quartz_bricks": 507,
+        "mine_block:white_stained_glass_pane": 264,
+        "craft_item:purple_dye": 372,
+        "craft_item:prismarine_bricks": 365,
+        "craft_item:red_terracotta": 326,
+        "kill_entity:villager": 600,
+        "craft_item:iron_trapdoor": 352,
+        "craft_item:jungle_planks": 179,
+        "mine_block:orange_terracotta": 119,
+        "craft_item:mossy_cobblestone_wall": 290,
+        "craft_item:light_blue_glazed_terracotta": 390,
+        "kill_entity:stray": 529,
+        "craft_item:green_concrete_powder": 202,
+        "craft_item:sandstone_wall": 169,
+        "craft_item:warped_button": 247,
+        "mine_block:oak_fence": 372,
+        "craft_item:gray_carpet": 514,
+        "craft_item:netherite_ingot": 447,
+        "craft_item:gray_bed": 353,
+        "craft_item:crafting_table": 331,
+        "craft_item:crimson_slab": 357,
+        "craft_item:fishing_rod": 191,
+        "craft_item:end_stone_brick_wall": 187,
+        "mine_block:andesite": 131,
+        "mine_block:hay_block": 167,
+        "mine_block:dark_oak_stairs": 225,
+        "craft_item:campfire": 423,
+        "craft_item:emerald_block": 406,
+        "mine_block:oak_slab": 69,
+        "craft_item:birch_door": 377,
+        "craft_item:mossy_stone_brick_wall": 600,
+        "craft_item:lime_carpet": 454,
+        "craft_item:clay": 186,
+        "craft_item:purple_concrete_powder": 47,
+        "mine_block:red_tulip": 591,
+        "craft_item:iron_bars": 191,
+        "craft_item:bone_meal": 221,
+        "craft_item:crimson_trapdoor": 123,
+        "craft_item:end_stone_brick_slab": 170,
+        "craft_item:smooth_red_sandstone": 287,
+        "mine_block:oxeye_daisy": 227,
+        "craft_item:flint_and_steel": 181,
+        "craft_item:diamond_block": 600,
+        "craft_item:cut_red_sandstone": 554,
+        "kill_entity:turtle": 77,
+        "craft_item:polished_diorite_slab": 166,
+        "craft_item:red_wool": 214,
+        "craft_item:light_blue_stained_glass": 184,
+        "craft_item:stone_sword": 142,
+        "craft_item:green_glazed_terracotta": 382,
+        "mine_block:acacia_slab": 600,
+        "kill_entity:salmon": 121,
+        "craft_item:gray_terracotta": 347,
+        "mine_block:kelp": 86,
+        "craft_item:bow": 425,
+        "craft_item:yellow_dye": 418,
+        "craft_item:dark_oak_wood": 242,
+        "kill_entity:silverfish": 131,
+        "mine_block:dark_oak_slab": 600,
+        "kill_entity:husk": 251,
+        "mine_block:red_mushroom_block": 114,
+        "craft_item:stone_axe": 195,
+        "craft_item:shield": 169,
+        "craft_item:wooden_sword": 334,
+        "craft_item:rail": 113,
+        "craft_item:brick_slab": 305,
+        "craft_item:respawn_anchor": 157,
+        "craft_item:fletching_table": 140,
+        "craft_item:granite_wall": 447,
+        "craft_item:andesite": 321,
+        "craft_item:red_concrete_powder": 225,
+        "craft_item:bucket": 246,
+        "craft_item:iron_door": 100,
+        "craft_item:stripped_jungle_wood": 436,
+        "mine_block:netherrack": 82,
+        "craft_item:blue_concrete_powder": 213,
+        "mine_block:farmland": 35,
+        "craft_item:red_stained_glass": 98,
+        "craft_item:oak_fence_gate": 152,
+        "craft_item:jukebox": 268,
+        "mine_block:rail": 157,
+        "craft_item:target": 212,
+        "mine_block:pink_tulip": 129,
+        "mine_block:cocoa": 135,
+        "craft_item:slime_block": 227,
+        "craft_item:diorite_slab": 257,
+        "craft_item:lime_stained_glass": 141,
+        "craft_item:gold_ingot": 244,
+        "craft_item:shears": 190,
+        "kill_entity:bat": 44,
+        "craft_item:fermented_spider_eye": 302,
+        "craft_item:birch_fence": 71,
+        "mine_block:torch": 371,
+        "craft_item:grindstone": 140,
+        "craft_item:stone_bricks": 258,
+        "mine_block:red_carpet": 157,
+        "kill_entity:ghast": 3,
+        "craft_item:acacia_sign": 61,
+        "craft_item:dried_kelp_block": 158,
+        "mine_block:sandstone_stairs": 140,
+        "mine_block:kelp_plant": 290,
+        "mine_block:pumpkin": 42,
+        "craft_item:glass_bottle": 227,
+        "craft_item:birch_wood": 334,
+        "craft_item:red_sandstone_wall": 67,
+        "kill_entity:wolf": 167,
+        "craft_item:golden_pickaxe": 179,
+        "mine_block:spruce_stairs": 91,
+        "mine_block:dead_bush": 198,
+        "craft_item:composter": 149,
+        "mine_block:sugar_cane": 34,
+        "craft_item:polished_granite_slab": 104,
+        "craft_item:melon": 131,
+        "mine_block:orange_bed": 84,
+        "craft_item:jungle_sign": 334,
+        "craft_item:white_concrete_powder": 83,
+        "craft_item:torch": 136,
+        "kill_entity:rabbit": 114,
+        "craft_item:cyan_banner": 217,
+        "craft_item:dark_prismarine": 41,
+        "craft_item:glass_pane": 110,
+        "craft_item:furnace": 133,
+        "craft_item:warped_fence": 136,
+        "craft_item:shulker_box": 142,
+        "mine_block:stripped_oak_wood": 21,
+        "craft_item:red_carpet": 151,
+        "mine_block:spruce_log": 81,
+        "mine_block:spruce_leaves": 87,
+        "mine_block:diamond_ore": 50,
+        "mine_block:blue_orchid": 125,
+        "mine_block:stripped_oak_log": 18,
+        "mine_block:acacia_pressure_plate": 38,
+        "mine_block:spruce_pressure_plate": 34,
+        "craft_item:iron_helmet": 10
+      },
+      "overlap_with_earlier": {
+        "1": 38340,
+        "2": 84869
+      },
+      "prior_rows_fraction": 0.6162846055080283,
+      "mean_episode_turns": 47.518406961178044,
+      "mean_row_weighted_episode_turns": 73.82893085390309,
+      "train_report": {
+        "samples": 138634,
+        "tasks": 407,
+        "success_episodes": 2988,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "effective_batch_size": 64,
+        "gpu_count": 8,
+        "train_wall_seconds": 1944.6623,
+        "train_gpu_hours": 4.321471777777778,
+        "train_and_save_seconds": 2004.1264516119845,
+        "metrics": {
+          "train_runtime": 1944.6623,
+          "train_samples_per_second": 71.289,
+          "train_steps_per_second": 1.114,
+          "total_flos": 3.2011186776299274e+18,
+          "train_loss": 0.49999552871601954,
+          "epoch": 0.9997692130163859
+        },
+        "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3/sft_preflight.json"
+      },
+      "pipeline_cost": {
+        "name": "sft_ec3",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ],
+        "returncode": 0,
+        "wall_seconds": 2162.8081536939135,
+        "allocated_GPU_hours": 4.80624034154203,
+        "completed_utc": "2026-12-04T03:15:53.644708+00:00",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec3.log"
+      }
+    },
+    "4": {
+      "samples": 175819,
+      "tasks": 458,
+      "stats": {
+        "episodes": 6392,
+        "episodes_plain": 6392,
+        "success_plain": 4243,
+        "no_meta": 3,
+        "infra_excluded_episodes": 5,
+        "infra_excluded_success_episodes": 2,
+        "infra_excluded_samples": 145,
+        "capped_rows": 24933,
+        "partially_selected_episodes": 114,
+        "capped_tasks": 114,
+        "selected_success_episodes": 3931,
+        "success_episodes_without_selected_rows": 312,
+        "infra_excluded_groups": 1
+      },
+      "family_rows": {
+        "smelt": 8904,
+        "craft3x3": 89522,
+        "mine": 26382,
+        "craft2x2": 43421,
+        "kill": 7590
+      },
+      "rows_by_generation": {
+        "3": 50902,
+        "4": 47369,
+        "2": 45010,
+        "1": 32538
+      },
+      "family_shares": {
+        "craft3x3": 0.5091713637320199,
+        "craft2x2": 0.24696420750885853,
+        "mine": 0.150052042156991,
+        "kill": 0.043169395799088836,
+        "smelt": 0.050642990803041764
+      },
+      "per_task": {
+        "craft_item:cracked_polished_blackstone_bricks": 600,
+        "craft_item:lime_terracotta": 600,
+        "mine_block:kelp": 157,
+        "craft_item:acacia_button": 512,
+        "craft_item:green_glazed_terracotta": 382,
+        "craft_item:birch_wood": 334,
+        "craft_item:quartz_block": 229,
+        "craft_item:popped_chorus_fruit": 505,
+        "craft_item:gray_terracotta": 600,
+        "mine_block:prismarine_bricks": 544,
+        "craft_item:cyan_carpet": 600,
+        "craft_item:magenta_carpet": 600,
+        "craft_item:jungle_door": 393,
+        "craft_item:acacia_wood": 564,
+        "craft_item:pink_concrete_powder": 316,
+        "craft_item:purpur_block": 514,
+        "craft_item:light_blue_bed": 294,
+        "mine_block:rail": 157,
+        "craft_item:blue_bed": 482,
+        "craft_item:light_blue_stained_glass_pane": 600,
+        "craft_item:iron_block": 406,
+        "mine_block:cracked_stone_bricks": 417,
+        "craft_item:diamond_block": 600,
+        "mine_block:potted_dead_bush": 409,
+        "mine_block:blue_orchid": 125,
+        "craft_item:pumpkin_pie": 470,
+        "craft_item:melon": 131,
+        "craft_item:campfire": 423,
+        "craft_item:purple_dye": 600,
+        "craft_item:crimson_slab": 600,
+        "kill_entity:witch": 350,
+        "kill_entity:dolphin": 435,
+        "craft_item:golden_shovel": 431,
+        "craft_item:stone_pressure_plate": 600,
+        "craft_item:blue_glazed_terracotta": 503,
+        "craft_item:nether_brick_fence": 590,
+        "mine_block:red_tulip": 591,
+        "craft_item:magenta_stained_glass_pane": 600,
+        "mine_block:iron_ore": 600,
+        "craft_item:leather": 525,
+        "craft_item:mossy_stone_brick_wall": 600,
+        "craft_item:birch_slab": 600,
+        "craft_item:stripped_dark_oak_wood": 600,
+        "craft_item:gray_banner": 416,
+        "craft_item:smooth_red_sandstone": 287,
+        "craft_item:rabbit_stew": 311,
+        "craft_item:soul_torch": 600,
+        "craft_item:redstone_torch": 600,
+        "craft_item:light_blue_dye": 376,
+        "craft_item:pink_bed": 600,
+        "craft_item:yellow_terracotta": 600,
+        "craft_item:sticky_piston": 411,
+        "craft_item:polished_blackstone_pressure_plate": 600,
+        "craft_item:cooked_rabbit": 600,
+        "craft_item:acacia_pressure_plate": 557,
+        "craft_item:cobblestone_stairs": 385,
+        "craft_item:mossy_stone_brick_slab": 567,
+        "mine_block:carrots": 252,
+        "craft_item:polished_blackstone_wall": 515,
+        "craft_item:chest_minecart": 600,
+        "craft_item:cyan_wool": 322,
+        "craft_item:jukebox": 460,
+        "craft_item:orange_concrete_powder": 406,
+        "craft_item:blue_stained_glass_pane": 592,
+        "mine_block:kelp_plant": 290,
+        "mine_block:spruce_stairs": 510,
+        "craft_item:crimson_fence": 600,
+        "craft_item:purple_carpet": 230,
+        "craft_item:green_banner": 600,
+        "craft_item:quartz": 600,
+        "craft_item:green_concrete_powder": 600,
+        "mine_block:diorite": 600,
+        "craft_item:brewing_stand": 342,
+        "craft_item:leather_chestplate": 600,
+        "craft_item:dispenser": 182,
+        "craft_item:prismarine_slab": 250,
+        "craft_item:crafting_table": 331,
+        "craft_item:dark_oak_planks": 600,
+        "craft_item:yellow_stained_glass": 600,
+        "craft_item:smooth_sandstone_stairs": 180,
+        "mine_block:tall_grass": 523,
+        "craft_item:gray_stained_glass": 600,
+        "kill_entity:sheep": 329,
+        "craft_item:diorite_stairs": 439,
+        "craft_item:painting": 526,
+        "craft_item:pink_terracotta": 600,
+        "craft_item:white_terracotta": 600,
+        "mine_block:spruce_trapdoor": 600,
+        "craft_item:compass": 259,
+        "craft_item:spectral_arrow": 591,
+        "craft_item:netherite_ingot": 447,
+        "craft_item:magenta_bed": 600,
+        "craft_item:smooth_quartz_slab": 421,
+        "craft_item:torch": 136,
+        "craft_item:red_concrete_powder": 225,
+        "mine_block:spruce_door": 600,
+        "craft_item:polished_diorite_slab": 166,
+        "mine_block:poppy": 345,
+        "craft_item:stripped_jungle_wood": 600,
+        "craft_item:light_gray_concrete_powder": 600,
+        "craft_item:birch_button": 600,
+        "craft_item:polished_blackstone_stairs": 378,
+        "craft_item:magenta_glazed_terracotta": 600,
+        "mine_block:sandstone_stairs": 140,
+        "craft_item:orange_carpet": 482,
+        "craft_item:lime_wool": 600,
+        "craft_item:white_banner": 566,
+        "craft_item:iron_hoe": 398,
+        "craft_item:diorite_slab": 485,
+        "craft_item:glistering_melon_slice": 319,
+        "craft_item:sandstone": 549,
+        "craft_item:creeper_banner_pattern": 600,
+        "craft_item:dark_oak_slab": 600,
+        "craft_item:magenta_concrete_powder": 369,
+        "craft_item:clay": 307,
+        "craft_item:beehive": 600,
+        "mine_block:acacia_leaves": 600,
+        "craft_item:white_stained_glass_pane": 215,
+        "craft_item:polished_blackstone_brick_wall": 204,
+        "craft_item:andesite": 321,
+        "craft_item:spruce_fence_gate": 600,
+        "kill_entity:stray": 600,
+        "craft_item:spruce_slab": 421,
+        "craft_item:light_gray_carpet": 296,
+        "craft_item:white_glazed_terracotta": 434,
+        "mine_block:oak_fence": 600,
+        "craft_item:sugar": 233,
+        "craft_item:stonecutter": 453,
+        "craft_item:spruce_fence": 410,
+        "craft_item:spruce_pressure_plate": 371,
+        "mine_block:clay": 125,
+        "craft_item:purple_stained_glass": 600,
+        "craft_item:golden_helmet": 600,
+        "craft_item:gray_dye": 316,
+        "mine_block:red_mushroom_block": 114,
+        "mine_block:acacia_slab": 600,
+        "craft_item:brown_concrete_powder": 309,
+        "mine_block:white_wool": 342,
+        "craft_item:red_terracotta": 600,
+        "mine_block:oak_trapdoor": 526,
+        "craft_item:yellow_dye": 418,
+        "craft_item:dark_oak_trapdoor": 600,
+        "kill_entity:husk": 251,
+        "craft_item:crimson_hyphae": 395,
+        "craft_item:mossy_cobblestone_slab": 275,
+        "craft_item:smooth_red_sandstone_stairs": 459,
+        "mine_block:lime_bed": 414,
+        "craft_item:light_blue_concrete_powder": 600,
+        "craft_item:bookshelf": 292,
+        "mine_block:obsidian": 600,
+        "craft_item:spruce_sign": 600,
+        "craft_item:iron_trapdoor": 352,
+        "craft_item:spruce_button": 410,
+        "craft_item:writable_book": 600,
+        "craft_item:cut_sandstone": 600,
+        "craft_item:jungle_fence": 600,
+        "craft_item:black_wool": 265,
+        "craft_item:scaffolding": 397,
+        "craft_item:gray_stained_glass_pane": 600,
+        "mine_block:dark_oak_stairs": 225,
+        "craft_item:wooden_sword": 334,
+        "craft_item:glass_bottle": 227,
+        "craft_item:yellow_carpet": 600,
+        "craft_item:red_stained_glass_pane": 600,
+        "craft_item:polished_blackstone": 569,
+        "craft_item:grindstone": 140,
+        "craft_item:golden_hoe": 538,
+        "kill_entity:pillager": 600,
+        "craft_item:jungle_sign": 334,
+        "kill_entity:wolf": 327,
+        "mine_block:oak_door": 519,
+        "mine_block:bell": 497,
+        "craft_item:brown_terracotta": 476,
+        "craft_item:fishing_rod": 191,
+        "mine_block:cyan_bed": 447,
+        "mine_block:stone_brick_stairs": 458,
+        "craft_item:polished_blackstone_brick_slab": 600,
+        "mine_block:crafting_table": 225,
+        "mine_block:white_stained_glass_pane": 382,
+        "craft_item:golden_axe": 127,
+        "mine_block:stone_slab": 600,
+        "craft_item:dark_oak_sign": 526,
+        "craft_item:oak_slab": 600,
+        "craft_item:light_blue_glazed_terracotta": 390,
+        "craft_item:lodestone": 369,
+        "craft_item:jungle_button": 600,
+        "mine_block:oak_stairs": 600,
+        "craft_item:cobblestone_slab": 600,
+        "craft_item:blackstone_stairs": 335,
+        "craft_item:gray_concrete_powder": 369,
+        "mine_block:snow": 139,
+        "craft_item:cooked_salmon": 600,
+        "mine_block:smoker": 450,
+        "craft_item:magma_block": 570,
+        "craft_item:black_stained_glass": 600,
+        "craft_item:black_carpet": 360,
+        "craft_item:warped_button": 437,
+        "craft_item:heavy_weighted_pressure_plate": 600,
+        "craft_item:daylight_detector": 600,
+        "craft_item:light_gray_terracotta": 483,
+        "craft_item:red_sandstone_stairs": 215,
+        "mine_block:dead_bush": 198,
+        "craft_item:cobblestone_wall": 363,
+        "craft_item:stripped_acacia_wood": 506,
+        "kill_entity:zombie_villager": 600,
+        "craft_item:birch_trapdoor": 416,
+        "craft_item:stone_sword": 301,
+        "craft_item:jungle_trapdoor": 600,
+        "craft_item:polished_basalt": 328,
+        "mine_block:yellow_wool": 243,
+        "craft_item:trapped_chest": 224,
+        "craft_item:birch_door": 377,
+        "mine_block:hay_block": 167,
+        "craft_item:golden_chestplate": 382,
+        "craft_item:red_nether_brick_wall": 371,
+        "craft_item:blast_furnace": 600,
+        "craft_item:composter": 149,
+        "craft_item:gray_wool": 402,
+        "craft_item:target": 212,
+        "craft_item:red_nether_bricks": 475,
+        "craft_item:tnt_minecart": 600,
+        "craft_item:smooth_stone": 600,
+        "craft_item:hopper_minecart": 255,
+        "mine_block:large_fern": 600,
+        "craft_item:chiseled_sandstone": 251,
+        "craft_item:shield": 169,
+        "craft_item:blue_wool": 322,
+        "mine_block:sea_pickle": 600,
+        "craft_item:observer": 408,
+        "mine_block:wall_torch": 401,
+        "kill_entity:mooshroom": 600,
+        "mine_block:bee_nest": 600,
+        "craft_item:brown_glazed_terracotta": 600,
+        "craft_item:acacia_fence_gate": 600,
+        "craft_item:bone_meal": 221,
+        "mine_block:torch": 495,
+        "craft_item:slime_block": 492,
+        "craft_item:gold_ingot": 244,
+        "craft_item:warped_fence": 555,
+        "mine_block:spruce_log": 81,
+        "mine_block:potted_cactus": 437,
+        "craft_item:brick_slab": 305,
+        "kill_entity:cod": 225,
+        "craft_item:lever": 600,
+        "craft_item:dark_oak_fence_gate": 600,
+        "mine_block:campfire": 600,
+        "craft_item:hay_block": 197,
+        "craft_item:stone_bricks": 500,
+        "mine_block:dark_oak_leaves": 600,
+        "craft_item:red_banner": 401,
+        "craft_item:warped_hyphae": 600,
+        "mine_block:spruce_fence": 105,
+        "craft_item:respawn_anchor": 402,
+        "craft_item:prismarine": 408,
+        "craft_item:quartz_bricks": 507,
+        "craft_item:magenta_stained_glass": 447,
+        "craft_item:leather_helmet": 381,
+        "craft_item:iron_door": 100,
+        "craft_item:red_bed": 600,
+        "craft_item:end_stone_brick_wall": 249,
+        "craft_item:sandstone_wall": 314,
+        "craft_item:orange_wool": 600,
+        "craft_item:lantern": 140,
+        "craft_item:diamond_sword": 490,
+        "craft_item:magenta_banner": 385,
+        "craft_item:prismarine_wall": 441,
+        "craft_item:red_wool": 214,
+        "craft_item:warped_pressure_plate": 340,
+        "craft_item:nether_brick_wall": 600,
+        "craft_item:orange_terracotta": 378,
+        "mine_block:dirt": 327,
+        "craft_item:jungle_fence_gate": 385,
+        "craft_item:acacia_trapdoor": 600,
+        "craft_item:birch_stairs": 232,
+        "craft_item:yellow_banner": 248,
+        "craft_item:light_weighted_pressure_plate": 446,
+        "craft_item:green_bed": 549,
+        "craft_item:diorite_wall": 549,
+        "craft_item:furnace": 299,
+        "craft_item:beacon": 489,
+        "craft_item:brown_stained_glass": 600,
+        "craft_item:red_sandstone": 600,
+        "mine_block:netherrack": 82,
+        "craft_item:purple_wool": 600,
+        "craft_item:blue_terracotta": 421,
+        "craft_item:birch_pressure_plate": 544,
+        "craft_item:cyan_dye": 446,
+        "kill_entity:villager": 600,
+        "kill_entity:bee": 600,
+        "mine_block:white_carpet": 600,
+        "craft_item:polished_granite": 372,
+        "craft_item:blaze_powder": 347,
+        "craft_item:wooden_hoe": 260,
+        "craft_item:green_carpet": 464,
+        "craft_item:cartography_table": 600,
+        "mine_block:mossy_stone_bricks": 316,
+        "craft_item:yellow_concrete_powder": 297,
+        "craft_item:cyan_stained_glass": 600,
+        "craft_item:coal_block": 202,
+        "mine_block:stripped_oak_wood": 194,
+        "craft_item:black_stained_glass_pane": 400,
+        "kill_entity:silverfish": 432,
+        "craft_item:crimson_stairs": 275,
+        "craft_item:flint_and_steel": 273,
+        "craft_item:dried_kelp_block": 292,
+        "craft_item:lime_carpet": 600,
+        "craft_item:black_concrete_powder": 363,
+        "mine_block:sugar_cane": 34,
+        "craft_item:prismarine_bricks": 365,
+        "craft_item:ender_eye": 345,
+        "craft_item:glass_pane": 346,
+        "craft_item:cooked_chicken": 600,
+        "craft_item:cookie": 301,
+        "craft_item:warped_slab": 306,
+        "craft_item:mossy_cobblestone_wall": 290,
+        "mine_block:terracotta": 245,
+        "craft_item:bow": 425,
+        "craft_item:leather_boots": 557,
+        "kill_entity:horse": 600,
+        "craft_item:dark_oak_wood": 242,
+        "mine_block:coal_ore": 156,
+        "craft_item:cut_red_sandstone": 554,
+        "craft_item:red_nether_brick_slab": 271,
+        "craft_item:white_carpet": 442,
+        "craft_item:pink_banner": 304,
+        "craft_item:yellow_wool": 600,
+        "craft_item:magenta_dye": 288,
+        "craft_item:granite_stairs": 182,
+        "craft_item:green_wool": 450,
+        "craft_item:iron_sword": 396,
+        "craft_item:sandstone_stairs": 533,
+        "craft_item:ender_chest": 229,
+        "craft_item:crimson_trapdoor": 123,
+        "craft_item:cyan_concrete_powder": 212,
+        "craft_item:purple_banner": 497,
+        "craft_item:oak_button": 555,
+        "craft_item:crimson_sign": 600,
+        "craft_item:ladder": 167,
+        "craft_item:diorite": 472,
+        "craft_item:cyan_banner": 217,
+        "craft_item:oak_door": 543,
+        "craft_item:cut_red_sandstone_slab": 297,
+        "craft_item:jungle_slab": 600,
+        "craft_item:redstone": 283,
+        "craft_item:granite_wall": 447,
+        "craft_item:light_blue_banner": 263,
+        "craft_item:leather_horse_armor": 88,
+        "craft_item:dried_kelp": 216,
+        "mine_block:oxeye_daisy": 227,
+        "craft_item:black_banner": 600,
+        "craft_item:pink_stained_glass": 600,
+        "craft_item:fletching_table": 140,
+        "craft_item:crimson_door": 507,
+        "craft_item:warped_stairs": 394,
+        "craft_item:bucket": 430,
+        "craft_item:spruce_door": 363,
+        "craft_item:polished_granite_slab": 273,
+        "kill_entity:bat": 113,
+        "craft_item:acacia_planks": 452,
+        "craft_item:flower_banner_pattern": 526,
+        "craft_item:fermented_spider_eye": 302,
+        "craft_item:light_blue_terracotta": 118,
+        "craft_item:pink_carpet": 199,
+        "craft_item:purple_glazed_terracotta": 600,
+        "craft_item:white_concrete_powder": 83,
+        "mine_block:spruce_pressure_plate": 34,
+        "craft_item:magenta_wool": 600,
+        "kill_entity:salmon": 232,
+        "craft_item:iron_axe": 177,
+        "craft_item:sea_lantern": 243,
+        "craft_item:orange_glazed_terracotta": 396,
+        "craft_item:gray_bed": 353,
+        "craft_item:stone_stairs": 113,
+        "craft_item:light_gray_stained_glass": 600,
+        "mine_block:orange_bed": 193,
+        "craft_item:oak_fence_gate": 152,
+        "craft_item:emerald_block": 406,
+        "craft_item:magenta_terracotta": 472,
+        "craft_item:jungle_stairs": 266,
+        "mine_block:smooth_stone": 231,
+        "craft_item:gray_carpet": 514,
+        "craft_item:light_gray_wool": 182,
+        "craft_item:blue_concrete_powder": 213,
+        "craft_item:slime_ball": 279,
+        "craft_item:dropper": 545,
+        "craft_item:pink_wool": 287,
+        "craft_item:stripped_oak_wood": 494,
+        "craft_item:acacia_sign": 266,
+        "mine_block:dark_oak_slab": 600,
+        "kill_entity:rabbit": 114,
+        "craft_item:blue_carpet": 118,
+        "craft_item:shears": 190,
+        "craft_item:white_wool": 232,
+        "mine_block:spruce_leaves": 87,
+        "craft_item:stone_axe": 195,
+        "craft_item:dark_oak_door": 355,
+        "craft_item:purple_concrete_powder": 362,
+        "craft_item:stone_shovel": 331,
+        "craft_item:smooth_quartz_stairs": 169,
+        "mine_block:pink_tulip": 129,
+        "craft_item:mushroom_stew": 284,
+        "craft_item:dark_prismarine": 359,
+        "mine_block:crying_obsidian": 141,
+        "craft_item:end_stone_brick_slab": 170,
+        "kill_entity:skeleton": 212,
+        "craft_item:spruce_wood": 416,
+        "mine_block:red_carpet": 256,
+        "craft_item:jungle_planks": 179,
+        "mine_block:white_glazed_terracotta": 371,
+        "craft_item:lime_stained_glass": 600,
+        "mine_block:allium": 575,
+        "craft_item:light_blue_carpet": 108,
+        "craft_item:diamond_leggings": 205,
+        "mine_block:diamond_ore": 102,
+        "kill_entity:pufferfish": 176,
+        "craft_item:andesite_wall": 249,
+        "mine_block:azure_bluet": 56,
+        "craft_item:light_blue_stained_glass": 184,
+        "craft_item:shulker_box": 142,
+        "craft_item:red_stained_glass": 98,
+        "craft_item:golden_pickaxe": 179,
+        "craft_item:red_carpet": 151,
+        "craft_item:red_sandstone_wall": 168,
+        "craft_item:clock": 260,
+        "craft_item:nether_brick": 220,
+        "craft_item:enchanting_table": 600,
+        "craft_item:charcoal": 387,
+        "craft_item:wooden_axe": 186,
+        "kill_entity:turtle": 77,
+        "craft_item:netherite_block": 176,
+        "mine_block:farmland": 110,
+        "craft_item:iron_bars": 191,
+        "mine_block:andesite": 131,
+        "craft_item:iron_boots": 51,
+        "craft_item:oak_sign": 237,
+        "craft_item:bricks": 171,
+        "craft_item:white_bed": 188,
+        "kill_entity:parrot": 114,
+        "mine_block:lily_of_the_valley": 123,
+        "craft_item:tnt": 188,
+        "craft_item:birch_fence": 71,
+        "craft_item:arrow": 34,
+        "mine_block:cocoa": 135,
+        "craft_item:jungle_pressure_plate": 118,
+        "craft_item:light_gray_stained_glass_pane": 280,
+        "craft_item:dark_prismarine_slab": 240,
+        "craft_item:diamond_boots": 297,
+        "mine_block:acacia_pressure_plate": 38,
+        "mine_block:jungle_door": 57,
+        "craft_item:birch_fence_gate": 36,
+        "mine_block:oak_slab": 120,
+        "mine_block:stripped_oak_log": 51,
+        "craft_item:rail": 113,
+        "kill_entity:ghast": 3,
+        "mine_block:orange_terracotta": 119,
+        "mine_block:acacia_door": 50,
+        "mine_block:pumpkin": 42,
+        "craft_item:iron_helmet": 10
+      },
+      "overlap_with_earlier": {
+        "1": 32455,
+        "2": 77059,
+        "3": 127343
+      },
+      "prior_rows_fraction": 0.7305808814746985,
+      "mean_episode_turns": 45.944797761383875,
+      "mean_row_weighted_episode_turns": 70.98974513562243,
+      "train_report": {
+        "samples": 175819,
+        "tasks": 458,
+        "success_episodes": 3931,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "effective_batch_size": 64,
+        "gpu_count": 8,
+        "train_wall_seconds": 2528.0887,
+        "train_gpu_hours": 5.617974888888888,
+        "train_and_save_seconds": 2592.1746439280687,
+        "metrics": {
+          "train_runtime": 2528.0887,
+          "train_samples_per_second": 69.546,
+          "train_steps_per_second": 1.087,
+          "total_flos": 4.0574560662401843e+18,
+          "train_loss": 0.47368357040077547,
+          "epoch": 0.999818016378526
+        },
+        "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4/sft_preflight.json"
+      },
+      "pipeline_cost": {
+        "name": "sft_ec4",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ],
+        "returncode": 0,
+        "wall_seconds": 2796.8353833960136,
+        "allocated_GPU_hours": 6.215189740880031,
+        "completed_utc": "2026-12-04T07:56:28.426437+00:00",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec4.log"
+      }
+    }
+  },
+  "sft_total_rows": 448239,
+  "sft_unique_rows": 195337,
+  "sft_exposure_histogram": {
+    "4": 31864,
+    "3": 51062,
+    "1": 57225,
+    "2": 55186
+  },
+  "stage_metrics": {
+    "1": {
+      "e4": {
+        "train_success_rate": 0.5872,
+        "entropy_token_mean": 0.5788,
+        "grad_norm": 4.355519999999999,
+        "traj_positive_credit_fraction": 0.75928,
+        "mean_episode_turns": 88.80648,
+        "real_actor_rows": 4084.08,
+        "real_rollout_rows": 5655.8,
+        "step_seconds": 528.8992400000001,
+        "updates": 25,
+        "entropy_last5": 0.5666
+      },
+      "ec0": {
+        "train_success_rate": 0.58132,
+        "entropy_token_mean": 0.57656,
+        "grad_norm": 3.9896000000000003,
+        "traj_positive_credit_fraction": 0.7381200000000001,
+        "mean_episode_turns": 90.79060000000001,
+        "real_actor_rows": 4096.0,
+        "real_rollout_rows": 5784.0,
+        "step_seconds": 520.12032,
+        "updates": 25,
+        "entropy_last5": 0.5692
+      }
+    },
+    "2": {
+      "e4": {
+        "train_success_rate": 0.65,
+        "entropy_token_mean": 0.55308,
+        "grad_norm": 3.55784,
+        "traj_positive_credit_fraction": 0.7514,
+        "mean_episode_turns": 82.08931999999999,
+        "real_actor_rows": 4030.12,
+        "real_rollout_rows": 5253.72,
+        "step_seconds": 519.1352,
+        "updates": 25,
+        "entropy_last5": 0.5494
+      },
+      "ec0": {
+        "train_success_rate": 0.6818799999999999,
+        "entropy_token_mean": 0.56068,
+        "grad_norm": 3.0677999999999996,
+        "traj_positive_credit_fraction": 0.74264,
+        "mean_episode_turns": 80.27812,
+        "real_actor_rows": 4030.8,
+        "real_rollout_rows": 5137.8,
+        "step_seconds": 494.30215999999996,
+        "updates": 25,
+        "entropy_last5": 0.5564
+      }
+    },
+    "3": {
+      "e4": {
+        "train_success_rate": 0.63692,
+        "entropy_token_mean": 0.5322399999999999,
+        "grad_norm": 4.3196,
+        "traj_positive_credit_fraction": 0.74772,
+        "mean_episode_turns": 84.44,
+        "real_actor_rows": 4096.0,
+        "real_rollout_rows": 5404.16,
+        "step_seconds": 531.3419600000001,
+        "updates": 25,
+        "entropy_last5": 0.5372
+      },
+      "ec0": {
+        "train_success_rate": 0.69756,
+        "entropy_token_mean": 0.5326,
+        "grad_norm": 3.1942000000000004,
+        "traj_positive_credit_fraction": 0.7408800000000001,
+        "mean_episode_turns": 79.80748,
+        "real_actor_rows": 4067.88,
+        "real_rollout_rows": 5107.68,
+        "step_seconds": 494.72568,
+        "updates": 25,
+        "entropy_last5": 0.5406
+      }
+    },
+    "4": {
+      "e4": {
+        "train_success_rate": 0.6700800000000001,
+        "entropy_token_mean": 0.50384,
+        "grad_norm": 3.5249200000000003,
+        "traj_positive_credit_fraction": 0.74308,
+        "mean_episode_turns": 79.78443999999999,
+        "real_actor_rows": 4013.28,
+        "real_rollout_rows": 5106.2,
+        "step_seconds": 528.57184,
+        "updates": 25,
+        "entropy_last5": 0.4772
+      },
+      "ec0": {
+        "train_success_rate": 0.6944000000000001,
+        "entropy_token_mean": 0.51544,
+        "grad_norm": 3.5555600000000003,
+        "traj_positive_credit_fraction": 0.7490000000000001,
+        "mean_episode_turns": 76.47816,
+        "real_actor_rows": 3995.36,
+        "real_rollout_rows": 4894.6,
+        "step_seconds": 494.7104000000001,
+        "updates": 25,
+        "entropy_last5": 0.5028
+      }
+    },
+    "5": {
+      "e4": {
+        "train_success_rate": 0.66376,
+        "entropy_token_mean": 0.50072,
+        "grad_norm": 3.49736,
+        "traj_positive_credit_fraction": 0.73492,
+        "mean_episode_turns": 81.94064,
+        "real_actor_rows": 4061.28,
+        "real_rollout_rows": 5244.2,
+        "step_seconds": 527.8980399999999,
+        "updates": 25,
+        "entropy_last5": 0.46559999999999996
+      },
+      "ec0": {
+        "train_success_rate": 0.743,
+        "entropy_token_mean": 0.519888888888889,
+        "grad_norm": 4.340999999999999,
+        "traj_positive_credit_fraction": 0.727111111111111,
+        "mean_episode_turns": 70.16655555555556,
+        "real_actor_rows": 3938.1111111111113,
+        "real_rollout_rows": 4490.666666666667,
+        "step_seconds": 462.47533333333337,
+        "updates": 9,
+        "entropy_last5": 0.5272
+      }
+    },
+    "6": {
+      "e4": {
+        "train_success_rate": 0.69316,
+        "entropy_token_mean": 0.47564,
+        "grad_norm": 3.1306399999999996,
+        "traj_positive_credit_fraction": 0.7384000000000001,
+        "mean_episode_turns": 77.12436,
+        "real_actor_rows": 3970.2,
+        "real_rollout_rows": 4935.96,
+        "step_seconds": 513.85436,
+        "updates": 25,
+        "entropy_last5": 0.4412
+      }
+    }
+  },
+  "group_outcomes": {
+    "1": {
+      "e4": {
+        "all_failure": 21,
+        "mixed": 152,
+        "all_success": 26,
+        "groups": 199,
+        "all_success_nonconstant_discounted_returns": 26
+      },
+      "ec0": {
+        "all_failure": 18,
+        "mixed": 147,
+        "all_success": 34,
+        "groups": 199,
+        "all_success_nonconstant_discounted_returns": 34
+      }
+    },
+    "2": {
+      "e4": {
+        "all_failure": 16,
+        "mixed": 141,
+        "all_success": 43,
+        "groups": 200,
+        "all_success_nonconstant_discounted_returns": 43
+      },
+      "ec0": {
+        "all_failure": 14,
+        "mixed": 146,
+        "all_success": 40,
+        "groups": 200,
+        "all_success_nonconstant_discounted_returns": 40
+      }
+    },
+    "3": {
+      "e4": {
+        "all_failure": 12,
+        "mixed": 153,
+        "all_success": 35,
+        "groups": 200,
+        "all_success_nonconstant_discounted_returns": 35
+      },
+      "ec0": {
+        "all_failure": 9,
+        "mixed": 141,
+        "all_success": 50,
+        "groups": 200,
+        "all_success_nonconstant_discounted_returns": 50
+      }
+    },
+    "4": {
+      "e4": {
+        "all_failure": 16,
+        "mixed": 137,
+        "all_success": 47,
+        "groups": 200,
+        "all_success_nonconstant_discounted_returns": 47
+      },
+      "ec0": {
+        "all_failure": 18,
+        "mixed": 132,
+        "all_success": 50,
+        "groups": 200,
+        "all_success_nonconstant_discounted_returns": 50
+      }
+    },
+    "5": {
+      "e4": {
+        "all_failure": 4,
+        "mixed": 47,
+        "all_success": 21,
+        "groups": 72,
+        "all_success_nonconstant_discounted_returns": 21
+      },
+      "ec0": {
+        "all_failure": 4,
+        "mixed": 46,
+        "all_success": 22,
+        "groups": 72,
+        "all_success_nonconstant_discounted_returns": 22
+      }
+    }
+  },
+  "behavior": {
+    "craft3x3": {
+      "e4": {
+        "episodes": 2392,
+        "wins": 1633,
+        "fails": 759,
+        "failure_stages": {
+          "2 grid started": 205,
+          "1 station open, nothing placed": 259,
+          "4 grid full / result, not taken": 123,
+          "w wrong station only": 1,
+          "3 grid >=50%": 168,
+          "0 GUI parsed but not a station": 1,
+          "4 grid full / result, not taken (+wrong station)": 1,
+          "0 never opened a GUI": 1
+        },
+        "mean_all_steps": 315.2846989966555,
+        "mean_success_turns": 46.14023270055113,
+        "failure_share_of_decision_rows": 0.6017642519635099,
+        "probes": {
+          "grid_regression": {
+            "all": 0.42391304347826086,
+            "success": 0.31353337415799143,
+            "failure": 0.6613965744400527
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          }
+        }
+      },
+      "ec0": {
+        "episodes": 2392,
+        "wins": 1719,
+        "fails": 673,
+        "failure_stages": {
+          "2 grid started": 185,
+          "1 station open, nothing placed": 224,
+          "3 grid >=50%": 166,
+          "4 grid full / result, not taken": 95,
+          "w wrong station only": 1,
+          "0 GUI parsed but not a station": 1,
+          "3 grid >=50% (+wrong station)": 1
+        },
+        "mean_all_steps": 306.8833612040134,
+        "mean_success_turns": 48.39848749272833,
+        "failure_share_of_decision_rows": 0.5482033375509783,
+        "probes": {
+          "grid_regression": {
+            "all": 0.4188963210702341,
+            "success": 0.3182082606166376,
+            "failure": 0.6760772659732541
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          }
+        }
+      }
+    },
+    "craft2x2": {
+      "e4": {
+        "episodes": 1040,
+        "wins": 735,
+        "fails": 305,
+        "failure_stages": {
+          "3 grid >=50%": 84,
+          "1 station open, nothing placed": 143,
+          "2 grid started": 28,
+          "0 GUI parsed but not a station": 3,
+          "4 grid full / result, not taken": 47
+        },
+        "mean_all_steps": 315.8971153846154,
+        "mean_success_turns": 49.904761904761905,
+        "failure_share_of_decision_rows": 0.555021775788235,
+        "probes": {
+          "grid_regression": {
+            "all": 0.34326923076923077,
+            "success": 0.2598639455782313,
+            "failure": 0.5442622950819672
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          }
+        }
+      },
+      "ec0": {
+        "episodes": 1040,
+        "wins": 775,
+        "fails": 265,
+        "failure_stages": {
+          "1 station open, nothing placed": 144,
+          "3 grid >=50%": 66,
+          "2 grid started": 16,
+          "4 grid full / result, not taken": 35,
+          "0 GUI parsed but not a station": 3,
+          "w wrong station only": 1
+        },
+        "mean_all_steps": 288.80288461538464,
+        "mean_success_turns": 45.98451612903226,
+        "failure_share_of_decision_rows": 0.5272722449196159,
+        "probes": {
+          "grid_regression": {
+            "all": 0.28942307692307695,
+            "success": 0.23483870967741935,
+            "failure": 0.4490566037735849
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          }
+        }
+      }
+    },
+    "mine": {
+      "e4": {
+        "episodes": 976,
+        "wins": 569,
+        "fails": 407,
+        "failure_stages": {
+          "0 never saw target": 241,
+          "3 aimed/attacked, <50% break": 82,
+          "2 in reach, never aimed": 32,
+          "4 >=50% break, not collected": 33,
+          "1 saw, not in reach": 19
+        },
+        "mean_all_steps": 329.8329918032787,
+        "mean_success_turns": 34.54130052724077,
+        "failure_share_of_decision_rows": 0.756468080888184,
+        "probes": {
+          "grid_regression": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.4036885245901639,
+            "success": 0.12478031634446397,
+            "failure": 0.7936117936117936
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.027663934426229508,
+            "success": 0.0,
+            "failure": 0.06633906633906633
+          }
+        }
+      },
+      "ec0": {
+        "episodes": 976,
+        "wins": 583,
+        "fails": 393,
+        "failure_stages": {
+          "3 aimed/attacked, <50% break": 66,
+          "2 in reach, never aimed": 40,
+          "0 never saw target": 234,
+          "1 saw, not in reach": 20,
+          "4 >=50% break, not collected": 33
+        },
+        "mean_all_steps": 329.2325819672131,
+        "mean_success_turns": 37.075471698113205,
+        "failure_share_of_decision_rows": 0.7317073170731707,
+        "probes": {
+          "grid_regression": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.4108606557377049,
+            "success": 0.1234991423670669,
+            "failure": 0.8371501272264631
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.036885245901639344,
+            "success": 0.0,
+            "failure": 0.0916030534351145
+          }
+        }
+      }
+    },
+    "kill": {
+      "e4": {
+        "episodes": 232,
+        "wins": 124,
+        "fails": 108,
+        "failure_stages": {
+          "1 light damage": 36,
+          "2 medium damage": 20,
+          "0 no detected damage": 39,
+          "3 heavy damage, not killed": 13
+        },
+        "mean_all_steps": 359.3448275862069,
+        "mean_success_turns": 37.943548387096776,
+        "failure_share_of_decision_rows": 0.7749342262616599,
+        "probes": {
+          "grid_regression": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.16810344827586207,
+            "success": 0.0,
+            "failure": 0.3611111111111111
+          },
+          "ever_died": {
+            "all": 0.1206896551724138,
+            "success": 0.0,
+            "failure": 0.25925925925925924
+          }
+        }
+      },
+      "ec0": {
+        "episodes": 232,
+        "wins": 142,
+        "fails": 90,
+        "failure_stages": {
+          "0 no detected damage": 44,
+          "1 light damage": 21,
+          "2 medium damage": 15,
+          "3 heavy damage, not killed": 10
+        },
+        "mean_all_steps": 330.6508620689655,
+        "mean_success_turns": 40.46478873239437,
+        "failure_share_of_decision_rows": 0.7014444559908553,
+        "probes": {
+          "grid_regression": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.1896551724137931,
+            "success": 0.0,
+            "failure": 0.4888888888888889
+          },
+          "ever_died": {
+            "all": 0.08620689655172414,
+            "success": 0.0,
+            "failure": 0.2222222222222222
+          }
+        }
+      }
+    },
+    "smelt": {
+      "e4": {
+        "episodes": 160,
+        "wins": 70,
+        "fails": 90,
+        "failure_stages": {
+          "3 fuel in (+wrong station)": 19,
+          "3 fuel in": 6,
+          "2 input in (+wrong station)": 6,
+          "1 furnace open, nothing in": 4,
+          "w wrong station only": 14,
+          "4 loaded (+wrong station)": 11,
+          "4 loaded": 3,
+          "6 result ready, not taken": 18,
+          "6 result ready, not taken (+wrong station)": 3,
+          "2 input in": 2,
+          "5 burning": 3,
+          "5 burning (+wrong station)": 1
+        },
+        "mean_all_steps": 521.0125,
+        "mean_success_turns": 105.14285714285714,
+        "failure_share_of_decision_rows": 0.6471716203259827,
+        "probes": {
+          "grid_regression": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          }
+        }
+      },
+      "ec0": {
+        "episodes": 160,
+        "wins": 99,
+        "fails": 61,
+        "failure_stages": {
+          "4 loaded (+wrong station)": 6,
+          "3 fuel in (+wrong station)": 16,
+          "2 input in (+wrong station)": 3,
+          "w wrong station only": 6,
+          "3 fuel in": 6,
+          "1 furnace open, nothing in": 2,
+          "4 loaded": 6,
+          "6 result ready, not taken": 12,
+          "5 burning": 3,
+          "6 result ready, not taken (+wrong station)": 1
+        },
+        "mean_all_steps": 478.09375,
+        "mean_success_turns": 101.07070707070707,
+        "failure_share_of_decision_rows": 0.47765713092503653,
+        "probes": {
+          "grid_regression": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "target_unseen_gt90pct": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "zero_detected_hit": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          },
+          "ever_died": {
+            "all": 0.0,
+            "success": 0.0,
+            "failure": 0.0
+          }
+        }
+      }
+    }
+  },
+  "paired_both_success_speed": {
+    "craft3x3": {
+      "pairs": 1284,
+      "e4_steps": 174.4228971962617,
+      "ec_steps": 180.81308411214954
+    },
+    "craft2x2": {
+      "pairs": 600,
+      "e4_steps": 194.655,
+      "ec_steps": 178.795
+    },
+    "mine": {
+      "pairs": 463,
+      "e4_steps": 128.76025917926566,
+      "ec_steps": 136.53563714902808
+    },
+    "kill": {
+      "pairs": 101,
+      "e4_steps": 154.44554455445544,
+      "ec_steps": 149.86138613861385
+    },
+    "smelt": {
+      "pairs": 50,
+      "e4_steps": 411.2,
+      "ec_steps": 398.74
+    }
+  },
+  "same_initial_state_sensitivity": {
+    "groups": 599,
+    "tasks": 448,
+    "episodes": 4441,
+    "e4": 0.6518264567930678,
+    "ec": 0.6889617616662692,
+    "delta": 0.037135304873201366,
+    "ci95_task": [
+      0.018623689824961966,
+      0.05618350931977373
+    ],
+    "ci95_round": [
+      0.021511581262939956,
+      0.05319624970188409
+    ],
+    "ci95_group": [
+      0.01969890293346053,
+      0.055350584307178624
+    ],
+    "aggregation": "Equal retained group weight despite varying matching-pair counts; see extra_analysis for episode-weighted sensitivity."
+  },
+  "task_breadth": {
+    "tasks": 449,
+    "better": 186,
+    "worse": 128,
+    "tie": 135,
+    "top10": [
+      {
+        "task": "craft_item:spruce_sign",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.1875,
+        "ec": 0.75,
+        "delta": 0.5625,
+        "net_extra_wins": 9.0
+      },
+      {
+        "task": "craft_item:blast_furnace",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.25,
+        "ec": 0.75,
+        "delta": 0.5,
+        "net_extra_wins": 8.0
+      },
+      {
+        "task": "craft_item:crimson_fence",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.4375,
+        "ec": 0.9375,
+        "delta": 0.5,
+        "net_extra_wins": 8.0
+      },
+      {
+        "task": "craft_item:oak_slab",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.5,
+        "ec": 0.9375,
+        "delta": 0.4375,
+        "net_extra_wins": 7.0
+      },
+      {
+        "task": "craft_item:spruce_fence_gate",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.375,
+        "ec": 0.8125,
+        "delta": 0.4375,
+        "net_extra_wins": 7.0
+      },
+      {
+        "task": "craft_item:cracked_polished_blackstone_bricks",
+        "cat": "smelt",
+        "groups": 2,
+        "e4": 0.125,
+        "ec": 0.5,
+        "delta": 0.375,
+        "net_extra_wins": 6.0
+      },
+      {
+        "task": "craft_item:sandstone_wall",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.4375,
+        "ec": 0.8125,
+        "delta": 0.375,
+        "net_extra_wins": 6.0
+      },
+      {
+        "task": "craft_item:acacia_fence_gate",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.4375,
+        "ec": 0.8125,
+        "delta": 0.375,
+        "net_extra_wins": 6.0
+      },
+      {
+        "task": "craft_item:cooked_chicken",
+        "cat": "smelt",
+        "groups": 2,
+        "e4": 0.6875,
+        "ec": 1.0,
+        "delta": 0.3125,
+        "net_extra_wins": 5.0
+      },
+      {
+        "task": "craft_item:stone_pressure_plate",
+        "cat": "craft2x2",
+        "groups": 2,
+        "e4": 0.3125,
+        "ec": 0.625,
+        "delta": 0.3125,
+        "net_extra_wins": 5.0
+      }
+    ],
+    "bottom10": [
+      {
+        "task": "craft_item:golden_chestplate",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.9375,
+        "ec": 0.6875,
+        "delta": -0.25,
+        "net_extra_wins": -4.0
+      },
+      {
+        "task": "mine_block:red_tulip",
+        "cat": "mine",
+        "groups": 1,
+        "e4": 1.0,
+        "ec": 0.5,
+        "delta": -0.5,
+        "net_extra_wins": -4.0
+      },
+      {
+        "task": "craft_item:purple_wool",
+        "cat": "craft2x2",
+        "groups": 2,
+        "e4": 0.6875,
+        "ec": 0.4375,
+        "delta": -0.25,
+        "net_extra_wins": -4.0
+      },
+      {
+        "task": "craft_item:jungle_trapdoor",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.8125,
+        "ec": 0.5625,
+        "delta": -0.25,
+        "net_extra_wins": -4.0
+      },
+      {
+        "task": "craft_item:blue_stained_glass",
+        "cat": "craft3x3",
+        "groups": 1,
+        "e4": 0.5,
+        "ec": 0.0,
+        "delta": -0.5,
+        "net_extra_wins": -4.0
+      },
+      {
+        "task": "craft_item:lime_stained_glass",
+        "cat": "craft3x3",
+        "groups": 2,
+        "e4": 0.875,
+        "ec": 0.625,
+        "delta": -0.25,
+        "net_extra_wins": -4.0
+      },
+      {
+        "task": "craft_item:blue_carpet",
+        "cat": "craft3x3",
+        "groups": 1,
+        "e4": 0.875,
+        "ec": 0.375,
+        "delta": -0.5,
+        "net_extra_wins": -4.0
+      },
+      {
+        "task": "craft_item:andesite",
+        "cat": "craft2x2",
+        "groups": 2,
+        "e4": 0.625,
+        "ec": 0.25,
+        "delta": -0.375,
+        "net_extra_wins": -6.0
+      },
+      {
+        "task": "mine_block:cyan_bed",
+        "cat": "mine",
+        "groups": 2,
+        "e4": 0.9375,
+        "ec": 0.5625,
+        "delta": -0.375,
+        "net_extra_wins": -6.0
+      },
+      {
+        "task": "mine_block:lily_of_the_valley",
+        "cat": "mine",
+        "groups": 2,
+        "e4": 0.5,
+        "ec": 0.0625,
+        "delta": -0.4375,
+        "net_extra_wins": -7.0
+      }
+    ]
+  },
+  "without_top5_tasks": {
+    "groups": 590,
+    "tasks": 444,
+    "episodes": 4720,
+    "e4": 0.6574152542372881,
+    "ec": 0.6887711864406779,
+    "delta": 0.03135593220338983,
+    "ci95_task": [
+      0.013316026124843474,
+      0.04844389124561638
+    ],
+    "ci95_round": [
+      0.016525023984649823,
+      0.046556122448979595
+    ],
+    "ci95_group": [
+      0.014825211864406778,
+      0.04809322033898305
+    ]
+  },
+  "without_smelt": {
+    "groups": 580,
+    "tasks": 433,
+    "episodes": 4640,
+    "e4": 0.659698275862069,
+    "ec": 0.69375,
+    "delta": 0.03405172413793103,
+    "ci95_task": [
+      0.015489747392470733,
+      0.05196562764120087
+    ],
+    "ci95_round": [
+      0.018621575342465755,
+      0.04965555043873578
+    ],
+    "ci95_group": [
+      0.017241379310344827,
+      0.05086206896551724
+    ]
+  },
+  "revisit_ge40_rounds": {
+    "groups": 110,
+    "tasks": 110,
+    "e4": 0.0625,
+    "ec": 0.15568181818181817,
+    "delta": 0.09318181818181819,
+    "ci95_task": [
+      0.038636363636363635,
+      0.14545454545454545
+    ],
+    "ci95_round": [
+      0.043053385416666666,
+      0.13649576209794262
+    ],
+    "ci95_group": [
+      0.04090909090909091,
+      0.14431818181818182
+    ],
+    "definition": "First-to-last success-rate change per task, with endpoints at least40rounds apart, both before round100."
+  },
+  "validation": {
+    "1": {
+      "before_wins": 36.0,
+      "after_wins": 40.0,
+      "episodes": 64,
+      "ci95_task": [
+        -0.046875,
+        0.171875
+      ]
+    },
+    "2": {
+      "before_wins": 37.0,
+      "after_wins": 39.0,
+      "episodes": 64,
+      "ci95_task": [
+        -0.09375,
+        0.15625
+      ]
+    },
+    "3": {
+      "before_wins": 39.0,
+      "after_wins": 45.0,
+      "episodes": 64,
+      "ci95_task": [
+        -0.03125,
+        0.21875
+      ]
+    },
+    "4": {
+      "before_wins": 46.0,
+      "after_wins": 45.0,
+      "episodes": 64,
+      "ci95_task": [
+        -0.125,
+        0.109375
+      ]
+    },
+    "pooled": {
+      "paired_observations": 256,
+      "unique_tasks": 32,
+      "mean_immediate_gain": 0.04296875,
+      "ci95_task": [
+        -0.0078125,
+        0.09765625
+      ]
+    },
+    "e4_wins_by_checkpoint": [
+      31.0,
+      35.0,
+      36.0,
+      41.0,
+      41.0,
+      43.0,
+      39.0
+    ],
+    "ec_initial_and_pre_sft_wins": {
+      "ec0s1": [
+        29.0,
+        36.0
+      ],
+      "ec0s2": [
+        40.0,
+        37.0
+      ],
+      "ec0s3": [
+        39.0,
+        39.0
+      ],
+      "ec0s4": [
+        45.0,
+        46.0
+      ],
+      "ec0s5": [
+        45.0
+      ]
+    }
+  },
+  "costs": {
+    "e4": {
+      "name": "train_e4",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "e4",
+        "base",
+        "150",
+        "2e-6"
+      ],
+      "returncode": 0,
+      "wall_seconds": 82020.142717854,
+      "allocated_GPU_hours": 182.26698381745334,
+      "completed_utc": "2026-12-03T13:43:47.747944+00:00",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log"
+    },
+    "ec0s1": {
+      "name": "train_ec0s1",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s1",
+        "base",
+        "25",
+        "2e-6"
+      ],
+      "returncode": 0,
+      "wall_seconds": 13910.346981426002,
+      "allocated_GPU_hours": 30.911882180946673,
+      "completed_utc": "2026-12-03T18:21:23.437532+00:00",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s1.log"
+    },
+    "ec0s2": {
+      "name": "train_ec0s2",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s2",
+        "base",
+        "25",
+        "2e-6"
+      ],
+      "returncode": 0,
+      "wall_seconds": 13249.335358912009,
+      "allocated_GPU_hours": 29.44296746424891,
+      "completed_utc": "2026-12-03T22:19:12.108801+00:00",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s2.log"
+    },
+    "ec0s3": {
+      "name": "train_ec0s3",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s3",
+        "base",
+        "25",
+        "2e-6"
+      ],
+      "returncode": 0,
+      "wall_seconds": 13249.853506231913,
+      "allocated_GPU_hours": 29.444118902737586,
+      "completed_utc": "2026-12-04T02:30:55.743084+00:00",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s3.log"
+    },
+    "ec0s4": {
+      "name": "train_ec0s4",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s4",
+        "base",
+        "25",
+        "2e-6"
+      ],
+      "returncode": 0,
+      "wall_seconds": 13222.341940362006,
+      "allocated_GPU_hours": 29.382982089693346,
+      "completed_utc": "2026-12-04T06:56:18.101318+00:00",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s4.log"
+    },
+    "completed_sft_pipeline_hours": 1.9868816577144512,
+    "completed_sft_optimization_hours": 1.7529675,
+    "completed_ec_RL_hours": 14.897743829703314
+  }
+}

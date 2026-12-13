@@ -1,0 +1,35 @@
+{
+  "event": "EC half-run health review",
+  "utc": "2026-12-04T02:42:36.964486+00:00",
+  "phase": "sft_ec3",
+  "completed_RL_updates": 75,
+  "completed_SFT_stages": 2,
+  "current_SFT_stage": 3,
+  "validation_before_after": [
+    [
+      1,
+      36,
+      40
+    ],
+    [
+      2,
+      37,
+      39
+    ],
+    [
+      3,
+      39,
+      null
+    ]
+  ],
+  "first5_entropy": [
+    0.573563015460968,
+    0.5679740190505982,
+    0.527840542793274
+  ],
+  "retained_training_episodes": 4792,
+  "excluded_groups": 1,
+  "data_checks": "Three SFT datasets passed provenance/no-truncation and20 token/pixel equality checks each; max sequence512.",
+  "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261204T024115Z_ec/health_summary.json",
+  "disk_free_TiB": 111.95635223388672
+}

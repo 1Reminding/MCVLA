@@ -1,0 +1,21 @@
+2026-11-24 08:17:01 eval r5 done
+
+=== v1 vs GROW: 1240 paired episodes (baseline 1240, new 1240)
+family    tasks   eps   GROW     v1    diff  95% CI (task cluster)
+craft3x3     45   360  0.681  0.697   +1.7 [  -3.1,   +6.7]
+craft2x2     25   200  0.635  0.735  +10.0 [  +2.5,  +18.5]
+mine         30   240  0.642  0.650   +0.8 [  -4.2,   +5.8]
+kill         20   160  0.388  0.444   +5.6 [  -1.9,  +13.8]
+smelt        35   280  0.293  0.486  +19.3 [ +11.1,  +27.1]
+all         155  1240  0.540  0.614   +7.3 [  +4.1,  +10.6]
+benchmark estimate (weighted by the 811-task pool): GROW 0.628 -> v1 0.672 (+4.4 points)
+
+=== r5 vs GROW: 1240 paired episodes (baseline 1240, new 1240)
+family    tasks   eps   GROW     r5    diff  95% CI (task cluster)
+craft3x3     45   360  0.681  0.803  +12.2 [  +6.4,  +18.6]
+craft2x2     25   200  0.635  0.755  +12.0 [  +4.0,  +19.5]
+mine         30   240  0.642  0.688   +4.6 [  -1.7,  +11.7]
+kill         20   160  0.388  0.469   +8.1 [  +0.6,  +15.6]
+smelt        35   280  0.293  0.400  +10.7 [  +3.2,  +18.2]
+all         155  1240  0.540  0.639   +9.8 [  +6.6,  +13.1]
+benchmark estimate (weighted by the 811-task pool): GROW 0.628 -> r5 0.732 (+10.4 points)

@@ -1,0 +1,137 @@
+[
+ {
+  "task": "craft_item:crafting_table",
+  "success": true,
+  "steps": 173,
+  "env_start_sec": 51.9,
+  "loop_sec": 20.4,
+  "model_calls": 44,
+  "model_sec": 10.3
+ },
+ {
+  "task": "craft_item:crafting_table",
+  "success": true,
+  "steps": 134,
+  "env_start_sec": 49.9,
+  "loop_sec": 15.3,
+  "model_calls": 34,
+  "model_sec": 6.6
+ },
+ {
+  "task": "craft_item:crafting_table",
+  "success": true,
+  "steps": 84,
+  "env_start_sec": 50.1,
+  "loop_sec": 9.3,
+  "model_calls": 21,
+  "model_sec": 4.0
+ },
+ {
+  "task": "craft_item:stick",
+  "success": true,
+  "steps": 96,
+  "env_start_sec": 51.4,
+  "loop_sec": 11.2,
+  "model_calls": 24,
+  "model_sec": 4.6
+ },
+ {
+  "task": "craft_item:stick",
+  "success": true,
+  "steps": 122,
+  "env_start_sec": 49.5,
+  "loop_sec": 12.9,
+  "model_calls": 31,
+  "model_sec": 6.0
+ },
+ {
+  "task": "craft_item:stick",
+  "success": true,
+  "steps": 202,
+  "env_start_sec": 51.2,
+  "loop_sec": 26.8,
+  "model_calls": 51,
+  "model_sec": 9.4
+ },
+ {
+  "task": "craft_item:torch",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 49.1,
+  "loop_sec": 64.1,
+  "model_calls": 150,
+  "model_sec": 28.2
+ },
+ {
+  "task": "craft_item:torch",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.1,
+  "loop_sec": 67.8,
+  "model_calls": 150,
+  "model_sec": 27.9
+ },
+ {
+  "task": "craft_item:torch",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 49.9,
+  "loop_sec": 71.4,
+  "model_calls": 150,
+  "model_sec": 31.4
+ },
+ {
+  "task": "craft_item:chest",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.8,
+  "loop_sec": 67.2,
+  "model_calls": 150,
+  "model_sec": 28.3
+ },
+ {
+  "task": "craft_item:chest",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.6,
+  "loop_sec": 66.3,
+  "model_calls": 150,
+  "model_sec": 28.2
+ },
+ {
+  "task": "craft_item:chest",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 49.7,
+  "loop_sec": 62.5,
+  "model_calls": 150,
+  "model_sec": 26.8
+ },
+ {
+  "task": "craft_item:bread",
+  "success": true,
+  "steps": 53,
+  "env_start_sec": 51.0,
+  "loop_sec": 5.6,
+  "model_calls": 14,
+  "model_sec": 2.6
+ },
+ {
+  "task": "craft_item:bread",
+  "success": true,
+  "steps": 54,
+  "env_start_sec": 49.6,
+  "loop_sec": 5.8,
+  "model_calls": 14,
+  "model_sec": 2.6
+ },
+ {
+  "task": "craft_item:bread",
+  "success": true,
+  "steps": 233,
+  "env_start_sec": 49.9,
+  "loop_sec": 25.8,
+  "model_calls": 59,
+  "model_sec": 11.3
+ }
+]

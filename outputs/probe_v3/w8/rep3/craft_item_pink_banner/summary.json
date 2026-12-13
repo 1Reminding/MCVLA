@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:pink_banner",
+ "success": true,
+ "steps": 342,
+ "env_start_sec": 63.3,
+ "loop_sec": 45.3,
+ "model_calls": 86,
+ "model_sec": 18.6
+}

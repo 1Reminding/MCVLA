@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-07T08:19:16.844719-08:00",
+  "updated_instructions": "docs/claude_notes_20261207.md",
+  "All_ec1_completed": 80,
+  "All_ec1_scheduled": 2394,
+  "All_ec1_invalid": 0,
+  "All_ec1_retries": 0,
+  "All_ec1_invalid_action_calls": 0,
+  "All_first_batch_accepted": true,
+  "followup_phase": "waiting_ec1_All",
+  "automatic_chain": [
+    "ec1 All",
+    "e4b RL150",
+    "e4bF terminal SFT",
+    "both development evaluations",
+    "two-sequence analysis",
+    "e4b All"
+  ],
+  "disk_free_TiB": 159.42,
+  "launch_record": "docs/ec_followup_launch_20261207.md"
+}

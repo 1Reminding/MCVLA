@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:polished_diorite_slab",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 61.2,
+ "loop_sec": 82.2,
+ "model_calls": 150,
+ "model_sec": 31.8
+}

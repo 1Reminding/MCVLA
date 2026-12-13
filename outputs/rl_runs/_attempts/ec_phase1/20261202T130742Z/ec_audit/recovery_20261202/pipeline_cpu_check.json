@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "terminal_gate_cases": 10,
+  "partial_and_large_log_progress": true,
+  "active_disk_guard_GiB": 1200,
+  "death_counter_supported": true
+}

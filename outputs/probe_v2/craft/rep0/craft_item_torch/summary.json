@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:torch",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 49.1,
+ "loop_sec": 64.1,
+ "model_calls": 150,
+ "model_sec": 28.2
+}

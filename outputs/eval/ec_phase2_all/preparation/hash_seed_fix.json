@@ -1,0 +1,1972 @@
+{
+  "utc": "2026-12-07T04:16:58.004754+00:00",
+  "root_cause": "Official mine and kill generators select initial tools/weapons from unordered Python sets. Old CPU preparation omitted PYTHONHASHSEED; runtime already used 0. Reprepared at hash seed 0 and matched every config in a fresh interpreter.",
+  "all_scope_and_trial_seeds_unchanged": true,
+  "changed_expected_config_count": 279,
+  "changed_families": {
+    "mine_block": 132,
+    "kill_entity": 147
+  },
+  "changes": [
+    {
+      "trial_id": "openha606efc6_0002_r0",
+      "task": "mine_block:iron_ore",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0002_r1",
+      "task": "mine_block:iron_ore",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0002_r2",
+      "task": "mine_block:iron_ore",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0003_r0",
+      "task": "mine_block:coal_ore",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0007_r0",
+      "task": "mine_block:diorite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0007_r1",
+      "task": "mine_block:diorite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0007_r2",
+      "task": "mine_block:diorite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0008_r1",
+      "task": "mine_block:andesite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0008_r2",
+      "task": "mine_block:andesite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0009_r0",
+      "task": "mine_block:cobblestone",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0009_r1",
+      "task": "mine_block:cobblestone",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0010_r0",
+      "task": "mine_block:granite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0010_r1",
+      "task": "mine_block:granite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0010_r2",
+      "task": "mine_block:granite",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0011_r0",
+      "task": "mine_block:netherrack",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0011_r1",
+      "task": "mine_block:netherrack",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0011_r2",
+      "task": "mine_block:netherrack",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0012_r0",
+      "task": "mine_block:magma_block",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0012_r1",
+      "task": "mine_block:magma_block",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0012_r2",
+      "task": "mine_block:magma_block",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0013_r0",
+      "task": "mine_block:mossy_stone_bricks_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0013_r1",
+      "task": "mine_block:mossy_stone_bricks_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0013_r2",
+      "task": "mine_block:mossy_stone_bricks_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0014_r0",
+      "task": "mine_block:mossy_stone_bricks",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0014_r1",
+      "task": "mine_block:mossy_stone_bricks",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0014_r2",
+      "task": "mine_block:mossy_stone_bricks",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0015_r0",
+      "task": "mine_block:stone_slab",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0015_r1",
+      "task": "mine_block:stone_slab",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0015_r2",
+      "task": "mine_block:stone_slab",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0016_r0",
+      "task": "mine_block:stone_brick_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0016_r1",
+      "task": "mine_block:stone_brick_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0016_r2",
+      "task": "mine_block:stone_brick_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0017_r0",
+      "task": "mine_block:cracked_stone_bricks",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0017_r1",
+      "task": "mine_block:cracked_stone_bricks",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0017_r2",
+      "task": "mine_block:cracked_stone_bricks",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0018_r0",
+      "task": "mine_block:cracked_stone_bricks_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0018_r1",
+      "task": "mine_block:cracked_stone_bricks_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0018_r2",
+      "task": "mine_block:cracked_stone_bricks_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0033_r0",
+      "task": "mine_block:spruce_log",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0033_r1",
+      "task": "mine_block:spruce_log",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0033_r2",
+      "task": "mine_block:spruce_log",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0034_r0",
+      "task": "mine_block:chest",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0034_r1",
+      "task": "mine_block:chest",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0034_r2",
+      "task": "mine_block:chest",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0035_r0",
+      "task": "mine_block:dirt",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0035_r1",
+      "task": "mine_block:dirt",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0035_r2",
+      "task": "mine_block:dirt",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0036_r0",
+      "task": "mine_block:gravel",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0036_r1",
+      "task": "mine_block:gravel",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0036_r2",
+      "task": "mine_block:gravel",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0037_r0",
+      "task": "mine_block:stripped_oak_wood",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0037_r1",
+      "task": "mine_block:stripped_oak_wood",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0037_r2",
+      "task": "mine_block:stripped_oak_wood",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0038_r0",
+      "task": "mine_block:torch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0038_r1",
+      "task": "mine_block:torch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0038_r2",
+      "task": "mine_block:torch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0039_r0",
+      "task": "mine_block:wall_torch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0039_r1",
+      "task": "mine_block:wall_torch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0039_r2",
+      "task": "mine_block:wall_torch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0040_r0",
+      "task": "mine_block:oak_door",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0040_r1",
+      "task": "mine_block:oak_door",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0040_r2",
+      "task": "mine_block:oak_door",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0041_r0",
+      "task": "mine_block:composter",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0041_r1",
+      "task": "mine_block:composter",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0041_r2",
+      "task": "mine_block:composter",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0042_r0",
+      "task": "mine_block:white_wool",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0042_r1",
+      "task": "mine_block:white_wool",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0042_r2",
+      "task": "mine_block:white_wool",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0043_r0",
+      "task": "mine_block:yellow_wool",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0043_r1",
+      "task": "mine_block:yellow_wool",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0043_r2",
+      "task": "mine_block:yellow_wool",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0044_r0",
+      "task": "mine_block:white_stained_glass_pane",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0044_r1",
+      "task": "mine_block:white_stained_glass_pane",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0044_r2",
+      "task": "mine_block:white_stained_glass_pane",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0045_r0",
+      "task": "mine_block:yellow_stained_glass_pane",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0045_r1",
+      "task": "mine_block:yellow_stained_glass_pane",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0045_r2",
+      "task": "mine_block:yellow_stained_glass_pane",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0046_r0",
+      "task": "mine_block:ladder",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0046_r1",
+      "task": "mine_block:ladder",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0046_r2",
+      "task": "mine_block:ladder",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0047_r0",
+      "task": "mine_block:brewing_stand",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0047_r1",
+      "task": "mine_block:brewing_stand",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0047_r2",
+      "task": "mine_block:brewing_stand",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0049_r0",
+      "task": "mine_block:smooth_stone",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0049_r1",
+      "task": "mine_block:smooth_stone",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0049_r2",
+      "task": "mine_block:smooth_stone",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0050_r0",
+      "task": "mine_block:cauldron",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0050_r1",
+      "task": "mine_block:cauldron",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0050_r2",
+      "task": "mine_block:cauldron",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0051_r0",
+      "task": "mine_block:oak_trapdoor",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0051_r1",
+      "task": "mine_block:oak_trapdoor",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0051_r2",
+      "task": "mine_block:oak_trapdoor",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0054_r0",
+      "task": "mine_block:pumpkin",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0054_r1",
+      "task": "mine_block:pumpkin",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0054_r2",
+      "task": "mine_block:pumpkin",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0061_r0",
+      "task": "mine_block:diamond_ore",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0061_r1",
+      "task": "mine_block:diamond_ore",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0061_r2",
+      "task": "mine_block:diamond_ore",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0088_r0",
+      "task": "mine_block:sand",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0088_r1",
+      "task": "mine_block:sand",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0088_r2",
+      "task": "mine_block:sand",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0141_r0",
+      "task": "mine_block:snow",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0141_r1",
+      "task": "mine_block:snow",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0141_r2",
+      "task": "mine_block:snow",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0143_r0",
+      "task": "mine_block:potted_cactus",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0143_r1",
+      "task": "mine_block:potted_cactus",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0143_r2",
+      "task": "mine_block:potted_cactus",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0144_r0",
+      "task": "mine_block:cyan_bed",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0144_r1",
+      "task": "mine_block:cyan_bed",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0145_r0",
+      "task": "mine_block:potted_dead_bush",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0145_r2",
+      "task": "mine_block:potted_dead_bush",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0146_r0",
+      "task": "mine_block:spruce_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0146_r1",
+      "task": "mine_block:spruce_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0146_r2",
+      "task": "mine_block:spruce_stairs",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0147_r0",
+      "task": "mine_block:blue_bed",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0147_r1",
+      "task": "mine_block:blue_bed",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0147_r2",
+      "task": "mine_block:blue_bed",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0148_r0",
+      "task": "mine_block:spruce_pressure_plate",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0148_r1",
+      "task": "mine_block:spruce_pressure_plate",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0148_r2",
+      "task": "mine_block:spruce_pressure_plate",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0149_r0",
+      "task": "mine_block:spruce_fence",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0149_r1",
+      "task": "mine_block:spruce_fence",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0149_r2",
+      "task": "mine_block:spruce_fence",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0150_r0",
+      "task": "mine_block:spruce_door",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0150_r1",
+      "task": "mine_block:spruce_door",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0150_r2",
+      "task": "mine_block:spruce_door",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0151_r0",
+      "task": "mine_block:spruce_trapdoor",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0151_r1",
+      "task": "mine_block:spruce_trapdoor",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0151_r2",
+      "task": "mine_block:spruce_trapdoor",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0152_r0",
+      "task": "mine_block:campfire",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0152_r1",
+      "task": "mine_block:campfire",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0152_r2",
+      "task": "mine_block:campfire",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0153_r0",
+      "task": "kill_entity:sheep",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0153_r1",
+      "task": "kill_entity:sheep",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0153_r2",
+      "task": "kill_entity:sheep",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0154_r0",
+      "task": "kill_entity:cow",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0154_r1",
+      "task": "kill_entity:cow",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0154_r2",
+      "task": "kill_entity:cow",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0155_r0",
+      "task": "kill_entity:pig",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0155_r1",
+      "task": "kill_entity:pig",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0155_r2",
+      "task": "kill_entity:pig",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0156_r0",
+      "task": "kill_entity:donkey",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0156_r1",
+      "task": "kill_entity:donkey",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0156_r2",
+      "task": "kill_entity:donkey",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0157_r0",
+      "task": "kill_entity:horse",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0157_r1",
+      "task": "kill_entity:horse",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0157_r2",
+      "task": "kill_entity:horse",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0158_r0",
+      "task": "kill_entity:bee",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0158_r1",
+      "task": "kill_entity:bee",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0158_r2",
+      "task": "kill_entity:bee",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0159_r0",
+      "task": "kill_entity:fox",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0159_r1",
+      "task": "kill_entity:fox",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0159_r2",
+      "task": "kill_entity:fox",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0160_r0",
+      "task": "kill_entity:wolf",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0160_r1",
+      "task": "kill_entity:wolf",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0160_r2",
+      "task": "kill_entity:wolf",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0161_r0",
+      "task": "kill_entity:cat",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0161_r1",
+      "task": "kill_entity:cat",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0161_r2",
+      "task": "kill_entity:cat",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0162_r0",
+      "task": "kill_entity:chicken",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0162_r1",
+      "task": "kill_entity:chicken",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0162_r2",
+      "task": "kill_entity:chicken",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0163_r0",
+      "task": "kill_entity:llama",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0163_r1",
+      "task": "kill_entity:llama",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0163_r2",
+      "task": "kill_entity:llama",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0164_r0",
+      "task": "kill_entity:spider",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0164_r1",
+      "task": "kill_entity:spider",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0164_r2",
+      "task": "kill_entity:spider",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0165_r0",
+      "task": "kill_entity:zombie",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0165_r1",
+      "task": "kill_entity:zombie",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0165_r2",
+      "task": "kill_entity:zombie",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0166_r0",
+      "task": "kill_entity:zombie_villager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0166_r1",
+      "task": "kill_entity:zombie_villager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0166_r2",
+      "task": "kill_entity:zombie_villager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0167_r0",
+      "task": "kill_entity:skeleton",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0167_r1",
+      "task": "kill_entity:skeleton",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0167_r2",
+      "task": "kill_entity:skeleton",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0168_r0",
+      "task": "kill_entity:enderman",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0168_r1",
+      "task": "kill_entity:enderman",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0168_r2",
+      "task": "kill_entity:enderman",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0169_r0",
+      "task": "kill_entity:skeleton_horse",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0169_r1",
+      "task": "kill_entity:skeleton_horse",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0169_r2",
+      "task": "kill_entity:skeleton_horse",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0170_r0",
+      "task": "kill_entity:creeper",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0170_r1",
+      "task": "kill_entity:creeper",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0170_r2",
+      "task": "kill_entity:creeper",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0171_r0",
+      "task": "kill_entity:slime",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0171_r1",
+      "task": "kill_entity:slime",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0171_r2",
+      "task": "kill_entity:slime",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0172_r0",
+      "task": "kill_entity:phantom",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0172_r1",
+      "task": "kill_entity:phantom",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0172_r2",
+      "task": "kill_entity:phantom",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0173_r0",
+      "task": "kill_entity:pillager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0173_r1",
+      "task": "kill_entity:pillager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0173_r2",
+      "task": "kill_entity:pillager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0174_r0",
+      "task": "kill_entity:ravager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0174_r1",
+      "task": "kill_entity:ravager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0174_r2",
+      "task": "kill_entity:ravager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0175_r0",
+      "task": "kill_entity:evoker",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0175_r1",
+      "task": "kill_entity:evoker",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0175_r2",
+      "task": "kill_entity:evoker",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0176_r0",
+      "task": "kill_entity:ghast",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0176_r1",
+      "task": "kill_entity:ghast",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0176_r2",
+      "task": "kill_entity:ghast",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0177_r0",
+      "task": "kill_entity:vex",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0177_r1",
+      "task": "kill_entity:vex",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0177_r2",
+      "task": "kill_entity:vex",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0178_r0",
+      "task": "kill_entity:guardian",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0178_r1",
+      "task": "kill_entity:guardian",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0178_r2",
+      "task": "kill_entity:guardian",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0179_r0",
+      "task": "kill_entity:villager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0179_r1",
+      "task": "kill_entity:villager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0179_r2",
+      "task": "kill_entity:villager",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0180_r0",
+      "task": "kill_entity:vindicator",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0180_r1",
+      "task": "kill_entity:vindicator",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0180_r2",
+      "task": "kill_entity:vindicator",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0181_r0",
+      "task": "kill_entity:iron_golem",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0181_r1",
+      "task": "kill_entity:iron_golem",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0181_r2",
+      "task": "kill_entity:iron_golem",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0182_r0",
+      "task": "kill_entity:salmon",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0182_r1",
+      "task": "kill_entity:salmon",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0182_r2",
+      "task": "kill_entity:salmon",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0183_r0",
+      "task": "kill_entity:squid",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0183_r1",
+      "task": "kill_entity:squid",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0183_r2",
+      "task": "kill_entity:squid",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0184_r0",
+      "task": "kill_entity:cod",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0184_r1",
+      "task": "kill_entity:cod",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0184_r2",
+      "task": "kill_entity:cod",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0185_r0",
+      "task": "kill_entity:tropical_fish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0185_r1",
+      "task": "kill_entity:tropical_fish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0185_r2",
+      "task": "kill_entity:tropical_fish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0186_r0",
+      "task": "kill_entity:dolphin",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0186_r1",
+      "task": "kill_entity:dolphin",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0186_r2",
+      "task": "kill_entity:dolphin",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0187_r0",
+      "task": "kill_entity:pufferfish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0187_r1",
+      "task": "kill_entity:pufferfish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0187_r2",
+      "task": "kill_entity:pufferfish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0188_r0",
+      "task": "kill_entity:turtle",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0188_r1",
+      "task": "kill_entity:turtle",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0188_r2",
+      "task": "kill_entity:turtle",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0189_r0",
+      "task": "kill_entity:drowned",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0189_r1",
+      "task": "kill_entity:drowned",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0189_r2",
+      "task": "kill_entity:drowned",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0190_r0",
+      "task": "kill_entity:mooshroom",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0190_r1",
+      "task": "kill_entity:mooshroom",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0190_r2",
+      "task": "kill_entity:mooshroom",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0191_r0",
+      "task": "kill_entity:ocelot",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0191_r1",
+      "task": "kill_entity:ocelot",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0191_r2",
+      "task": "kill_entity:ocelot",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0192_r0",
+      "task": "kill_entity:parrot",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0192_r1",
+      "task": "kill_entity:parrot",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0192_r2",
+      "task": "kill_entity:parrot",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0193_r0",
+      "task": "kill_entity:polar_bear",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0193_r1",
+      "task": "kill_entity:polar_bear",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0193_r2",
+      "task": "kill_entity:polar_bear",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0194_r0",
+      "task": "kill_entity:stray",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0194_r1",
+      "task": "kill_entity:stray",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0194_r2",
+      "task": "kill_entity:stray",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0195_r0",
+      "task": "kill_entity:silverfish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0195_r1",
+      "task": "kill_entity:silverfish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0195_r2",
+      "task": "kill_entity:silverfish",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0196_r0",
+      "task": "kill_entity:bat",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0196_r1",
+      "task": "kill_entity:bat",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0196_r2",
+      "task": "kill_entity:bat",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0197_r0",
+      "task": "kill_entity:cave_spider",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0197_r1",
+      "task": "kill_entity:cave_spider",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0197_r2",
+      "task": "kill_entity:cave_spider",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0198_r0",
+      "task": "kill_entity:husk",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0198_r1",
+      "task": "kill_entity:husk",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0198_r2",
+      "task": "kill_entity:husk",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0199_r0",
+      "task": "kill_entity:rabbit",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0199_r1",
+      "task": "kill_entity:rabbit",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0199_r2",
+      "task": "kill_entity:rabbit",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0200_r0",
+      "task": "kill_entity:witch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0200_r1",
+      "task": "kill_entity:witch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0200_r2",
+      "task": "kill_entity:witch",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0201_r0",
+      "task": "kill_entity:wither",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0201_r1",
+      "task": "kill_entity:wither",
+      "changed_keys": [
+        "callback"
+      ]
+    },
+    {
+      "trial_id": "openha606efc6_0201_r2",
+      "task": "kill_entity:wither",
+      "changed_keys": [
+        "callback"
+      ]
+    }
+  ],
+  "frozen_phase1_sources_verified": true,
+  "cpu_acceptance": {
+    "python_hash_seed": 0,
+    "matched_configurations": 2394,
+    "fresh_process": true
+  },
+  "old_attempt": "outputs/eval/ec_phase2_all/_attempts/startup_20261207T040305Z"
+}

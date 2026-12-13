@@ -1,0 +1,4043 @@
+[
+  {
+    "task": "craft_item:spruce_sign",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.1875,
+    "ec": 0.75,
+    "delta": 0.5625,
+    "net_extra_wins": 9.0
+  },
+  {
+    "task": "craft_item:blast_furnace",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.75,
+    "delta": 0.5,
+    "net_extra_wins": 8.0
+  },
+  {
+    "task": "craft_item:crimson_fence",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.9375,
+    "delta": 0.5,
+    "net_extra_wins": 8.0
+  },
+  {
+    "task": "craft_item:oak_slab",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.9375,
+    "delta": 0.4375,
+    "net_extra_wins": 7.0
+  },
+  {
+    "task": "craft_item:spruce_fence_gate",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.375,
+    "ec": 0.8125,
+    "delta": 0.4375,
+    "net_extra_wins": 7.0
+  },
+  {
+    "task": "craft_item:cracked_polished_blackstone_bricks",
+    "cat": "smelt",
+    "groups": 2,
+    "e4": 0.125,
+    "ec": 0.5,
+    "delta": 0.375,
+    "net_extra_wins": 6.0
+  },
+  {
+    "task": "craft_item:sandstone_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.8125,
+    "delta": 0.375,
+    "net_extra_wins": 6.0
+  },
+  {
+    "task": "craft_item:acacia_fence_gate",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.8125,
+    "delta": 0.375,
+    "net_extra_wins": 6.0
+  },
+  {
+    "task": "craft_item:cooked_chicken",
+    "cat": "smelt",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 1.0,
+    "delta": 0.3125,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "craft_item:stone_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.3125,
+    "ec": 0.625,
+    "delta": 0.3125,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "mine_block:acacia_leaves",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 1.0,
+    "delta": 0.3125,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "mine_block:allium",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.875,
+    "delta": 0.3125,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "craft_item:daylight_detector",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.375,
+    "ec": 0.6875,
+    "delta": 0.3125,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "craft_item:crimson_sign",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.875,
+    "delta": 0.3125,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "craft_item:yellow_wool",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.75,
+    "delta": 0.3125,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "craft_item:light_gray_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.875,
+    "delta": 0.625,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "craft_item:popped_chorus_fruit",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.625,
+    "delta": 0.625,
+    "net_extra_wins": 5.0
+  },
+  {
+    "task": "kill_entity:bee",
+    "cat": "kill",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.8125,
+    "delta": 0.25,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:dark_oak_slab",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "mine_block:dark_oak_leaves",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:birch_button",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 1.0,
+    "delta": 0.25,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "mine_block:stone_brick_stairs",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 1.0,
+    "delta": 0.5,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:prismarine_bricks",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:white_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 1.0,
+    "delta": 0.5,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:spruce_fence",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.875,
+    "delta": 0.5,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "mine_block:acacia_slab",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:gray_terracotta",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.8125,
+    "delta": 0.25,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:warped_fence",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 1.0,
+    "delta": 0.5,
+    "net_extra_wins": 4.0
+  },
+  {
+    "task": "craft_item:yellow_carpet",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.9375,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "kill_entity:mooshroom",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 1.0,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "mine_block:dark_oak_slab",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.75,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:brown_stained_glass",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.625,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:black_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.625,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:light_gray_stained_glass_pane",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.75,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:light_gray_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.75,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:green_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.625,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:mossy_stone_brick_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.6875,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:glass_bottle",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 1.0,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:spruce_wood",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.75,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:polished_blackstone_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.625,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:lever",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 1.0,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:smooth_red_sandstone",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.375,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:brown_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.75,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:grindstone",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.625,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:purple_banner",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 1.0,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "kill_entity:stray",
+    "cat": "kill",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.9375,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:white_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.875,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:gray_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.5,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:orange_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.75,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:birch_door",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.1875,
+    "ec": 0.375,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:gray_stained_glass",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.75,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:fermented_spider_eye",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 1.0,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:light_weighted_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 1.0,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "mine_block:kelp",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.0625,
+    "ec": 0.25,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "mine_block:potted_cactus",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.3125,
+    "ec": 0.5,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:polished_granite",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.9375,
+    "delta": 0.1875,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "mine_block:cracked_stone_bricks",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.875,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:spruce_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.875,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:cartography_table",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 1.0,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:chiseled_sandstone",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 1.0,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:blue_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.5,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:observer",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.5,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "craft_item:dark_prismarine",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.625,
+    "delta": 0.375,
+    "net_extra_wins": 3.0
+  },
+  {
+    "task": "mine_block:coal_ore",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 1.0,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:stripped_acacia_wood",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.8125,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:cut_red_sandstone_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:magenta_carpet",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.8125,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:white_carpet",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:dark_oak_sign",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.375,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:green_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.5,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:purple_stained_glass",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.6875,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:light_gray_carpet",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:gray_stained_glass_pane",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.8125,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:jukebox",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.6875,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:ender_eye",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:green_wool",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.375,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:magenta_wool",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:bee_nest",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:birch_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.8125,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:kelp_plant",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:birch_fence",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.375,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:red_nether_brick_wall",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:blue_bed",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:warped_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:quartz",
+    "cat": "smelt",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.5625,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:stripped_jungle_wood",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:spectral_arrow",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.8125,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:writable_book",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:iron_block",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "kill_entity:witch",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.75,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:dark_oak_wood",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:golden_hoe",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 1.0,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:pink_stained_glass",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.625,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:red_nether_bricks",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.6875,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:white_glazed_terracotta",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.5,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:acacia_wood",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "kill_entity:cod",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:dark_oak_fence_gate",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.6875,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:pink_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:blue_orchid",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 1.0,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "kill_entity:dolphin",
+    "cat": "kill",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.375,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:golden_shovel",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 1.0,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:smooth_sandstone_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 1.0,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:blue_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.75,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:iron_sword",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:acacia_button",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.9375,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:birch_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.75,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:pink_terracotta",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:birch_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.875,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:red_carpet",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.75,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:crying_obsidian",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.25,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:brown_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.75,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:warped_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:gray_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:leather_horse_armor",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.25,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "kill_entity:bat",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.5,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "kill_entity:silverfish",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.625,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:spruce_trapdoor",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 1.0,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "craft_item:oak_door",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.75,
+    "delta": 0.25,
+    "net_extra_wins": 2.0
+  },
+  {
+    "task": "mine_block:wall_torch",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:beehive",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.625,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:oak_stairs",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.625,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:black_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.5,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:brick_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:painting",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 1.0,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:stripped_dark_oak_wood",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.8125,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:stone_bricks",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.875,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:orange_carpet",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.875,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:black_banner",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.9375,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:torch",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.625,
+    "ec": 0.6875,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:polished_blackstone_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:oak_trapdoor",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.5,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:jungle_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.375,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:gray_carpet",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:flower_banner_pattern",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:compass",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.625,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:red_banner",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:cocoa",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:jungle_fence_gate",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:cookie",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "kill_entity:turtle",
+    "cat": "kill",
+    "groups": 2,
+    "e4": 0.0,
+    "ec": 0.0625,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:pink_carpet",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.375,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:white_wool",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.25,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:spruce_stairs",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.4375,
+    "ec": 0.5,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:spruce_button",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.9375,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:andesite",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.25,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:coal_block",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:birch_wood",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:magenta_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:blackstone_stairs",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.9375,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:nether_brick_fence",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:purple_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:blaze_powder",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:mossy_cobblestone_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:warped_hyphae",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:oak_slab",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.0,
+    "ec": 0.0625,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:smooth_red_sandstone_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:oak_fence",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.625,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:magenta_banner",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:dark_oak_door",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:end_stone_brick_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:warped_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.5,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:chest_minecart",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 1.0,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:slime_ball",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:fletching_table",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.625,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:birch_trapdoor",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:redstone",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:light_blue_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.75,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:brown_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:acacia_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.5625,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:dirt",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:sandstone_stairs",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.875,
+    "delta": 0.0625,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:polished_blackstone_brick_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:netherite_ingot",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:acacia_pressure_plate",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.375,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "kill_entity:horse",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:acacia_sign",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.5,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:lime_carpet",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:cooked_salmon",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.875,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:light_blue_bed",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:jungle_door",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.75,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:crafting_table",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "mine_block:terracotta",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:white_carpet",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:smooth_stone",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.625,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:slime_block",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 1.0,
+    "delta": 0.125,
+    "net_extra_wins": 1.0
+  },
+  {
+    "task": "craft_item:bowl",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:fire_charge",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:oak_button",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:yellow_terracotta",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.5,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:red_stained_glass_pane",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:hopper_minecart",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:ghast",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:blue_stained_glass_pane",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:spruce_pressure_plate",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.25,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:stripped_oak_wood",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.25,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:mossy_stone_brick_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:oak_door",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:enchanting_table",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.625,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:cooked_rabbit",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.625,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:chiseled_quartz_block",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:sugar_cane",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:glass",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:red_sandstone",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:cobblestone",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:red_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.25,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:oxeye_daisy",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:leather_helmet",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.8125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:beacon",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:poppy",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:leather",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.8125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:shulker_box",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:purpur_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:hay_block",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:oak_boat",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:stone_axe",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:lectern",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:granite_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.625,
+    "ec": 0.625,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:pumpkin",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:gold_ingot",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:iron_ore",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:creeper_banner_pattern",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:wooden_axe",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:sea_lantern",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:andesite_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:cyan_banner",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:cobblestone_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:dark_oak_planks",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.9375,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:cut_sandstone",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:cracked_stone_bricks_stairs",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:sand_slab",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:activator_rail",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:dropper",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.8125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:gray_dye",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:diorite",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.9375,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:diamond_ore",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:diorite_slab",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.8125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:grindstone",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:stone_slab",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:mossy_cobblestone_wall",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:piston",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:bucket",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:emerald_block",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:cyan_dye",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:red_stained_glass",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.375,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:composter",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:rail",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:white_terracotta",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:zombie_villager",
+    "cat": "kill",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:cyan_carpet",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:powered_rail",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:netherite_block",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:diorite_stairs",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.9375,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:pink_tulip",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:mossy_stone_bricks",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:sticky_piston",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:pumpkin_pie",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.8125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:smooth_quartz_slab",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:large_fern",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.5,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:end_stone_brick_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:jungle_planks",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:bookshelf",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:lantern",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:magenta_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:white_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.25,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:cat",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:red_sandstone_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.3125,
+    "ec": 0.3125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:parrot",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:crafting_table",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:yellow_terracotta",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:chiseled_red_sandstone",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:bone_meal",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:jungle_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:wooden_sword",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:hay_block",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:white_bed",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:soul_torch",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:crimson_hyphae",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:wooden_hoe",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:yellow_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:snow",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:dispenser",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:salmon",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:scaffolding",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:rabbit_stew",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.625,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:mossy_stone_bricks_stairs",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:light_blue_terracotta",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:dried_kelp",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:green_bed",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:wolf",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:diamond_leggings",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:gray_banner",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:glass_pane",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:gold_ore",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:acacia_boat",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:lilac",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:flint_and_steel",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.25,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:yellow_glazed_terracotta",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:skeleton",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:polished_granite_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:brewing_stand",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:yellow_banner",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:jungle_fence",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.75,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:cyan_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.625,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:tripwire_hook",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:stone_brick_slab",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:pink_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.125,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:crimson_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:stone_shovel",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:chest",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:magenta_dye",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:dried_kelp_block",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "mine_block:acacia_door",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:ladder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:sandstone",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:stone_sword",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:sheep",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 1.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:purpur_block",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.875,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:clay",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.5,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "kill_entity:ravager",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:chiseled_polished_blackstone",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.0,
+    "ec": 0.0,
+    "delta": 0.0,
+    "net_extra_wins": 0.0
+  },
+  {
+    "task": "craft_item:warped_button",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.8125,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:dark_prismarine_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:black_stained_glass",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:quartz_block",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:pink_bed",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 0.9375,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:mossy_stone_bricks",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:golden_axe",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "kill_entity:pufferfish",
+    "cat": "kill",
+    "groups": 2,
+    "e4": 0.375,
+    "ec": 0.3125,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:green_carpet",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.5,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:leather_boots",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:bell",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:bow",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:lime_wool",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.4375,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:lime_bed",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:carrots",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:cut_sandstone",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "kill_entity:husk",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:leather_chestplate",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 0.9375,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:dark_oak_trapdoor",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.75,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:purple_carpet",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:crimson_trapdoor",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.375,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:fishing_rod",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:sandstone_stairs",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.25,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:magenta_bed",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:green_banner",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 0.9375,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:crimson_door",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:magma_block",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:clay",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 0.9375,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:iron_axe",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:smoker",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.75,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:prismarine_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:black_stained_glass_pane",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:orange_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.5,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:jungle_slab",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.6875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:light_gray_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.25,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:yellow_dye",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:arrow",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.125,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:crimson_slab",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.6875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:obsidian",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:magenta_stained_glass",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "kill_entity:rabbit",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.375,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:blue_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.25,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:dark_oak_stairs",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:lodestone",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.5,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:acacia_planks",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:spruce_door",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.375,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:shears",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:cobblestone_wall",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:iron_helmet",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.125,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:purple_dye",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:prismarine",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:flower_pot",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.0,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:glistering_melon_slice",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:respawn_anchor",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:white_banner",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.875,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:tall_grass",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:spruce_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:stone_stairs",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:clock",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:red_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.5,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:oak_sign",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:sugar",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:spruce_fence",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.125,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:purple_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.5,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:sea_pickle",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.75,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:prismarine_wall",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "kill_entity:vex",
+    "cat": "kill",
+    "groups": 1,
+    "e4": 0.125,
+    "ec": 0.0,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:jungle_button",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 0.9375,
+    "delta": -0.0625,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "mine_block:orange_bed",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -1.0
+  },
+  {
+    "task": "craft_item:heavy_weighted_pressure_plate",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:magenta_stained_glass_pane",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.6875,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:light_blue_glazed_terracotta",
+    "cat": "smelt",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:redstone_torch",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.75,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:jungle_sign",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.375,
+    "ec": 0.125,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:diamond_boots",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:diorite_wall",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.375,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:polished_blackstone_stairs",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.6875,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:shield",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.75,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:target",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:yellow_stained_glass",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:campfire",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:black_carpet",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "mine_block:prismarine_bricks",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.75,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:cobblestone_stairs",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 0.875,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:tnt",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.75,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "mine_block:stripped_oak_log",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.25,
+    "ec": 0.125,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "mine_block:campfire",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.625,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:diorite",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.625,
+    "delta": -0.125,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "mine_block:stone_pressure_plate",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.25,
+    "ec": 0.0,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:lime_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.75,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:polished_blackstone_brick_wall",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.75,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:orange_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:ender_chest",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.75,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:furnace",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.375,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:cyan_wool",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -2.0
+  },
+  {
+    "task": "craft_item:golden_helmet",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.6875,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:light_blue_terracotta",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.25,
+    "delta": -0.375,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "mine_block:red_mushroom_block",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.5,
+    "delta": -0.375,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:tnt_minecart",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.75,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:orange_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.5,
+    "delta": -0.375,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:diamond_block",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.6875,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:green_bed",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 1.0,
+    "ec": 0.8125,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:blue_terracotta",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.375,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:magenta_concrete_powder",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.5,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:acacia_trapdoor",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.75,
+    "ec": 0.375,
+    "delta": -0.375,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:stonecutter",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.3125,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "mine_block:farmland",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.5625,
+    "ec": 0.375,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:red_nether_brick_slab",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.625,
+    "delta": -0.375,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "mine_block:azure_bluet",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.625,
+    "delta": -0.375,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:cyan_stained_glass",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.5,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:polished_basalt",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.75,
+    "delta": -0.1875,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:nether_brick_wall",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.5,
+    "delta": -0.375,
+    "net_extra_wins": -3.0
+  },
+  {
+    "task": "craft_item:iron_boots",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.375,
+    "delta": -0.5,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:quartz_bricks",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.625,
+    "delta": -0.25,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:light_gray_stained_glass",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "mine_block:white_stained_glass_pane",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.75,
+    "ec": 0.5,
+    "delta": -0.25,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:light_blue_carpet",
+    "cat": "craft2x2",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.5,
+    "delta": -0.5,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:birch_fence_gate",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.625,
+    "ec": 0.125,
+    "delta": -0.5,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:golden_chestplate",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.6875,
+    "delta": -0.25,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "mine_block:red_tulip",
+    "cat": "mine",
+    "groups": 1,
+    "e4": 1.0,
+    "ec": 0.5,
+    "delta": -0.5,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:purple_wool",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.6875,
+    "ec": 0.4375,
+    "delta": -0.25,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:jungle_trapdoor",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.8125,
+    "ec": 0.5625,
+    "delta": -0.25,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:blue_stained_glass",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.5,
+    "ec": 0.0,
+    "delta": -0.5,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:lime_stained_glass",
+    "cat": "craft3x3",
+    "groups": 2,
+    "e4": 0.875,
+    "ec": 0.625,
+    "delta": -0.25,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:blue_carpet",
+    "cat": "craft3x3",
+    "groups": 1,
+    "e4": 0.875,
+    "ec": 0.375,
+    "delta": -0.5,
+    "net_extra_wins": -4.0
+  },
+  {
+    "task": "craft_item:andesite",
+    "cat": "craft2x2",
+    "groups": 2,
+    "e4": 0.625,
+    "ec": 0.25,
+    "delta": -0.375,
+    "net_extra_wins": -6.0
+  },
+  {
+    "task": "mine_block:cyan_bed",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.9375,
+    "ec": 0.5625,
+    "delta": -0.375,
+    "net_extra_wins": -6.0
+  },
+  {
+    "task": "mine_block:lily_of_the_valley",
+    "cat": "mine",
+    "groups": 2,
+    "e4": 0.5,
+    "ec": 0.0625,
+    "delta": -0.4375,
+    "net_extra_wins": -7.0
+  }
+]

@@ -1,0 +1,840 @@
+{
+  "observed_utc": "2026-12-01T08:03:57.303070+00:00",
+  "method": "Read-only project-level disk overview. Personal tree fully measured with gdu without following directory symlinks; previously measured MCVLA added back. Shared directories have partial large-file lower bounds, NOT full totals or a complete ranking.",
+  "files_deleted": false,
+  "personal_root": "/mnt/liyang/xingqinghua",
+  "personal_total_bytes": 7194952748032,
+  "personal_projects": [
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/V2A",
+      "allocated_bytes": 4144120720896
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA",
+      "allocated_bytes": 1342409831936
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.git",
+      "allocated_bytes": 951836174336
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/proofagent",
+      "allocated_bytes": 264655495168
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/ACL27ST",
+      "allocated_bytes": 191236103680
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/agentmem2",
+      "allocated_bytes": 155383612928
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/agentmemory",
+      "allocated_bytes": 75448725504
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/ICML",
+      "allocated_bytes": 31900094976
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/evo_cache",
+      "allocated_bytes": 21694012928
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/agent_epistasis",
+      "allocated_bytes": 5340631040
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/xingqinghua.tar.gz",
+      "allocated_bytes": 3551444992
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/skillsbench",
+      "allocated_bytes": 3172033024
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/uv",
+      "allocated_bytes": 1749246976
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/skill-economy-benchmark.zip",
+      "allocated_bytes": 644104192
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/Skills-benchmark",
+      "allocated_bytes": 616390656
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/codex_backup",
+      "allocated_bytes": 611316224
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/evo_ready",
+      "allocated_bytes": 199518720
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/ToolMaze",
+      "allocated_bytes": 132346880
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/mini_train_loop.log",
+      "allocated_bytes": 113033216
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/agentskill",
+      "allocated_bytes": 93259264
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/evo_voi",
+      "allocated_bytes": 18122240
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/agentskillRSI",
+      "allocated_bytes": 17992192
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_natural_load.log",
+      "allocated_bytes": 5898240
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/logs",
+      "allocated_bytes": 1703936
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_natural_infer.log",
+      "allocated_bytes": 851968
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/__pycache__",
+      "allocated_bytes": 32768
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_natural_load.py",
+      "allocated_bytes": 24576
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/mini_train_loop.py",
+      "allocated_bytes": 8192
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_natural_load.py.orig",
+      "allocated_bytes": 8192
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.pytest_cache",
+      "allocated_bytes": 2048
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.vscode",
+      "allocated_bytes": 1024
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.miec-gh",
+      "allocated_bytes": 1024
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.config",
+      "allocated_bytes": 1024
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_warmup.py",
+      "allocated_bytes": 512
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_profile_mix.py",
+      "allocated_bytes": 512
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_natural_load.pid",
+      "allocated_bytes": 512
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/gpu_burn_real.py",
+      "allocated_bytes": 512
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.miec-gitconfig",
+      "allocated_bytes": 512
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.ipynb_checkpoints",
+      "allocated_bytes": 512
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/game",
+      "allocated_bytes": 0
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/NAIP",
+      "allocated_bytes": 0
+    },
+    {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/.codex-persistent",
+      "allocated_bytes": 0
+    }
+  ],
+  "parent_git_pack": {
+    "bytes": 608780472320,
+    "files": 191,
+    "latest_mtime_utc": "2026-11-18T08:26:50.694067+00:00"
+  },
+  "shared_large_file_screen": {
+    "complete": false,
+    "elapsed_seconds": 180.29765129089355,
+    "cutoff_utc": 1796025242.9778657,
+    "method": "Candidate large-file extensions only; directories at depth <=6; software environments skipped. All sizes are lower bounds; recently modified size is NOT net growth.",
+    "projects": [
+      {
+        "path": "/mnt/chenhanting/dev-file",
+        "large_candidate_bytes": 2118552952320,
+        "large_candidate_logical_bytes": 2118548389581,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 1234,
+        "dirs_scanned": 789,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/efficient-rsi-ssh49",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/efficient-rsi-g1",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/xirui",
+        "large_candidate_bytes": 451816977408,
+        "large_candidate_logical_bytes": 451816240819,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 268,
+        "dirs_scanned": 194,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/kunpengdu",
+        "large_candidate_bytes": 36353069056,
+        "large_candidate_logical_bytes": 36351459236,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 465,
+        "dirs_scanned": 237,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/deepswe-native-probe-1008",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/jupyter_runtime",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/alex",
+        "large_candidate_bytes": 995857408,
+        "large_candidate_logical_bytes": 991668055,
+        "recent_mtime_bytes": 16359936,
+        "recent_ctime_bytes": 16359936,
+        "candidate_files": 72,
+        "dirs_scanned": 58,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/baoblei",
+        "large_candidate_bytes": 1597952,
+        "large_candidate_logical_bytes": 1594365,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 2,
+        "dirs_scanned": 9,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/donglu",
+        "large_candidate_bytes": 1533189888512,
+        "large_candidate_logical_bytes": 1533188874307,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 317,
+        "dirs_scanned": 598,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/evo_cache",
+        "large_candidate_bytes": 4882432,
+        "large_candidate_logical_bytes": 5137460,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 206,
+        "dirs_scanned": 116,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/logs",
+        "large_candidate_bytes": 1703936,
+        "large_candidate_logical_bytes": 1598363,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 46,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/agentskillRSI",
+        "large_candidate_bytes": 24576,
+        "large_candidate_logical_bytes": 20719,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 2,
+        "dirs_scanned": 9,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/agent_epistasis",
+        "large_candidate_bytes": 98304,
+        "large_candidate_logical_bytes": 162960,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 40,
+        "dirs_scanned": 20,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/evo_ready",
+        "large_candidate_bytes": 31113728,
+        "large_candidate_logical_bytes": 31100987,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 9,
+        "dirs_scanned": 24,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/Skills-benchmark",
+        "large_candidate_bytes": 275636224,
+        "large_candidate_logical_bytes": 275609045,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 5,
+        "dirs_scanned": 47,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/ICML",
+        "large_candidate_bytes": 76142592,
+        "large_candidate_logical_bytes": 76095984,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 28,
+        "dirs_scanned": 48,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/agentmem2",
+        "large_candidate_bytes": 63034780160,
+        "large_candidate_logical_bytes": 63034346926,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 297,
+        "dirs_scanned": 160,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/NAIP",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/ToolMaze",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 17,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/game",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/V2A",
+        "large_candidate_bytes": 202845230080,
+        "large_candidate_logical_bytes": 202830730725,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 5601,
+        "dirs_scanned": 9985,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/__pycache__",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/evo_voi",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 13,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/uv",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 16,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/skillsbench",
+        "large_candidate_bytes": 275103744,
+        "large_candidate_logical_bytes": 275080418,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 4,
+        "dirs_scanned": 287,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/codex_backup",
+        "large_candidate_bytes": 40110592,
+        "large_candidate_logical_bytes": 40102155,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 11,
+        "dirs_scanned": 20,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/agentskill",
+        "large_candidate_bytes": 1536,
+        "large_candidate_logical_bytes": 2991,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 3,
+        "dirs_scanned": 33,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/proofagent",
+        "large_candidate_bytes": 23799391744,
+        "large_candidate_logical_bytes": 23787766548,
+        "recent_mtime_bytes": 58720256,
+        "recent_ctime_bytes": 58720256,
+        "candidate_files": 228,
+        "dirs_scanned": 60,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/ACL27ST",
+        "large_candidate_bytes": 1513911296,
+        "large_candidate_logical_bytes": 1511615060,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 747,
+        "dirs_scanned": 69,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/agentmemory",
+        "large_candidate_bytes": 1689964032,
+        "large_candidate_logical_bytes": 1689406303,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 212,
+        "dirs_scanned": 101,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/.ipynb_checkpoints",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/LLMs",
+        "large_candidate_bytes": 1092618428416,
+        "large_candidate_logical_bytes": 1092617361340,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 229,
+        "dirs_scanned": 67,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/liyang",
+        "large_candidate_bytes": 778545664,
+        "large_candidate_logical_bytes": 768046543,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 3042,
+        "dirs_scanned": 93,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/liyang/ToolSandbox",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 18,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/chenhanting/efficient-rsi-reuse67",
+        "large_candidate_bytes": 85598208,
+        "large_candidate_logical_bytes": 85591344,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 1,
+        "dirs_scanned": 10,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/loop_distillation",
+        "large_candidate_bytes": 73728,
+        "large_candidate_logical_bytes": 70047,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 1,
+        "dirs_scanned": 16,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/LLMAGENT",
+        "large_candidate_bytes": 37825384960,
+        "large_candidate_logical_bytes": 37824602270,
+        "recent_mtime_bytes": 33087488,
+        "recent_ctime_bytes": 33087488,
+        "candidate_files": 230,
+        "dirs_scanned": 44,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/EDIT",
+        "large_candidate_bytes": 66048,
+        "large_candidate_logical_bytes": 66354,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 2,
+        "dirs_scanned": 14,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/DCY",
+        "large_candidate_bytes": 413513640960,
+        "large_candidate_logical_bytes": 413512784056,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 505,
+        "dirs_scanned": 204,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/t2i-l2p-native-0906",
+        "large_candidate_bytes": 86581248,
+        "large_candidate_logical_bytes": 86524508,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 12,
+        "dirs_scanned": 4,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/google-cloud-sdk",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 21,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/t2i-l2p-0826",
+        "large_candidate_bytes": 279552,
+        "large_candidate_logical_bytes": 276745,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 3,
+        "dirs_scanned": 8,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/PA-OPD",
+        "large_candidate_bytes": 573733888,
+        "large_candidate_logical_bytes": 572150665,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 415,
+        "dirs_scanned": 288,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/mnt",
+        "large_candidate_bytes": 0,
+        "large_candidate_logical_bytes": 0,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 0,
+        "dirs_scanned": 4,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/qwen3_moe_mmlu_sft",
+        "large_candidate_bytes": 41489408,
+        "large_candidate_logical_bytes": 40792488,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 181,
+        "dirs_scanned": 233,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/dev-jyp",
+        "large_candidate_bytes": 5554176,
+        "large_candidate_logical_bytes": 5541083,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 3,
+        "dirs_scanned": 52,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/reb",
+        "large_candidate_bytes": 27825019392,
+        "large_candidate_logical_bytes": 27824162286,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 457,
+        "dirs_scanned": 69,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/sharedKV",
+        "large_candidate_bytes": 19443727360,
+        "large_candidate_logical_bytes": 19443160355,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 193,
+        "dirs_scanned": 81,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/XRE",
+        "large_candidate_bytes": 1835008,
+        "large_candidate_logical_bytes": 1834780,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 2,
+        "dirs_scanned": 21,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/dev-why",
+        "large_candidate_bytes": 369387520,
+        "large_candidate_logical_bytes": 369383584,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 6,
+        "dirs_scanned": 8,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/ds",
+        "large_candidate_bytes": 36507034112,
+        "large_candidate_logical_bytes": 36506924756,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 28,
+        "dirs_scanned": 56,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/donglu",
+        "large_candidate_bytes": 617546752,
+        "large_candidate_logical_bytes": 611558678,
+        "recent_mtime_bytes": 344317952,
+        "recent_ctime_bytes": 344317952,
+        "candidate_files": 15,
+        "dirs_scanned": 83,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/sharedKV_backup_20261027_173219",
+        "large_candidate_bytes": 155648,
+        "large_candidate_logical_bytes": 153693,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 1,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/test",
+        "large_candidate_bytes": 22749184,
+        "large_candidate_logical_bytes": 22746543,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 1,
+        "dirs_scanned": 1,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/rsi",
+        "large_candidate_bytes": 21864960,
+        "large_candidate_logical_bytes": 21859026,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 2,
+        "dirs_scanned": 12,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/t2i-l2p-audit-a2-0906",
+        "large_candidate_bytes": 1522099200,
+        "large_candidate_logical_bytes": 1522085414,
+        "recent_mtime_bytes": 0,
+        "recent_ctime_bytes": 0,
+        "candidate_files": 6,
+        "dirs_scanned": 9,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      },
+      {
+        "path": "/mnt/public/lht",
+        "large_candidate_bytes": 280693974528,
+        "large_candidate_logical_bytes": 280690989974,
+        "recent_mtime_bytes": 16384,
+        "recent_ctime_bytes": 16384,
+        "candidate_files": 1838,
+        "dirs_scanned": 489,
+        "dirs_depth_limited": 0,
+        "errors": 0
+      }
+    ]
+  },
+  "other_complete_directory_totals": {
+    "/mnt/public/DCY/BYF": 293945039360,
+    "/mnt/public/loop_distillation/runs": 77153831936
+  },
+  "shared_free_bytes": 5096960163840,
+  "limitations": [
+    "No previous-day full directory size snapshot; current totals do not establish same-day growth.",
+    "Recently modified or metadata-changed file size is not net growth.",
+    "Shared quick screen is incomplete, filters file extensions, skips environments, and limits depth; sizes are lower bounds.",
+    "Visible mounts are only /data02/359755/chenhanting@ai.com and /data02/359755/public; df reports broader shared storage capacity.",
+    "Ownership outside /mnt/liyang/xingqinghua has not been attributed to this user."
+  ]
+}

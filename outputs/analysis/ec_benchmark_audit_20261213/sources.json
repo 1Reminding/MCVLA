@@ -1,0 +1,85 @@
+{
+  "TencentARC/Player-1": {
+    "commit": "be3ee399bb351d5a1b05ed8ad6af1dd727f57ff9",
+    "tree_url": "https://github.com/TencentARC/Player-1/tree/be3ee399bb351d5a1b05ed8ad6af1dd727f57ff9",
+    "files_sha256": {
+      "player1/evaluation/minestudio/minedojo_ported/__init__.py": "3a3b892b438248e8dbec90cedfd265822218aff2268e0d23ba860f19788c2145",
+      "player1/evaluation/minestudio/minedojo_ported/env_spec.py": "bbbf9d0300e23f286a56f413b64bd2f5f98ee172301514d041b9b593943815ac",
+      "player1/evaluation/minestudio/minedojo_ported/manifest.py": "cccc084048c8be723bc047de77954d68c0eb00144dcd3eb630ba94cb11f4b595",
+      "player1/evaluation/minestudio/minedojo_ported/mappings.py": "58462a16fda6f4d6d91d2a3c90d328e3ddffd4d4118c549b04b208b53d0fb198",
+      "player1/evaluation/minestudio/minedojo_ported/schema.py": "dca44609091d1c18d60fd1f1651508be840b7aca9db33ca726a464da2a4ff2fd",
+      "player1/evaluation/minestudio/minedojo_ported/scorer.py": "3ed1e688bce14e142ee5e17e9c72f38779cb47222723f024c8ba46a0975a4f6e",
+      "player1/evaluation/minestudio/minedojo_ported/suites.py": "cf409edea8568c4e396d729ddd22f4f2537bf171303915f4e05cc39b2549881b",
+      "player1/evaluation/minestudio/minedojo_ported/trials.py": "ba9c4550b1e629f5bbfdb369749708f451067a0ed0d84f8b8f20f3f8d60e3e05",
+      "player1/evaluation/minestudio/minedojo_ported/data/compiled_manifest.json": "46c65bfcbf723653f2bf3314458c4ef4ff849fbd78ecc786813b8ef5d259462a",
+      "player1/evaluation/minestudio/minedojo_ported/data/minedojo_300.json": "c5313e5501a4f9d3afcb6420f3425f855283c754d6b85b5f994c46dffef0e456",
+      "player1/environments/minestudio/timing.py": "bab722c83e1e93afcaf8126f7c5bf7b474f1e9d76270b6f0d16207aa9ab00f83"
+    }
+  },
+  "yunncheng/GameWAM": {
+    "commit": "e3a3d29a1eef4bc1f51ec161652bcc158f908321",
+    "tree_url": "https://github.com/yunncheng/GameWAM/tree/e3a3d29a1eef4bc1f51ec161652bcc158f908321",
+    "files_sha256": {
+      "experiments/minecraft/utils/task_sets.py": "1c1cc0dbb6ad8c06fd24579be5c09087dc71e29b7b87e480f6ea228c45ba448b",
+      "experiments/minecraft/eval_mc_multi.py": "00f0a382633bee90805f7ddb8224b02130d43b1927247bcffed7d9a4f4452680",
+      "scripts/eval_mc_multi.sh": "eb4a284a6ba1a825c0cc1d2a0b9979e3d43af7dfc6705e4eaded81a2bea773e6",
+      "src/gamewam/envs/minecraft/tasks/manager.py": "4c7ccda8d342a568a2344912b5da63d514e84630339cb367a8e80f59b9de1977",
+      "src/gamewam/envs/minecraft/assets/spawns/mine_block.json": "5e94736162f22e3d8d9e0ce70e99ac55ce0aa19bb9cc4d345ce1785c975ce08f",
+      "src/gamewam/envs/minecraft/assets/spawns/kill_entity.json": "c5560271058c5b4a33e2f167f1f4a205b6739edce17a0efbcbb85234657043a8",
+      "src/gamewam/envs/minecraft/assets/spawns/smelt_item.json": "b59fd80d303152b4fca814e5c37af2f31c4fffd3f17171a071207f4e47f57664",
+      "src/gamewam/envs/minecraft/assets/spawns/craft_item.json": "7092b527b68c5c1c2a41fcdd7b3111ba82772d596f9634068de0611bf7d45d26",
+      "src/gamewam/envs/minecraft/tasks/mine_block.py": "90755b8a9a2acbf57b00a2372b51658323d2b96eead00835e126091f76a47019",
+      "src/gamewam/envs/minecraft/tasks/kill_entity.py": "6d8c3e38b7e3e0fabe69e633f426d7de1b0beaa51d56dca938856194afa6775d",
+      "src/gamewam/envs/minecraft/tasks/smelt_item.py": "9712e71aa0d7bf7dadaf37eb463e068fd7ceb54a5ffc9aa7e9234eb5e3ced25f",
+      "src/gamewam/envs/minecraft/tasks/craft_item.py": "1ce1ce0976d39f5b725ea605276e886382ed8ca54acaab63680dc268a8c08224"
+    }
+  },
+  "THUSI-Lab/GameScaling": {
+    "commit": "e2a5c9ef4d0dbdecba58642662083adc0db18b51",
+    "tree_url": "https://github.com/THUSI-Lab/GameScaling/tree/e2a5c9ef4d0dbdecba58642662083adc0db18b51",
+    "files_sha256": {
+      "evaluation/openha_minecraft/CrossAgent/STRL/data_processor/utils/task_list.json": "1c79f3947d071886b1e9d517e9a0d4f779b4e71fe9d13c08b4849432cf1c4dae"
+    }
+  },
+  "AssetTool-Labs/script2play-inference": {
+    "commit": "36b740d36e68b27670f31285fd699f354dedcac5",
+    "tree_url": "https://github.com/AssetTool-Labs/script2play-inference/tree/36b740d36e68b27670f31285fd699f354dedcac5",
+    "files_sha256": {
+      "benchmarks/openha/suites/all801.json": "012f024892b8aa1c9769e2f3c97d6b2df1f9eae4e27449be7b590398ed605791"
+    }
+  },
+  "CraftJarvis/JarvisVLA": {
+    "commit": "0aafd2ed0ba9270f40d710440ca70cdc3fa48a11",
+    "tree_url": "https://github.com/CraftJarvis/JarvisVLA/tree/0aafd2ed0ba9270f40d710440ca70cdc3fa48a11",
+    "files_sha256": {
+      "jarvisvla/evaluate/config/craft/base.yaml": "13af53bea8141a6076150fe67f47271da12ec2d6a950f861c2e2c5a689e0003e",
+      "jarvisvla/evaluate/config/craft/craft_crafting_table.yaml": "01ec873bcfed1d603c0fc7c2c0af7942a0c316d4b0b64f6fb4210c690819e965",
+      "jarvisvla/evaluate/config/kill/base.yaml": "e093f3701b79c27dcb99d223ba71cbb45423c325d53a5d4ed7455d73f8fb803c",
+      "jarvisvla/evaluate/config/kill/kill_zombie.yaml": "5d7c5296c40e07c2abf4ba33ac095276dcbe98aa63794ced1e2d0fc9eb712f21",
+      "jarvisvla/evaluate/config/mine/base.yaml": "ca976688398ca168ec389dd44a88e9cd96c6c761d4b5f56cf4b6bd430d3289b5",
+      "jarvisvla/evaluate/config/mine/mine_stone.yaml": "3928958bc3f11f81f854442a8605df0693dd0529511cadaed4a8884e05a97a41",
+      "jarvisvla/evaluate/config/smelt/base.yaml": "13af53bea8141a6076150fe67f47271da12ec2d6a950f861c2e2c5a689e0003e",
+      "jarvisvla/evaluate/config/smelt/iron_ingot.yaml": "cc7883652caddf4b75b84c9fc71649b0116cdd32e5d2570cc2cca7e5b8b7ae97"
+    }
+  },
+  "CraftJarvis/MineStudio": {
+    "commit": "278aa8553668d591339dbf30d281594ed06ee882",
+    "tree_url": "https://github.com/CraftJarvis/MineStudio/tree/278aa8553668d591339dbf30d281594ed06ee882",
+    "files_sha256": {}
+  },
+  "CraftJarvis/MCU": {
+    "commit": "9321ac9e4d1f4b23e1f444b65567ababcf79985c",
+    "tree_url": "https://github.com/CraftJarvis/MCU/tree/9321ac9e4d1f4b23e1f444b65567ababcf79985c",
+    "files_sha256": {}
+  },
+  "Andytonglove/HiSTEVE-1.0": {
+    "commit": "13bb5f1605ece78f23f34be0b86173f831993a3a",
+    "tree_url": "https://github.com/Andytonglove/HiSTEVE-1.0/tree/13bb5f1605ece78f23f34be0b86173f831993a3a",
+    "files_sha256": {}
+  },
+  "CraftJarvis/OpenHA": {
+    "commit": "606efc69e945bd02c700e584136bcc105d22f122",
+    "tree_url": "https://github.com/CraftJarvis/OpenHA/tree/606efc69e945bd02c700e584136bcc105d22f122",
+    "files_sha256": {}
+  }
+}

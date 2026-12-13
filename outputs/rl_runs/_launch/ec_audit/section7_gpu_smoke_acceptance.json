@@ -1,0 +1,63 @@
+{
+  "accepted": true,
+  "completed_utc": "2026-12-02T14:52:09.121731+00:00",
+  "two_optimizer_updates": true,
+  "checks": [
+    {
+      "round": 0,
+      "scheduled": 64,
+      "retained": 56,
+      "excluded": 8,
+      "valid_rows": 1088,
+      "excluded_rows": 119,
+      "sampled_actor_rows": 256,
+      "grad_norm": 1.953,
+      "success_rate_valid_groups": 0.14285714285714285
+    },
+    {
+      "round": 1,
+      "scheduled": 64,
+      "retained": 56,
+      "excluded": 8,
+      "valid_rows": 1008,
+      "excluded_rows": 140,
+      "sampled_actor_rows": 256,
+      "grad_norm": 1.992,
+      "success_rate_valid_groups": 0.32142857142857145
+    }
+  ],
+  "diagnostic": {
+    "experiment": "e7smk",
+    "offset": 0,
+    "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e7smk/train.log",
+    "observed_steps": 2,
+    "expected_steps": 2,
+    "identical_duplicate_lines": 0,
+    "all_logged_metrics_finite": true
+  },
+  "failure_reasons": [
+    {
+      "round": 0,
+      "env_id": 0,
+      "error_reason": "Environment step returned infrastructure error: MCVLA deliberate smoke-test info_error",
+      "error_kind": "info_error",
+      "worker_rebuilt": true,
+      "worker_respawns": 1
+    },
+    {
+      "round": 1,
+      "env_id": 8,
+      "error_reason": "ProcWorker[8].step timed out after 0.05s",
+      "error_kind": "step_timeout",
+      "worker_rebuilt": true,
+      "worker_respawns": 1
+    }
+  ],
+  "default_respawn_protocol": true,
+  "valid_frames_aligned": true,
+  "actual_observed_steps": 9347,
+  "observed_steps_are_lower_bound": true,
+  "failed_group_success_episodes": 7,
+  "formal_training_episodes": 0,
+  "disk_free_GiB": 26994.6640625
+}

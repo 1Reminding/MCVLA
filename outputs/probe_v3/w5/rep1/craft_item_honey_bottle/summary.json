@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:honey_bottle",
+ "success": true,
+ "steps": 87,
+ "env_start_sec": 49.9,
+ "loop_sec": 9.3,
+ "model_calls": 22,
+ "model_sec": 4.2
+}

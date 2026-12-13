@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-12-02T11:54:33.687857+00:00",
+  "runtime_bytes": 480055296,
+  "minestudio_bytes": 470937088,
+  "instance_temporary_bytes": 149504,
+  "OpenHA_all_Java_logs_bytes": 3202006016,
+  "Java_logs_since_first_formal_launch": {
+    "files": 707,
+    "bytes": 23165952
+  },
+  "known_new_experiment_assets_GiB": 185.5,
+  "first_formal_attempt_checkpoint_GiB": 46.4,
+  "tmp_mr_e4_MiB": 39,
+  "tmp_mcvla_MiB": 15,
+  "tmp_is_local_not_shared": true,
+  "TB_scale_world_leak_found": false,
+  "limitation": "Did not identify other shared filesystem writers; legacy outputs full recursive scan was stopped as unnecessary.",
+  "free_TiB": 12.57
+}

@@ -1,0 +1,60 @@
+{
+  "checked_utc": "2026-12-03T14:33:41.541855+00:00",
+  "phase": "train_ec0s1",
+  "completed_updates": 0,
+  "status": "Eight model workers loaded; environment initialization/initial validation before first RL update. GPU memory can fluctuate during initialization.",
+  "gpu_snapshot": [
+    {
+      "index": 0,
+      "memory_used_MiB": 62057,
+      "utilization_percent": 0
+    },
+    {
+      "index": 1,
+      "memory_used_MiB": 61917,
+      "utilization_percent": 0
+    },
+    {
+      "index": 2,
+      "memory_used_MiB": 61917,
+      "utilization_percent": 0
+    },
+    {
+      "index": 3,
+      "memory_used_MiB": 61915,
+      "utilization_percent": 0
+    },
+    {
+      "index": 4,
+      "memory_used_MiB": 61913,
+      "utilization_percent": 0
+    },
+    {
+      "index": 5,
+      "memory_used_MiB": 61987,
+      "utilization_percent": 0
+    },
+    {
+      "index": 6,
+      "memory_used_MiB": 61915,
+      "utilization_percent": 0
+    },
+    {
+      "index": 7,
+      "memory_used_MiB": 61675,
+      "utilization_percent": 0
+    }
+  ],
+  "pipeline_pid": 4020340,
+  "driver_pid": 4020780,
+  "taskrunner_pid": 4021330,
+  "initial_model": "officialGROW",
+  "train_seq": 0,
+  "start_round": 0,
+  "health_stage": 1,
+  "fault_injection_enabled": false,
+  "infrastructure_policy": "exclude_group",
+  "planned_training_episodes": 9600,
+  "diagnostic_validation_episodes": 832,
+  "disk_free_TiB": 128.02220153808594
+}

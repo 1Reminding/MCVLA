@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:horse",
+ "success": true,
+ "steps": 362,
+ "env_start_sec": 58.8,
+ "loop_sec": 48.1,
+ "model_calls": 91,
+ "model_sec": 22.4
+}

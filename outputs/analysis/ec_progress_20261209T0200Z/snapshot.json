@@ -1,0 +1,6 @@
+{
+  "checked_at": "2026-12-08T17:58:00.757557-08:00",
+  "phase": "e4b/e4bF training complete; e4b dev complete; e4bF eval failed before interactions",
+  "requested_cutoff_update": 150,
+  "checkpoint": 150
+}

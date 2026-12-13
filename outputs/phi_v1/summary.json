@@ -1,0 +1,113 @@
+{
+ "eps": 0.02,
+ "t_break": {
+  "diamond_ore": 14.0,
+  "iron_ore": 20.0,
+  "oak_log": 9.0,
+  "sand": 6.0
+ },
+ "by_outcome": {
+  "success": {
+   "n_traj": 32,
+   "seg_frac_progress": 0.343,
+   "seg_frac_neutral": 0.569,
+   "seg_frac_regress": 0.088,
+   "mean_step_frac_progress": 0.473,
+   "mean_step_frac_nonprogress": 0.527,
+   "mean_peak_phi": 0.839,
+   "mean_final_phi": 1.0
+  },
+  "failure": {
+   "n_traj": 19,
+   "seg_frac_progress": 0.126,
+   "seg_frac_neutral": 0.778,
+   "seg_frac_regress": 0.096,
+   "mean_step_frac_progress": 0.104,
+   "mean_step_frac_nonprogress": 0.896,
+   "mean_peak_phi": 0.561,
+   "mean_final_phi": 0.267
+  }
+ },
+ "by_family": {
+  "mine/success": {
+   "n_traj": 11,
+   "seg_frac_progress": 0.458,
+   "seg_frac_neutral": 0.356,
+   "seg_frac_regress": 0.186,
+   "mean_step_frac_progress": 0.682,
+   "mean_step_frac_nonprogress": 0.318,
+   "mean_peak_phi": 0.932,
+   "mean_final_phi": 1.0
+  },
+  "mine/failure": {
+   "n_traj": 1,
+   "seg_frac_progress": 0.111,
+   "seg_frac_neutral": 0.694,
+   "seg_frac_regress": 0.194,
+   "mean_step_frac_progress": 0.107,
+   "mean_step_frac_nonprogress": 0.893,
+   "mean_peak_phi": 0.475,
+   "mean_final_phi": 0.0
+  },
+  "kill/success": {
+   "n_traj": 9,
+   "seg_frac_progress": 0.232,
+   "seg_frac_neutral": 0.754,
+   "seg_frac_regress": 0.014,
+   "mean_step_frac_progress": 0.383,
+   "mean_step_frac_nonprogress": 0.617,
+   "mean_peak_phi": 0.595,
+   "mean_final_phi": 1.0
+  },
+  "kill/failure": {
+   "n_traj": 3,
+   "seg_frac_progress": 0.055,
+   "seg_frac_neutral": 0.945,
+   "seg_frac_regress": 0.0,
+   "mean_step_frac_progress": 0.056,
+   "mean_step_frac_nonprogress": 0.944,
+   "mean_peak_phi": 0.662,
+   "mean_final_phi": 0.65
+  },
+  "craft/success": {
+   "n_traj": 9,
+   "seg_frac_progress": 0.355,
+   "seg_frac_neutral": 0.566,
+   "seg_frac_regress": 0.079,
+   "mean_step_frac_progress": 0.35,
+   "mean_step_frac_nonprogress": 0.65,
+   "mean_peak_phi": 0.95,
+   "mean_final_phi": 1.0
+  },
+  "craft/failure": {
+   "n_traj": 9,
+   "seg_frac_progress": 0.149,
+   "seg_frac_neutral": 0.719,
+   "seg_frac_regress": 0.132,
+   "mean_step_frac_progress": 0.113,
+   "mean_step_frac_nonprogress": 0.887,
+   "mean_peak_phi": 0.48,
+   "mean_final_phi": 0.23
+  },
+  "smelt/success": {
+   "n_traj": 3,
+   "seg_frac_progress": 0.342,
+   "seg_frac_neutral": 0.57,
+   "seg_frac_regress": 0.089,
+   "mean_step_frac_progress": 0.342,
+   "mean_step_frac_nonprogress": 0.658,
+   "mean_peak_phi": 0.897,
+   "mean_final_phi": 1.0
+  },
+  "smelt/failure": {
+   "n_traj": 6,
+   "seg_frac_progress": 0.12,
+   "seg_frac_neutral": 0.822,
+   "seg_frac_regress": 0.058,
+   "mean_step_frac_progress": 0.113,
+   "mean_step_frac_nonprogress": 0.887,
+   "mean_peak_phi": 0.647,
+   "mean_final_phi": 0.175
+  }
+ }
+}

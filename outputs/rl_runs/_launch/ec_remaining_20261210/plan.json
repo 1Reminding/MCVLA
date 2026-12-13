@@ -1,0 +1,177 @@
+{
+  "jobs": {
+    "ecLs7": {
+      "stage": 7,
+      "updates": 25,
+      "offset": 150,
+      "initial_validation": false,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6",
+      "reference_episodes": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/episodes.jsonl"
+      ],
+      "train_pool": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json"
+    },
+    "ecLs8": {
+      "stage": 8,
+      "updates": 25,
+      "offset": 175,
+      "initial_validation": true,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s7",
+      "reference_episodes": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/episodes.jsonl"
+      ],
+      "train_pool": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json"
+    },
+    "ecLs9": {
+      "stage": 9,
+      "updates": 25,
+      "offset": 200,
+      "initial_validation": true,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s8",
+      "reference_episodes": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/episodes.jsonl"
+      ],
+      "train_pool": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json"
+    },
+    "ecLs10": {
+      "stage": 10,
+      "updates": 25,
+      "offset": 225,
+      "initial_validation": true,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s9",
+      "reference_episodes": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/episodes.jsonl"
+      ],
+      "train_pool": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json"
+    },
+    "ecLv10": {
+      "stage": 11,
+      "updates": 0,
+      "offset": 250,
+      "initial_validation": true,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+      "reference_episodes": [],
+      "train_pool": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json"
+    },
+    "eor": {
+      "stage": null,
+      "updates": 150,
+      "offset": 0,
+      "initial_validation": true,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+      "reference_episodes": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/episodes.jsonl"
+      ],
+      "reset_after_updates": [
+        25,
+        50,
+        75,
+        100,
+        125
+      ],
+      "train_pool": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json"
+    }
+  },
+  "train_sequence": 0,
+  "weighted_pool_entries": 752,
+  "unique_training_tasks": 506,
+  "ecL": {
+    "first_update": 151,
+    "first_round": 150,
+    "final_update": 250,
+    "final_round": 249,
+    "new_updates": 100,
+    "new_training_slots": 6400,
+    "total_training_slots": 16000,
+    "SFT_after_updates": [
+      175,
+      200,
+      225,
+      250
+    ],
+    "additional_diagnostic_slots": 512,
+    "initial_post_SFT6_diagnostic_reused": true,
+    "frames": [
+      "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+      "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecL_frames"
+    ],
+    "dataset": "cumulative successful valid training episodes; newest first; max600rows/task",
+    "final_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+    "evaluation_name": "ecL"
+  },
+  "eor": {
+    "first_update": 1,
+    "first_round": 0,
+    "final_update": 150,
+    "final_round": 149,
+    "training_slots": 9600,
+    "diagnostic_slots": 448,
+    "reset_after_updates": [
+      25,
+      50,
+      75,
+      100,
+      125
+    ],
+    "reset_location": "before actor updates26/51/76/101/126; after preceding full update",
+    "no_SFT": true,
+    "no_frames": true,
+    "continuous_process": true,
+    "evaluation_name": "eor"
+  },
+  "RL": {
+    "lr": 2e-06,
+    "episodes_per_update": 64,
+    "groups": 8,
+    "episodes_per_group": 8,
+    "max_steps": 600,
+    "max_actor_rows": 4096,
+    "ppo_mini_batch": 256,
+    "trajectory_normalization": true
+  },
+  "SFT": {
+    "lr": 3e-06,
+    "epochs": 1,
+    "effective_batch": 64,
+    "max_len": 1536,
+    "seed": 0,
+    "freeze_visual": true,
+    "scheduler": "cosine",
+    "warmup_ratio": 0.03,
+    "truncation": false
+  },
+  "rollout_seed_override": false,
+  "elapsed_time_stop_limit": null,
+  "automatic_training_retries": 0,
+  "health_thresholds": {
+    "first5_entropy": 0.3,
+    "large_drop_wins": 7,
+    "consecutive": 2
+  },
+  "training_cost": "8 x measured training/SFT/diagnostic wall hours, including startup and saving; dev/All separate",
+  "execution_order": [
+    "ecL_RL_SFT_7_to_10",
+    "ecL_final_diagnostic",
+    "ecL_development",
+    "ecL_All",
+    "eor_150_updates",
+    "eor_development",
+    "final_analysis"
+  ],
+  "development_per_model": {
+    "raw_slots": 2392,
+    "nominal_scored_slots": 2200
+  },
+  "All_ecL": {
+    "records": 798,
+    "episodes": 2394,
+    "difficulty": "zero"
+  },
+  "other_benchmarks": false,
+  "frequency_ablation": false,
+  "authorization": "User: 按照审查后的计划执行，先完成评测前的两个任务。检查训练正常启动，注意数据参数和实验规模的正确性",
+  "sources": [
+    "docs/claude_notes_20261210.md",
+    "docs/ec_remaining_plan_review_20261210.md"
+  ]
+}

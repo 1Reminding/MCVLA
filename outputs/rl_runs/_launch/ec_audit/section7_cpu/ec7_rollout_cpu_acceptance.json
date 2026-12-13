@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "cpu_only": true,
+  "gpu_used": false,
+  "minecraft_launched": false,
+  "collector": {
+    "training_iterations": 2,
+    "whole_group_size": 8,
+    "valid_groups_per_iteration": 2,
+    "reset_fault_no_inference": true,
+    "evaluation": {
+      "retry_success": {
+        "retries": 1,
+        "final_rows": 3,
+        "final_reward": 1.0,
+        "excluded": []
+      },
+      "retry_invalid": {
+        "retries": 1,
+        "final_rows": 2,
+        "final_reward": 0.0,
+        "excluded": [
+          0
+        ]
+      },
+      "reset": {
+        "retries": 1,
+        "final_rows": 3,
+        "final_reward": 1.0,
+        "excluded": []
+      }
+    },
+    "fatal_errors": {
+      "inference": "fatal before reward/update",
+      "decode": "fatal before reward/update",
+      "batcher": "fatal before reward/update",
+      "unknown_reset": "fatal before reward/update"
+    }
+  },
+  "weighting": {
+    "no_fault_bit_exact": true,
+    "policy_entropy_kl_bad_group_gradient_zero": true,
+    "valid_only_matches_unfiltered_reference": true,
+    "reset_fault_missing_trajectory_supported": true,
+    "partial_group_rejected": true,
+    "preparation": {
+      "mcvla/traj_norm_real_rows": 40,
+      "mcvla/traj_norm_trajectories": 16,
+      "mcvla/traj_norm_weight_min": 0.625,
+      "mcvla/traj_norm_weight_max": 2.5,
+      "mcvla/traj_norm_weight_mean": 1.0,
+      "mcvla/row_positive_credit_fraction": 0.4999999403953552,
+      "mcvla/traj_positive_credit_fraction": 0.40050002932548523,
+      "mcvla/infra_valid_rows": 40,
+      "mcvla/infra_excluded_rows": 20
+    },
+    "sampling": {
+      "mcvla/rows_before_subsample": 40,
+      "mcvla/real_actor_rows": 17,
+      "mcvla/actor_padding_rows": 15,
+      "mcvla/actor_padding_scale": 1.8823529411764706,
+      "mcvla/actor_sampling_seed": 2,
+      "mcvla/actor_weight_mean": 1.0049020051956177
+    },
+    "reference": "/tmp/ec7_trajectory_weighting_before.py",
+    "reference_sha256": "d6fb0eda1f26f2be5cfcae84204d863bdcf422020c3c1bde2ec1266274c54547"
+  },
+  "gather": {
+    "reward_length_success_denominators_valid_only": true
+  },
+  "joint_manager": {
+    "train_two_iterations": {
+      "raw_final_episodes": 48,
+      "success_count": 16,
+      "groups_excluded": 1
+    },
+    "val_retry_success": {
+      "raw_final_episodes": 2,
+      "success_count": 2,
+      "groups_excluded": 0
+    },
+    "val_retry_invalid": {
+      "raw_final_episodes": 2,
+      "success_count": 1,
+      "groups_excluded": 1
+    },
+    "train_reset": {
+      "raw_final_episodes": 24,
+      "success_count": 16,
+      "groups_excluded": 1
+    }
+  },
+  "sha256": {
+    "third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py": "6dda91555c0b80994e27e0dedd847a3a0f4f4225c0f575d14fd9ed03d9595347",
+    "src/mcvla/rl/trajectory_weighting.py": "6b48b832a076cf97cb9a5bd461e9bae8cafea83f3748cb22544ecd9a37db4d73",
+    "scripts/rl/patch_mtrl.py": "bd2eada525864e6fb36f733c4cca4bde4f08992bdce2a92001336053519aab79"
+  }
+}

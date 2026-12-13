@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-12T03:48:11.364061+00:00",
+  "first_batch_removed_count": 76,
+  "first_batch_removed_bytes": 248755810152,
+  "removed_paths_still_present": [],
+  "complete_latest_points_checked": 20,
+  "unapproved_candidate_files_still_present_and_unchanged": 672,
+  "checkpoint_errors": [],
+  "broken_doc_links": [],
+  "active_queue_phase": "train_eor",
+  "controller_alive_with_same_start": true,
+  "no_additional_deletions": true,
+  "note": "Header/stat checks; no GPU or full tensor payload read."
+}

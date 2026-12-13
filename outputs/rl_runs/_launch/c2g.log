@@ -1,0 +1,5 @@
+2026-11-27 12:47:31 train_seq=0 arm=full sched=1 hint=1 swap=1 deltaw=1 tasks=/mnt/liyang/xingqinghua/MCVLA/configs/clean_train_pool_tasks.json
+scripts/rl/launch_clean.sh: line 28: outputs/rl_runs/c2g/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-27 12:47:31 launch c2g try 1 from step 0 (base GROW)
+2026-11-28 12:16:20 c2g complete (step 150)
+2026-11-28 12:16:20 c2g launcher exit (step 150)

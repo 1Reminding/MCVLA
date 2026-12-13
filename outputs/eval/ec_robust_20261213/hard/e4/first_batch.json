@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-13T09:58:37.344325+00:00",
+  "suite": "hard",
+  "level": "hard",
+  "model": "e4",
+  "gpus": 8,
+  "assigned": 64,
+  "verified_valid_starts": 64,
+  "requests_checked": 64,
+  "occupied_slots": [
+    16,
+    36
+  ],
+  "tools_checked": 56,
+  "tools_matched": 56,
+  "nonzero_tools": 50,
+  "completed": 64,
+  "invalid": 1,
+  "extra_episodes": 0
+}

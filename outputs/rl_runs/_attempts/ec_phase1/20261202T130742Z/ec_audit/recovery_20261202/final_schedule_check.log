@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "task_seed_slots_checked": 9600,
+  "segments": 6,
+  "mismatches": 0,
+  "unique_tasks": 506,
+  "implementation": "GrowMultiProcessEnv.reset_single/_task_for with process dispatch mocked; no environment launched"
+}

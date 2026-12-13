@@ -1,0 +1,4 @@
+scripts/rl/stage1_queue.sh: line 10: set: pipefail: invalid option name
+scripts/rl/stage1_queue.sh: line 12: cd: $'/mnt/liyang/xingqinghua/MCVLA\r\r': No such file or directory
+scripts/rl/stage1_queue.sh: line 17: syntax error near unexpected token `$'{\r''
+scripts/rl/stage1_queue.sh: line 17: `collect() {'

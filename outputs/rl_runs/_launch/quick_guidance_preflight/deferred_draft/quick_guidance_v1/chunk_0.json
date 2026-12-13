@@ -1,0 +1,14 @@
+[
+  "craft_item:soul_torch",
+  "kill_entity:husk",
+  "craft_item:crafting_table",
+  "craft_item:gray_concrete_powder",
+  "craft_item:cooked_chicken",
+  "mine_block:andesite",
+  "mine_block:farmland",
+  "kill_entity:salmon",
+  "kill_entity:pufferfish",
+  "craft_item:composter",
+  "craft_item:emerald",
+  "craft_item:netherite_ingot"
+]

@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "name": "account",
+      "ok": true,
+      "metadata_seconds": 0.61,
+      "account": "Reminding",
+      "is_pro": false,
+      "token_role": null,
+      "organization_names": []
+    },
+    {
+      "name": "grow_public",
+      "ok": true,
+      "metadata_seconds": 0.65,
+      "repo_id": "sys555/GROW",
+      "revision": "b7d0a0b886b8fa3fee52efc3c202f230c6f4cc5c",
+      "gated": false,
+      "private": false,
+      "disabled": false
+    },
+    {
+      "name": "openha_public_text",
+      "ok": true,
+      "metadata_seconds": 0.62,
+      "repo_id": "CraftJarvis/minecraft-openha-qwen2vl-7b-2509",
+      "revision": "e27c299fdc9b8e20a489633873c45dd8467c6063",
+      "gated": false,
+      "private": false,
+      "disabled": false
+    },
+    {
+      "name": "jarvisvla_public",
+      "ok": true,
+      "metadata_seconds": 0.61,
+      "repo_id": "CraftJarvis/JarvisVLA-Qwen2-VL-7B",
+      "revision": "27e83fb89ddf9fe2a3340b9db0a85ba9c3b9c971",
+      "gated": false,
+      "private": false,
+      "disabled": false
+    }
+  ],
+  "limits": "Read-only metadata checks. No upload, payload download, storage-usage check or bandwidth benchmark."
+}

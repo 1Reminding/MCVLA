@@ -1,0 +1,18 @@
+{
+  "cpu_only": true,
+  "minecraft_launched": false,
+  "summon": {
+    "real_callback_with_mock_simulator": true,
+    "paired_summon_commands": [
+      "/execute as @p at @p run summon minecraft:sheep ~0.3647037264962869 ~ ~2.2691050940111133 {Age:0}"
+    ],
+    "world_seed_unchanged": true,
+    "legacy_callback_uses_independent_entropy": true
+  },
+  "reset": {
+    "paired_retry_preserves_effective_seed_and_config": true,
+    "legacy_retry_seed_plus_attempt_unchanged": true,
+    "requested_and_observed_signatures_separate": true,
+    "terminal_info_frame_meta_and_episode_log_equal": true
+  }
+}

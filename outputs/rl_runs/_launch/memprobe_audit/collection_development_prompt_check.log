@@ -1,0 +1,478 @@
+[2026-12-01 02:25:33,358] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+{
+  "data": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/collection_development_data.jsonl",
+  "data_sha256": "1433767f5fb91a0a82212f030c33c875a3798f45252799b1bb8dbb5abbf078cb",
+  "random_samples_per_mode": 20,
+  "checks": [
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000021/t045.jpg",
+      "turn": 45,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clay_s80000012/t021.jpg",
+      "turn": 21,
+      "prompt_tokens": 469,
+      "full_tokens": 487,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clock_s80000009/t083.jpg",
+      "turn": 83,
+      "prompt_tokens": 469,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000025/t029.jpg",
+      "turn": 29,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000002/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 471,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000018/t022.jpg",
+      "turn": 22,
+      "prompt_tokens": 472,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000031/t053.jpg",
+      "turn": 53,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000017/t020.jpg",
+      "turn": 20,
+      "prompt_tokens": 472,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000017/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 472,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000025/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 471,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000008/t005.jpg",
+      "turn": 5,
+      "prompt_tokens": 471,
+      "full_tokens": 496,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000029/t003.jpg",
+      "turn": 3,
+      "prompt_tokens": 471,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000031/t102.jpg",
+      "turn": 102,
+      "prompt_tokens": 471,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000021/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000006/t057.jpg",
+      "turn": 57,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000021/t010.jpg",
+      "turn": 10,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000006/t044.jpg",
+      "turn": 44,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000024/t034.jpg",
+      "turn": 34,
+      "prompt_tokens": 470,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000024/t022.jpg",
+      "turn": 22,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000025/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clay_s80000012/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000018/t001.jpg",
+      "turn": 1,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000022/t002.jpg",
+      "turn": 2,
+      "prompt_tokens": 470,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000018/t007.jpg",
+      "turn": 7,
+      "prompt_tokens": 470,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__lever_s80000029/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clock_s80000009/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000020/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 472,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clay_s80000014/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 469,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clock_s80000011/t040.jpg",
+      "turn": 40,
+      "prompt_tokens": 469,
+      "full_tokens": 487,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000021/t045.jpg",
+      "turn": 45,
+      "prompt_tokens": 853,
+      "full_tokens": 874,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clay_s80000012/t021.jpg",
+      "turn": 21,
+      "prompt_tokens": 855,
+      "full_tokens": 873,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clock_s80000009/t083.jpg",
+      "turn": 83,
+      "prompt_tokens": 851,
+      "full_tokens": 873,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000025/t029.jpg",
+      "turn": 29,
+      "prompt_tokens": 855,
+      "full_tokens": 876,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000002/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 699,
+      "full_tokens": 723,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000018/t022.jpg",
+      "turn": 22,
+      "prompt_tokens": 854,
+      "full_tokens": 871,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000031/t053.jpg",
+      "turn": 53,
+      "prompt_tokens": 856,
+      "full_tokens": 877,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000017/t020.jpg",
+      "turn": 20,
+      "prompt_tokens": 859,
+      "full_tokens": 880,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000017/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 859,
+      "full_tokens": 882,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000025/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 861,
+      "full_tokens": 881,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000008/t005.jpg",
+      "turn": 5,
+      "prompt_tokens": 807,
+      "full_tokens": 832,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000029/t003.jpg",
+      "turn": 3,
+      "prompt_tokens": 758,
+      "full_tokens": 777,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000031/t102.jpg",
+      "turn": 102,
+      "prompt_tokens": 863,
+      "full_tokens": 881,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000021/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 854,
+      "full_tokens": 875,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000006/t057.jpg",
+      "turn": 57,
+      "prompt_tokens": 854,
+      "full_tokens": 875,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000021/t010.jpg",
+      "turn": 10,
+      "prompt_tokens": 849,
+      "full_tokens": 870,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_button_s80000006/t044.jpg",
+      "turn": 44,
+      "prompt_tokens": 853,
+      "full_tokens": 874,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000024/t034.jpg",
+      "turn": 34,
+      "prompt_tokens": 856,
+      "full_tokens": 875,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000024/t022.jpg",
+      "turn": 22,
+      "prompt_tokens": 853,
+      "full_tokens": 874,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__light_blue_banner_s80000025/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 854,
+      "full_tokens": 875,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clay_s80000012/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 697,
+      "full_tokens": 718,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000018/t001.jpg",
+      "turn": 1,
+      "prompt_tokens": 718,
+      "full_tokens": 739,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000022/t002.jpg",
+      "turn": 2,
+      "prompt_tokens": 737,
+      "full_tokens": 757,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fishing_rod_s80000018/t007.jpg",
+      "turn": 7,
+      "prompt_tokens": 837,
+      "full_tokens": 856,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__lever_s80000029/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 888,
+      "full_tokens": 909,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clock_s80000009/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 854,
+      "full_tokens": 875,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__fletching_table_s80000020/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 858,
+      "full_tokens": 876,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clay_s80000014/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 863,
+      "full_tokens": 885,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__clock_s80000011/t040.jpg",
+      "turn": 40,
+      "prompt_tokens": 858,
+      "full_tokens": 876,
+      "equal": true
+    }
+  ],
+  "token_ids_equal": true,
+  "pixels_equal": true,
+  "reset_clears_history": true,
+  "disabled_chat_unchanged": true,
+  "disk_free_GiB": 17236.5
+}

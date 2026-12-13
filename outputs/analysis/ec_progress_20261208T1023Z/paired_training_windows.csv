@@ -1,0 +1,6 @@
+start_update,end_update,paired_valid_episodes,e4b_success,ec1_success,ec1_minus_e4b_pp,note
+1,25,1592,0.6199748743718593,0.6036432160804021,-1.6331658291457287,Descriptive on-policy training comparison; no evaluation or causal claim
+26,50,1600,0.669375,0.6675,-0.1875,Descriptive on-policy training comparison; no evaluation or causal claim
+51,75,1592,0.699748743718593,0.7085427135678392,0.8793969849246231,Descriptive on-policy training comparison; no evaluation or causal claim
+76,100,1592,0.6771356783919598,0.7110552763819096,3.391959798994975,Descriptive on-policy training comparison; no evaluation or causal claim
+101,104,256,0.72265625,0.67578125,-4.6875,Descriptive on-policy training comparison; no evaluation or causal claim

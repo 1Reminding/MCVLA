@@ -1,0 +1,14 @@
+{
+  "pid": 3077599,
+  "started_utc": "2026-12-02T14:54:07.357036+00:00",
+  "launcher": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/audit/run_ec_witch_cpu_remaining.sh",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_cpu_remaining_20261202T145407Z.log",
+  "exitcode_file": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_cpu_remaining_20261202T145407Z.exitcode",
+  "output": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash",
+  "backend": "transformers-cpu",
+  "cuda_visible_devices": "",
+  "torch_intra_threads": 4,
+  "torch_interop_threads": 1,
+  "omp_mkl_openblas_threads": 4,
+  "note": "Diagnostic only; keeps completed vLLM trials, preserves interrupted trial, finishes remaining models on CPU; does not block formal training."
+}

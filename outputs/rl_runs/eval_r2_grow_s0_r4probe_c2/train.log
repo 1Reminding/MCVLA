@@ -1,0 +1,1511 @@
+[2026-11-22 07:11:02,043] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+2026-11-22 07:11:08,481	INFO services.py:2097 -- object_store_memory is not verified when plasma_directory is set.
+2026-11-22 07:11:08,638	INFO worker.py:1832 -- Started a local Ray instance. View the dashboard at [1m[32m127.0.0.1:8265 [39m[22m
+ray init
+Ray version: 2.43.0
+Python version: 3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]
+[36m(pid=954279)[0m [2026-11-22 07:11:19,262] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(pid=954279)[0m [2026-11-22 07:11:19,264] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+[36m(TaskRunner pid=954279)[0m {'actor_rollout_ref': {'actor': {'checkpoint': {'contents': ['model',
+[36m(TaskRunner pid=954279)[0m                                                              'optimizer',
+[36m(TaskRunner pid=954279)[0m                                                              'extra']},
+[36m(TaskRunner pid=954279)[0m                                  'clip_ratio': 0.2,
+[36m(TaskRunner pid=954279)[0m                                  'clip_ratio_c': 3.0,
+[36m(TaskRunner pid=954279)[0m                                  'clip_ratio_high': 0.2,
+[36m(TaskRunner pid=954279)[0m                                  'clip_ratio_low': 0.2,
+[36m(TaskRunner pid=954279)[0m                                  'entropy_coeff': 0.001,
+[36m(TaskRunner pid=954279)[0m                                  'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=954279)[0m                                                  'model_dtype': 'bfloat16',
+[36m(TaskRunner pid=954279)[0m                                                  'offload_policy': False,
+[36m(TaskRunner pid=954279)[0m                                                  'optimizer_offload': False,
+[36m(TaskRunner pid=954279)[0m                                                  'param_offload': False,
+[36m(TaskRunner pid=954279)[0m                                                  'reshard_after_forward': True,
+[36m(TaskRunner pid=954279)[0m                                                  'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=954279)[0m                                  'grad_clip': 1.0,
+[36m(TaskRunner pid=954279)[0m                                  'invalid_action_penalty_coef': 0.1,
+[36m(TaskRunner pid=954279)[0m                                  'kl_loss_coef': 0.001,
+[36m(TaskRunner pid=954279)[0m                                  'kl_loss_type': 'low_var_kl',
+[36m(TaskRunner pid=954279)[0m                                  'loss_agg_mode': 'token-mean',
+[36m(TaskRunner pid=954279)[0m                                  'optim': {'lr': 1e-06,
+[36m(TaskRunner pid=954279)[0m                                            'lr_warmup_steps': -1,
+[36m(TaskRunner pid=954279)[0m                                            'lr_warmup_steps_ratio': 0.0,
+[36m(TaskRunner pid=954279)[0m                                            'min_lr_ratio': 0.0,
+[36m(TaskRunner pid=954279)[0m                                            'num_cycles': 0.5,
+[36m(TaskRunner pid=954279)[0m                                            'total_training_steps': -1,
+[36m(TaskRunner pid=954279)[0m                                            'warmup_style': 'constant',
+[36m(TaskRunner pid=954279)[0m                                            'weight_decay': 0.01},
+[36m(TaskRunner pid=954279)[0m                                  'ppo_epochs': 1,
+[36m(TaskRunner pid=954279)[0m                                  'ppo_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=954279)[0m                                  'ppo_micro_batch_size': None,
+[36m(TaskRunner pid=954279)[0m                                  'ppo_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=954279)[0m                                  'ppo_mini_batch_size': 32,
+[36m(TaskRunner pid=954279)[0m                                  'shuffle': False,
+[36m(TaskRunner pid=954279)[0m                                  'strategy': 'fsdp',
+[36m(TaskRunner pid=954279)[0m                                  'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=954279)[0m                                  'use_dynamic_bsz': False,
+[36m(TaskRunner pid=954279)[0m                                  'use_invalid_action_penalty': False,
+[36m(TaskRunner pid=954279)[0m                                  'use_kl_loss': False,
+[36m(TaskRunner pid=954279)[0m                                  'use_torch_compile': False},
+[36m(TaskRunner pid=954279)[0m                        'hybrid_engine': True,
+[36m(TaskRunner pid=954279)[0m                        'model': {'enable_activation_offload': False,
+[36m(TaskRunner pid=954279)[0m                                  'enable_gradient_checkpointing': True,
+[36m(TaskRunner pid=954279)[0m                                  'external_lib': None,
+[36m(TaskRunner pid=954279)[0m                                  'lora_alpha': 16,
+[36m(TaskRunner pid=954279)[0m                                  'lora_rank': 0,
+[36m(TaskRunner pid=954279)[0m                                  'override_config': {},
+[36m(TaskRunner pid=954279)[0m                                  'path': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=954279)[0m                                  'target_modules': 'all-linear',
+[36m(TaskRunner pid=954279)[0m                                  'trust_remote_code': False,
+[36m(TaskRunner pid=954279)[0m                                  'use_fused_kernels': False,
+[36m(TaskRunner pid=954279)[0m                                  'use_liger': False,
+[36m(TaskRunner pid=954279)[0m                                  'use_remove_padding': True,
+[36m(TaskRunner pid=954279)[0m                                  'use_shm': False},
+[36m(TaskRunner pid=954279)[0m                        'ref': {'fsdp_config': {'param_offload': True,
+[36m(TaskRunner pid=954279)[0m                                                'reshard_after_forward': True,
+[36m(TaskRunner pid=954279)[0m                                                'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=954279)[0m                                'log_prob_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=954279)[0m                                'log_prob_micro_batch_size': None,
+[36m(TaskRunner pid=954279)[0m                                'log_prob_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=954279)[0m                                'log_prob_use_dynamic_bsz': False,
+[36m(TaskRunner pid=954279)[0m                                'strategy': 'fsdp',
+[36m(TaskRunner pid=954279)[0m                                'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=954279)[0m                                'use_torch_compile': False},
+[36m(TaskRunner pid=954279)[0m                        'rollout': {'chat_scheduler': None,
+[36m(TaskRunner pid=954279)[0m                                    'disable_log_stats': True,
+[36m(TaskRunner pid=954279)[0m                                    'do_sample': True,
+[36m(TaskRunner pid=954279)[0m                                    'dtype': 'bfloat16',
+[36m(TaskRunner pid=954279)[0m                                    'enable_chunked_prefill': False,
+[36m(TaskRunner pid=954279)[0m                                    'enforce_eager': False,
+[36m(TaskRunner pid=954279)[0m                                    'engine_kwargs': {'sglang': {'attention_backend': None},
+[36m(TaskRunner pid=954279)[0m                                                      'vllm': {'swap_space': None}},
+[36m(TaskRunner pid=954279)[0m                                    'free_cache_engine': False,
+[36m(TaskRunner pid=954279)[0m                                    'gpu_memory_utilization': 0.4,
+[36m(TaskRunner pid=954279)[0m                                    'ignore_eos': False,
+[36m(TaskRunner pid=954279)[0m                                    'layered_summon': False,
+[36m(TaskRunner pid=954279)[0m                                    'limit_images': 1,
+[36m(TaskRunner pid=954279)[0m                                    'load_format': 'dummy_dtensor',
+[36m(TaskRunner pid=954279)[0m                                    'log_prob_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=954279)[0m                                    'log_prob_micro_batch_size': None,
+[36m(TaskRunner pid=954279)[0m                                    'log_prob_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=954279)[0m                                    'log_prob_use_dynamic_bsz': False,
+[36m(TaskRunner pid=954279)[0m                                    'max_model_len': None,
+[36m(TaskRunner pid=954279)[0m                                    'max_num_batched_tokens': 8192,
+[36m(TaskRunner pid=954279)[0m                                    'max_num_seqs': 1024,
+[36m(TaskRunner pid=954279)[0m                                    'mode': 'sync',
+[36m(TaskRunner pid=954279)[0m                                    'multi_turn': {'enable': False,
+[36m(TaskRunner pid=954279)[0m                                                   'format': 'chatml',
+[36m(TaskRunner pid=954279)[0m                                                   'max_turns': None,
+[36m(TaskRunner pid=954279)[0m                                                   'tool_config_path': None},
+[36m(TaskRunner pid=954279)[0m                                    'n': 1,
+[36m(TaskRunner pid=954279)[0m                                    'name': 'vllm',
+[36m(TaskRunner pid=954279)[0m                                    'prompt_length': 1536,
+[36m(TaskRunner pid=954279)[0m                                    'response_length': 64,
+[36m(TaskRunner pid=954279)[0m                                    'temperature': 1.0,
+[36m(TaskRunner pid=954279)[0m                                    'tensor_model_parallel_size': 1,
+[36m(TaskRunner pid=954279)[0m                                    'top_k': -1,
+[36m(TaskRunner pid=954279)[0m                                    'top_p': 0.99,
+[36m(TaskRunner pid=954279)[0m                                    'use_fire_sampling': False,
+[36m(TaskRunner pid=954279)[0m                                    'val_kwargs': {'do_sample': True,
+[36m(TaskRunner pid=954279)[0m                                                   'n': 1,
+[36m(TaskRunner pid=954279)[0m                                                   'temperature': 1.0,
+[36m(TaskRunner pid=954279)[0m                                                   'top_k': -1,
+[36m(TaskRunner pid=954279)[0m                                                   'top_p': 1.0}}},
+[36m(TaskRunner pid=954279)[0m  'algorithm': {'adv_estimator': 'grow',
+[36m(TaskRunner pid=954279)[0m                'dynamic_rollouts': True,
+[36m(TaskRunner pid=954279)[0m                'filter_groups': {'enable': False, 'max_num_gen_batches': 1},
+[36m(TaskRunner pid=954279)[0m                'gamma': 0.995,
+[36m(TaskRunner pid=954279)[0m                'gigpo': {'mode': 'mean_norm', 'step_advantage_w': 1.0},
+[36m(TaskRunner pid=954279)[0m                'kl_ctrl': {'horizon': 10000,
+[36m(TaskRunner pid=954279)[0m                            'kl_coef': 0.001,
+[36m(TaskRunner pid=954279)[0m                            'target_kl': 0.1,
+[36m(TaskRunner pid=954279)[0m                            'type': 'fixed'},
+[36m(TaskRunner pid=954279)[0m                'kl_penalty': 'kl',
+[36m(TaskRunner pid=954279)[0m                'lam': 1.0,
+[36m(TaskRunner pid=954279)[0m                'max_update_rows': 0,
+[36m(TaskRunner pid=954279)[0m                'msv': {'beta': 1.0,
+[36m(TaskRunner pid=954279)[0m                        'fixed_rho': '',
+[36m(TaskRunner pid=954279)[0m                        'gae_lambda': 0.95,
+[36m(TaskRunner pid=954279)[0m                        'rho_min': 0.1,
+[36m(TaskRunner pid=954279)[0m                        'value_mode': 'shrink'},
+[36m(TaskRunner pid=954279)[0m                'norm_adv_by_std_in_grpo': True,
+[36m(TaskRunner pid=954279)[0m                'pf_ppo': {'reweight_method': 'pow', 'weight_pow': 2.0},
+[36m(TaskRunner pid=954279)[0m                'phi': {'lam': 0.3,
+[36m(TaskRunner pid=954279)[0m                        'max_seg_turns': 5,
+[36m(TaskRunner pid=954279)[0m                        'renorm': False,
+[36m(TaskRunner pid=954279)[0m                        'time_cost': 0.002},
+[36m(TaskRunner pid=954279)[0m                'use_kl_in_reward': False,
+[36m(TaskRunner pid=954279)[0m                'use_pf_ppo': False},
+[36m(TaskRunner pid=954279)[0m  'critic': {'checkpoint': {'contents': ['model', 'optimizer', 'extra']},
+[36m(TaskRunner pid=954279)[0m             'cliprange_value': 0.5,
+[36m(TaskRunner pid=954279)[0m             'forward_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=954279)[0m             'forward_micro_batch_size': None,
+[36m(TaskRunner pid=954279)[0m             'forward_micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=954279)[0m             'grad_clip': 1.0,
+[36m(TaskRunner pid=954279)[0m             'loss_agg_mode': 'token-mean',
+[36m(TaskRunner pid=954279)[0m             'model': {'enable_activation_offload': False,
+[36m(TaskRunner pid=954279)[0m                       'enable_gradient_checkpointing': True,
+[36m(TaskRunner pid=954279)[0m                       'external_lib': None,
+[36m(TaskRunner pid=954279)[0m                       'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=954279)[0m                                       'offload_policy': False,
+[36m(TaskRunner pid=954279)[0m                                       'optimizer_offload': False,
+[36m(TaskRunner pid=954279)[0m                                       'param_offload': False,
+[36m(TaskRunner pid=954279)[0m                                       'reshard_after_forward': True,
+[36m(TaskRunner pid=954279)[0m                                       'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=954279)[0m                       'lora_alpha': 16,
+[36m(TaskRunner pid=954279)[0m                       'lora_rank': 0,
+[36m(TaskRunner pid=954279)[0m                       'override_config': {},
+[36m(TaskRunner pid=954279)[0m                       'path': '~/models/deepseek-llm-7b-chat',
+[36m(TaskRunner pid=954279)[0m                       'target_modules': 'all-linear',
+[36m(TaskRunner pid=954279)[0m                       'tokenizer_path': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=954279)[0m                       'trust_remote_code': False,
+[36m(TaskRunner pid=954279)[0m                       'use_remove_padding': False,
+[36m(TaskRunner pid=954279)[0m                       'use_shm': False},
+[36m(TaskRunner pid=954279)[0m             'optim': {'lr': 1e-05,
+[36m(TaskRunner pid=954279)[0m                       'lr_warmup_steps_ratio': 0.0,
+[36m(TaskRunner pid=954279)[0m                       'min_lr_ratio': None,
+[36m(TaskRunner pid=954279)[0m                       'total_training_steps': -1,
+[36m(TaskRunner pid=954279)[0m                       'warmup_style': 'constant',
+[36m(TaskRunner pid=954279)[0m                       'weight_decay': 0.01},
+[36m(TaskRunner pid=954279)[0m             'ppo_epochs': 1,
+[36m(TaskRunner pid=954279)[0m             'ppo_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=954279)[0m             'ppo_micro_batch_size': None,
+[36m(TaskRunner pid=954279)[0m             'ppo_micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=954279)[0m             'ppo_mini_batch_size': 32,
+[36m(TaskRunner pid=954279)[0m             'rollout_n': 1,
+[36m(TaskRunner pid=954279)[0m             'shuffle': False,
+[36m(TaskRunner pid=954279)[0m             'strategy': 'fsdp',
+[36m(TaskRunner pid=954279)[0m             'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=954279)[0m             'use_dynamic_bsz': False},
+[36m(TaskRunner pid=954279)[0m  'custom_reward_function': {'name': 'compute_score', 'path': None},
+[36m(TaskRunner pid=954279)[0m  'data': {'custom_cls': {'name': None, 'path': None},
+[36m(TaskRunner pid=954279)[0m           'filter_overlong_prompts': True,
+[36m(TaskRunner pid=954279)[0m           'filter_overlong_prompts_workers': 1,
+[36m(TaskRunner pid=954279)[0m           'image_key': 'images',
+[36m(TaskRunner pid=954279)[0m           'max_prompt_length': 1536,
+[36m(TaskRunner pid=954279)[0m Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 32 examples [00:00, 4450.04 examples/s]
+[36m(TaskRunner pid=954279)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/32 [00:00<?, ? examples/s]Filtering prompts longer than 1536 tokens: 100%|██████████| 32/32 [00:00<00:00, 1098.97 examples/s]
+[36m(TaskRunner pid=954279)[0m Generating train split: 0 examples [00:00, ? examples/s]
+[36m(TaskRunner pid=954279)[0m Generating train split: 64 examples [00:00, 5699.87 examples/s]
+[36m(TaskRunner pid=954279)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/64 [00:00<?, ? examples/s]
+[36m(TaskRunner pid=954279)[0m Filtering prompts longer than 1536 tokens: 100%|██████████| 64/64 [00:00<00:00, 3002.57 examples/s]
+[36m(TaskRunner pid=954279)[0m DeprecationWarning: `ray.state.available_resources_per_node` is a private attribute and access will be removed in a future Ray version.
+[36m(TaskRunner pid=954279)[0m           'max_response_length': 64,
+[36m(TaskRunner pid=954279)[0m           'prompt_key': 'prompt',
+[36m(TaskRunner pid=954279)[0m           'return_full_prompt': False,
+[36m(TaskRunner pid=954279)[0m           'return_raw_chat': True,
+[36m(TaskRunner pid=954279)[0m           'return_raw_input_ids': False,
+[36m(TaskRunner pid=954279)[0m           'reward_fn_key': 'data_source',
+[36m(TaskRunner pid=954279)[0m           'shuffle': True,
+[36m(TaskRunner pid=954279)[0m           'tokenizer': None,
+[36m(TaskRunner pid=954279)[0m           'train_batch_size': 32,
+[36m(TaskRunner pid=954279)[0m           'train_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe_c2/data/train.parquet',
+[36m(TaskRunner pid=954279)[0m           'truncation': 'error',
+[36m(TaskRunner pid=954279)[0m           'trust_remote_code': False,
+[36m(TaskRunner pid=954279)[0m           'use_shm': False,
+[36m(TaskRunner pid=954279)[0m           'val_batch_size': 64,
+[36m(TaskRunner pid=954279)[0m           'val_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe_c2/data/test.parquet',
+[36m(TaskRunner pid=954279)[0m           'video_key': 'videos'},
+[36m(TaskRunner pid=954279)[0m  'env': {'add_generation_prompt': True,
+[36m(TaskRunner pid=954279)[0m          'disable_openha_format_penalty': True,
+[36m(TaskRunner pid=954279)[0m          'env_name': 'minecraft_grow',
+[36m(TaskRunner pid=954279)[0m          'format_penalty': 0,
+[36m(TaskRunner pid=954279)[0m          'history_length': 2,
+[36m(TaskRunner pid=954279)[0m          'max_infer_batch_size': 16,
+[36m(TaskRunner pid=954279)[0m          'max_steps': 600,
+[36m(TaskRunner pid=954279)[0m          'maximum_history_length': 0,
+[36m(TaskRunner pid=954279)[0m          'reset_max_workers': 32,
+[36m(TaskRunner pid=954279)[0m          'rollout': {'n': 1},
+[36m(TaskRunner pid=954279)[0m          'rollout_done_wait': 1000000000,
+[36m(TaskRunner pid=954279)[0m          'rollout_path': None,
+[36m(TaskRunner pid=954279)[0m          'seed': 0,
+[36m(TaskRunner pid=954279)[0m          'sokoban': {'dim_room': [6, 6],
+[36m(TaskRunner pid=954279)[0m                      'mode': 'tiny_rgb_array',
+[36m(TaskRunner pid=954279)[0m                      'num_boxes': 1,
+[36m(TaskRunner pid=954279)[0m                      'search_depth': 30},
+[36m(TaskRunner pid=954279)[0m          'system_prompt_tag': None,
+[36m(TaskRunner pid=954279)[0m          'task_path': None,
+[36m(TaskRunner pid=954279)[0m          'tasks': 'mine_block:oak_log,kill_entity:sheep,craft_item:crafting_table,craft_item:cooked_cod',
+[36m(TaskRunner pid=954279)[0m          'val_repeat': 8,
+[36m(TaskRunner pid=954279)[0m          'val_task_path': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/r4probe/c2.json',
+[36m(TaskRunner pid=954279)[0m          'webshop': {'human_goals': False, 'use_small': True}},
+[36m(TaskRunner pid=954279)[0m  'ray_init': {'num_cpus': 96},
+[36m(TaskRunner pid=954279)[0m  'reward_model': {'enable': False,
+[36m(TaskRunner pid=954279)[0m                   'forward_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=954279)[0m                   'launch_reward_fn_async': False,
+[36m(TaskRunner pid=954279)[0m                   'max_length': None,
+[36m(TaskRunner pid=954279)[0m                   'micro_batch_size': None,
+[36m(TaskRunner pid=954279)[0m                   'micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=954279)[0m                   'model': {'external_lib': None,
+[36m(TaskRunner pid=954279)[0m                             'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=954279)[0m                                             'param_offload': False,
+[36m(TaskRunner pid=954279)[0m                                             'reshard_after_forward': True,
+[36m(TaskRunner pid=954279)[0m                                             'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=954279)[0m                             'input_tokenizer': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=954279)[0m                             'path': '~/models/FsfairX-LLaMA3-RM-v0.1',
+[36m(TaskRunner pid=954279)[0m                             'trust_remote_code': False,
+[36m(TaskRunner pid=954279)[0m                             'use_fused_kernels': False,
+[36m(TaskRunner pid=954279)[0m                             'use_remove_padding': False,
+[36m(TaskRunner pid=954279)[0m                             'use_shm': False},
+[36m(TaskRunner pid=954279)[0m                   'reward_manager': 'episode',
+[36m(TaskRunner pid=954279)[0m                   'sandbox_fusion': {'max_concurrent': 64, 'url': None},
+[36m(TaskRunner pid=954279)[0m                   'strategy': 'fsdp',
+[36m(TaskRunner pid=954279)[0m                   'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=954279)[0m                   'use_dynamic_bsz': False},
+[36m(TaskRunner pid=954279)[0m  'trainer': {'balance_batch': True,
+[36m(TaskRunner pid=954279)[0m              'critic_warmup': 0,
+[36m(TaskRunner pid=954279)[0m              'default_hdfs_dir': None,
+[36m(TaskRunner pid=954279)[0m              'default_local_dir': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe_c2/ckpt',
+[36m(TaskRunner pid=954279)[0m              'del_local_ckpt_after_load': False,
+[36m(TaskRunner pid=954279)[0m              'device': 'cuda',
+[36m(TaskRunner pid=954279)[0m              'experiment_name': 'eval_r2_grow_s0_r4probe_c2',
+[36m(TaskRunner pid=954279)[0m              'log_val_generations': 0,
+[36m(TaskRunner pid=954279)[0m              'logger': ['console'],
+[36m(TaskRunner pid=954279)[0m              'max_actor_ckpt_to_keep': None,
+[36m(TaskRunner pid=954279)[0m              'max_critic_ckpt_to_keep': None,
+[36m(TaskRunner pid=954279)[0m              'n_gpus_per_node': 4,
+[36m(TaskRunner pid=954279)[0m              'nnodes': 1,
+[36m(TaskRunner pid=954279)[0m              'ppl_mask_frame_ratio': 0.0,
+[36m(TaskRunner pid=954279)[0m              'ppl_mask_ratio': 0.0,
+[36m(TaskRunner pid=954279)[0m              'project_name': 'mcvla',
+[36m(TaskRunner pid=954279)[0m              'ray_wait_register_center_timeout': 300,
+[36m(TaskRunner pid=954279)[0m              'resume_from_path': None,
+[36m(TaskRunner pid=954279)[0m              'resume_mode': 'disable',
+[36m(TaskRunner pid=954279)[0m              'rollout_data_dir': None,
+[36m(TaskRunner pid=954279)[0m              'save_freq': 100000,
+[36m(TaskRunner pid=954279)[0m              'test_freq': 100000,
+[36m(TaskRunner pid=954279)[0m              'total_epochs': 1,
+[36m(TaskRunner pid=954279)[0m              'total_training_steps': None,
+[36m(TaskRunner pid=954279)[0m              'val_before_train': True,
+[36m(TaskRunner pid=954279)[0m              'val_only': True,
+[36m(TaskRunner pid=954279)[0m              'validation_data_dir': None}}
+[36m(TaskRunner pid=954279)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(TaskRunner pid=954279)[0m Using dataset class: RLHFDataset
+[36m(TaskRunner pid=954279)[0m dataset len: 32
+[36m(TaskRunner pid=954279)[0m filter dataset len: 32
+[36m(TaskRunner pid=954279)[0m Using dataset class: RLHFDataset
+[36m(TaskRunner pid=954279)[0m dataset len: 64
+[36m(TaskRunner pid=954279)[0m filter dataset len: 64
+[36m(TaskRunner pid=954279)[0m WARNING: val_batch_size is deprecated. Validation datasets are sent to inference engines as a whole batch, which will schedule the memory themselves.
+[36m(TaskRunner pid=954279)[0m [validate_config] All configuration checks passed successfully!
+[36m(TaskRunner pid=954279)[0m Size of train dataloader: 1, Size of val dataloader: 1
+[36m(TaskRunner pid=954279)[0m Total training steps: 1
+[36m(TaskRunner pid=954279)[0m 1
+[36m(TaskRunner pid=954279)[0m 2
+[36m(TaskRunner pid=954279)[0m 3
+[36m(TaskRunner pid=954279)[0m 4
+[36m(TaskRunner pid=954279)[0m WARNING:2026-11-22 07:12:11,169:Waiting for register center actor 1aBkiW_register_center to be ready. Elapsed time: 0 seconds out of 300 seconds.
+[36m(WorkerDict pid=957188)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[36m(WorkerDict pid=957188)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+[36m(WorkerDict pid=957188)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[36m(WorkerDict pid=957188)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 52.97it/s]
+[36m(WorkerDict pid=957186)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 54.77it/s]
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]
+[36m(WorkerDict pid=956808)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=956808)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=956808)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][32m [repeated 2x across cluster][0m
+[36m(WorkerDict pid=956808)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 42.97it/s][32m [repeated 2x across cluster][0m
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:18,  1.82it/s]
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:00<00:14,  2.29it/s]
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:   9%|▊         | 3/35 [00:01<00:13,  2.42it/s]
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:  11%|█▏        | 4/35 [00:01<00:11,  2.62it/s]
+[36m(WorkerDict pid=957186)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:  46%|████▌     | 16/35 [00:05<00:06,  3.04it/s][32m [repeated 39x across cluster][0m
+[36m(WorkerDict pid=957186)[0m Capturing CUDA graph shapes:  60%|██████    | 21/35 [00:09<00:06,  2.11it/s][32m [repeated 46x across cluster][0m
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:11<00:01,  2.22it/s]
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:12<00:00,  2.26it/s]
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:12<00:00,  2.23it/s]
+[36m(WorkerDict pid=957188)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:13<00:00,  2.13it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:13<00:00,  2.62it/s]
+[36m(WorkerDict pid=957184)[0m Capturing CUDA graph shapes:  86%|████████▌ | 30/35 [00:14<00:02,  2.08it/s][32m [repeated 32x across cluster][0m
+[36m(WorkerDict pid=957186)[0m Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:15<00:01,  1.98it/s][32m [repeated 4x across cluster][0m
+[36m(WorkerDict pid=957188)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=957188)[0m   warnings.warn(
+[36m(WorkerDict pid=957184)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:16<00:00,  2.10it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:16<00:00,  2.07it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957184)[0m Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:15<00:01,  2.05it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957184)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:16<00:00,  2.13it/s][32m [repeated 5x across cluster][0m
+[36m(WorkerDict pid=957184)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=957184)[0m   warnings.warn(
+[36m(TaskRunner pid=954279)[0m colocated worker base class <class 'verl.single_controller.base.worker.Worker'>
+[36m(pid=956808)[0m [2026-11-22 07:12:22,889] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=956808)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(TaskRunner pid=954279)[0m 5
+[36m(TaskRunner pid=954279)[0m 6
+[36m(TaskRunner pid=954279)[0m 6.5
+[36m(TaskRunner pid=954279)[0m 7
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(pid=957188)[0m [2026-11-22 07:12:36,475] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=957186)[0m [2026-11-22 07:12:36,503] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=957188)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(WorkerDict pid=957184)[0m Monkey patch FlashAttention2.forward in Qwen2VL
+[36m(WorkerDict pid=956808)[0m Model config after override: Qwen2VLConfig {
+[36m(WorkerDict pid=956808)[0m   "architectures": [
+[36m(WorkerDict pid=956808)[0m     "Qwen2VLForConditionalGeneration"
+[36m(WorkerDict pid=956808)[0m   ],
+[36m(WorkerDict pid=956808)[0m   "attention_dropout": 0.0,
+[36m(WorkerDict pid=956808)[0m   "eos_token_id": 151645,
+[36m(WorkerDict pid=956808)[0m   "hidden_act": "silu",
+[36m(WorkerDict pid=956808)[0m   "hidden_size": 3584,
+[36m(WorkerDict pid=956808)[0m   "image_token_id": 151655,
+[36m(WorkerDict pid=956808)[0m   "initializer_range": 0.02,
+[36m(WorkerDict pid=956808)[0m   "intermediate_size": 18944,
+[36m(WorkerDict pid=956808)[0m   "max_position_embeddings": 32768,
+[36m(WorkerDict pid=956808)[0m   "max_window_layers": 28,
+[36m(WorkerDict pid=956808)[0m   "model_type": "qwen2_vl",
+[36m(WorkerDict pid=956808)[0m   "num_attention_heads": 28,
+[36m(WorkerDict pid=956808)[0m   "num_hidden_layers": 28,
+[36m(WorkerDict pid=956808)[0m   "num_key_value_heads": 4,
+[36m(WorkerDict pid=956808)[0m   "pad_token_id": 151643,
+[36m(WorkerDict pid=956808)[0m   "rms_norm_eps": 1e-06,
+[36m(WorkerDict pid=956808)[0m   "rope_scaling": {
+[36m(WorkerDict pid=956808)[0m     "mrope_section": [
+[36m(WorkerDict pid=956808)[0m       16,
+[36m(WorkerDict pid=956808)[0m       24,
+[36m(WorkerDict pid=956808)[0m       24
+[36m(WorkerDict pid=956808)[0m     ],
+[36m(WorkerDict pid=956808)[0m     "rope_type": "default",
+[36m(WorkerDict pid=956808)[0m     "type": "default"
+[36m(WorkerDict pid=956808)[0m   },
+[36m(WorkerDict pid=956808)[0m   "rope_theta": 1000000.0,
+[36m(WorkerDict pid=956808)[0m   "sliding_window": 32768,
+[36m(WorkerDict pid=956808)[0m   "tie_word_embeddings": false,
+[36m(WorkerDict pid=956808)[0m   "torch_dtype": "float16",
+[36m(WorkerDict pid=956808)[0m   "transformers_version": "4.51.1",
+[36m(WorkerDict pid=956808)[0m   "use_cache": true,
+[36m(WorkerDict pid=956808)[0m   "use_sliding_window": false,
+[36m(WorkerDict pid=956808)[0m   "video_token_id": 151656,
+[36m(WorkerDict pid=956808)[0m   "vision_config": {
+[36m(WorkerDict pid=956808)[0m     "depth": 32,
+[36m(WorkerDict pid=956808)[0m     "embed_dim": 1280,
+[36m(WorkerDict pid=956808)[0m     "hidden_act": "quick_gelu",
+[36m(WorkerDict pid=956808)[0m     "hidden_size": 3584,
+[36m(WorkerDict pid=956808)[0m     "in_channels": 3,
+[36m(WorkerDict pid=956808)[0m     "in_chans": 3,
+[36m(WorkerDict pid=956808)[0m     "mlp_ratio": 4,
+[36m(WorkerDict pid=956808)[0m     "model_type": "qwen2_vl",
+[36m(WorkerDict pid=956808)[0m     "num_heads": 16,
+[36m(WorkerDict pid=956808)[0m     "patch_size": 14,
+[36m(WorkerDict pid=956808)[0m     "spatial_merge_size": 2,
+[36m(WorkerDict pid=956808)[0m     "spatial_patch_size": 14,
+[36m(WorkerDict pid=956808)[0m     "temporal_patch_size": 2,
+[36m(WorkerDict pid=956808)[0m     "torch_dtype": "float16"
+[36m(WorkerDict pid=956808)[0m   },
+[36m(WorkerDict pid=956808)[0m   "vision_end_token_id": 151653,
+[36m(WorkerDict pid=956808)[0m   "vision_start_token_id": 151652,
+[36m(WorkerDict pid=956808)[0m   "vision_token_id": 151654,
+[36m(WorkerDict pid=956808)[0m   "vocab_size": 152064
+[36m(WorkerDict pid=956808)[0m }
+[36m(WorkerDict pid=956808)[0m 
+[36m(WorkerDict pid=956808)[0m Qwen2VLForConditionalGeneration contains 8.29B parameters
+[36m(WorkerDict pid=956808)[0m wrap_policy: functools.partial(<function _or_policy at 0x7f7b5d95b130>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7f7b5d95b010>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>})])
+[36m(WorkerDict pid=956808)[0m NCCL version 2.21.5+cuda12.4
+[36m(pid=957184)[0m [2026-11-22 07:12:37,368] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(WorkerDict pid=957184)[0m Total steps: 1, num_warmup_steps: 0
+[36m(WorkerDict pid=957184)[0m Actor use_remove_padding=True
+[36m(WorkerDict pid=957184)[0m Actor use_fused_kernels=False
+[36m(pid=957184)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}[32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(WorkerDict pid=956808)[0m Monkey patch FlashAttention2.forward in Qwen2VL[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957186)[0m wrap_policy: functools.partial(<function _or_policy at 0x7ef11413f130>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7ef11413f010>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>})])[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=956808)[0m WARNING 11-22 07:12:58 [config.py:2972] Casting torch.float16 to torch.bfloat16.
+[36m(WorkerDict pid=957188)[0m WARNING 11-22 07:13:11 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.
+[36m(WorkerDict pid=957188)[0m WARNING 11-22 07:13:11 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.
+[36m(WorkerDict pid=956808)[0m Total steps: 1, num_warmup_steps: 0[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=956808)[0m Actor use_remove_padding=True[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=956808)[0m Actor use_fused_kernels=False[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957186)[0m WARNING 11-22 07:12:58 [config.py:2972] Casting torch.float16 to torch.bfloat16.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957188)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(WorkerDict pid=957186)[0m WARNING 11-22 07:13:12 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957186)[0m WARNING 11-22 07:13:12 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=957184)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(WorkerDict pid=956808)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=956808)[0m   warnings.warn(
+[36m(TaskRunner pid=954279)[0m async rollout: 0step [00:00, ?step/s]
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m 
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(WorkerDict pid=957186)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=957186)[0m   warnings.warn(
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:27] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:27] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:29] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:29] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:29] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:29] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:30] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:30] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:35] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:35] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:36] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:36] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:36] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cec2a4:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:36] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:36] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:36] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:36] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:36] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:36] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:36] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:37] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:37] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:37] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:37] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:37] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:37] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:37] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b415fa:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:37] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.6ac97b:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:37] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:37] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e63ca9:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.761e6f:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b0686b:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cc15c4:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cbb99:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3dd294:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.dad0ec:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.21919f:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.33f7eb:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7839a0:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.4debe7:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:38] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:38] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.55163b:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:39] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.25477d:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:39] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:39] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:39] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:14:44] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:14:45] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:14:46] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.dad0ec:[07:15:06] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.dad0ec:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.55163b:[07:15:06] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.55163b:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.6ac97b:[07:15:06] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.6ac97b:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.761e6f:[07:15:07] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.761e6f:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cc15c4:[07:15:07] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cc15c4:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.cec2a4:[07:15:07] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.cec2a4:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.21919f:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.21919f:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3dd294:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3dd294:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b415fa:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b415fa:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.4debe7:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.4debe7:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3cbb99:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cbb99:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.33f7eb:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.33f7eb:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7839a0:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7839a0:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.b0686b:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b0686b:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e63ca9:[07:15:08] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e63ca9:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25477d:[07:15:10] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.25477d:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m 8
+[36m(TaskRunner pid=954279)[0m enter_ray_trainer
+[36m(TaskRunner pid=954279)[0m Using LocalLogger is deprecated. The constructor API will change 
+[36m(WorkerDict pid=956808)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(TaskRunner pid=954279)[0m test_gen_batch meta info: {'eos_token_id': 151645, 'pad_token_id': 151643, 'recompute_log_prob': False, 'do_sample': True, 'validate': True}
+[36m(TaskRunner pid=954279)[0m 1111
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(TaskRunner pid=954279)[0m execute_remote_single_worker
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(WorkerDict pid=957186)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m INFO: Starting Minecraft process with device: cpu
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  5
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=957184)[0m 3 enter time: 1795331713.272792
+[36m(WorkerDict pid=957184)[0m Calling vllm generate...
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  6
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  4
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 1/1 [01:16<00:00, 76.20s/step]
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  0
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  1
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  23
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  30
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  31
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  9
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(WorkerDict pid=957184)[0m vllm generate done.
+[36m(WorkerDict pid=957184)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7f9f97aa6e00>
+[36m(WorkerDict pid=957184)[0m 3 exit time: 1795331715.038548
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  29
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  20
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  11
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m Resetting_Done: 
+[36m(TaskRunner pid=954279)[0m  2
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  3
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  25
+[36m(TaskRunner pid=954279)[0m Resetting_Done:  24
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(WorkerDict pid=957186)[0m 3 enter time: 1795331715.859656[32m [repeated 8x across cluster][0m
+[36m(WorkerDict pid=957186)[0m Calling vllm generate...[32m [repeated 8x across cluster][0m
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m 
+[36m(TaskRunner pid=954279)[0m 
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m [07:15:19] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:19] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(WorkerDict pid=957186)[0m vllm generate done.[32m [repeated 11x across cluster][0m
+[36m(WorkerDict pid=957186)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7eee19396e30>[32m [repeated 11x across cluster][0m
+[36m(WorkerDict pid=957186)[0m 3 exit time: 1795331719.4601762[32m [repeated 11x across cluster][0m
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 3/3 [01:16<00:00, 19.87s/step]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 4/4 [01:16<00:00, 13.07s/step]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 5/5 [01:16<00:00,  8.79s/step]
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 13/13 [01:17<00:00,  1.85s/step]
+[36m(TaskRunner pid=954279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=954279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=954279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=954279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 16/16 [01:17<00:00,  1.34s/step]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 20/20 [01:17<00:00,  1.15step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 23/23 [01:17<00:00,  1.52step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 29/29 [01:18<00:00,  2.64step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 32/32 [01:18<00:00,  3.32step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 37/37 [01:18<00:00,  5.01step/s]
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m [07:15:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m [07:15:21] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:21] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m 
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}[InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m 
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m [07:15:21] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:21] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m [07:15:21] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:21] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m [07:15:21] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=954279)[0m [07:15:21] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=954279)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=954279)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 40/40 [01:18<00:00,  5.79step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 45/45 [01:18<00:00,  8.04step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 49/49 [01:18<00:00, 10.40step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 53/53 [01:19<00:00, 12.96step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 56/56 [01:19<00:00, 13.07step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 59/59 [01:19<00:00, 14.19step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 65/65 [01:19<00:00, 18.73step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 68/68 [01:19<00:00, 18.13step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 72/72 [01:19<00:00, 19.77step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 75/75 [01:20<00:00, 19.32step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 80/80 [01:20<00:00, 24.77step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 83/83 [01:20<00:00, 22.73step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 86/86 [01:20<00:00, 21.64step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 90/90 [01:20<00:00, 22.21step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 94/94 [01:20<00:00, 21.23step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 99/99 [01:21<00:00, 25.29step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 102/102 [01:21<00:00, 21.25step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 107/107 [01:21<00:00, 22.44step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7c615b:[07:15:25] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 110/110 [01:21<00:00, 19.92step/s]ERROR:minestudio.simulator.minerl.env.malmo.instance.e6ec38:[07:15:26] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 117/117 [01:21<00:00, 27.09step/s]
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m WARNING: There are currently too many environments (>= 16) resetting. The reset 
+[36m(TaskRunner pid=954279)[0m will block until one finishes. Please enlarge the MAX_RESETTING_ENV_COUNT in 
+[36m(TaskRunner pid=954279)[0m _multiagent.py if this is a problem.
+[36m(TaskRunner pid=954279)[0m finished_ratio: 0.0 pending: 13 reset_futures: 48 total_batch_list_flat_num: 0
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(WorkerDict pid=956808)[0m 3 enter time: 1795331723.6766703[32m [repeated 32x across cluster][0m
+[36m(WorkerDict pid=956808)[0m Calling vllm generate...[32m [repeated 32x across cluster][0m
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m finished_ratio: 0.0 pending: 15 reset_futures: 48 total_batch_list_flat_num: 41
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(WorkerDict pid=957186)[0m vllm generate done.[32m [repeated 47x across cluster][0m
+[36m(WorkerDict pid=957186)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7eee19396e30>[32m [repeated 47x across cluster][0m
+[36m(WorkerDict pid=957186)[0m 3 exit time: 1795331725.3867102[32m [repeated 47x across cluster][0m
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7c615b:[07:15:26] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 120/120 [01:22<00:00, 20.04step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e6ec38:[07:15:26] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 123/123 [01:22<00:00, 19.66step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 126/126 [01:22<00:00, 20.52step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 129/129 [01:22<00:00, 21.73step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 133/133 [01:22<00:00, 24.04step/s]ERROR:minestudio.simulator.minerl.env.malmo.instance.34897c:[07:15:27] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 136/136 [01:22<00:00, 19.82step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 140/140 [01:22<00:00, 23.17step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.310944:[07:15:27] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 143/143 [01:23<00:00, 22.96step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.34897c:[07:15:27] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 146/146 [01:23<00:00, 23.56step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.755d7e:[07:15:27] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 149/149 [01:23<00:00, 24.09step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.310944:[07:15:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 152/152 [01:23<00:00, 19.04step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 155/155 [01:23<00:00, 21.21step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.864293:[07:15:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 158/158 [01:23<00:00, 21.77step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.755d7e:[07:15:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 161/161 [01:24<00:00, 18.65step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 166/166 [01:24<00:00, 23.89step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.864293:[07:15:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e8a400:[07:15:28] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 169/169 [01:24<00:00, 18.05step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 174/174 [01:24<00:00, 22.49step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 177/177 [01:24<00:00, 18.39step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e8a400:[07:15:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cb00c:[07:15:29] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 182/182 [01:25<00:00, 20.21step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 186/186 [01:25<00:00, 20.95step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 189/189 [01:25<00:00, 22.08step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cb00c:[07:15:29] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 193/193 [01:25<00:00, 23.19step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 196/196 [01:25<00:00, 23.97step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 199/199 [01:25<00:00, 19.61step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 202/202 [01:25<00:00, 20.03step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 207/207 [01:26<00:00, 21.96step/s]
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m finished_ratio: 0.0 pending: 15 reset_futures: 48 total_batch_list_flat_num: 82
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m finished_ratio: 0.0 pending: 13 reset_futures: 48 total_batch_list_flat_num: 124
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(WorkerDict pid=957186)[0m 3 enter time: 1795331728.5394063[32m [repeated 56x across cluster][0m
+[36m(WorkerDict pid=957186)[0m Calling vllm generate...[32m [repeated 56x across cluster][0m
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}[InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m 
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m finished_ratio: 0.0 pending: 14 reset_futures: 48 total_batch_list_flat_num: 165
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(WorkerDict pid=956808)[0m vllm generate done.[32m [repeated 56x across cluster][0m
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 211/211 [01:26<00:00, 22.01step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 215/215 [01:26<00:00, 19.01step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 220/220 [01:26<00:00, 22.73step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 225/225 [01:26<00:00, 22.97step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 231/231 [01:27<00:00, 19.13step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 238/238 [01:27<00:00, 25.20step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 242/242 [01:27<00:00, 22.01step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 247/247 [01:28<00:00, 19.30step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 251/251 [01:28<00:00, 22.17step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 257/257 [01:28<00:00, 24.68step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 260/260 [01:28<00:00, 24.27step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 263/263 [01:28<00:00, 21.70step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 266/266 [01:28<00:00, 22.04step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 269/269 [01:28<00:00, 22.04step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 274/274 [01:29<00:00, 24.39step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7c615b:[07:15:33] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 277/277 [01:29<00:00, 21.68step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 281/281 [01:29<00:00, 23.72step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e6ec38:[07:15:34] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 284/284 [01:29<00:00, 17.44step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 292/292 [01:29<00:00, 23.46step/s]
+[36m(WorkerDict pid=956808)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7f78642cf640>[32m [repeated 56x across cluster][0m
+[36m(WorkerDict pid=956808)[0m 3 exit time: 1795331730.6332867[32m [repeated 56x across cluster][0m
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m 
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m finished_ratio: 0.0 pending: 10 reset_futures: 48 total_batch_list_flat_num: 206
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(WorkerDict pid=956808)[0m 3 enter time: 1795331733.5342982[32m [repeated 54x across cluster][0m
+[36m(WorkerDict pid=956808)[0m Calling vllm generate...[32m [repeated 54x across cluster][0m
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m finished_ratio: 0.0 pending: 13 reset_futures: 48 total_batch_list_flat_num: 247
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=954279)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 2, timing: {}
+[36m(TaskRunner pid=954279)[0m [InferenceBatcher] Processed batch of size 3, timing: {}
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 295/295 [01:30<00:00, 20.59step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.34897c:[07:15:34] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 300/300 [01:30<00:00, 17.22step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 307/307 [01:30<00:00, 23.08step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 310/310 [01:30<00:00, 21.71step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7c615b:[07:15:35] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.7c615b:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 314/314 [01:31<00:00, 22.77step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.310944:[07:15:35] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.7c615b:[07:15:35] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e6ec38:[07:15:35] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e6ec38:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 317/317 [01:31<00:00, 21.08step/s]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e6ec38:[07:15:35] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 320/320 [01:31<00:00, 21.56step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 323/323 [01:31<00:00, 20.52step/s]ERROR:minestudio.simulator.minerl.env.malmo.instance.755d7e:[07:15:36] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 327/327 [01:31<00:00, 23.49step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.864293:[07:15:36] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 330/330 [01:31<00:00, 18.94step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.34897c:[07:15:36] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.34897c:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 334/334 [01:32<00:00, 19.42step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 339/339 [01:32<00:00, 24.52step/s]WARNING:minestudio.simulator.minerl.env.malmo.instance.34897c:[07:15:36] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 342/342 [01:32<00:00, 22.82step/s]
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 346/346 [01:32<00:00, 23.91step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e8a400:[07:15:37] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 349/349 [01:32<00:00, 20.71step/s]
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.310944:[07:15:37] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.310944:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(TaskRunner pid=954279)[0m async rollout: 100%|██████████| 352/352 [01:32<00:00, 22.43step/s]
+[36m(TaskRunner pid=954279)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.310944:[07:15:37] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(TaskRunner pid=954279)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3cb00c:[07:15:37] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png

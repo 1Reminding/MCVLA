@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:ladder",
+ "success": true,
+ "steps": 222,
+ "env_start_sec": 64.6,
+ "loop_sec": 27.1,
+ "model_calls": 56,
+ "model_sec": 13.4
+}

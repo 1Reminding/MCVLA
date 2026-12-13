@@ -1,0 +1,8 @@
+{
+  "logical_name": "e4bF",
+  "evaluation_alias": "ebf",
+  "checkpoint": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF",
+  "reason": "Frozen eval_clean.sh requires names of at most3characters for Ray sockets",
+  "logical_model_unchanged": true,
+  "original_failed_attempt_interactions": 0
+}

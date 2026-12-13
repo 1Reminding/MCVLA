@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:oak_log",
+ "success": true,
+ "steps": 36,
+ "env_start_sec": 45.7,
+ "loop_sec": 4.2,
+ "model_calls": 9,
+ "model_sec": 2.0
+}

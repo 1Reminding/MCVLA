@@ -1,0 +1,618 @@
+{
+  "source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+  "global_step": 150,
+  "files": {
+    "actor/added_tokens.json": {
+      "bytes": 11017,
+      "mtime_ns": 1796305408332583498,
+      "sha256": "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+    },
+    "actor/chat_template.json": {
+      "bytes": 1049,
+      "mtime_ns": 1796305408788584085,
+      "sha256": "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+    },
+    "actor/config.json": {
+      "bytes": 1383,
+      "mtime_ns": 1796305408328583493,
+      "sha256": "db7584321c52b93c1e9707d97a09b9dddd68076af2874f1a6f7398798a82de57"
+    },
+    "actor/extra_state_world_size_8_rank_0.pt": {
+      "bytes": 14632,
+      "mtime_ns": 1796305408314583475,
+      "sha256": "5c9acad8292a7c48e504b434471079a0c9cff5dd0be070a27791b978484ed697"
+    },
+    "actor/extra_state_world_size_8_rank_1.pt": {
+      "bytes": 14632,
+      "mtime_ns": 1796305408328583493,
+      "sha256": "9f101c029437a0f77589d05ef6c9975c5670c5157b3c5755a48b2c647d7530f0"
+    },
+    "actor/extra_state_world_size_8_rank_2.pt": {
+      "bytes": 14632,
+      "mtime_ns": 1796305408338583506,
+      "sha256": "2ac2087a4c136bb3dfd281f60395e611c50c28f114871d57243fd3032e33cb49"
+    },
+    "actor/extra_state_world_size_8_rank_3.pt": {
+      "bytes": 14632,
+      "mtime_ns": 1796305408297583454,
+      "sha256": "223a2224eff2e1d34e0af3dff5d9e60f18d11df694f8e2c3f58698b776af2fb2"
+    },
+    "actor/extra_state_world_size_8_rank_4.pt": {
+      "bytes": 14696,
+      "mtime_ns": 1796305408165583284,
+      "sha256": "dca1da32b14912bdc04e8be70d35374c842858d5de6a51361640c5a864c4b0e3"
+    },
+    "actor/extra_state_world_size_8_rank_5.pt": {
+      "bytes": 14696,
+      "mtime_ns": 1796305408302583460,
+      "sha256": "2fb71d32684e428ff2f30ac41537991470d6b619dac99454c89d3b2e930f9372"
+    },
+    "actor/extra_state_world_size_8_rank_6.pt": {
+      "bytes": 14632,
+      "mtime_ns": 1796305408127583235,
+      "sha256": "ff658ad91fa7f730ae39927890ed2aa3e2fba09969c3f7036864defd31e501e2"
+    },
+    "actor/extra_state_world_size_8_rank_7.pt": {
+      "bytes": 14696,
+      "mtime_ns": 1796305408327583492,
+      "sha256": "ad7f22af5cb481bd7f8156e218e3d6e920d992cad32a372f456f484f3143aeac"
+    },
+    "actor/generation_config.json": {
+      "bytes": 215,
+      "mtime_ns": 1796305408326583491,
+      "sha256": "8fed41176f915e3074aaddfa8e6eed505d9001f3edd5dd6c6ce2caaa94170b38"
+    },
+    "actor/merges.txt": {
+      "bytes": 1671853,
+      "mtime_ns": 1796305408387583569,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "actor/model_world_size_8_rank_0.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305399037571544,
+      "sha256": "6a92a8da3213139f25a5b408fdfcea4223bb6e5cdd010cf50b7cad5611265dd8"
+    },
+    "actor/model_world_size_8_rank_1.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305398934571412,
+      "sha256": "a10443eeecdb553976587498bfa99179d7405f5d5798cebeb8cc6039ffb979c1"
+    },
+    "actor/model_world_size_8_rank_2.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305398919571392,
+      "sha256": "b05ac0900e11213211cfa6ff9da21393a8d32273602d0d68129fa7c7803cd2c3"
+    },
+    "actor/model_world_size_8_rank_3.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305398920571394,
+      "sha256": "354c00162fb0ea11e019da84afdcf761deff791d94cac63dd06d6d6271463852"
+    },
+    "actor/model_world_size_8_rank_4.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305398925571400,
+      "sha256": "de476e64a397a560c1bb3bfe3755aa2d82998ddd523ed4bd921796a38e0c7061"
+    },
+    "actor/model_world_size_8_rank_5.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305399040571548,
+      "sha256": "2a8730b7f81d6b52bf602cc7939c425b8fabafd1b722e4cd2591fb049e667b41"
+    },
+    "actor/model_world_size_8_rank_6.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305398930571406,
+      "sha256": "61f74325e5916c762982e0c67fd8d8ed1e1f9bc7aa6f50eb4d1bf9d72b0239c3"
+    },
+    "actor/model_world_size_8_rank_7.pt": {
+      "bytes": 2073236394,
+      "mtime_ns": 1796305398939571418,
+      "sha256": "698a486e8fbf9f93eb799bd47fb97338d484efbaf8363232ea38ef847c5e6549"
+    },
+    "actor/optim_world_size_8_rank_0.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305405413579744,
+      "sha256": "d20adfb4e5282a2ee696fb848482dbed1820710546cad4dcdee48623be467984"
+    },
+    "actor/optim_world_size_8_rank_1.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305405195579464,
+      "sha256": "d7bf4bace8fd5da87c8713a37327c6692d1de55d87ce1d8a296aab5d6e2a640a"
+    },
+    "actor/optim_world_size_8_rank_2.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305405543579911,
+      "sha256": "7473395fb03e99363e610b984ba429f28c68316a364f7f6eaac08584a17af66a"
+    },
+    "actor/optim_world_size_8_rank_3.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305405236579517,
+      "sha256": "805b8eddeb194a24314b7eb0a50b52f664a2e158f6de5f379d507679a3b74347"
+    },
+    "actor/optim_world_size_8_rank_4.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305405167579428,
+      "sha256": "e3a7600a321c4e3e4ef16485795bbd499c8ff7eac4dcbc848efc31db236ac24e"
+    },
+    "actor/optim_world_size_8_rank_5.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305405350579663,
+      "sha256": "4c8574eaabeb328ad6cd8975dae5f6177c84a56fb9939efb3bafcedc347dda26"
+    },
+    "actor/optim_world_size_8_rank_6.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305404984579193,
+      "sha256": "2da797b5f6823c3f3074666345da7a080f4baf0a0b252a665003bfc8db6a9a24"
+    },
+    "actor/optim_world_size_8_rank_7.pt": {
+      "bytes": 4145742250,
+      "mtime_ns": 1796305405285579580,
+      "sha256": "9e7ad343455d545cc3333b2bf9b4a61c2fdd4cf1c9d3e2b2bf856c195491e3a1"
+    },
+    "actor/preprocessor_config.json": {
+      "bytes": 570,
+      "mtime_ns": 1796305408328583493,
+      "sha256": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+    },
+    "actor/special_tokens_map.json": {
+      "bytes": 9448,
+      "mtime_ns": 1796305408332583498,
+      "sha256": "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+    },
+    "actor/tokenizer.json": {
+      "bytes": 11471909,
+      "mtime_ns": 1796305408459583662,
+      "sha256": "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+    },
+    "actor/tokenizer_config.json": {
+      "bytes": 62190,
+      "mtime_ns": 1796305408331583497,
+      "sha256": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+    },
+    "actor/vocab.json": {
+      "bytes": 2776833,
+      "mtime_ns": 1796305408355583528,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "data.pt": {
+      "bytes": 1492,
+      "mtime_ns": 1796305408793584091,
+      "sha256": "7be6806ff6026dbf5a715eaa33eab71610ef5c38f109fe3e5863eccc4d4b8b78"
+    }
+  },
+  "ranks": [
+    {
+      "rank": 0,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "optimizer_parameter_states": 61,
+      "optimizer_internal_steps": [
+        2376
+      ],
+      "scheduler": {
+        "base_lrs": [
+          2e-06
+        ],
+        "last_epoch": 150,
+        "verbose": false,
+        "_step_count": 151,
+        "_get_lr_called_within_step": false,
+        "_last_lr": [
+          2e-06
+        ],
+        "lr_lambdas": [
+          null
+        ]
+      },
+      "rng_keys": [
+        "cpu",
+        "cuda",
+        "numpy",
+        "random"
+      ],
+      "optimizer_param_groups": [
+        {
+          "lr": 2e-06,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01,
+          "amsgrad": false,
+          "foreach": null,
+          "maximize": false,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "initial_lr": 2e-06
+        }
+      ]
+    }
+  ],
+  "cpu_only": true,
+  "utc": "2026-12-09T12:46:01.695855+00:00",
+  "dataloader_state": {
+    "_snapshot": {
+      "_snapshot_step": 1,
+      "_last_yielded_worker_id": 0,
+      "_main_snapshot": {
+        "_num_workers": 8,
+        "_sampler_iter_state": {
+          "samples_yielded": 8
+        },
+        "_index_sampler_state": null,
+        "_sampler_iter_yielded": 1,
+        "_IterableDataset_len_called": null,
+        "_shared_seed": null,
+        "_base_seed": 3816286891760104263
+      },
+      "_worker_snapshots": {
+        "worker_0": {
+          "worker_id": 0,
+          "dataset_state": null,
+          "fetcher_state": null
+        },
+        "worker_1": {
+          "worker_id": 1,
+          "dataset_state": null,
+          "fetcher_state": null
+        },
+        "worker_2": {
+          "worker_id": 2,
+          "dataset_state": null,
+          "fetcher_state": null
+        },
+        "worker_3": {
+          "worker_id": 3,
+          "dataset_state": null,
+          "fetcher_state": null
+        },
+        "worker_4": {
+          "worker_id": 4,
+          "dataset_state": null,
+          "fetcher_state": null
+        },
+        "worker_5": {
+          "worker_id": 5,
+          "dataset_state": null,
+          "fetcher_state": null
+        },
+        "worker_6": {
+          "worker_id": 6,
+          "dataset_state": null,
+          "fetcher_state": null
+        },
+        "worker_7": {
+          "worker_id": 7,
+          "dataset_state": null,
+          "fetcher_state": null
+        }
+      }
+    },
+    "_steps_since_snapshot": 0,
+    "_iterator_finished": false
+  },
+  "rng_limits": [
+    "Original checkpoint has no driver-process RNG state",
+    "Original checkpoint has no separate vLLM sharding-manager generation RNG state"
+  ]
+}

@@ -1,0 +1,12 @@
+{"event": "stage_started", "utc": "2026-12-02T10:00:36.520522+00:00", "client_time": "2026-12-02T02:00:36.524094-08:00", "disk_free_GiB": 17511.5, "name": "train_e4", "pid": 2935839, "proc_start_ticks": "61670942", "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log", "command": ["bash", "scripts/rl/launch_clean.sh", "e4", "base", "150", "2e-6"]}
+{"event": "STOP", "utc": "2026-12-02T11:35:14.343547+00:00", "client_time": "2026-12-02T03:35:14.343557-08:00", "disk_free_GiB": 14080.9, "error": "RuntimeError('train_e4 exited -15; artifacts preserved at /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log')"}
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 347, in <module>
+    main()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 320, in main
+    run('train_e4', ['bash', 'scripts/rl/launch_clean.sh', 'e4', 'base', '150', '2e-6'], env=common, gpu=True, training_log=RUNS/'e4/train.log')
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 145, in run
+    require(proc.returncode == 0, f'{name} exited {proc.returncode}; artifacts preserved at {log}')
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 74, in require
+    raise RuntimeError(message)
+RuntimeError: train_e4 exited -15; artifacts preserved at /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log

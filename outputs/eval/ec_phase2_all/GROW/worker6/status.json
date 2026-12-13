@@ -1,0 +1,8 @@
+{
+  "model_id": "GROW",
+  "worker": 6,
+  "completed": 299,
+  "scheduled": 299,
+  "utc": "2026-12-07T07:03:42.324200+00:00",
+  "disk_free_GiB": 134821.1171875
+}

@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:fire_charge",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 59.7,
+ "loop_sec": 78.3,
+ "model_calls": 150,
+ "model_sec": 32.9
+}

@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:cave_spider",
+ "success": true,
+ "steps": 42,
+ "env_start_sec": 48.9,
+ "loop_sec": 7.0,
+ "model_calls": 11,
+ "model_sec": 3.5
+}

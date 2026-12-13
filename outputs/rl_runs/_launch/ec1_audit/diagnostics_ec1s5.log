@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "steps_per_arm": {
+    "ec1s5": 25
+  },
+  "identical_duplicate_lines": 0,
+  "json": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics/ec1s5_diagnostics.json",
+  "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics/ec1s5_steps.csv",
+  "plots": {
+    "status": "not_requested"
+  }
+}

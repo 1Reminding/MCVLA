@@ -1,0 +1,8 @@
+{"split": "train", "call": 1, "env_id": 0, "round": 0, "seed": 0, "task": "mine_block:oak_log", "won": 1.0, "steps": 63, "turns": 16, "time": 1795101062.7217746}
+{"split": "train", "call": 1, "env_id": 1, "round": 0, "seed": 0, "task": "mine_block:oak_log", "won": 1.0, "steps": 63, "turns": 16, "time": 1795101062.7218254}
+{"split": "train", "call": 1, "env_id": 2, "round": 0, "seed": 0, "task": "mine_block:oak_log", "won": 1.0, "steps": 50, "turns": 13, "time": 1795101062.721833}
+{"split": "train", "call": 1, "env_id": 3, "round": 0, "seed": 0, "task": "mine_block:oak_log", "won": 1.0, "steps": 39, "turns": 10, "time": 1795101062.721838}
+{"split": "train", "call": 1, "env_id": 0, "round": 1, "seed": 100003, "task": "kill_entity:sheep", "won": 1.0, "steps": 13, "turns": 4, "time": 1795101321.1227226}
+{"split": "train", "call": 1, "env_id": 1, "round": 1, "seed": 100003, "task": "kill_entity:sheep", "won": 0.0, "steps": 80, "turns": 20, "time": 1795101321.1227753}
+{"split": "train", "call": 1, "env_id": 2, "round": 1, "seed": 100003, "task": "kill_entity:sheep", "won": 1.0, "steps": 73, "turns": 19, "time": 1795101321.1227832}
+{"split": "train", "call": 1, "env_id": 3, "round": 1, "seed": 100003, "task": "kill_entity:sheep", "won": 1.0, "steps": 41, "turns": 11, "time": 1795101321.1227887}

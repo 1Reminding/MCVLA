@@ -1,0 +1,23 @@
+{
+  "pid": 2715898,
+  "proc_start_ticks": "102809104",
+  "utc": "2026-12-07T04:16:58.144026+00:00",
+  "client_time": "2026-12-06T20:16:58.148038-08:00",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "-u",
+    "scripts/eval/run_ec_all.py",
+    "--run"
+  ],
+  "models": [
+    "GROW",
+    "e4",
+    "ec0"
+  ],
+  "episodes_per_model": 2394,
+  "total_episodes": 7182,
+  "cpu_acceptance_sha256": "208af56be3610760ca598e95d88fb753da7679128b84c578a3851a84904dea9d",
+  "launcher_sha256": "66c21626db0a3fe7d7e317e50ed3714c88f770a3c964cd2c7f94372019d562f1",
+  "preserved_startup_attempt": "outputs/eval/ec_phase2_all/_attempts/startup_20261207T040305Z",
+  "disk_free_TiB": 109.82313919067383
+}

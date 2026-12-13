@@ -1,0 +1,85 @@
+{
+  "observed_utc": "2026-11-28T08:51:41.410610+00:00",
+  "c2g_complete": true,
+  "raw_eval_coverage": [
+    {
+      "tag": "atlas_c2g",
+      "complete_chunks": 15,
+      "episodes": 960,
+      "early_failed": 0
+    },
+    {
+      "tag": "r4probe2_c2g",
+      "complete_chunks": 8,
+      "episodes": 472,
+      "early_failed": 0
+    },
+    {
+      "tag": "etr_c2g",
+      "complete_chunks": 15,
+      "episodes": 960,
+      "early_failed": 0
+    }
+  ],
+  "raw_eval_errors": [],
+  "clean_pair_count": 2200,
+  "c0g": {
+    "state": "started",
+    "checkpoint_step": 1,
+    "latest_training_rollout": {
+      "episodes": 64,
+      "success_rate": 0.4375,
+      "hinted_episodes": 0,
+      "complete_groups": 8,
+      "all_failed_groups": 1,
+      "all_successful_groups": 2
+    },
+    "validation_change_from_initial_pp": null,
+    "latest_validation_short_failures": [],
+    "early_failed_episode_counts": {},
+    "environment_step_error_count": 0,
+    "warnings": [],
+    "metrics": {
+      "step": 4.0,
+      "val/success_rate": 0.547,
+      "episode/success_rate": 0.438,
+      "actor/entropy_loss": 0.583,
+      "actor/grad_norm": 1.895,
+      "timing_s/step": 526.716
+    },
+    "validations": [
+      {
+        "step": 0,
+        "success_rate": 0.547
+      }
+    ],
+    "recent_entropies": [
+      0.575,
+      0.606,
+      0.583
+    ],
+    "episodes": {
+      "val": 64,
+      "train": 256
+    },
+    "cumulative_success_rates": {
+      "train": 0.46484375,
+      "val": 0.546875
+    },
+    "latest_episode_round": 3,
+    "last_metric_observed_utc": "2026-11-28T08:51:41.167995+00:00",
+    "train_log_age_seconds": 0,
+    "traceback_last_observed_utc": null,
+    "alerts": []
+  },
+  "queue_tail": [
+    "2026-11-27 12:47:31 stage2 start",
+    "2026-11-27 12:47:31 [c2g] train arm=full base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=/mnt/liyang/xingqinghua/MCVLA/configs/clean_sched_prior_grow.json train_seq=0",
+    "2026-11-28 12:16:20 [c2g] merge step 150",
+    "2026-11-28 12:17:08 [c2g] eval as c2g",
+    "2026-11-28 16:04:12 eval_clean c2g done",
+    "2026-11-28 16:04:13 eval_clean c2g done",
+    "2026-11-28 16:04:13 [c2g] done",
+    "2026-11-28 16:04:13 [c0g] train arm=base base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=/mnt/liyang/xingqinghua/MCVLA/configs/clean_sched_prior_grow.json train_seq=0"
+  ]
+}

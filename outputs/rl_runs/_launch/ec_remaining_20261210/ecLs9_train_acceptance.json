@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "experiment": "ecLs9",
+  "updates": 25,
+  "offset": 200,
+  "training_slots": 1600,
+  "retained_training_slots": 1592,
+  "diagnostic_slots": 128,
+  "train_sequence": 0,
+  "task_seed_mismatches": 0,
+  "cumulative_excluded_groups": 2
+}

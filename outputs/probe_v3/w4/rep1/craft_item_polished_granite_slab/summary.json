@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:polished_granite_slab",
+ "success": true,
+ "steps": 69,
+ "env_start_sec": 60.7,
+ "loop_sec": 8.7,
+ "model_calls": 18,
+ "model_sec": 3.6
+}

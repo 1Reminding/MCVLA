@@ -1,0 +1,49 @@
+{
+ "task_name": "kill_entity:bat",
+ "task_description": "Hunt bats in caves.",
+ "seed": 1403770728608262707,
+ "init_actions": [],
+ "maximum_steps": 600,
+ "callback": {
+  "init_inventory": {
+   "init_inventory": [
+    {
+     "slot": 0,
+     "type": "diamond_axe",
+     "quantity": 1
+    }
+   ],
+   "inventory_distraction_level": "zero",
+   "equip_distraction_level": "normal"
+  },
+  "commands": [
+   "/tp @s -533 40 210",
+   []
+  ],
+  "mobs": [
+   {
+    "name": "bat",
+    "number": 1,
+    "range_x": [
+     -1,
+     1
+    ],
+    "range_z": [
+     2,
+     7
+    ]
+   }
+  ]
+ },
+ "rewards": [
+  {
+   "event": "kill_entity",
+   "max_reward_times": 1,
+   "reward": 1.0,
+   "objects": [
+    "bat"
+   ],
+   "identity": "kill_entity:bat"
+  }
+ ]
+}

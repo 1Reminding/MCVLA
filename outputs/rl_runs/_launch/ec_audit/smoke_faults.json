@@ -1,0 +1,16 @@
+[
+  {
+    "split": "train",
+    "round": 0,
+    "env_id": 0,
+    "turn": 1,
+    "type": "info_error"
+  },
+  {
+    "split": "train",
+    "round": 1,
+    "env_id": 8,
+    "turn": 1,
+    "type": "step_timeout"
+  }
+]

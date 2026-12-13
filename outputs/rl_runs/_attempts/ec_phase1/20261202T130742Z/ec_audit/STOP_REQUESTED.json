@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-02T14:07:45.630299+00:00",
+  "attempt": 2,
+  "status": "STOP",
+  "stopped_utc": "2026-12-02T13:07:42.778765+00:00",
+  "completed_updates": 7,
+  "logged_train_episodes": 448,
+  "initial_validation_episodes": 64,
+  "failed_rollout_round": 7,
+  "failed_task": "kill_entity:witch",
+  "env_id": 51,
+  "seed": 700027,
+  "infrastructure_error": "socket receive timeout; then MineStudio fallback observation sample fails",
+  "failed_rollout_entered_optimizer": false,
+  "latest_saved_checkpoint": 1,
+  "current_G​PU_processes": 0,
+  "successful_death_terminations_so_far": 12,
+  "source_hashes_unchanged": true,
+  "java_evidence": "All8 witch logs show DoneOnDeath=true; no death text in that rollout. Two show Saving and pausing game. Pause hypothesis needs reproduction; not confirmed root cause.",
+  "restart_policy": "Remain stopped; do not auto-resume checkpoint1 or launch another full attempt without auditing this failure.",
+  "disk_free_TiB": 5.43
+}

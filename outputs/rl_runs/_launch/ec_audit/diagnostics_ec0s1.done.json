@@ -1,0 +1,18 @@
+{
+  "name": "diagnostics_ec0s1",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/ec_training_diagnostics.py",
+    "--experiment",
+    "ec0s1",
+    "--offset",
+    "0",
+    "--expected-steps",
+    "25"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.07813067897223,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-03T18:21:56.243174+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_ec0s1.log"
+}

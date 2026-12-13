@@ -1,0 +1,70 @@
+{
+  "observed_utc": "2026-12-13T18:54:45.070739+00:00",
+  "direct_files_checked": 27850,
+  "direct_files_changed": [],
+  "excluded_deleted_paths": 740,
+  "formal_SFT_model_data_pairs": 22,
+  "research_model_shards": 188,
+  "checkpoints_by_category": {
+    "historical_metadata": 25,
+    "FSDP_model_unique": 31,
+    "FSDP_model_exported": 17,
+    "HF_research": 39,
+    "FSDP_resume": 3,
+    "FSDP_ecL": 8,
+    "HF_ecL": 8
+  },
+  "tree_count": 31,
+  "tar_plan_count": 65,
+  "archive_links": 3631,
+  "project_links": 11,
+  "existing_unresolved_links": [
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/X11/rgb.txt",
+      "/etc/X11/rgb.txt"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-shm0/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-sync1/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-dri3-0/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-xkb1/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-randr0/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-present0/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxml2/NEWS.gz",
+      "changelog.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libx11-xcb1/changelog.Debian.gz",
+      "../libx11-6/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-xfixes0/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ],
+    [
+      "V2A/.storage/.cache/render/sysroot/usr/share/doc/libxcb-glx0/changelog.Debian.gz",
+      "../libxcb1/changelog.Debian.gz"
+    ]
+  ],
+  "direct_overlap_checked_in_nested_roots": 4025,
+  "issues": [],
+  "limits": "Checks cover file identities, sizes, headers and paths. Physical bytes, server-side deduplication, whole tensor hashes, secret clearance of all log/binary payloads and a clean restore test were not measured."
+}

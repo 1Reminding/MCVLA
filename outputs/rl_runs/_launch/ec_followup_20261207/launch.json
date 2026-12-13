@@ -1,0 +1,14 @@
+{
+  "pid": 3372889,
+  "proc_start_ticks": "107126883",
+  "source_notes": "docs/claude_notes_20261207.md",
+  "user_authorized": true,
+  "wait_for": "ec1 official All completion and report",
+  "then": [
+    "e4b RL150",
+    "e4bF final SFT",
+    "development evaluations",
+    "two-sequence comparison",
+    "e4b official All"
+  ]
+}

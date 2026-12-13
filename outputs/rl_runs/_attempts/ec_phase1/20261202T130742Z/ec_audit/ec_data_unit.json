@@ -1,0 +1,10 @@
+{
+  "latest_episode_first": true,
+  "boundary_episode_sampling": true,
+  "deterministic": true,
+  "training_and_round_filters": true,
+  "duplicate_episode_rejected": true,
+  "missing_observation_rejected": true,
+  "legacy_default_jsonl_byte_equal": true,
+  "disk_free_GiB": 18593.5
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "task": "craft_item:yellow_dye",
+  "success": true,
+  "steps": 120,
+  "env_start_sec": 52.9,
+  "loop_sec": 16.1,
+  "model_calls": 30,
+  "model_sec": 8.0
+ },
+ {
+  "task": "craft_item:yellow_dye",
+  "success": true,
+  "steps": 171,
+  "env_start_sec": 51.3,
+  "loop_sec": 23.7,
+  "model_calls": 43,
+  "model_sec": 10.3
+ },
+ {
+  "task": "craft_item:yellow_dye",
+  "success": true,
+  "steps": 104,
+  "env_start_sec": 53.8,
+  "loop_sec": 11.7,
+  "model_calls": 26,
+  "model_sec": 5.2
+ },
+ {
+  "task": "craft_item:yellow_dye",
+  "success": true,
+  "steps": 218,
+  "env_start_sec": 53.5,
+  "loop_sec": 37.5,
+  "model_calls": 55,
+  "model_sec": 14.0
+ },
+ {
+  "task": "mine_block:spruce_log",
+  "success": true,
+  "steps": 25,
+  "env_start_sec": 60.7,
+  "loop_sec": 3.0,
+  "model_calls": 7,
+  "model_sec": 1.4
+ },
+ {
+  "task": "mine_block:spruce_log",
+  "success": true,
+  "steps": 23,
+  "env_start_sec": 62.0,
+  "loop_sec": 3.3,
+  "model_calls": 6,
+  "model_sec": 1.4
+ },
+ {
+  "task": "mine_block:spruce_log",
+  "success": true,
+  "steps": 31,
+  "env_start_sec": 60.4,
+  "loop_sec": 4.0,
+  "model_calls": 8,
+  "model_sec": 1.8
+ },
+ {
+  "task": "mine_block:spruce_log",
+  "success": true,
+  "steps": 23,
+  "env_start_sec": 61.5,
+  "loop_sec": 2.9,
+  "model_calls": 6,
+  "model_sec": 1.2
+ },
+ {
+  "task": "kill_entity:cod",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 54.7,
+  "loop_sec": 114.4,
+  "model_calls": 150,
+  "model_sec": 45.4
+ },
+ {
+  "task": "kill_entity:cod",
+  "success": true,
+  "steps": 29,
+  "env_start_sec": 59.3,
+  "loop_sec": 4.3,
+  "model_calls": 8,
+  "model_sec": 1.8
+ },
+ {
+  "task": "kill_entity:cod",
+  "success": true,
+  "steps": 33,
+  "env_start_sec": 53.8,
+  "loop_sec": 5.5,
+  "model_calls": 9,
+  "model_sec": 2.6
+ },
+ {
+  "task": "kill_entity:cod",
+  "success": true,
+  "steps": 28,
+  "env_start_sec": 60.1,
+  "loop_sec": 4.7,
+  "model_calls": 7,
+  "model_sec": 1.8
+ },
+ {
+  "task": "mine_block:cyan_bed",
+  "success": true,
+  "steps": 172,
+  "env_start_sec": 57.1,
+  "loop_sec": 25.0,
+  "model_calls": 43,
+  "model_sec": 10.9
+ },
+ {
+  "task": "mine_block:cyan_bed",
+  "success": true,
+  "steps": 413,
+  "env_start_sec": 58.4,
+  "loop_sec": 63.2,
+  "model_calls": 104,
+  "model_sec": 28.7
+ },
+ {
+  "task": "mine_block:cyan_bed",
+  "success": true,
+  "steps": 190,
+  "env_start_sec": 52.4,
+  "loop_sec": 28.9,
+  "model_calls": 48,
+  "model_sec": 12.9
+ },
+ {
+  "task": "mine_block:cyan_bed",
+  "success": true,
+  "steps": 227,
+  "env_start_sec": 56.7,
+  "loop_sec": 33.1,
+  "model_calls": 57,
+  "model_sec": 15.2
+ },
+ {
+  "task": "craft_item:granite_stairs",
+  "success": true,
+  "steps": 56,
+  "env_start_sec": 63.1,
+  "loop_sec": 7.6,
+  "model_calls": 14,
+  "model_sec": 3.0
+ },
+ {
+  "task": "craft_item:granite_stairs",
+  "success": true,
+  "steps": 282,
+  "env_start_sec": 58.7,
+  "loop_sec": 35.3,
+  "model_calls": 71,
+  "model_sec": 14.3
+ },
+ {
+  "task": "craft_item:granite_stairs",
+  "success": true,
+  "steps": 94,
+  "env_start_sec": 59.8,
+  "loop_sec": 11.5,
+  "model_calls": 24,
+  "model_sec": 4.5
+ },
+ {
+  "task": "craft_item:granite_stairs",
+  "success": true,
+  "steps": 67,
+  "env_start_sec": 57.4,
+  "loop_sec": 7.7,
+  "model_calls": 17,
+  "model_sec": 3.3
+ },
+ {
+  "task": "kill_entity:skeleton",
+  "success": true,
+  "steps": 173,
+  "env_start_sec": 57.6,
+  "loop_sec": 22.8,
+  "model_calls": 44,
+  "model_sec": 10.5
+ },
+ {
+  "task": "kill_entity:skeleton",
+  "success": true,
+  "steps": 141,
+  "env_start_sec": 55.3,
+  "loop_sec": 19.5,
+  "model_calls": 36,
+  "model_sec": 8.6
+ },
+ {
+  "task": "kill_entity:skeleton",
+  "success": true,
+  "steps": 78,
+  "env_start_sec": 56.8,
+  "loop_sec": 11.0,
+  "model_calls": 20,
+  "model_sec": 5.3
+ },
+ {
+  "task": "kill_entity:skeleton",
+  "success": true,
+  "steps": 53,
+  "env_start_sec": 55.0,
+  "loop_sec": 6.7,
+  "model_calls": 14,
+  "model_sec": 3.1
+ }
+]

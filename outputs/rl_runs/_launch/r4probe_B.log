@@ -1,0 +1,3 @@
+2026-11-22 06:56:56 start eval_r2_grow_s0_r4probe_c1 (64 episodes, try 1)
+2026-11-22 07:10:38 eval_r2_grow_s0_r4probe_c1 exited with 64/64 val episodes
+2026-11-22 07:10:38 start eval_r2_grow_s0_r4probe_c3 (56 episodes, try 1)

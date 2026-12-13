@@ -1,0 +1,1 @@
+Pilot runs omitted fixed PYTHONHASHSEED=0 and sampled different initial tools due to upstream list(set(tool_list)). Preserve as exploratory evidence only. The corrected nine-run protocol is in ../ec_witch_diagnostics_20261202_fixed_hash. All actual pilot interactions are retained in steps.jsonl.

@@ -1,0 +1,49 @@
+{
+  "utc": "2026-12-07T04:14:43.078616+00:00",
+  "reason": "CPU preparation omitted PYTHONHASHSEED=0; official mine generator chooses tools from list(set(...)); manifest seeds and runtime unchanged",
+  "pid": 2709200,
+  "cmdline": "[redacted process arguments]",
+  "counts": {
+    "0": {
+      "initializations.jsonl": 1,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    },
+    "1": {
+      "initializations.jsonl": 1,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    },
+    "2": {
+      "initializations.jsonl": 3,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    },
+    "3": {
+      "initializations.jsonl": 3,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    },
+    "4": {
+      "initializations.jsonl": 3,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    },
+    "5": {
+      "initializations.jsonl": 2,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    },
+    "6": {
+      "initializations.jsonl": 0,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    },
+    "7": {
+      "initializations.jsonl": 0,
+      "requests.jsonl": 0,
+      "results.jsonl": 0
+    }
+  },
+  "action": "SIGINT to this All launcher for its scoped cleanup; preserve all artifacts"
+}

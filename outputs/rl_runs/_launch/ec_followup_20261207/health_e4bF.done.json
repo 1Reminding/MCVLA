@@ -1,0 +1,15 @@
+{
+  "name": "health_e4bF",
+  "command": [
+    "bash",
+    "scripts/rl/train_grow.sh",
+    "e4bfv",
+    "grow",
+    "+trainer.val_only=True"
+  ],
+  "returncode": 0,
+  "wall_seconds": 570.9816909811925,
+  "allocated_GPU_hours": 1.2688482021804277,
+  "completed_utc": "2026-12-08T18:09:38.151501+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/health_e4bF.log"
+}

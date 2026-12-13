@@ -1,0 +1,9 @@
+{
+  "pid": 2935835,
+  "proc_start_ticks": "61670760",
+  "started_utc": "2026-12-02T10:00:34.704319+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/pipeline.log",
+  "entrypoint": "scripts/rl/run_ec_pipeline.py --run",
+  "scope": "e4 then ec0 phase1 only; no automatic new seeds/ablations/paperAll evaluation",
+  "old_c0gb_stop_marker_preserved": true
+}

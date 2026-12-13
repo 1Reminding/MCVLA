@@ -1,0 +1,19 @@
+{
+  "experiment": "ec1s2",
+  "offset": 25,
+  "iterations": 25,
+  "episodes": 1600,
+  "retained_training_episodes": 1600,
+  "excluded_training_episodes": 0,
+  "infra_groups_excluded": 0,
+  "infra_groups_excluded_cumulative": 1,
+  "train_success_rate": 0.6675,
+  "schedule_mismatches": 0,
+  "train_sequence": 1,
+  "unique_tasks": 183,
+  "observed_environment_steps": 515616,
+  "environment_step_count_is_lower_bound": false,
+  "diagnostic_validation_episodes": 128,
+  "diagnostic_validation_retries": 0,
+  "e4b_config_pairing": "pending matched sequence1 baseline; do not compare to sequence0 e4 initialization"
+}

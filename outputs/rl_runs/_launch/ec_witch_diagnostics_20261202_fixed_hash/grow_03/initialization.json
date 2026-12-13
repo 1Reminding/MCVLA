@@ -1,0 +1,529 @@
+{
+  "task": "kill_entity:witch",
+  "assigned_seed": 700027,
+  "effective_reset_seed": 700027,
+  "reset_attempt": 0,
+  "paired_init": true,
+  "done_on_death_enabled": false,
+  "max_steps": 600,
+  "task_config": {
+    "task_name": "kill_entity:witch",
+    "task_description": "Kill a witch.",
+    "seed": 3001859308298079279,
+    "init_actions": [],
+    "maximum_steps": 600,
+    "callback": {
+      "init_inventory": {
+        "init_inventory": [
+          {
+            "slot": 0,
+            "type": "diamond_sword",
+            "quantity": 1
+          }
+        ],
+        "inventory_distraction_level": "zero",
+        "equip_distraction_level": "normal"
+      },
+      "commands": [
+        "/tp @s 331 63 5293",
+        []
+      ],
+      "mobs": [
+        {
+          "name": "witch",
+          "number": 1,
+          "range_x": [
+            -1,
+            1
+          ],
+          "range_z": [
+            2,
+            7
+          ]
+        }
+      ]
+    },
+    "rewards": [
+      {
+        "event": "kill_entity",
+        "max_reward_times": 1,
+        "reward": 1.0,
+        "objects": [
+          "witch"
+        ],
+        "identity": "kill_entity:witch"
+      }
+    ]
+  },
+  "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+  "requested_init_summary": {
+    "world_seed": 3001859308298079279,
+    "task_name": "kill_entity:witch",
+    "commands": [
+      "/tp @s 331 63 5293",
+      []
+    ],
+    "inventory_spec": {
+      "init_inventory": [
+        {
+          "slot": 0,
+          "type": "diamond_sword",
+          "quantity": 1
+        }
+      ],
+      "inventory_distraction_level": "zero",
+      "equip_distraction_level": "normal"
+    },
+    "mob_spec": [
+      {
+        "name": "witch",
+        "number": 1,
+        "range_x": [
+          -1,
+          1
+        ],
+        "range_z": [
+          2,
+          7
+        ]
+      }
+    ],
+    "initial_action_count": 0,
+    "maximum_steps": 600
+  },
+  "initial_state": {
+    "player_pos": {
+      "x": 331.5,
+      "y": 62.92159999847412,
+      "z": 5293.5,
+      "pitch": 0.0,
+      "yaw": 0.0
+    },
+    "inventory": {
+      "0": {
+        "type": "diamond_sword",
+        "quantity": 1
+      },
+      "1": {
+        "type": "none",
+        "quantity": 0
+      },
+      "2": {
+        "type": "none",
+        "quantity": 0
+      },
+      "3": {
+        "type": "none",
+        "quantity": 0
+      },
+      "4": {
+        "type": "none",
+        "quantity": 0
+      },
+      "5": {
+        "type": "none",
+        "quantity": 0
+      },
+      "6": {
+        "type": "none",
+        "quantity": 0
+      },
+      "7": {
+        "type": "none",
+        "quantity": 0
+      },
+      "8": {
+        "type": "none",
+        "quantity": 0
+      },
+      "9": {
+        "type": "none",
+        "quantity": 0
+      },
+      "10": {
+        "type": "none",
+        "quantity": 0
+      },
+      "11": {
+        "type": "none",
+        "quantity": 0
+      },
+      "12": {
+        "type": "none",
+        "quantity": 0
+      },
+      "13": {
+        "type": "none",
+        "quantity": 0
+      },
+      "14": {
+        "type": "none",
+        "quantity": 0
+      },
+      "15": {
+        "type": "none",
+        "quantity": 0
+      },
+      "16": {
+        "type": "none",
+        "quantity": 0
+      },
+      "17": {
+        "type": "none",
+        "quantity": 0
+      },
+      "18": {
+        "type": "none",
+        "quantity": 0
+      },
+      "19": {
+        "type": "none",
+        "quantity": 0
+      },
+      "20": {
+        "type": "none",
+        "quantity": 0
+      },
+      "21": {
+        "type": "none",
+        "quantity": 0
+      },
+      "22": {
+        "type": "none",
+        "quantity": 0
+      },
+      "23": {
+        "type": "none",
+        "quantity": 0
+      },
+      "24": {
+        "type": "none",
+        "quantity": 0
+      },
+      "25": {
+        "type": "none",
+        "quantity": 0
+      },
+      "26": {
+        "type": "none",
+        "quantity": 0
+      },
+      "27": {
+        "type": "none",
+        "quantity": 0
+      },
+      "28": {
+        "type": "none",
+        "quantity": 0
+      },
+      "29": {
+        "type": "none",
+        "quantity": 0
+      },
+      "30": {
+        "type": "none",
+        "quantity": 0
+      },
+      "31": {
+        "type": "none",
+        "quantity": 0
+      },
+      "32": {
+        "type": "none",
+        "quantity": 0
+      },
+      "33": {
+        "type": "none",
+        "quantity": 0
+      },
+      "34": {
+        "type": "none",
+        "quantity": 0
+      },
+      "35": {
+        "type": "none",
+        "quantity": 0
+      }
+    },
+    "equipped_items": {
+      "chest": {
+        "damage": 0,
+        "maxDamage": 80,
+        "type": "leather_chestplate"
+      },
+      "feet": {
+        "damage": 0,
+        "maxDamage": 0,
+        "type": "air"
+      },
+      "head": {
+        "damage": 0,
+        "maxDamage": 55,
+        "type": "leather_helmet"
+      },
+      "legs": {
+        "damage": 0,
+        "maxDamage": 105,
+        "type": "golden_leggings"
+      },
+      "mainhand": {
+        "damage": 0,
+        "maxDamage": 1561,
+        "type": "diamond_sword"
+      },
+      "offhand": {
+        "damage": 0,
+        "maxDamage": 0,
+        "type": "written_book"
+      }
+    },
+    "health": 20.0,
+    "isGuiOpen": false,
+    "target_mobs": [],
+    "mobs_query_available": true
+  },
+  "initial_state_sha256": "f2ebd1e37fe95b3f6ea98f2e685a1819bc1180d9707243c5ce4f6577f7f549c7",
+  "core_reset_info": {
+    "won": false,
+    "step_count": 0,
+    "task_name": "kill_entity:witch",
+    "task_description": "kill entity witch",
+    "is_action_valid": true,
+    "family": "kill",
+    "hinted": false,
+    "task_text_plain": "kill entity witch",
+    "paired_init": true,
+    "initial_signature_version": 1,
+    "reset_attempt": 0,
+    "effective_reset_seed": 700027,
+    "callback_rng_seed": 700027,
+    "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+    "requested_init_summary": {
+      "world_seed": 3001859308298079279,
+      "task_name": "kill_entity:witch",
+      "commands": [
+        "/tp @s 331 63 5293",
+        []
+      ],
+      "inventory_spec": {
+        "init_inventory": [
+          {
+            "slot": 0,
+            "type": "diamond_sword",
+            "quantity": 1
+          }
+        ],
+        "inventory_distraction_level": "zero",
+        "equip_distraction_level": "normal"
+      },
+      "mob_spec": [
+        {
+          "name": "witch",
+          "number": 1,
+          "range_x": [
+            -1,
+            1
+          ],
+          "range_z": [
+            2,
+            7
+          ]
+        }
+      ],
+      "initial_action_count": 0,
+      "maximum_steps": 600
+    },
+    "initial_state": {
+      "player_pos": {
+        "x": 331.5,
+        "y": 62.92159999847412,
+        "z": 5293.5,
+        "pitch": 0.0,
+        "yaw": 0.0
+      },
+      "inventory": {
+        "0": {
+          "type": "diamond_sword",
+          "quantity": 1
+        },
+        "1": {
+          "type": "none",
+          "quantity": 0
+        },
+        "2": {
+          "type": "none",
+          "quantity": 0
+        },
+        "3": {
+          "type": "none",
+          "quantity": 0
+        },
+        "4": {
+          "type": "none",
+          "quantity": 0
+        },
+        "5": {
+          "type": "none",
+          "quantity": 0
+        },
+        "6": {
+          "type": "none",
+          "quantity": 0
+        },
+        "7": {
+          "type": "none",
+          "quantity": 0
+        },
+        "8": {
+          "type": "none",
+          "quantity": 0
+        },
+        "9": {
+          "type": "none",
+          "quantity": 0
+        },
+        "10": {
+          "type": "none",
+          "quantity": 0
+        },
+        "11": {
+          "type": "none",
+          "quantity": 0
+        },
+        "12": {
+          "type": "none",
+          "quantity": 0
+        },
+        "13": {
+          "type": "none",
+          "quantity": 0
+        },
+        "14": {
+          "type": "none",
+          "quantity": 0
+        },
+        "15": {
+          "type": "none",
+          "quantity": 0
+        },
+        "16": {
+          "type": "none",
+          "quantity": 0
+        },
+        "17": {
+          "type": "none",
+          "quantity": 0
+        },
+        "18": {
+          "type": "none",
+          "quantity": 0
+        },
+        "19": {
+          "type": "none",
+          "quantity": 0
+        },
+        "20": {
+          "type": "none",
+          "quantity": 0
+        },
+        "21": {
+          "type": "none",
+          "quantity": 0
+        },
+        "22": {
+          "type": "none",
+          "quantity": 0
+        },
+        "23": {
+          "type": "none",
+          "quantity": 0
+        },
+        "24": {
+          "type": "none",
+          "quantity": 0
+        },
+        "25": {
+          "type": "none",
+          "quantity": 0
+        },
+        "26": {
+          "type": "none",
+          "quantity": 0
+        },
+        "27": {
+          "type": "none",
+          "quantity": 0
+        },
+        "28": {
+          "type": "none",
+          "quantity": 0
+        },
+        "29": {
+          "type": "none",
+          "quantity": 0
+        },
+        "30": {
+          "type": "none",
+          "quantity": 0
+        },
+        "31": {
+          "type": "none",
+          "quantity": 0
+        },
+        "32": {
+          "type": "none",
+          "quantity": 0
+        },
+        "33": {
+          "type": "none",
+          "quantity": 0
+        },
+        "34": {
+          "type": "none",
+          "quantity": 0
+        },
+        "35": {
+          "type": "none",
+          "quantity": 0
+        }
+      },
+      "equipped_items": {
+        "chest": {
+          "damage": 0,
+          "maxDamage": 80,
+          "type": "leather_chestplate"
+        },
+        "feet": {
+          "damage": 0,
+          "maxDamage": 0,
+          "type": "air"
+        },
+        "head": {
+          "damage": 0,
+          "maxDamage": 55,
+          "type": "leather_helmet"
+        },
+        "legs": {
+          "damage": 0,
+          "maxDamage": 105,
+          "type": "golden_leggings"
+        },
+        "mainhand": {
+          "damage": 0,
+          "maxDamage": 1561,
+          "type": "diamond_sword"
+        },
+        "offhand": {
+          "damage": 0,
+          "maxDamage": 0,
+          "type": "written_book"
+        }
+      },
+      "health": 20.0,
+      "isGuiOpen": false,
+      "target_mobs": [],
+      "mobs_query_available": true
+    },
+    "initial_state_sha256": "f2ebd1e37fe95b3f6ea98f2e685a1819bc1180d9707243c5ce4f6577f7f549c7"
+  }
+}

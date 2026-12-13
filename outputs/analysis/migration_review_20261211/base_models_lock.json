@@ -1,0 +1,134 @@
+[
+  {
+    "id": "grow_public",
+    "local_path": "assets/models/GROW-b7d0a0b886b8",
+    "hf_repo": "sys555/GROW",
+    "weight_revision": "b7d0a0b886b8fa3fee52efc3c202f230c6f4cc5c",
+    "revision_evidence": "Consistent local Hugging Face download metadata for all cached files; no complete payload SHA256 pass yet.",
+    "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8",
+    "local_metadata_sha256": {
+      "config.json": "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e",
+      "generation_config.json": "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff",
+      "preprocessor_config.json": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e",
+      "tokenizer_config.json": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63",
+      "model.safetensors.index.json": "8e5041cbce8dcfc0b284eb465527e8cb2f9f57219c8e24e820b3dbcb851f61b8"
+    },
+    "shards": [
+      {
+        "file": "model-00001-of-00004.safetensors",
+        "bytes": 4949745256
+      },
+      {
+        "file": "model-00002-of-00004.safetensors",
+        "bytes": 4991370256
+      },
+      {
+        "file": "model-00003-of-00004.safetensors",
+        "bytes": 4928255120
+      },
+      {
+        "file": "model-00004-of-00004.safetensors",
+        "bytes": 1713460464
+      }
+    ]
+  },
+  {
+    "id": "openha_public_text",
+    "local_path": "assets/models/minecraft-openha-qwen2vl-7b-2509",
+    "hf_repo": "CraftJarvis/minecraft-openha-qwen2vl-7b-2509",
+    "weight_revision": "e27c299fdc9b8e20a489633873c45dd8467c6063",
+    "revision_evidence": "Consistent local Hugging Face download metadata for all cached files; no complete payload SHA256 pass yet.",
+    "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/minecraft-openha-qwen2vl-7b-2509",
+    "local_metadata_sha256": {
+      "config.json": "a76189f782e5dcafc62c9e72125e8476c63162688c0fa0c00b076a95c71241f9",
+      "generation_config.json": "89ab915ca779ebc94fdcdfd41d1857a94269bc6cbba1659ca1a0bcd4b3aa8c2d",
+      "preprocessor_config.json": "517da9a2ae3828109f7c14d79947a40972b4a9cde4f5c4bf543abc8257c424b3",
+      "tokenizer_config.json": "2f8e98f39e86fa5e4f3c253bfada74886c0474ff43862ae7687a84071822aaef",
+      "model.safetensors.index.json": "9cd6fcc418eaad2a4fa689d5af523903894058b95a1d79382b4086de21cff734"
+    },
+    "shards": [
+      {
+        "file": "model-00001-of-00004.safetensors",
+        "bytes": 4966659480
+      },
+      {
+        "file": "model-00002-of-00004.safetensors",
+        "bytes": 4991495688
+      },
+      {
+        "file": "model-00003-of-00004.safetensors",
+        "bytes": 4932750920
+      },
+      {
+        "file": "model-00004-of-00004.safetensors",
+        "bytes": 1691924368
+      }
+    ]
+  },
+  {
+    "id": "jarvisvla_public",
+    "local_path": "assets/models/JarvisVLA-Qwen2-VL-7B",
+    "hf_repo": "CraftJarvis/JarvisVLA-Qwen2-VL-7B",
+    "weight_revision": "27e83fb89ddf9fe2a3340b9db0a85ba9c3b9c971",
+    "revision_evidence": "Local cache revision matches public Hugging Face API on 2026-12-02; old limuyu011 repository redirects to CraftJarvis. No complete payload SHA256 pass yet.",
+    "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/JarvisVLA-Qwen2-VL-7B",
+    "local_metadata_sha256": {
+      "config.json": "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e",
+      "generation_config.json": "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff",
+      "preprocessor_config.json": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e",
+      "tokenizer_config.json": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63",
+      "model.safetensors.index.json": "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a"
+    },
+    "shards": [
+      {
+        "file": "model-00001-of-00004.safetensors",
+        "bytes": 4966659480
+      },
+      {
+        "file": "model-00002-of-00004.safetensors",
+        "bytes": 4991495688
+      },
+      {
+        "file": "model-00003-of-00004.safetensors",
+        "bytes": 4932750920
+      },
+      {
+        "file": "model-00004-of-00004.safetensors",
+        "bytes": 1691924368
+      }
+    ]
+  },
+  {
+    "id": "crossagent_public_text",
+    "local_path": "assets/models/CrossAgent-qwen2vl-7b",
+    "hf_repo": "CraftJarvis/CrossAgent-qwen2vl-7b",
+    "weight_revision": null,
+    "revision_evidence": "Local cache has no download metadata. Public Hugging Face API confirms repo/head, but gated payload access and equality to local weights have NOT been established; do not assign observed head to local weights.",
+    "resolved_local_path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/CrossAgent-qwen2vl-7b",
+    "local_metadata_sha256": {
+      "config.json": "6b31f288e027595e607862f79ea8637267ce07366e95baaaf8692667846428ee",
+      "generation_config.json": "f6f80fcf21be1ab4926b6d256f8c8b50ad5ae1605899e357e25ff07b51bb438b",
+      "preprocessor_config.json": "7c2800302f448889521d2848fcc318c2028b74e879e80ebaed91f2cbb0e8c8f0",
+      "tokenizer_config.json": "2f8e98f39e86fa5e4f3c253bfada74886c0474ff43862ae7687a84071822aaef",
+      "model.safetensors.index.json": "9cd6fcc418eaad2a4fa689d5af523903894058b95a1d79382b4086de21cff734"
+    },
+    "shards": [
+      {
+        "file": "model-00001-of-00004.safetensors",
+        "bytes": 4966659480
+      },
+      {
+        "file": "model-00002-of-00004.safetensors",
+        "bytes": 4991495688
+      },
+      {
+        "file": "model-00003-of-00004.safetensors",
+        "bytes": 4932750920
+      },
+      {
+        "file": "model-00004-of-00004.safetensors",
+        "bytes": 1691924368
+      }
+    ]
+  }
+]

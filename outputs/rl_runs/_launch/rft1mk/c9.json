@@ -1,0 +1,17 @@
+[
+"kill_entity:donkey",
+"kill_entity:parrot",
+"kill_entity:slime",
+"kill_entity:zombie_villager",
+"mine_block:birch_leaves",
+"mine_block:clay",
+"mine_block:dandelion",
+"mine_block:glass",
+"mine_block:kelp",
+"mine_block:mossy_stone_bricks_stairs",
+"mine_block:orange_tulip",
+"mine_block:red_carpet",
+"mine_block:snow",
+"mine_block:stonecutter",
+"mine_block:white_glazed_terracotta"
+]

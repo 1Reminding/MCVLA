@@ -1,0 +1,54 @@
+{
+  "observed_utc": "2026-12-12T03:20:16.571924+00:00",
+  "observed_los_angeles": "2026-12-11T19:20:16.574673-08:00",
+  "counts_by_group": {
+    "keep_first_batch_main_results": 7,
+    "protect_stage_series_capacity_extension": 20,
+    "protect_defer_new_queue_models": 8,
+    "smoke_not_selected_no_deletion_authorized": 3,
+    "keep_first_batch_history_endpoints": 7,
+    "protect_legacy_endpoints_capacity_extension": 3,
+    "keep_first_batch_pre_final_SFT": 2,
+    "not_selected_for_transfer_no_deletion_authorized": 71,
+    "keep_first_batch_resume_insurance": 2,
+    "preserve_symlink_dependency_mapping": 1,
+    "protect_all_active_queue_training_states": 11
+  },
+  "bytes_by_group": {
+    "keep_first_batch_main_results": 116193208086,
+    "protect_stage_series_capacity_extension": 331981322965,
+    "protect_defer_new_queue_models": 132793956104,
+    "smoke_not_selected_no_deletion_authorized": 49796739278,
+    "keep_first_batch_history_endpoints": 116192849399,
+    "protect_legacy_endpoints_capacity_extension": 49797089028,
+    "keep_first_batch_pre_final_SFT": 33198372949,
+    "not_selected_for_transfer_no_deletion_authorized": 3500358883110,
+    "keep_first_batch_resume_insurance": 99535923261,
+    "preserve_symlink_dependency_mapping": 0,
+    "protect_all_active_queue_training_states": 547447499349
+  },
+  "first_batch_ckpt_bytes": 365120353695,
+  "first_batch_HF_model_count": 16,
+  "first_batch_FSDP_count": 2,
+  "capacity_extension_old_HF_bytes": 381778411993,
+  "first_plus_extension_ckpt_bytes": 746898765688,
+  "deferred_new_HF_bytes": 132793956104,
+  "external_crossagent_bytes": 16598902487,
+  "expected_future_eor_HF_bytes_estimate": 16599000000,
+  "queue": {
+    "phase": "train_eor",
+    "completed_eor_updates": 55,
+    "controller_pid": 2434715,
+    "controller_alive": true,
+    "frozen_files_checked": 1628,
+    "frozen_mismatches": [],
+    "ecL_complete": true
+  },
+  "limits": [
+    "No uploads or deletion",
+    "Header/file-presence verification only; no full payload hash or GPU load",
+    "Non-checkpoint sizes inherit earlier estimates until packaging",
+    "Capacity extension changes upload order, not deletion permission",
+    "All active queue checkpoint states protected"
+  ]
+}

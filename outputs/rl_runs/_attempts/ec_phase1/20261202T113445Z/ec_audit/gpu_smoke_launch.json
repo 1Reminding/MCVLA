@@ -1,0 +1,8 @@
+{
+  "pid": 2919950,
+  "proc_start_ticks": "61518792",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/gpu_smoke_rl.log",
+  "started_utc": "2026-12-02T09:35:15.017117+00:00",
+  "experiment": "esmk1",
+  "purpose": "Engineering acceptance only, excluded from e4/ec0;16episodes cap80steps oneupdate eightGPUs"
+}

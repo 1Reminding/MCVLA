@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:chiseled_sandstone",
+ "success": true,
+ "steps": 117,
+ "env_start_sec": 56.4,
+ "loop_sec": 16.1,
+ "model_calls": 30,
+ "model_sec": 8.2
+}

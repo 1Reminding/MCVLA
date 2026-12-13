@@ -1,0 +1,14 @@
+{
+  "name": "eval_ecL",
+  "command": [
+    "bash",
+    "scripts/rl/eval_clean.sh",
+    "ecL",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10"
+  ],
+  "returncode": 0,
+  "wall_seconds": 12738.428896025987,
+  "allocated_GPU_hours": 28.307619768946637,
+  "completed_utc": "2026-12-11T16:25:32.458994+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/eval_ecL.log"
+}

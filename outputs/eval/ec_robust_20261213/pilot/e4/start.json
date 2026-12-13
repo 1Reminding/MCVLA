@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-13T06:44:22.270058+00:00",
+  "gpu": [
+    "0, 0, 0",
+    "1, 0, 0",
+    "2, 0, 0",
+    "3, 0, 0",
+    "4, 0, 0",
+    "5, 0, 0",
+    "6, 0, 0",
+    "7, 0, 0"
+  ],
+  "model": "e4",
+  "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/hf/step_150",
+  "sha256": "2dad51bb310f850211788d1922facc8cd4d290a0a3223f2f0434c2ab860ca2e8",
+  "episodes": 150
+}

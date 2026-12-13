@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "utc": "2026-12-12T05:07:50.555137+00:00",
+  "removed_file_count": 664,
+  "removed_logical_bytes": 2454332010736,
+  "other_files_deleted": 0,
+  "affected_checkpoint_roots": 65,
+  "metadata_only_checkpoints": 18,
+  "model_only_checkpoints": 47,
+  "per_directory_marker": "CHECKPOINT_RETENTION_STATUS.json",
+  "static_files_preserved_count": 2706,
+  "complete_resume_checkpoints": [
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_150",
+      "errors": []
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_150",
+      "errors": []
+    },
+    {
+      "path": "outputs/rl_runs/e4L/ckpt/global_step_250",
+      "errors": []
+    }
+  ],
+  "research_HF_models_retained": 47,
+  "frozen_check_after": {
+    "checked": 1628,
+    "mismatches": []
+  },
+  "queue_after": {
+    "observed_utc": "2026-12-12T05:07:50.551021+00:00",
+    "phase": "train_eor",
+    "controller_pid": 2434715,
+    "controller_alive_with_same_start": true,
+    "eor_log_bytes": 93367274,
+    "eor_log_mtime_ns": 1797052056142349783
+  },
+  "postcheck": {
+    "static_files_changed": [],
+    "remaining_selected_files": [],
+    "frozen_mismatches": [],
+    "complete_checkpoint_errors": [],
+    "controller_changed": false
+  },
+  "capacity_before": {
+    "available_bytes": 62690810658816,
+    "free_bytes": 62690810658816,
+    "total_bytes": 2638827906662400
+  },
+  "capacity_after": {
+    "available_bytes": 63815580385280,
+    "free_bytes": 63815580385280,
+    "total_bytes": 2638827906662400
+  },
+  "space_note": "Removed logical bytes are exact. Shared filesystem free-space delta also reflects concurrent writes and storage semantics.",
+  "payload_verification": "File identity and metadata only; no full tensor hashes or GPU load."
+}

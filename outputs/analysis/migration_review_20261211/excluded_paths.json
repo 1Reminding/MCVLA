@@ -1,0 +1,524 @@
+[
+  {
+    "path": ".git",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": ".venv-rl",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "API",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "assets",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "chat_backups",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "runtime",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "results_20261124.tgz",
+    "bytes": 413764634,
+    "mtime_ns": 1795541118450346755,
+    "mode": "0o644",
+    "reason": "separate_archive_weight_credential_or_large_log_review"
+  },
+  {
+    "path": "logs/xvfb_server.log",
+    "bytes": 473178635,
+    "mtime_ns": 1797043816917264102,
+    "mode": "0o644",
+    "reason": "separate_archive_weight_credential_or_large_log_review"
+  },
+  {
+    "path": "outputs/_probe_info_failed_132049",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/_probe_v3_argfail",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/chat_backups",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/probe_v2",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/probe_v3",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/atlas_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/e4b_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/e7smk_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/ec0_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/ec1_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/ecL_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/ec_smoke_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/ec_smoke_reload_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/hintoff_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/hinton_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/memprobe_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/memprobe_smoke_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/rft1_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/rftpx_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/ec_audit/frozen/assets",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/ec_audit/frozen/third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/ec_audit/recovery_20261202/terminal_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/e4/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/ec_audit/frozen/assets",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/ec_audit/frozen/third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/ec_audit/recovery_20261202/terminal_frames",
+    "reason": "raw_frames_or_probe_separate_review"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/e4_continuation_20261209/failed_preflight_e4L/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/e4_continuation_20261209r1/failed_preflight_e4L/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/e4_continuation_20261209r2/failed_preflight_e4L/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/ec_audit/frozen/assets",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/ec_audit/frozen/third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/ec_audit/revisions/20261203T142110Z_section8/after/third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/ec_audit/revisions/20261203T142110Z_section8/before/third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/ec_audit/revisions/20261203T142110Z_section8/diffs/third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/_launch/smoke_repair_20261127T021847Z/before/third_party",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/c0g/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/c0g/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/c0gb/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/c2g/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/c2g/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/c2gb/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/c2gb/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/e4/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/e4/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/e4L/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/e4L/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/e4b/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/e4b/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s1/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s1/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s2/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s2/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s3/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s3/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s4/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s4/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s5/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s5/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s6/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec0s6/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s1/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s1/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s2/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s2/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s3/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s3/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s4/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s4/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s5/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s5/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s6/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ec1s6/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs10/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs10/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs7/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs7/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs8/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs8/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs9/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/ecLs9/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/eor/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/esmk1/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/esmk1/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/esmk2/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/rl5_v1/ckpt",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/rl_runs/rl5_v1/hf",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "outputs/sft/e4bF",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec0_s1",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec0_s2",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec0_s3",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec0_s4",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec0_s5",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec0_s6",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec1_s1",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec1_s2",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec1_s3",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec1_s4",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec1_s5",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec1_s6",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ecL_s10",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ecL_s7",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ecL_s8",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ecL_s9",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec_smoke",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/ec_smoke2",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/memprobe_a",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/memprobe_b",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/rft1_v1",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/rftc",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "outputs/sft/v1c",
+    "reason": "model_directory_separate_inventory"
+  },
+  {
+    "path": "scripts/analysis/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "scripts/audit/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "scripts/eval/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "scripts/rl/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "scripts/sft/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "src/mcvla/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "src/mcvla/credit/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "src/mcvla/rl/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  },
+  {
+    "path": "src/mcvla/state/__pycache__",
+    "reason": "separate_asset_or_excluded"
+  }
+]

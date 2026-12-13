@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "actual_async_method_executed": true,
+  "actual_batcher_method_executed": true,
+  "cpu_only": true,
+  "minecraft_launched": false,
+  "gpu_used": false,
+  "collector_cases": [
+    {
+      "mode": "healthy",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 1,
+        "success_evaluation": 1,
+        "reward": 1,
+        "advantage": 1,
+        "optimizer": 1
+      },
+      "error": null
+    },
+    {
+      "mode": "healthy_many",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 45,
+        "success_evaluation": 1,
+        "reward": 1,
+        "advantage": 1,
+        "optimizer": 1
+      },
+      "error": null
+    },
+    {
+      "mode": "reset",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 0,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=reset, env_id=0, cause=TimeoutError('injected reset socket timeout')"
+    },
+    {
+      "mode": "reset_info",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 0,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=reset_info, env_id=0, cause=RuntimeError(\"Environment error metadata: 'injected reset metadata'\")"
+    },
+    {
+      "mode": "inference",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 0,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=inference, env_id=0, cause=RuntimeError('Inference result is None')"
+    },
+    {
+      "mode": "decode",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 0,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=inference, env_id=0, cause=ValueError(\"Unsupported response format: <class 'object'>\")"
+    },
+    {
+      "mode": "step",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 1,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=inference/step, env_id=0, cause=TimeoutError('injected environment socket timeout')"
+    },
+    {
+      "mode": "step_info",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 1,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=inference/step, env_id=0, cause=RuntimeError('MCVLA strict rollout aborted before reward/update: stage=step_info, env_id=0, cause=RuntimeError(\"Environment error metadata: \\'injected step metadata\\'\")')"
+    },
+    {
+      "mode": "batcher",
+      "strict": true,
+      "counts": {
+        "reset": 1,
+        "step": 0,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=inference_batcher, env_id=None, cause=RuntimeError('injected inference worker error')"
+    },
+    {
+      "mode": "unfinished",
+      "strict": true,
+      "counts": {
+        "reset": 3,
+        "step": 42,
+        "success_evaluation": 0,
+        "reward": 0,
+        "advantage": 0,
+        "optimizer": 0
+      },
+      "error": "MCVLA strict rollout aborted before reward/update: stage=unfinished_rollout, env_id=None, cause=RuntimeError('Premature finished-ratio exit; unfinished=[2]')"
+    },
+    {
+      "mode": "healthy",
+      "strict": false,
+      "counts": {
+        "reset": 1,
+        "step": 1,
+        "success_evaluation": 1,
+        "reward": 1,
+        "advantage": 1,
+        "optimizer": 1
+      },
+      "error": null
+    },
+    {
+      "mode": "step",
+      "strict": false,
+      "counts": {
+        "reset": 1,
+        "step": 1,
+        "success_evaluation": 1,
+        "reward": 1,
+        "advantage": 1,
+        "optimizer": 1
+      },
+      "error": null
+    },
+    {
+      "mode": "inference",
+      "strict": false,
+      "counts": {
+        "reset": 1,
+        "step": 0,
+        "success_evaluation": 1,
+        "reward": 1,
+        "advantage": 1,
+        "optimizer": 1
+      },
+      "error": null
+    },
+    {
+      "mode": "step_info",
+      "strict": false,
+      "counts": {
+        "reset": 1,
+        "step": 1,
+        "success_evaluation": 1,
+        "reward": 1,
+        "advantage": 1,
+        "optimizer": 1
+      },
+      "error": null
+    },
+    {
+      "mode": "unfinished",
+      "strict": false,
+      "counts": {
+        "reset": 3,
+        "step": 42,
+        "success_evaluation": 1,
+        "reward": 1,
+        "advantage": 1,
+        "optimizer": 1
+      },
+      "error": null
+    }
+  ],
+  "batcher_cases": [
+    {
+      "strict": true,
+      "collector_error_visible": true,
+      "request_unblocked": true,
+      "legacy_breakpoint_preserved": false
+    },
+    {
+      "strict": false,
+      "collector_error_visible": false,
+      "request_unblocked": false,
+      "legacy_breakpoint_preserved": true
+    }
+  ],
+  "limitation": "Optimizer boundary is a sentinel after the real collector return; no model or real optimizer is instantiated.",
+  "source_sha256": {
+    "third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py": "6dda91555c0b80994e27e0dedd847a3a0f4f4225c0f575d14fd9ed03d9595347",
+    "third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/agent_system/multi_turn_rollout/inference_batcher.py": "e76792b72c384e67faf668da6b9dbc7dac395045e04aa30031fa407bb3a68a3a"
+  }
+}

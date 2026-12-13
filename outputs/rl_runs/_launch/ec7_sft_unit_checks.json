@@ -1,0 +1,15 @@
+{
+  "latest_episode_first": true,
+  "boundary_episode_sampling": true,
+  "deterministic": true,
+  "training_and_round_filters": true,
+  "duplicate_episode_rejected": true,
+  "missing_observation_rejected": true,
+  "legacy_default_jsonl_byte_equal": true,
+  "empty_infra_mask_rows_equal": true,
+  "retrospective_success_group_exclusion": true,
+  "infra_counts_checked": true,
+  "infra_sequence_isolation": true,
+  "infra_provenance_mismatch_rejected": true,
+  "disk_free_GiB": 26968.0
+}

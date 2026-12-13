@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:gold_nugget",
+ "success": true,
+ "steps": 462,
+ "env_start_sec": 62.5,
+ "loop_sec": 57.6,
+ "model_calls": 116,
+ "model_sec": 24.4
+}

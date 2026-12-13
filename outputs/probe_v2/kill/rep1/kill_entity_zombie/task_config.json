@@ -1,0 +1,51 @@
+{
+ "task_name": "kill_entity:zombie",
+ "task_description": "Combat enemy.",
+ "seed": 3001859308298079279,
+ "init_actions": [],
+ "maximum_steps": 600,
+ "callback": {
+  "init_inventory": {
+   "init_inventory": [
+    {
+     "slot": 0,
+     "type": "diamond_axe",
+     "quantity": 1
+    }
+   ],
+   "inventory_distraction_level": "zero",
+   "equip_distraction_level": "normal"
+  },
+  "commands": [
+   "/tp @s 31 64 61",
+   [
+    "/time set night"
+   ]
+  ],
+  "mobs": [
+   {
+    "name": "zombie",
+    "number": 1,
+    "range_x": [
+     -1,
+     1
+    ],
+    "range_z": [
+     2,
+     7
+    ]
+   }
+  ]
+ },
+ "rewards": [
+  {
+   "event": "kill_entity",
+   "max_reward_times": 1,
+   "reward": 1.0,
+   "objects": [
+    "zombie"
+   ],
+   "identity": "kill_entity:zombie"
+  }
+ ]
+}

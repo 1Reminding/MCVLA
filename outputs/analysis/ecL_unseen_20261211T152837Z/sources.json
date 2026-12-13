@@ -1,0 +1,502 @@
+{
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/atlas_meta.json": {
+    "bytes": 34006,
+    "sha256": "3c5a6a2f99d3b844a370e5229fb0d2b8d86a05b25ac000c3de597970af752cf4"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/clean_test_tasks.json": {
+    "bytes": 3797,
+    "sha256": "e47d05a7f7d21a1a60c8513e73c06867dcfc2855218c8ebae865149db29f4944"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/clean_eval_trained_tasks.json": {
+    "bytes": 4052,
+    "sha256": "6d7108301c3e7798d5cb4727c87603376db1d9c05a6013864a5d5c79536e126a"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/atlas_tasks.json": {
+    "bytes": 3145,
+    "sha256": "6db4b5c804dd91dab99bbf97920dd9d04e63516103932445b99f4a7a82143687"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c0/episodes.jsonl": {
+    "bytes": 247571,
+    "sha256": "30ec6e2012675effb09e7d41a9f6c392848eb9f7d76edeab31ce2cb93a96cf68"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c1/episodes.jsonl": {
+    "bytes": 242291,
+    "sha256": "0ff3f1d834fd6918d6a471f8c64538d61f82d41f413e18ab4ed6571456049ad5"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c2/episodes.jsonl": {
+    "bytes": 254575,
+    "sha256": "96503b20e96c6a01aaf008117ed933a7bde63c3b58d9595a8d11ccaaa5946d95"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c3/episodes.jsonl": {
+    "bytes": 250322,
+    "sha256": "24e592ac1f7e45c4923aa6292dcdc46707519351e163776b82351585d8b1ce23"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c4/episodes.jsonl": {
+    "bytes": 242586,
+    "sha256": "b837c4ab74e4e06cf3e7db17ab6192258fa7a48ccdcbcbfbd3fe12ecc54d9913"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c5/episodes.jsonl": {
+    "bytes": 247034,
+    "sha256": "bac5f5043174de8dc750be736b71595970b22ac437fd841b2f98c87690899edc"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c6/episodes.jsonl": {
+    "bytes": 240413,
+    "sha256": "7bbebe0c7a215d9421e3ebcada32d493661cff13f4d676e4e180351df6138bee"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c7/episodes.jsonl": {
+    "bytes": 243189,
+    "sha256": "055b8825ab4633542296c548be366895fb4a08ae81ee758d696ba1caf926eb95"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c8/episodes.jsonl": {
+    "bytes": 253202,
+    "sha256": "68df47cab341771e834d457a1c943db6792767b4257d5097f86da0a3f724b1e8"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c9/episodes.jsonl": {
+    "bytes": 244478,
+    "sha256": "97058871ad85cb62fd586f57e7c4be68db41ba91d52c3a52dbfbf4e1fdcf18a7"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c10/episodes.jsonl": {
+    "bytes": 237505,
+    "sha256": "a992dd10baa9f348e628130e733784bee715b61d7651756036bfc2b059b0309c"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c11/episodes.jsonl": {
+    "bytes": 245195,
+    "sha256": "13a18ee6c4270d708f519d8011e3400a62ad1bf3a72aa2242a58824273ddf761"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c12/episodes.jsonl": {
+    "bytes": 251166,
+    "sha256": "4c4369444123d08f6c33d66dd505d9acb6e057bbfa0a790f214d10c776cb2148"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c13/episodes.jsonl": {
+    "bytes": 249583,
+    "sha256": "45e941b34efa8d44094045ef668079a0dcc6131c0d5de5828ea95f4745889497"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ecL_c14/episodes.jsonl": {
+    "bytes": 240184,
+    "sha256": "579f3c1e3887d35945dc484acec8eb366819393fdd5c3c077c71cc0ad49a013d"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/r4_probe_tasks.json": {
+    "bytes": 1861,
+    "sha256": "9535d37fb6084126c5b7ac20cd9fe0df41b22371c5508ff07767354563895294"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c0/episodes.jsonl": {
+    "bytes": 264061,
+    "sha256": "34406111a48eec8c132fbf8f36ffaae78aff6eb2f6103988eed7aa96b893c8c7"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c1/episodes.jsonl": {
+    "bytes": 263713,
+    "sha256": "c2a5291c40ca350c2a06d44de4e27b90f6bbde65d09a1a83976ddfbfb7f0f285"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c2/episodes.jsonl": {
+    "bytes": 261989,
+    "sha256": "3267c8fdd8fa27383b185a6c5d3d713312e24de942125de09ab64f1fa2b84dfc"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c3/episodes.jsonl": {
+    "bytes": 233767,
+    "sha256": "2825c69a2d3cdcb5b9204664fdcfca26cbd4769ce3a4e5caeea0c124b865117f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c4/episodes.jsonl": {
+    "bytes": 232990,
+    "sha256": "ed6a614ccf1fdb7d634ca434f5f8a277694479e7bc3d415da3525085fb5384c9"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c5/episodes.jsonl": {
+    "bytes": 236170,
+    "sha256": "64ff5cc80b0bd4854b83fc78e85e6eddcf329f1493fccd0e07dfd96cf987c016"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c6/episodes.jsonl": {
+    "bytes": 237072,
+    "sha256": "b00fc4e2ef4f92d140abfa9147f13c8fd886dca7108487b2e4fc180d53f6cc6e"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ecL_c7/episodes.jsonl": {
+    "bytes": 238662,
+    "sha256": "61bb98c311fdb4fb7f765886645d7719553a2e69931522f2eb77a85a00346334"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/clean_eval_trained_nosmelt.json": {
+    "bytes": 3421,
+    "sha256": "42f5f03d00ab9c089ac27387eb5d561e7388361ad109bc102adb4fccc1ae2833"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_etr_ecL_c0/episodes.jsonl": {
+    "bytes": 255084,
+    "sha256": "895a454b4c36341c7ec5c089de1483c3eeb94e097f3547419e8b6c151bbd5e8d"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_etr_ecL_c1/episodes.jsonl": {
+    "bytes": 243567,
+    "sha256": "407bdae955bf71143e612acada22e58fc0856ac5a783b5c697f083b26897663e"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_etr_ecL_c2/episodes.jsonl": {
+    "bytes": 248595,
+    "sha256": "8fa4ca3672a115b88b24bd722a406ff2139fc49e69898c120832609e3bdd5fdb"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_etr_ecL_c3/episodes.jsonl": {
+    "bytes": 241262,
+    "sha256": "4e0f5747522cfb60bf0fa923d67831595ee573411c83e2d1433858d1330f756c"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_etr_ecL_c5/episodes.jsonl": {
+    "bytes": 247688,
+    "sha256": "f1b3caf60408a2299cfd86e2374136ef5a9761f13b028afef514fbe1c58b6260"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c0/episodes.jsonl": {
+    "bytes": 250897,
+    "sha256": "573050dd33f0d744fe331a987ff632923337d0ac2ef7676d702bbad6c41f8267"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c1/episodes.jsonl": {
+    "bytes": 245967,
+    "sha256": "24c08fbc3f17fef36b3fa34874e79b80deeb79aa426b2801f2e68edf87dad1d5"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c2/episodes.jsonl": {
+    "bytes": 253644,
+    "sha256": "0cbb3e1ff80d05bfedce11c357d40c7a328be07000e8684dbbb762254eb0dba3"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c3/episodes.jsonl": {
+    "bytes": 254430,
+    "sha256": "02ac0e0429b459aa25ce06cd6b3b19b0b8f2a8099faf0438a30f875d0cc6e6a5"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c4/episodes.jsonl": {
+    "bytes": 242580,
+    "sha256": "5ad138027ba29b037710db13bb30537ae94800cfa0abd3af2f1bbf226ee5c6d9"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c5/episodes.jsonl": {
+    "bytes": 252471,
+    "sha256": "224c956fa818eb6c67da0f70a8333f1de3f6c755c50b61a276241f472359a30f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c6/episodes.jsonl": {
+    "bytes": 248899,
+    "sha256": "4de5c7e7a0a7517ac4b67c78b6b43bf75d63e5d80d1d6bd3ad8193d5f4226517"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c7/episodes.jsonl": {
+    "bytes": 247115,
+    "sha256": "f4067e9408608b77d78a104e445e1a34bc8afe5c3d39a08314b5d2eee8cc9d3b"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c8/episodes.jsonl": {
+    "bytes": 255152,
+    "sha256": "ee1b612fd2e59e2075a6105fd3fdb295b807a5eb747e203a707a3474e6ca1b0e"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c9/episodes.jsonl": {
+    "bytes": 245433,
+    "sha256": "efda0684e263186b3a452f6d845e7093c8ec4d8df48cfc76b9986bc41833ebd6"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c10/episodes.jsonl": {
+    "bytes": 239124,
+    "sha256": "662bed1e75c5a4fecca53f7f93d7a28fb1a30d752c9dd5cc6841591a06815604"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c11/episodes.jsonl": {
+    "bytes": 256406,
+    "sha256": "cd9a26f4717c5e35a972fd634917da98b49145c8b30233bd27b15abd9f940efa"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c12/episodes.jsonl": {
+    "bytes": 254482,
+    "sha256": "52a0bf285b6df8ebdaeb5a7431dd6031360b8cc3754ea02c38238415e21709e5"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c13/episodes.jsonl": {
+    "bytes": 252377,
+    "sha256": "8f74e4bd83265cd2b5e69ab158ca9c6b0a8357fa5dde069a8e4bce7c2db0f795"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4_c14/episodes.jsonl": {
+    "bytes": 247304,
+    "sha256": "1496fc49bcb201c18ee88b1175e87c67566117dbca9cc1215b1b9f9f29dd4257"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c0/episodes.jsonl": {
+    "bytes": 279027,
+    "sha256": "94d5893bec514946b111866b9008c0e5c88ca8270279cf00b0f83f7a0efc4371"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c1/episodes.jsonl": {
+    "bytes": 274948,
+    "sha256": "76894ff1902625f04e24760a090a23912101e7673b1aec613daeea1f69f1327c"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c2/episodes.jsonl": {
+    "bytes": 272567,
+    "sha256": "bd9087018449967851366c7d82a482d9f8bb43c3672b1c8802948ce163f8af7c"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c3/episodes.jsonl": {
+    "bytes": 239136,
+    "sha256": "b5fd1987c6417a18de62c099bc80be7a1a5aa91422e1bbf5bafce9266b2dff52"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c4/episodes.jsonl": {
+    "bytes": 240741,
+    "sha256": "bdf0687dd3479599eed794b16ac2added881e18f02b91204530da4f2bea54336"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c5/episodes.jsonl": {
+    "bytes": 245899,
+    "sha256": "1147cb35bbd9bbc6ac6dfb95d467a708367d6c42a00208784a0d84df62ccc4f0"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c6/episodes.jsonl": {
+    "bytes": 241711,
+    "sha256": "27e564cada4e2f0a7068658524aa61b5af9e528bd974f7cb50fcf6c01b949b39"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4_c7/episodes.jsonl": {
+    "bytes": 244784,
+    "sha256": "8c14f80637e80cf61326eb5991d192f84b32bb596093f22bbf34962bc704541e"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c0/episodes.jsonl": {
+    "bytes": 251989,
+    "sha256": "342dcfa0ad0ccdf4d53a1ac036b689e2936ccf56da26bb3bbfa33ec4bf366af0"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c1/episodes.jsonl": {
+    "bytes": 240301,
+    "sha256": "6e75a1a5975b1006a757bf6f638b84328b8d619b3909a56ffa4ebc8fce05b34b"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c2/episodes.jsonl": {
+    "bytes": 253414,
+    "sha256": "e9cc3ac1e5dc2526961959d6f0cb913015c0f849ce704c73d52d60554e5c4f8c"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c3/episodes.jsonl": {
+    "bytes": 249191,
+    "sha256": "d453ae1395d8b514b286adf872711edac17886bd81498de2842f13528ec09d7f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c4/episodes.jsonl": {
+    "bytes": 240322,
+    "sha256": "31c2eaa4673db2a77e44820c67ae2b8a60f4cd39f94c7523a2d077d9122bee7f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c5/episodes.jsonl": {
+    "bytes": 249641,
+    "sha256": "7f57e72389766b0633cdc48934b276975e96a7fc125675164282c9878fd57ff8"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c6/episodes.jsonl": {
+    "bytes": 247976,
+    "sha256": "9dbf77625424ceb07b2187b729ef0a75649ca809295beb53c99bc4a2102de570"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c7/episodes.jsonl": {
+    "bytes": 245496,
+    "sha256": "2885a5c505f18e1635adf5af25512da298831ab2c94d2de9bee0534cb7b89d72"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c8/episodes.jsonl": {
+    "bytes": 252460,
+    "sha256": "3275208e384145f5810daa5389a91fc0714594e598a4ea6d867c824e943e45eb"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c9/episodes.jsonl": {
+    "bytes": 242943,
+    "sha256": "f07bb36c9bd215623ddcf17cc17a33d5d60a628bfb3d2b4c305d648bd9b0d0c4"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c10/episodes.jsonl": {
+    "bytes": 238350,
+    "sha256": "584cb4ae292de917feec97e03d9a13227f6f762b691bd97d3df593a2b9d32ed4"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c11/episodes.jsonl": {
+    "bytes": 245807,
+    "sha256": "ad984157fd528b726263f58c92dcbe75b5aa1782b9aef5fad65bd75546a2818b"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c12/episodes.jsonl": {
+    "bytes": 251054,
+    "sha256": "7c26359470aebd2498f54ebc94c4954c3cf131dee6087f33906b6e1be0cb8d9f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c13/episodes.jsonl": {
+    "bytes": 248158,
+    "sha256": "c0d4b67e3211e10f6e5a96edccf00f906717a8ce1e06df9fc177a34bf7caa1cd"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_ec0_c14/episodes.jsonl": {
+    "bytes": 245222,
+    "sha256": "16917da3835b3186139dce66e4624e71c5f3f7caa8862745ae4b77b7b98775aa"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c0/episodes.jsonl": {
+    "bytes": 267896,
+    "sha256": "965d1ddb310fd508990830dcbac06fbc2de84f72f24e93d04b0f74b7069b7326"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c1/episodes.jsonl": {
+    "bytes": 265060,
+    "sha256": "fb6d165b69149b9336dd78be9e5595d3e2feb640fd80a16b1242acd089a0db55"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c2/episodes.jsonl": {
+    "bytes": 265064,
+    "sha256": "78858403ea07fd299475c45aa6d38120b5c617148d3bfb2e87e78903691e0315"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c3/episodes.jsonl": {
+    "bytes": 234684,
+    "sha256": "c02821e958dc4e212c7ac36b42742174cb7e6e4a29d11a0022298096f241dcba"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c4/episodes.jsonl": {
+    "bytes": 232869,
+    "sha256": "775038a4aa5d677e4734fd449d6d58cbe250bdfc9fd94779527e0b27b3215fd6"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c5/episodes.jsonl": {
+    "bytes": 241601,
+    "sha256": "90a36177fb3d6dec91e6252870ce9480b87d5b815ef85f0f1ff7e1d14d770c3b"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c6/episodes.jsonl": {
+    "bytes": 236164,
+    "sha256": "af41de191524ddffafcedc8b5f3d6c933b8f7000df06e532192a053c92af5f61"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_ec0_c7/episodes.jsonl": {
+    "bytes": 238756,
+    "sha256": "af7846638e1350746100128c7c191bbe1e6e90a14d2a93496fdb19e3a7244e5f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c0/episodes.jsonl": {
+    "bytes": 253155,
+    "sha256": "259fa98e6d3343ca6bba9cbc94dbaeb1f898bd5cd985dc4dd6876e0949f8b28a"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c1/episodes.jsonl": {
+    "bytes": 247400,
+    "sha256": "fe6d08f1f496e6b1295a7c1cf31a82adb6a0c2879c24a3b01414810f100f2c30"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c2/episodes.jsonl": {
+    "bytes": 252732,
+    "sha256": "2a65d8738211d32a7af79b02be65b5f21755030f8702883b40448b6b67449080"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c3/episodes.jsonl": {
+    "bytes": 252584,
+    "sha256": "777488181c7d4cec245ae7b6fa828831a0cb20d8f67351c341715bd79b33d8c3"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c4/episodes.jsonl": {
+    "bytes": 243795,
+    "sha256": "8d6ceb7c0d05006c2588e2190226a5650741401806181b368c025303e9cd0f1a"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c5/episodes.jsonl": {
+    "bytes": 251401,
+    "sha256": "bc3de9fb79f4392745aa1458a4eb71b7cb1a7f2515074065d3e3ea3fb9893997"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c6/episodes.jsonl": {
+    "bytes": 246709,
+    "sha256": "fd669ee47aa0fc7ce85c66ddc9d4c403878d16799eb6423d21b30975cd7508b2"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c7/episodes.jsonl": {
+    "bytes": 245038,
+    "sha256": "107f8fb77ddf837324741828fe996b02e16d6cc72c6ea33b4b27a6c08b225391"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c8/episodes.jsonl": {
+    "bytes": 254026,
+    "sha256": "d1e8289c1168037b3e3f23d4a8a14a5e49ae876e3730455a61ded7e771f13de6"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c9/episodes.jsonl": {
+    "bytes": 243716,
+    "sha256": "1bbdcc1ce7fe0d6c4ed626f214800a24937c189bb60b8bf0c92bfcd2b80a0638"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c10/episodes.jsonl": {
+    "bytes": 238636,
+    "sha256": "f966afa3cd244f84857a41b7e8758797ffc28bfc75bf094004c25e02bab92ca4"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c11/episodes.jsonl": {
+    "bytes": 252991,
+    "sha256": "68703a66d78abd88d9b01b897e23fefb0e0396fc93642752063b3d3f3530321a"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c12/episodes.jsonl": {
+    "bytes": 251657,
+    "sha256": "d79aa704c07fb4249581fc6b7f8900562b2069a617cb31fe2dfaa2dd276f07ea"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c13/episodes.jsonl": {
+    "bytes": 254086,
+    "sha256": "781baed26ed671e87c186718cff8a06cbd943a53f8c634cd0cdad3016039ce58"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_e4L_c14/episodes.jsonl": {
+    "bytes": 245974,
+    "sha256": "ba10edd9f6bd91074de9bf2a17feb90c1b3fe8bb777d79d1bf379f71dca57d3a"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c0/episodes.jsonl": {
+    "bytes": 277946,
+    "sha256": "d0a94a2429e06a31e012bfaaab53d293ef841da1395662cf8d6e7c0327b084dd"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c1/episodes.jsonl": {
+    "bytes": 277029,
+    "sha256": "bcb8952fa8ecd86f9fedfbcdd3a6d3f434829355d6750c3cec6e74abdbf3b6c7"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c2/episodes.jsonl": {
+    "bytes": 274304,
+    "sha256": "b8af3ee51a758af3d8d1c7d29360195d4594f040b4bcd6ceb6e1e5d99c10ad1e"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c3/episodes.jsonl": {
+    "bytes": 240183,
+    "sha256": "d2ccd86dade8d2bd287e9704cebddbd2d096eaa09f8d0aa096362e8a45ad783f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c4/episodes.jsonl": {
+    "bytes": 240282,
+    "sha256": "f25a340111a01bbc43728410f4b2a8d5433b84b57b8649752ed1378959bbaa32"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c5/episodes.jsonl": {
+    "bytes": 244512,
+    "sha256": "f852f398aaa9b5f903dfaf36d63bf4c2e20e73bfeca1dd5877cb2783f2194753"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c6/episodes.jsonl": {
+    "bytes": 243586,
+    "sha256": "1d77fafead4ccf4d21c69260e9aaec7b6b3b942d7b5c4bd1889d08384e9d6fdd"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_r4probe2_e4L_c7/episodes.jsonl": {
+    "bytes": 242837,
+    "sha256": "a45cb61c7a497cbeff18294103161e6732fe87b2c65f98ac6ff8f78e0a20f5cc"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ecLs7_updates.jsonl": {
+    "bytes": 10891,
+    "sha256": "0458d9ec9d122c37dc907013179aded6d043092a14bfb138f9f3fd9b95ee64b6"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ecLs8_updates.jsonl": {
+    "bytes": 10877,
+    "sha256": "01f735eecf68e086ca05b4a89693d23dfb790c2a4b81de34c131664914548249"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ecLs9_updates.jsonl": {
+    "bytes": 10895,
+    "sha256": "ffd4d833ea67a32c50d2db0e782005d584484024a390fd1f41d176cfc2c8cc8d"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ecLs10_updates.jsonl": {
+    "bytes": 10953,
+    "sha256": "ce0fd8a7f0837e7598bb53242291badb79a3b98150f17878a1182423d58ca21e"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/updates.jsonl": {
+    "bytes": 59694,
+    "sha256": "0a5fbb8ea689a820254d6a7f31d444548a4d016cb6e24ddfb283ad6701035221"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ec_health/consolidation6.json": {
+    "bytes": 905,
+    "sha256": "99bfe9b259a6d40a1d848e39ae0f74ec156ea969fd5cd8e3e4aedfa2fbd834c7"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ec_health/consolidation7.json": {
+    "bytes": 900,
+    "sha256": "d7aa98a1f97d7f5cb63b833b4a4b08854731504794d833e0e096cbf109f6042d"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ec_health/consolidation8.json": {
+    "bytes": 903,
+    "sha256": "bf22f69645debf3c59ee7907c7232fab75f42d03fd36e4c53dd10c7291f80cb6"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ec_health/consolidation9.json": {
+    "bytes": 899,
+    "sha256": "37893bd725be1ca5a2b8ea08d456f7f88579b7e724b065f74710f0a585056b33"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ec_health/consolidation10.json": {
+    "bytes": 897,
+    "sha256": "585ab143fe76d32baed411eb78437772f5a13738976e385bc7c9fe713c8f3592"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/sft_ecL_s10.done.json": {
+    "bytes": 671,
+    "sha256": "7fc19dd0f22e2e03d40fb23d24d3e66cc049baf046c74a945564957d0993f19f"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_ecLv10.done.json": {
+    "bytes": 537,
+    "sha256": "e055635fc6db1c392e72b2677defaf32a20688679d2b1a5bfeda92588df6d58d"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/sft_ecL_s7.done.json": {
+    "bytes": 667,
+    "sha256": "625dd423a5a70f7122957b5688821e7e00a700b1ba63a2c7a481690a4a8b90ee"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/sft_ecL_s8.done.json": {
+    "bytes": 667,
+    "sha256": "a5a6fe4d8018edc2acbd9a45158304d5e340f010d8e71c860008a5c519399aa0"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_ecLs7.done.json": {
+    "bytes": 505,
+    "sha256": "d7f2e37be405588718ba15be2f147f4abb38031e819d1925c33b6dd675f10510"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_ecLs9.done.json": {
+    "bytes": 506,
+    "sha256": "e5c60dea7298c3923c1a452d3c8f99f8462997a71ba2c0f2445fe1c377b44b0b"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_ecLs10.done.json": {
+    "bytes": 509,
+    "sha256": "ec1129406282329ea9fdf31b2316bb11b2107c2d83942a2518b02268940612f5"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/sft_ecL_s9.done.json": {
+    "bytes": 668,
+    "sha256": "2df6239e135d1c5485fac2d32ba01bcdceff9c909fa5097197a63690acf1b210"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_ecLs8.done.json": {
+    "bytes": 505,
+    "sha256": "ab912c0d945e47fbc894c9825fabfe68f4f358549e13ea32e40cd03b9d02f5f2"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/report.md": {
+    "bytes": 2798,
+    "sha256": "4fa61568f85afd2215d00f0164f71183e2b5413ef366aeaf0ce593b13633f6a6"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/plan.json": {
+    "bytes": 5309,
+    "sha256": "5c88a64b81a79ed778973174237add0f1f555a45dc1701703759d7792f7f8860"
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/status.json": {
+    "bytes": 17876,
+    "sha256": "cc2aa28d66d8cf32b88df4d72c38c73caec9c5e91d98cd1ecbccf505ebf52c63"
+  }
+}

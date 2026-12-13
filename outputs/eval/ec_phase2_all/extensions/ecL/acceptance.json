@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "utc": "2026-12-11T16:27:42.336331+00:00",
+  "model": "ecL",
+  "checkpoint": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+  "records": 798,
+  "unique_task_names": 788,
+  "episodes": 2394,
+  "plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88",
+  "unchanged_worker_sha256": "8f0dcdf1e6c5afe9f66cb1b0ff0bde76e856d3fbe83ed37eb055f8d636d3823b",
+  "files": {
+    "scripts/eval/run_ec_all_extension.py": "a46f660ab9dbf7a0c89f5514987542f29fd6ce526dcc683dd9dc0052bdc133e0",
+    "docs/claude_notes_20261207.md": "13447522bf8e180ba612dc76959b3f2a2d152aaa9bf2fe8b94282084ed0e4170"
+  },
+  "prompt_image_files_identical_to_ec0": [
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "chat_template.json",
+    "preprocessor_config.json"
+  ],
+  "previous_models": [
+    "GROW",
+    "e4",
+    "ec0",
+    "ec1",
+    "e4b"
+  ],
+  "previous_results_validated": true,
+  "new_gpu_smoke_episodes": 0,
+  "source_notes": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/docs/claude_notes_20261207.md",
+  "common_mask": "union over all included models; old reports preserved"
+}

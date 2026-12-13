@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-11T07:30:01.881037-08:00",
+  "phase": "eval_ecL",
+  "counts": {
+    "raw": 1752,
+    "invalid": 0,
+    "unseen": 1096,
+    "trained": 464
+  },
+  "chunk_files": {
+    "atlas": 15,
+    "r4probe2": 8,
+    "etr": 5
+  },
+  "latest_episode_file_time": "2026-12-11T07:21:52.312582-08:00",
+  "controller_alive": true,
+  "eval_process_alive": true,
+  "heartbeat": "2026-12-11T15:29:57.856643+00:00",
+  "stop_marker": false,
+  "eor_runtime_started": false,
+  "all_started": false
+}

@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "utc": "2026-12-12T03:41:09.007874+00:00",
+  "removed_file_count": 76,
+  "removed_logical_bytes": 248755810152,
+  "remaining_selected_files": [],
+  "preserved_metadata_changed": [],
+  "preserved_metadata_count": 122,
+  "frozen_check_after": {
+    "checked": 1628,
+    "mismatches": []
+  },
+  "queue_after": {
+    "phase": "train_eor",
+    "controller_pid": 2434715,
+    "controller_alive_with_same_start": true,
+    "observed_utc": "2026-12-12T03:41:09.007852+00:00"
+  },
+  "capacity_before": {
+    "available_bytes": 68078587084800,
+    "free_bytes": 68078587084800,
+    "total_bytes": 2638827906662400
+  },
+  "capacity_after": {
+    "available_bytes": 68271638315008,
+    "free_bytes": 68271638315008,
+    "total_bytes": 2638827906662400
+  },
+  "physical_space_note": "Shared filesystem free-space changes include concurrent activity; removed logical bytes are exact, physical reclaimed space is not directly attributable.",
+  "model_roots_now_metadata_only": [
+    "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4/ckpt/global_step_1",
+    "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/e4/ckpt/global_step_1",
+    "outputs/rl_runs/esmk1/ckpt/global_step_1",
+    "outputs/rl_runs/esmk2/ckpt/global_step_1",
+    "outputs/rl_runs/esmk1/hf/step_1",
+    "outputs/sft/ec_smoke",
+    "outputs/sft/ec_smoke2"
+  ],
+  "other_files_deleted": 0
+}

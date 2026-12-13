@@ -1,0 +1,191 @@
+{
+  "created_utc": "2026-12-10T17:09:43.888521+00:00",
+  "client_time": "2026-12-10T09:09:43.888521-08:00",
+  "scope": "Review and CPU compatibility probe only; no GPU experiments launched",
+  "disk_free_GiB": 82400.5,
+  "source_sha256": {
+    "docs/claude_notes_20261210.md": "fe3dfb08ecebaf5947cbd9a6c0abf9b9b0d8dd5a8ddcf0bf7f94b661e437bee6",
+    "src/mcvla/rl/ec_health.py": "b7ccc65a7cb1d3f313240f055adf7e57bdd49f076e49c26dbbce7a88fe633cf3",
+    "scripts/eval/ec_all.py": "8f0dcdf1e6c5afe9f66cb1b0ff0bde76e856d3fbe83ed37eb055f8d636d3823b",
+    "scripts/eval/run_ec_all_extension.py": "a46f660ab9dbf7a0c89f5514987542f29fd6ce526dcc683dd9dc0052bdc133e0"
+  },
+  "current_health_compatibility": {
+    "7": {
+      "accepted": false,
+      "error": "Unexpected EC stage/update: 7/1"
+    },
+    "8": {
+      "accepted": false,
+      "error": "Invalid EC health stage: 8"
+    },
+    "10": {
+      "accepted": false,
+      "error": "Invalid EC health stage: 10"
+    },
+    "11": {
+      "accepted": false,
+      "error": "Invalid EC health stage: 11"
+    }
+  },
+  "development_unseen": {
+    "e4": {
+      "ASR_percent": 68.74198158795679,
+      "AUC_times100": 49.68179558884957,
+      "ASR_at_200_steps_percent": 49.493890977443606
+    },
+    "ec0": {
+      "ASR_percent": 76.23288101790419,
+      "AUC_times100": 56.18078758135808,
+      "ASR_at_200_steps_percent": 57.56982734614312
+    },
+    "ec1": {
+      "ASR_percent": 78.10744999754287,
+      "AUC_times100": 57.805071732640414,
+      "ASR_at_200_steps_percent": 58.298245614035096
+    },
+    "e4b": {
+      "ASR_percent": 70.49842232214525,
+      "AUC_times100": 52.92710897102507,
+      "ASR_at_200_steps_percent": 54.38074352548037
+    },
+    "ebf": {
+      "ASR_percent": 74.83138299179318,
+      "AUC_times100": 56.006937866520886,
+      "ASR_at_200_steps_percent": 57.22538986354777
+    },
+    "e4c": {
+      "ASR_percent": 69.35281627270795,
+      "AUC_times100": 49.58231315113765,
+      "ASR_at_200_steps_percent": 49.302022417154
+    },
+    "e4L": {
+      "ASR_percent": 69.73662813078447,
+      "AUC_times100": 51.43472494724006,
+      "ASR_at_200_steps_percent": 52.665204678362585
+    }
+  },
+  "paired_development_comparisons": {
+    "ec0_vs_e4c": {
+      "delta_pp": 6.880064745196335,
+      "ci95_pp": [
+        3.703402603731551,
+        10.089833447999084
+      ]
+    },
+    "ec0_vs_e4L": {
+      "delta_pp": 6.49625288711978,
+      "ci95_pp": [
+        3.5115663955640732,
+        9.521622172260717
+      ]
+    },
+    "e4L_vs_e4": {
+      "delta_pp": 0.9946465428276485,
+      "ci95_pp": [
+        -1.785722860050453,
+        3.748371567194127
+      ]
+    }
+  },
+  "all_two_run_comparisons": [
+    {
+      "comparison": "ECmean_minus_RLmean",
+      "split": "all",
+      "base_ASR": "0.6514810995240751",
+      "method_ASR": "0.7037647895350035",
+      "difference": "0.05228369001092856",
+      "CI_low": "0.032394636305700726",
+      "CI_high": "0.07257372170997503"
+    },
+    {
+      "comparison": "ECmean_minus_RLmean",
+      "split": "outside_development",
+      "base_ASR": "0.6716577493809845",
+      "method_ASR": "0.7033097847730853",
+      "difference": "0.03165203539210085",
+      "CI_low": "-0.003977631095550808",
+      "CI_high": "0.07845128914789312"
+    },
+    {
+      "comparison": "ECmean_minus_RLmean",
+      "split": "unseen",
+      "base_ASR": "0.7123975935728746",
+      "method_ASR": "0.7608011657645869",
+      "difference": "0.04840357219171232",
+      "CI_low": "0.022304574926403684",
+      "CI_high": "0.07515091304650154"
+    },
+    {
+      "comparison": "ECmean_minus_RLmean",
+      "split": "trained",
+      "base_ASR": "0.6198217492798317",
+      "method_ASR": "0.6749121480478589",
+      "difference": "0.055090398768027314",
+      "CI_low": "0.026063147221654454",
+      "CI_high": "0.08412785988949721"
+    }
+  ],
+  "e4c_checkpoint": {
+    "global_step": 172,
+    "checkpoint": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/ckpt/global_step_172",
+    "previous_boundary_GPU_hours": 206.76145053188858,
+    "selection_boundary": {
+      "elapsed_wall_seconds": 11125.455193231115,
+      "cumulative_GPU_hours": 207.91861887280442,
+      "target_GPU_hours": 207.1988,
+      "reached": true
+    },
+    "after_checkpoint": {
+      "elapsed_wall_seconds": 11138.477530618198,
+      "cumulative_GPU_hours": 207.94755740033128,
+      "target_GPU_hours": 207.1988,
+      "reached": true
+    },
+    "rule": "First complete update boundary reaching cumulative207.1988GPUh; no scores used",
+    "utc": "2026-12-09T16:30:38.691434+00:00"
+  },
+  "ec0_last_health": {
+    "consolidation": 6,
+    "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s6/episodes.jsonl",
+    "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0v6/episodes.jsonl",
+    "consecutive_large_drops": 0,
+    "paired_valid": 64,
+    "before": {
+      "call": 2,
+      "slots": 64,
+      "valid": 64,
+      "wins": 45,
+      "success_rate": 0.703125,
+      "invalid": 0,
+      "retries": 0
+    },
+    "after": {
+      "call": 1,
+      "slots": 64,
+      "valid": 64,
+      "wins": 47,
+      "success_rate": 0.734375,
+      "invalid": 0,
+      "retries": 0
+    },
+    "paired_before_wins": 45,
+    "paired_after_wins": 47,
+    "lost_wins": -2,
+    "eligible_for_64_episode_guard": true,
+    "large_drop": false,
+    "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+    "utc": "2026-12-04T17:48:01.212388+00:00",
+    "disk_free_GiB": 123608.7265625
+  },
+  "gpu_snapshot": [
+    "0, 0 %, 0 MiB",
+    "1, 0 %, 0 MiB",
+    "2, 0 %, 0 MiB",
+    "3, 0 %, 0 MiB",
+    "4, 0 %, 0 MiB",
+    "5, 0 %, 0 MiB",
+    "6, 0 %, 0 MiB",
+    "7, 0 %, 0 MiB"
+  ],
+  "reviewed_source_files_unchanged": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "eval_e4L",
+  "command": [
+    "bash",
+    "scripts/rl/eval_clean.sh",
+    "e4L",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/hf/step_250"
+  ],
+  "returncode": 0,
+  "wall_seconds": 13067.276027641958,
+  "allocated_GPU_hours": 29.038391172537683,
+  "completed_utc": "2026-12-10T10:53:28.903640+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/eval_e4L.log"
+}

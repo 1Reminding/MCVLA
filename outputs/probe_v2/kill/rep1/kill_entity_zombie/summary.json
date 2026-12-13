@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:zombie",
+ "success": true,
+ "steps": 109,
+ "env_start_sec": 48.0,
+ "loop_sec": 12.8,
+ "model_calls": 28,
+ "model_sec": 5.5
+}

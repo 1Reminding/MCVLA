@@ -1,0 +1,13 @@
+{
+  "updates": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "entropy_mean": 0.45436070561409,
+  "success_mean": 0.790625,
+  "optimizer_reset": false,
+  "passed": true
+}

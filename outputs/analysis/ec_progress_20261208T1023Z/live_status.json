@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-12-08T02:31:29.002134-08:00",
+  "status": {
+    "phase": "train_e4b",
+    "completed": [],
+    "children": [
+      {
+        "name": "train_e4b",
+        "pid": 3574189,
+        "proc_start_ticks": "108073388",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/train_e4b.log",
+        "command": [
+          "bash",
+          "scripts/rl/launch_clean.sh",
+          "e4b",
+          "base",
+          "150",
+          "2e-6"
+        ]
+      }
+    ],
+    "plan": "Claude 2026-12-07 steps1-2",
+    "ec1_All_completed": 2394,
+    "ec1_All_scheduled": 2394,
+    "observed_utc": "2026-12-08T10:31:15.142091+00:00",
+    "disk_free_GiB": 134863.8,
+    "training_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/train.log",
+    "completed_local_updates": 105,
+    "latest_training_metrics": "(TaskRunner pid=3574830) step:105 - mcvla/traj_norm_real_rows:4599.000 - mcvla/traj_norm_trajectories:64.000 - mcvla/traj_norm_weight_min:0.479 - mcvla/traj_norm_weight_max:23.953 - mcvla/traj_norm_weight_mean:1.000 - mcvla/row_positive_credit_fraction:0.500 - mcvla/traj_positive_credit_fraction:0.775 - mcvla/infra_groups_excluded:0.000 - mcvla/infra_groups_excluded_cumulative:3.000 - mcvla/infra_episodes_error:0.000 - mcvla/infra_episodes_excluded:0.000 - mcvla/infra_valid_rows:4599.000 - mcvla/infra_excluded_rows:0.000 - global_seqlen/min:282524.000 - global_seqlen/max:285520.000 - global_seqlen/minmax_diff:2996.000 - global_seqlen/balanced_min:283691.000 - global_seqlen/balanced_max:283692.000 - global_seqlen/mean:283691.125 - actor/entropy_loss:0.505 - training/rollout_probs_diff_max:0.227 - training/rollout_probs_diff_mean:0.005 - training/rollout_probs_diff_std:0.009 - mcvla/rows_before_subsample:4599.000 - mcvla/real_actor_rows:4096.000 - mcvla/actor_padding_rows:0.000 - mcvla/actor_padding_scale:1.000 - mcvla/actor_sampling_seed:105.000 - mcvla/actor_weight_mean:1.009 - actor/pg_loss:-0.567 - actor/pg_clipfrac:0.000 - actor/ppo_kl:0.000 - actor/pg_clipfrac_lower:0.000 - actor/grad_norm:4.283 - perf/mfu/actor:1.148 - perf/max_memory_allocated_gb:82.215 - perf/max_memory_reserved_gb:157.328 - perf/cpu_memory_used_gb:353.330 - actor/lr:0.000 - training/global_step:105.000 - training/epoch:104.000 - training/length_per_rewards:34.537 - training/grounding_motion_prop:0.000 - training/motion_prop:0.000 - training/grounding_prop:0.000 - training/action_prop:0.000 - training/avg_length:71.859 - training/traj_level_batch_size:64.000 - training/step_level_batch_size:4599.000 - training/finished_ratio:1.000 - critic/score/mean:0.346 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/ppl:1.626 - critic/rewards/mean:0.346 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.018 - critic/advantages/max:2.969 - critic/advantages/min:-2.457 - critic/returns/mean:-0.018 - critic/returns/max:2.969 - critic/returns/min:-2.457 - response_length/mean:22.155 - response_length/max:38.000 - response_length/min:17.000 - response_length/clip_ratio:0.000 - prompt_length/mean:470.361 - prompt_length/max:472.000 - prompt_length/min:469.000 - prompt_length/clip_ratio:0.000 - episode/reward/mean:0.688 - episode/reward/max:1.000 - episode/reward/min:0.000 - episode/length/mean:71.859 - episode/length/max:150.000 - episode/length/min:3.000 - episode/success_rate:0.688 - episode/success_rate/craft_item:0.775 - episode/success_rate/kill_entity:1.000 - episode/success_rate/mine_block:0.312 - timing_s/gen:335.192 - timing_s/reward:0.850 - timing_s/old_log_prob:80.896 - timing_s/adv:0.001 - timing_s/update_actor:91.180 - timing_s/step:508.718 - timing_per_token_ms/adv:0.000 - timing_per_token_ms/gen:3.694 - timing_per_token_ms/update_actor:0.045 - perf/total_num_tokens:2017344.000 - perf/time_per_step:508.718 - perf/throughput:495.693"
+  },
+  "processes": {
+    "controller": {
+      "pid": 3372889,
+      "same_process_alive": true
+    },
+    "train_e4b": {
+      "pid": 3574189,
+      "same_process_alive": true
+    }
+  },
+  "frozen_files_checked": 1514,
+  "frozen_mismatches": [],
+  "stop_requested": false,
+  "checkpoint": 100,
+  "e4bF_exists": false,
+  "e4b_All_exists": false,
+  "source_hashes_checked_at": "2026-12-08T02:22:39.478868-08:00",
+  "health_files": [
+    "window1_complete.json",
+    "window1_first5.json",
+    "window2_complete.json",
+    "window2_first5.json",
+    "window3_complete.json",
+    "window3_first5.json",
+    "window4_complete.json",
+    "window4_first5.json",
+    "window5_first5.json"
+  ],
+  "latest_health": {
+    "updates": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "entropy_mean": 0.5432,
+    "train_success_mean": 0.7155999999999999,
+    "optimizer_reset": false,
+    "utc": "2026-12-08T10:27:59.455460+00:00"
+  }
+}

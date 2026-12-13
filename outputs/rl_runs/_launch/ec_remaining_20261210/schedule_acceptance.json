@@ -1,0 +1,19 @@
+{
+  "accepted": true,
+  "slots_checked": 16000,
+  "rounds": 250,
+  "sequence": 0,
+  "ecL_first": {
+    "round": 150,
+    "env_id": 0,
+    "task": "craft_item:sticky_piston",
+    "seed": 15000450
+  },
+  "ecL_last": {
+    "round": 249,
+    "env_id": 63,
+    "task": "craft_item:crimson_fence",
+    "seed": 24900754
+  },
+  "GPU_interactions": 0
+}

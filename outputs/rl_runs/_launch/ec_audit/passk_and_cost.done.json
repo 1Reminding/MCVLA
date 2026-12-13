@@ -1,0 +1,13 @@
+{
+  "name": "passk_and_cost",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/check_ec_pipeline.py",
+    "results"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.084307176992297,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-05T01:10:23.730581+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/passk_and_cost.log"
+}

@@ -1,0 +1,2 @@
+arm,experiment,global_step,local_step,train_success_rate,entropy_token_mean,pg_loss,grad_norm,traj_positive_credit_fraction,real_rollout_rows,real_actor_rows,actor_padding_rows,trajectory_count,actor_sampling_seed,actor_weight_mean,row_positive_credit_fraction,mean_episode_turns,step_seconds,source_log,source_line
+esmk1,esmk1,1,1,0.125,0.687,0.009,2.125,0.513,318,318,194,16,1.0,1.0,0.5,19.875,161.177,/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/esmk1/train.log,1922

@@ -1,0 +1,517 @@
+{
+  "observed_utc": "2026-11-30T14:39:46.396544+00:00",
+  "arm": "c2gb",
+  "eval_alias": "c2b",
+  "complete_chunks": 38,
+  "raw_episodes": 2392,
+  "completion_utc": "2026-11-30T13:43:57+00:00",
+  "errors_in_eval_launch_logs": {},
+  "early_failures": 0,
+  "task_seed_and_hint_checks": "passed for all expected episodes",
+  "chunks": [
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c0",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c1",
+      "episodes": 64,
+      "wins": 46,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c2",
+      "episodes": 64,
+      "wins": 37,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c3",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c4",
+      "episodes": 64,
+      "wins": 54,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c5",
+      "episodes": 64,
+      "wins": 36,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c6",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c7",
+      "episodes": 64,
+      "wins": 47,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c8",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c9",
+      "episodes": 64,
+      "wins": 46,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c10",
+      "episodes": 64,
+      "wins": 62,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c11",
+      "episodes": 64,
+      "wins": 41,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c12",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c13",
+      "episodes": 64,
+      "wins": 45,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c14",
+      "episodes": 64,
+      "wins": 51,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c0",
+      "episodes": 64,
+      "wins": 25,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c1",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c2",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c3",
+      "episodes": 56,
+      "wins": 27,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c4",
+      "episodes": 56,
+      "wins": 27,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c5",
+      "episodes": 56,
+      "wins": 19,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c6",
+      "episodes": 56,
+      "wins": 30,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c7",
+      "episodes": 56,
+      "wins": 25,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c0",
+      "episodes": 64,
+      "wins": 33,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c1",
+      "episodes": 64,
+      "wins": 46,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c2",
+      "episodes": 64,
+      "wins": 35,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c3",
+      "episodes": 64,
+      "wins": 48,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c4",
+      "episodes": 64,
+      "wins": 40,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c5",
+      "episodes": 64,
+      "wins": 38,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c6",
+      "episodes": 64,
+      "wins": 42,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c7",
+      "episodes": 64,
+      "wins": 38,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c8",
+      "episodes": 64,
+      "wins": 45,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c9",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c10",
+      "episodes": 64,
+      "wins": 36,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c11",
+      "episodes": 64,
+      "wins": 52,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c12",
+      "episodes": 64,
+      "wins": 32,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c13",
+      "episodes": 64,
+      "wins": 56,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c14",
+      "episodes": 64,
+      "wins": 31,
+      "early_failures": 0
+    }
+  ],
+  "c0gb_started": false,
+  "stage2_queue_state": "T",
+  "completion_user_time": "2026-11-30T05:43:57-08:00",
+  "results": {
+    "c0g": {
+      "unseen": {
+        "episodes": 1096,
+        "wins": 682,
+        "success_rate": 0.6222627737226277,
+        "family_weighted_success_rate": 0.6868405388471178
+      },
+      "trained": {
+        "episodes": 1104,
+        "wins": 657,
+        "success_rate": 0.595108695652174,
+        "family_weighted_success_rate": 0.6480425020885547
+      }
+    },
+    "c2g": {
+      "unseen": {
+        "episodes": 1096,
+        "wins": 711,
+        "success_rate": 0.6487226277372263,
+        "family_weighted_success_rate": 0.7002096540370534
+      },
+      "trained": {
+        "episodes": 1104,
+        "wins": 689,
+        "success_rate": 0.6240942028985508,
+        "family_weighted_success_rate": 0.6608180172653857
+      }
+    },
+    "c2b": {
+      "unseen": {
+        "episodes": 1096,
+        "wins": 685,
+        "success_rate": 0.625,
+        "family_weighted_success_rate": 0.682274323472079
+      },
+      "trained": {
+        "episodes": 1104,
+        "wins": 667,
+        "success_rate": 0.6041666666666666,
+        "family_weighted_success_rate": 0.6508463868003341
+      }
+    }
+  },
+  "comparisons_vs_c0g": {
+    "unseen": {
+      "families": {
+        "craft3x3": {
+          "a": 0.75,
+          "b": 0.7527777777777778,
+          "ci95": [
+            -0.041666666666666664,
+            0.04722222222222222
+          ]
+        },
+        "craft2x2": {
+          "a": 0.715,
+          "b": 0.67,
+          "ci95": [
+            -0.125,
+            0.03
+          ]
+        },
+        "mine": {
+          "a": 0.6666666666666666,
+          "b": 0.675,
+          "ci95": [
+            -0.04583333333333333,
+            0.06666666666666667
+          ]
+        },
+        "kill": {
+          "a": 0.46875,
+          "b": 0.45625,
+          "ci95": [
+            -0.10625,
+            0.06875
+          ]
+        },
+        "smelt": {
+          "a": 0.25,
+          "b": 0.33088235294117646,
+          "ci95": [
+            -0.007352941176470588,
+            0.17647058823529413
+          ]
+        },
+        "all": {
+          "a": 0.6222627737226277,
+          "b": 0.625,
+          "ci95": [
+            -0.02739507299270071,
+            0.032846715328467155
+          ]
+        }
+      },
+      "weighted": [
+        0.6868405388471178,
+        0.682274323472079
+      ]
+    },
+    "trained": {
+      "families": {
+        "craft3x3": {
+          "a": 0.7444444444444445,
+          "b": 0.7305555555555555,
+          "ci95": [
+            -0.06944444444444445,
+            0.03888888888888889
+          ]
+        },
+        "craft2x2": {
+          "a": 0.645,
+          "b": 0.67,
+          "ci95": [
+            -0.04,
+            0.09
+          ]
+        },
+        "mine": {
+          "a": 0.5166666666666667,
+          "b": 0.5208333333333334,
+          "ci95": [
+            -0.058333333333333334,
+            0.06666666666666667
+          ]
+        },
+        "kill": {
+          "a": 0.54375,
+          "b": 0.55625,
+          "ci95": [
+            -0.06875,
+            0.08125
+          ]
+        },
+        "smelt": {
+          "a": 0.3402777777777778,
+          "b": 0.3888888888888889,
+          "ci95": [
+            -0.04861111111111111,
+            0.1527777777777778
+          ]
+        },
+        "all": {
+          "a": 0.595108695652174,
+          "b": 0.6041666666666666,
+          "ci95": [
+            -0.021739130434782608,
+            0.04076086956521739
+          ]
+        }
+      },
+      "weighted": [
+        0.6480425020885547,
+        0.6508463868003341
+      ]
+    }
+  },
+  "comparisons_vs_c2g": {
+    "unseen": {
+      "families": {
+        "craft3x3": {
+          "a": 0.7583333333333333,
+          "b": 0.7527777777777778,
+          "ci95": [
+            -0.058333333333333334,
+            0.04722222222222222
+          ]
+        },
+        "craft2x2": {
+          "a": 0.71,
+          "b": 0.67,
+          "ci95": [
+            -0.12,
+            0.03
+          ]
+        },
+        "mine": {
+          "a": 0.6833333333333333,
+          "b": 0.675,
+          "ci95": [
+            -0.05416666666666667,
+            0.0375
+          ]
+        },
+        "kill": {
+          "a": 0.4625,
+          "b": 0.45625,
+          "ci95": [
+            -0.10625,
+            0.0875
+          ]
+        },
+        "smelt": {
+          "a": 0.4264705882352941,
+          "b": 0.33088235294117646,
+          "ci95": [
+            -0.18382352941176472,
+            -0.007352941176470588
+          ]
+        },
+        "all": {
+          "a": 0.6487226277372263,
+          "b": 0.625,
+          "ci95": [
+            -0.05474452554744526,
+            0.006386861313868613
+          ]
+        }
+      },
+      "weighted": [
+        0.7002096540370534,
+        0.682274323472079
+      ]
+    },
+    "trained": {
+      "families": {
+        "craft3x3": {
+          "a": 0.7333333333333333,
+          "b": 0.7305555555555555,
+          "ci95": [
+            -0.058333333333333334,
+            0.05
+          ]
+        },
+        "craft2x2": {
+          "a": 0.69,
+          "b": 0.67,
+          "ci95": [
+            -0.09,
+            0.05
+          ]
+        },
+        "mine": {
+          "a": 0.5083333333333333,
+          "b": 0.5208333333333334,
+          "ci95": [
+            -0.041666666666666664,
+            0.06666666666666667
+          ]
+        },
+        "kill": {
+          "a": 0.5875,
+          "b": 0.55625,
+          "ci95": [
+            -0.11875,
+            0.05
+          ]
+        },
+        "smelt": {
+          "a": 0.4930555555555556,
+          "b": 0.3888888888888889,
+          "ci95": [
+            -0.19444444444444445,
+            -0.013888888888888888
+          ]
+        },
+        "all": {
+          "a": 0.6240942028985508,
+          "b": 0.6041666666666666,
+          "ci95": [
+            -0.050724637681159424,
+            0.010869565217391304
+          ]
+        }
+      },
+      "weighted": [
+        0.6608180172653857,
+        0.6508463868003341
+      ]
+    }
+  },
+  "interpretation": "c2b is the eval alias of c2gb. Two full-method runs and only one base run are complete; comparisons with c0g are descriptive and do not complete the planned two-sequence matched comparison."
+}

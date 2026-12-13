@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-13T18:50:50.563453+00:00",
+  "suite": "hard",
+  "model": "ec1",
+  "completed": 1280,
+  "scheduled": 2394,
+  "children": {
+    "2465700": null,
+    "2465701": null,
+    "2465702": null,
+    "2465703": null,
+    "2465704": null,
+    "2465705": null,
+    "2465706": null,
+    "2465707": null
+  },
+  "engines": 8,
+  "phase": "running",
+  "accepted_first_batch": true,
+  "wall_seconds": 5343.990673700115
+}

@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:kelp",
+ "success": true,
+ "steps": 536,
+ "env_start_sec": 53.6,
+ "loop_sec": 94.9,
+ "model_calls": 134,
+ "model_sec": 34.2
+}

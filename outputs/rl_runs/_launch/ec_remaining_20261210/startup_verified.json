@@ -1,0 +1,37 @@
+{
+  "accepted": true,
+  "utc": "2026-12-10T17:57:17.767115+00:00",
+  "client_time": "2026-12-10T09:57:17.767115-08:00",
+  "controller_pid": 2434715,
+  "controller_alive": true,
+  "first_update": {
+    "accepted": true,
+    "experiment": "ecLs7",
+    "local_step": 1,
+    "global_step": 151,
+    "round": 150,
+    "scheduled_training_slots": 64,
+    "retained_training_slots": 64,
+    "successes": 59,
+    "diagnostic_slots": 0,
+    "cumulative_excluded_groups": 1,
+    "metrics": {
+      "actor/entropy_loss": 0.46344441175460815,
+      "actor/pg_loss": -0.3326086690982005,
+      "actor/grad_norm": 5.401785714285714,
+      "actor/lr": 2e-06,
+      "episode/success_rate": 0.921875
+    },
+    "utc": "2026-12-10T17:55:59.353737+00:00"
+  },
+  "checkpoint": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs7/ckpt/global_step_1",
+  "checkpoint_shards_checked": 24,
+  "frozen_files_verified": 1628,
+  "source_models_unchanged": true,
+  "eor_status": "queued after ecL development and All; not yet started",
+  "ecL_remaining_updates": 99,
+  "eor_planned_updates": 150,
+  "wall_clock_stop": null,
+  "first_five_health": "1 of5 measured; original guard active",
+  "disk_free_GiB": 81112.0
+}

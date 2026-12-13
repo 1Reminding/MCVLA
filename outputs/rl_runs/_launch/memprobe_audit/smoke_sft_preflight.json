@@ -1,0 +1,27 @@
+{
+  "modes": {
+    "A": {
+      "samples": 15,
+      "images_per_sample": 1,
+      "max_len_limit": 1536,
+      "max_sequence_length": 502,
+      "p99_sequence_length": 501.15999999999997,
+      "over_limit": 0,
+      "sample_keys_md5": "ca5bb0d41f20c97d963e128edf0fec19",
+      "data_md5": "dbb24434e00e8dfbc3da5505d66aca89"
+    },
+    "B": {
+      "samples": 15,
+      "images_per_sample": 4,
+      "max_len_limit": 2560,
+      "max_sequence_length": 898,
+      "p99_sequence_length": 898.0,
+      "over_limit": 0,
+      "sample_keys_md5": "ca5bb0d41f20c97d963e128edf0fec19",
+      "data_md5": "dbb24434e00e8dfbc3da5505d66aca89"
+    }
+  },
+  "same_sample_keys": true,
+  "length_method": "Full tokenizer scan, image token counts from actual Qwen processor grids; verified on real images by prompt check",
+  "disk_free_GiB": 17331.8
+}

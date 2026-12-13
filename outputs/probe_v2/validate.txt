@@ -1,0 +1,690 @@
+== craft/rep0/craft_item_bread  success=True steps=53
+  [gui] layouts={('crafting_table', False): 22, ('crafting_table', True): 31} slot agreement 1899/1908 (0.995); isGuiOpen vs image disagree 0/53; craft event step 53; templates=['wheat']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 12: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 14: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 20: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 21: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 23: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 36: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 37: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "wheat", "wheat", "wheat", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 44: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "wheat", "wheat", "wheat", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 45: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "wheat", "wheat", "wheat", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 46: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "wheat", "wheat", "wheat", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+== craft/rep0/craft_item_chest  success=False steps=600
+  [gui] layouts={('crafting_table', False): 556, ('furnace', False): 24} slot agreement 20756/20880 (0.994); isGuiOpen vs image disagree 20/600; craft event step None; templates=['oak_planks']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 7: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 9: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 12: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 14: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 15: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 16: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 17: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 23: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "oak_planks", "oak_planks", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 24: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 26: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "unknown", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 27: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "oak_planks", "empty", "empty", "unknown", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 29: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "oak_planks", "oak_planks", "empty", "empty", "unknown", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 30: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "unknown", "oak_planks", "empty", "unknown", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 33: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "unknown", "result_filled": true}
+    step 35: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 36: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 37: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 39: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 42: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "unknown", "result_filled": true}
+    step 44: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 45: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "unknown", "result_filled": true}
+    step 53: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 54: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 56: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "unknown", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 59: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "unknown", "result_filled": true}
+    step 60: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 62: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 65: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "oak_planks", "unknown", "oak_planks"], "grid_shape": [3, 3], "result_filled": false}
+    step 66: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "oak_planks", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+== craft/rep0/craft_item_crafting_table  success=True steps=173
+  [gui] layouts={('crafting_table', False): 18, ('crafting_table', True): 140} slot agreement 5677/5688 (0.998); isGuiOpen vs image disagree 1/161; craft event step 173; templates=['jungle_planks']
+    step 1: NO_GUI
+    step 16: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 17: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 20: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 34: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 68: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 69: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "jungle_planks", "jungle_planks", "jungle_planks", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 89: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "unknown", "unknown", "unknown", "jungle_planks", "jungle_planks", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 90: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks"], "grid_shape": [3, 3], "result_filled": true}
+    step 91: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks"], "grid_shape": [3, 3], "result_filled": true}
+    step 107: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "empty", "jungle_planks", "unknown", "jungle_planks", "jungle_planks"], "grid_shape": [3, 3], "result_filled": true}
+    step 108: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "jungle_planks", "jungle_planks"], "grid_shape": [3, 3], "result_filled": true}
+    step 114: {"layout": "crafting_table", "recipe_book": true, "grid": ["unknown", "unknown", "unknown", "unknown", "empty", "unknown", "unknown", "unknown", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 125: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 130: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 131: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 136: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 137: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 172: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 173: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+== craft/rep0/craft_item_stick  success=True steps=96
+  [gui] layouts={('crafting_table', False): 30, ('crafting_table', True): 41} slot agreement 2552/2556 (0.998); isGuiOpen vs image disagree 1/75; craft event step 96; templates=['bamboo']
+    step 1: NO_GUI
+    step 26: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 29: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 30: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 40: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "unknown", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 42: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "bamboo", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 43: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 51: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 52: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 53: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 54: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 56: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 68: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 69: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 78: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "unknown", "bamboo", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 79: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+== craft/rep0/craft_item_torch  success=False steps=600
+  [gui] layouts={('furnace', False): 12, ('crafting_table', False): 8, ('crafting_table', True): 435, ('furnace', True): 1} slot agreement 16290/16416 (0.992); isGuiOpen vs image disagree 52/520; craft event step None; templates=['charcoal', 'stick']
+    step 1: NO_GUI
+    step 42: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 52: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 54: NO_GUI
+    step 102: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 110: NO_GUI
+    step 113: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 114: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 131: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 132: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "stick", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 133: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 139: NO_GUI
+    step 141: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 142: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 161: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "charcoal", "charcoal", "charcoal"], "grid_shape": [3, 3], "result_filled": true}
+    step 183: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "unknown", "charcoal", "charcoal"], "grid_shape": [3, 3], "result_filled": true}
+    step 184: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "charcoal", "charcoal", "charcoal"], "grid_shape": [3, 3], "result_filled": true}
+    step 186: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "charcoal", "unknown", "charcoal"], "grid_shape": [3, 3], "result_filled": true}
+    step 194: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "stick", "stick"], "grid_shape": [3, 3], "result_filled": true}
+    step 215: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "unknown", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 217: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "stick", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 218: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "unknown", "stick", "stick", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 219: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "stick", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 222: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "stick", "stick"], "grid_shape": [3, 3], "result_filled": true}
+    step 237: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "unknown", "stick", "stick"], "grid_shape": [3, 3], "result_filled": true}
+    step 238: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "stick", "stick"], "grid_shape": [3, 3], "result_filled": true}
+    step 246: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "stick", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 247: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "stick", "stick"], "grid_shape": [3, 3], "result_filled": true}
+    step 272: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "stick", "charcoal", "stick", "stick", "unknown", "stick"], "grid_shape": [3, 3], "result_filled": true}
+    step 273: NO_GUI
+== craft/rep1/craft_item_bread  success=True steps=54
+  [gui] layouts={('crafting_table', False): 29, ('crafting_table', True): 25} slot agreement 1939/1944 (0.997); isGuiOpen vs image disagree 0/54; craft event step 54; templates=['bread', 'wheat']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 3: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 4: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 5: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 6: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 30: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 41: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "wheat", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 42: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "wheat", "wheat", "wheat", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 50: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 52: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 53: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 54: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+== craft/rep1/craft_item_chest  success=False steps=600
+  [gui] layouts={('crafting_table', False): 418, ('furnace', False): 14, ('crafting_table', True): 154} slot agreement 20885/21096 (0.990); isGuiOpen vs image disagree 14/600; craft event step None; templates=['oak_planks']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 12: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 13: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 24: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 25: NO_GUI
+    step 26: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "oak_planks", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 27: {"layout": "crafting_table", "recipe_book": false, "grid": ["oak_planks", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 29: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 30: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "oak_planks", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 31: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "oak_planks", "empty", "empty", "oak_planks", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 33: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "oak_planks", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 38: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 40: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "oak_planks", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 45: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 46: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 53: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 55: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "oak_planks", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 57: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 59: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 65: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 72: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "oak_planks", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 74: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 75: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 76: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 81: NO_GUI
+    step 84: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 86: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 87: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 88: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 89: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+== craft/rep1/craft_item_crafting_table  success=True steps=134
+  [gui] layouts={('crafting_table', False): 14, ('crafting_table', True): 96} slot agreement 3954/3960 (0.998); isGuiOpen vs image disagree 1/114; craft event step 134; templates=['jungle_planks']
+    step 1: NO_GUI
+    step 25: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 29: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 30: {"layout": "crafting_table", "recipe_book": false, "grid": ["unknown", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 31: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 34: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 36: {"layout": "crafting_table", "recipe_book": false, "grid": ["unknown", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 37: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 39: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 88: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 89: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 90: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 102: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 103: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 113: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 114: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 130: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 133: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+== craft/rep1/craft_item_stick  success=True steps=122
+  [gui] layouts={('crafting_table', False): 14, ('crafting_table', True): 79} slot agreement 3345/3348 (0.999); isGuiOpen vs image disagree 1/97; craft event step 122; templates=['bamboo']
+    step 1: NO_GUI
+    step 30: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 33: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 34: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 35: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "bamboo"], "grid_shape": [3, 3], "result_filled": false}
+    step 36: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 37: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 38: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 44: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 57: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 58: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 108: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 109: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+== craft/rep1/craft_item_torch  success=False steps=600
+  [gui] layouts={('crafting_table', False): 22, ('crafting_table', True): 468, ('furnace', True): 5} slot agreement 17714/17820 (0.994); isGuiOpen vs image disagree 66/568; craft event step None; templates=['charcoal', 'stick']
+    step 1: NO_GUI
+    step 26: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 38: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "stick", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 39: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "stick", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 45: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 48: NO_GUI
+    step 49: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 51: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 52: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 69: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 71: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 72: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 75: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 86: NO_GUI
+    step 96: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 98: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "stick", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 99: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 118: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 119: NO_GUI
+    step 121: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 127: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 128: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 147: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "stick", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 149: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 157: NO_GUI
+    step 163: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 184: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 185: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 201: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "stick", "empty", "empty", "stick", "empty", "empty", "stick", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 226: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+== craft/rep2/craft_item_bread  success=True steps=233
+  [gui] layouts={('crafting_table', False): 232} slot agreement 8311/8352 (0.995); isGuiOpen vs image disagree 1/233; craft event step 233; templates=['wheat']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 21: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 22: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 23: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 28: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "unknown", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 32: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "wheat", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 35: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "wheat", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 46: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "wheat", "unknown", "empty", "unknown", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 47: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "wheat", "unknown", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 48: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "unknown", "empty", "wheat", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 49: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "unknown", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 50: {"layout": "crafting_table", "recipe_book": false, "grid": ["unknown", "empty", "empty", "unknown", "wheat", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 56: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 58: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "wheat", "unknown", "empty", "unknown", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 60: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 61: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 62: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "unknown", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 63: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 66: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "unknown", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 67: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 72: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 74: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 76: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "unknown", "unknown", "unknown", "unknown", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 77: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 80: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 83: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 84: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "wheat", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 86: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "wheat", "wheat", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 89: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "wheat", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 91: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+== craft/rep2/craft_item_chest  success=False steps=600
+  [gui] layouts={('crafting_table', False): 10, ('crafting_table', True): 584, ('furnace', True): 1} slot agreement 21413/21420 (1.000); isGuiOpen vs image disagree 5/600; craft event step 371; templates=['crafting_table', 'oak_planks']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 2: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 3: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 7: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 9: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 10: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 11: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 105: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 114: {"layout": "crafting_table", "recipe_book": true, "grid": ["unknown", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 115: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 119: {"layout": "crafting_table", "recipe_book": true, "grid": ["unknown", "oak_planks", "oak_planks", "unknown", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 121: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 158: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "unknown", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 159: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 165: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 166: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 169: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "unknown", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 171: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 173: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "unknown", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 175: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 177: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 178: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 219: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 220: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 221: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 279: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 280: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "unknown", "oak_planks", "oak_planks", "unknown", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 281: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 285: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "unknown", "empty", "oak_planks", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 286: {"layout": "crafting_table", "recipe_book": true, "grid": ["oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "oak_planks", "empty", "oak_planks", "empty"], "grid_shape": [3, 3], "result_filled": true}
+== craft/rep2/craft_item_crafting_table  success=True steps=84
+  [gui] layouts={('crafting_table', False): 10, ('crafting_table', True): 60} slot agreement 2515/2520 (0.998); isGuiOpen vs image disagree 1/73; craft event step 84; templates=['jungle_planks']
+    step 1: NO_GUI
+    step 15: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 25: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 54: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 55: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 69: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 70: {"layout": "crafting_table", "recipe_book": true, "grid": ["jungle_planks", "jungle_planks", "empty", "jungle_planks", "jungle_planks", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 80: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 83: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+== craft/rep2/craft_item_stick  success=True steps=202
+  [gui] layouts={('crafting_table', False): 31, ('crafting_table', True): 147} slot agreement 6406/6408 (1.000); isGuiOpen vs image disagree 1/182; craft event step 202; templates=['bamboo']
+    step 1: NO_GUI
+    step 25: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 26: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "bamboo", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 27: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 28: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "unknown", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 29: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 32: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 40: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 41: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 48: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 49: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 56: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 64: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 65: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 81: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 82: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 187: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 190: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "bamboo", "empty", "empty", "bamboo", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+== craft/rep2/craft_item_torch  success=False steps=600
+  [gui] layouts={('furnace', False): 373, ('crafting_table', False): 8, ('crafting_table', True): 10} slot agreement 13491/14076 (0.958); isGuiOpen vs image disagree 6/420; craft event step None; templates=['charcoal', 'red_bed', 'stick', 'white_carpet']
+    step 1: NO_GUI
+    step 58: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 163: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 164: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "stick", "result_filled": false}
+    step 166: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 169: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "stick", "result_filled": false}
+    step 171: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 201: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 213: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "stick", "result_filled": false}
+    step 390: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 405: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "stick", "result_filled": false}
+    step 408: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 411: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "stick", "result_filled": false}
+    step 415: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 431: NO_GUI
+    step 574: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 577: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 578: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 579: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 580: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 582: NO_GUI
+    step 586: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 596: NO_GUI
+== kill/rep0/kill_entity_sheep  success=True steps=65
+  [mob] hits(use_item w/o mining)=2, killed={'sheep': 1}, dist at hit=[0.72, 1.44], dist over episode min/med/max=(0.27, 2.82, 4.39)
+== kill/rep0/kill_entity_skeleton  success=False steps=600
+  [mob] hits(use_item w/o mining)=3, killed={}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep0/kill_entity_spider  success=False steps=600
+  [mob] hits(use_item w/o mining)=0, killed={}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep0/kill_entity_zombie  success=True steps=78
+  [mob] hits(use_item w/o mining)=4, killed={'zombie': 1}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep1/kill_entity_sheep  success=True steps=21
+  [mob] hits(use_item w/o mining)=1, killed={'sheep': 1}, dist at hit=[1.12], dist over episode min/med/max=(1.1, 2.42, 4.33)
+== kill/rep1/kill_entity_skeleton  success=True steps=597
+  [mob] hits(use_item w/o mining)=3, killed={'skeleton': 1}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep1/kill_entity_spider  success=True steps=190
+  [mob] hits(use_item w/o mining)=3, killed={'spider': 1}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep1/kill_entity_zombie  success=True steps=109
+  [mob] hits(use_item w/o mining)=3, killed={'zombie': 1}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep2/kill_entity_sheep  success=True steps=73
+  [mob] hits(use_item w/o mining)=2, killed={'sheep': 1}, dist at hit=[1.4, 2.79], dist over episode min/med/max=(0.52, 2.03, 5.36)
+== kill/rep2/kill_entity_skeleton  success=True steps=63
+  [mob] hits(use_item w/o mining)=3, killed={'skeleton': 1}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep2/kill_entity_spider  success=False steps=600
+  [mob] hits(use_item w/o mining)=2, killed={}, dist at hit=[], dist over episode min/med/max=None
+== kill/rep2/kill_entity_zombie  success=True steps=58
+  [mob] hits(use_item w/o mining)=3, killed={'zombie': 1}, dist at hit=[], dist over episode min/med/max=None
+== mine/rep0/mine_block_diamond_ore  success=True steps=19
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(15, 'diamond_ore')]
+== mine/rep0/mine_block_iron_ore  success=True steps=243
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(239, 'iron_ore')]
+== mine/rep0/mine_block_oak_log  success=True steps=38
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(34, 'oak_log')]
+== mine/rep0/mine_block_sand  success=True steps=43
+  [ray] stat mine events 1/2 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(9, 'grass')]
+== mine/rep1/mine_block_diamond_ore  success=True steps=16
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(12, 'diamond_ore')]
+== mine/rep1/mine_block_iron_ore  success=True steps=165
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(161, 'iron_ore')]
+== mine/rep1/mine_block_oak_log  success=True steps=36
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(32, 'oak_log')]
+== mine/rep1/mine_block_sand  success=False steps=600
+  [ray] stat mine events 0/1 explained by a raycast-target disappearing (lag steps []); raycast breaks=[]
+== mine/rep2/mine_block_diamond_ore  success=True steps=19
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(15, 'diamond_ore')]
+== mine/rep2/mine_block_iron_ore  success=True steps=184
+  [ray] stat mine events 2/2 explained by a raycast-target disappearing (lag steps [4, 4]); raycast breaks=[(26, 'stone'), (180, 'iron_ore')]
+== mine/rep2/mine_block_oak_log  success=True steps=58
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(54, 'oak_log')]
+== mine/rep2/mine_block_sand  success=True steps=109
+  [ray] stat mine events 1/1 explained by a raycast-target disappearing (lag steps [4]); raycast breaks=[(105, 'sand')]
+== smelt/rep0/craft_item_brick  success=False steps=600
+  [gui] layouts={('furnace', False): 191, ('inventory', False): 28} slot agreement 7707/7884 (0.978); isGuiOpen vs image disagree 1/264; craft event step None; templates=['clay_ball', 'coal']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 51: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 53: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 112: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 115: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 117: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 123: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 143: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "clay_ball", "result_filled": false}
+    step 145: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 150: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "empty", "result_filled": false}
+    step 159: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "unknown", "result_filled": false}
+    step 162: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "empty", "result_filled": false}
+    step 179: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "coal", "result_filled": false}
+    step 189: NO_GUI
+    step 193: {"layout": "inventory", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty"], "grid_shape": [2, 2], "result_filled": false}
+    step 217: NO_GUI
+    step 226: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "coal", "result_filled": false}
+    step 229: NO_GUI
+    step 345: {"layout": "inventory", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty"], "grid_shape": [2, 2], "result_filled": false}
+    step 349: NO_GUI
+== smelt/rep0/craft_item_cooked_cod  success=False steps=600
+  [gui] layouts={('furnace', False): 582} slot agreement 20432/20952 (0.975); isGuiOpen vs image disagree 13/597; craft event step None; templates=['coal', 'cod']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 212: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 229: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 232: NO_GUI
+    step 237: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "empty", "result_filled": false}
+    step 238: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 241: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 243: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 252: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 253: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 269: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 270: NO_GUI
+    step 271: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "unknown", "result_filled": false}
+    step 277: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 293: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 299: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 300: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "unknown", "result_filled": false}
+    step 316: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 341: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 342: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 343: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "unknown", "result_filled": false}
+    step 386: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 387: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 388: NO_GUI
+    step 394: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 400: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "cod", "result_filled": false}
+    step 401: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "empty", "result_filled": false}
+    step 554: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "unknown", "result_filled": false}
+    step 555: NO_GUI
+    step 557: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "unknown", "result_filled": false}
+== smelt/rep0/craft_item_iron_ingot  success=False steps=600
+  [gui] layouts={('crafting_table', False): 2, ('furnace', False): 279, ('furnace', True): 256, ('inventory', False): 8} slot agreement 19020/19620 (0.969); isGuiOpen vs image disagree 10/564; craft event step None; templates=['iron_nugget']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 3: NO_GUI
+    step 18: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 118: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 119: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 121: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": true}
+    step 122: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 125: NO_GUI
+    step 134: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 225: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 226: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 306: {"layout": "furnace", "recipe_book": true, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 397: NO_GUI
+    step 399: {"layout": "furnace", "recipe_book": true, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 408: NO_GUI
+    step 412: {"layout": "furnace", "recipe_book": true, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 429: NO_GUI
+    step 437: {"layout": "furnace", "recipe_book": true, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 501: NO_GUI
+    step 509: {"layout": "inventory", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty"], "grid_shape": [2, 2], "result_filled": false}
+    step 517: NO_GUI
+    step 526: {"layout": "furnace", "recipe_book": true, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 550: {"layout": "furnace", "recipe_book": true, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 552: {"layout": "furnace", "recipe_book": true, "input": "empty", "fuel": "empty", "result_filled": false}
+== smelt/rep0/craft_item_smooth_quartz  success=True steps=438
+  [gui] layouts={('furnace', False): 432} slot agreement 15204/15552 (0.978); isGuiOpen vs image disagree 1/435; craft event step 438; templates=['coal', 'quartz_block', 'smooth_quartz']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 132: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 181: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 188: NO_GUI
+    step 194: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 387: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": true}
+== smelt/rep1/craft_item_brick  success=False steps=600
+  [gui] layouts={('furnace', False): 291, ('furnace', True): 305} slot agreement 21301/21456 (0.993); isGuiOpen vs image disagree 4/600; craft event step None; templates=['clay_ball', 'coal']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 20: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 24: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 26: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 30: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 69: NO_GUI
+    step 70: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 71: NO_GUI
+    step 73: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 75: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "coal", "result_filled": false}
+    step 85: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "unknown", "result_filled": false}
+    step 86: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "coal", "result_filled": false}
+    step 130: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "coal", "result_filled": false}
+    step 132: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "coal", "result_filled": false}
+    step 179: NO_GUI
+    step 180: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "coal", "result_filled": false}
+    step 287: {"layout": "furnace", "recipe_book": false, "input": "clay_ball", "fuel": "coal", "result_filled": true}
+    step 296: {"layout": "furnace", "recipe_book": true, "input": "clay_ball", "fuel": "coal", "result_filled": true}
+    step 476: {"layout": "furnace", "recipe_book": true, "input": "clay_ball", "fuel": "unknown", "result_filled": true}
+    step 481: {"layout": "furnace", "recipe_book": true, "input": "clay_ball", "fuel": "coal", "result_filled": true}
+== smelt/rep1/craft_item_cooked_cod  success=False steps=600
+  [gui] layouts={('furnace', False): 68, ('crafting_table', False): 45, ('crafting_table', True): 415, ('furnace', True): 5} slot agreement 18622/19188 (0.971); isGuiOpen vs image disagree 6/550; craft event step None; templates=['coal', 'cod']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 10: {"layout": "furnace", "recipe_book": false, "input": "cod", "fuel": "empty", "result_filled": false}
+    step 57: {"layout": "furnace", "recipe_book": false, "input": "cod", "fuel": "coal", "result_filled": false}
+    step 65: NO_GUI
+    step 74: {"layout": "furnace", "recipe_book": false, "input": "cod", "fuel": "coal", "result_filled": false}
+    step 78: NO_GUI
+    step 110: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 121: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "cod", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 122: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "cod", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 128: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "cod", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 130: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "cod", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 131: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 135: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "cod", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 136: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "cod", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 137: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 138: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 146: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 149: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 155: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 158: {"layout": "crafting_table", "recipe_book": true, "grid": ["unknown", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 159: {"layout": "crafting_table", "recipe_book": true, "grid": ["unknown", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 160: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 169: {"layout": "crafting_table", "recipe_book": true, "grid": ["unknown", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 170: {"layout": "crafting_table", "recipe_book": true, "grid": ["unknown", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 177: {"layout": "crafting_table", "recipe_book": true, "grid": ["cod", "cod", "cod", "unknown", "cod", "cod", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 184: {"layout": "crafting_table", "recipe_book": true, "grid": ["cod", "cod", "cod", "cod", "cod", "cod", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 185: {"layout": "crafting_table", "recipe_book": true, "grid": ["cod", "cod", "cod", "unknown", "cod", "cod", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 186: {"layout": "crafting_table", "recipe_book": true, "grid": ["cod", "cod", "cod", "cod", "cod", "cod", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 191: NO_GUI
+    step 192: {"layout": "crafting_table", "recipe_book": true, "grid": ["cod", "cod", "cod", "cod", "cod", "cod", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+== smelt/rep1/craft_item_iron_ingot  success=False steps=600
+  [gui] layouts={('crafting_table', False): 17, ('furnace', False): 532} slot agreement 19304/19764 (0.977); isGuiOpen vs image disagree 26/580; craft event step None; templates=['iron_nugget']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 18: NO_GUI
+    step 30: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 70: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 73: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 130: NO_GUI
+    step 139: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 147: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 151: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 198: NO_GUI
+    step 200: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 379: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 380: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 414: NO_GUI
+    step 416: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 431: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 432: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 433: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 434: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 446: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 451: NO_GUI
+    step 458: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 461: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 462: NO_GUI
+    step 463: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 475: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "empty", "result_filled": false}
+    step 480: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 489: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "empty", "result_filled": false}
+    step 490: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 499: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+== smelt/rep1/craft_item_smooth_quartz  success=True steps=514
+  [gui] layouts={('furnace', False): 508} slot agreement 18013/18288 (0.985); isGuiOpen vs image disagree 1/511; craft event step 514; templates=['coal', 'quartz_block', 'smooth_quartz']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 29: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "empty", "result_filled": false}
+    step 81: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 88: NO_GUI
+    step 94: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 148: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "unknown", "result_filled": false}
+    step 161: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 197: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "coal", "result_filled": false}
+    step 199: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": true}
+    step 200: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 287: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": true}
+    step 514: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+== smelt/rep2/craft_item_brick  success=False steps=600
+  [gui] layouts={('furnace', False): 134, ('crafting_table', False): 28, ('crafting_table', True): 400} slot agreement 20111/20232 (0.994); isGuiOpen vs image disagree 7/576; craft event step 452; templates=['clay_ball', 'coal']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 62: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 76: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 85: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "coal", "result_filled": false}
+    step 96: NO_GUI
+    step 102: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "coal", "result_filled": false}
+    step 114: NO_GUI
+    step 122: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "coal", "result_filled": false}
+    step 131: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "unknown", "result_filled": false}
+    step 132: NO_GUI
+    step 133: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "coal", "result_filled": false}
+    step 143: NO_GUI
+    step 150: {"layout": "furnace", "recipe_book": false, "input": "coal", "fuel": "coal", "result_filled": false}
+    step 157: NO_GUI
+    step 171: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 178: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 180: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 181: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 199: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 251: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 252: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 254: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 310: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 311: {"layout": "crafting_table", "recipe_book": true, "grid": ["clay_ball", "clay_ball", "empty", "clay_ball", "clay_ball", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 313: {"layout": "crafting_table", "recipe_book": true, "grid": ["clay_ball", "clay_ball", "empty", "clay_ball", "clay_ball", "unknown", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 314: {"layout": "crafting_table", "recipe_book": true, "grid": ["clay_ball", "clay_ball", "empty", "clay_ball", "clay_ball", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 320: {"layout": "crafting_table", "recipe_book": true, "grid": ["clay_ball", "clay_ball", "empty", "unknown", "unknown", "unknown", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 321: {"layout": "crafting_table", "recipe_book": true, "grid": ["clay_ball", "clay_ball", "empty", "clay_ball", "clay_ball", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 325: {"layout": "crafting_table", "recipe_book": true, "grid": ["clay_ball", "clay_ball", "empty", "clay_ball", "clay_ball", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 376: NO_GUI
+== smelt/rep2/craft_item_cooked_cod  success=False steps=600
+  [gui] layouts={('furnace', False): 89, ('crafting_table', False): 12, ('crafting_table', True): 468} slot agreement 20369/20484 (0.994); isGuiOpen vs image disagree 5/578; craft event step None; templates=['coal', 'cod']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 51: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 69: {"layout": "furnace", "recipe_book": false, "input": "cod", "fuel": "coal", "result_filled": false}
+    step 73: NO_GUI
+    step 84: {"layout": "furnace", "recipe_book": false, "input": "cod", "fuel": "coal", "result_filled": false}
+    step 101: NO_GUI
+    step 118: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 121: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 122: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 123: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "cod", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 126: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 127: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 130: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 163: {"layout": "crafting_table", "recipe_book": true, "grid": ["coal", "coal", "coal", "coal", "coal", "coal", "coal", "coal", "coal"], "grid_shape": [3, 3], "result_filled": true}
+    step 206: {"layout": "crafting_table", "recipe_book": true, "grid": ["coal", "coal", "coal", "coal", "unknown", "unknown", "coal", "unknown", "coal"], "grid_shape": [3, 3], "result_filled": true}
+    step 207: {"layout": "crafting_table", "recipe_book": true, "grid": ["coal", "coal", "coal", "coal", "coal", "coal", "coal", "coal", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 208: {"layout": "crafting_table", "recipe_book": true, "grid": ["coal", "coal", "coal", "coal", "coal", "coal", "coal", "coal", "coal"], "grid_shape": [3, 3], "result_filled": true}
+    step 225: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": true}
+    step 228: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 230: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 231: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 232: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 262: {"layout": "crafting_table", "recipe_book": true, "grid": ["coal", "coal", "coal", "coal", "coal", "coal", "coal", "coal", "coal"], "grid_shape": [3, 3], "result_filled": true}
+    step 348: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 353: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "cod", "empty", "cod", "coal", "cod", "coal", "coal", "coal"], "grid_shape": [3, 3], "result_filled": true}
+    step 378: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "cod", "empty", "cod", "coal", "cod", "unknown", "coal", "coal"], "grid_shape": [3, 3], "result_filled": true}
+    step 379: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "cod", "empty", "cod", "coal", "cod", "coal", "unknown", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 380: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "cod", "empty", "cod", "coal", "cod", "coal", "coal", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 381: {"layout": "crafting_table", "recipe_book": true, "grid": ["empty", "cod", "empty", "cod", "coal", "unknown", "coal", "unknown", "unknown"], "grid_shape": [3, 3], "result_filled": true}
+    step 382: NO_GUI
+== smelt/rep2/craft_item_iron_ingot  success=False steps=600
+  [gui] layouts={('crafting_table', False): 35, ('furnace', False): 413, ('inventory', False): 24, ('furnace', True): 53} slot agreement 18420/18900 (0.975); isGuiOpen vs image disagree 18/553; craft event step None; templates=['iron_nugget']
+    step 1: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 5: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown"], "grid_shape": [3, 3], "result_filled": false}
+    step 6: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 7: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 8: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 23: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "empty", "iron_nugget", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 24: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 25: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "unknown", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 33: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "unknown", "iron_nugget", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 34: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "unknown", "empty", "empty", "unknown", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 35: {"layout": "crafting_table", "recipe_book": false, "grid": ["empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty", "empty"], "grid_shape": [3, 3], "result_filled": false}
+    step 36: NO_GUI
+    step 50: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 139: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 142: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 186: NO_GUI
+    step 187: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 189: NO_GUI
+    step 191: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 193: NO_GUI
+    step 195: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 212: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "iron_nugget", "result_filled": false}
+    step 213: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 218: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "empty", "result_filled": false}
+    step 221: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "iron_nugget", "result_filled": false}
+    step 222: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+    step 223: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 225: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "iron_nugget", "result_filled": false}
+    step 226: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 230: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "unknown", "result_filled": false}
+== smelt/rep2/craft_item_smooth_quartz  success=True steps=566
+  [gui] layouts={('furnace', False): 566} slot agreement 20297/20376 (0.996); isGuiOpen vs image disagree 0/566; craft event step 566; templates=['coal', 'quartz_block', 'smooth_quartz']
+    step 1: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "empty", "result_filled": false}
+    step 14: {"layout": "furnace", "recipe_book": false, "input": "empty", "fuel": "coal", "result_filled": false}
+    step 65: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 178: {"layout": "furnace", "recipe_book": false, "input": "unknown", "fuel": "coal", "result_filled": false}
+    step 179: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": false}
+    step 271: {"layout": "furnace", "recipe_book": false, "input": "quartz_block", "fuel": "coal", "result_filled": true}

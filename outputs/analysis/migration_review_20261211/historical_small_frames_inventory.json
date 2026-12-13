@@ -1,0 +1,61 @@
+{
+  "source": "/tmp/mcvla_frames_audit.json (pre-existing inventory; not resurveyed)",
+  "records": [
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames",
+      "bytes": 10867663360,
+      "logical_bytes": 9558392035,
+      "files": 334786,
+      "latest_mtime": 1796083420.0806887,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/atlas_frames",
+      "bytes": 321916928,
+      "logical_bytes": 280134618,
+      "files": 10349,
+      "latest_mtime": 1795342845.9866288,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/hinton_frames",
+      "bytes": 132435968,
+      "logical_bytes": 112549666,
+      "files": 4775,
+      "latest_mtime": 1795350833.0641673,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_smoke_frames",
+      "bytes": 737280,
+      "logical_bytes": 672338,
+      "files": 19,
+      "latest_mtime": 1796062663.666603,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/hintoff_frames",
+      "bytes": 140095488,
+      "logical_bytes": 121021881,
+      "files": 5121,
+      "latest_mtime": 1795350612.6561832,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames",
+      "bytes": 8882767872,
+      "logical_bytes": 7741227448,
+      "files": 279004,
+      "latest_mtime": 1795379201.3603122,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/rftpx_frames",
+      "bytes": 2524987392,
+      "logical_bytes": 2172373682,
+      "files": 88333,
+      "latest_mtime": 1795723913.4096725,
+      "vanished": 0
+    }
+  ]
+}

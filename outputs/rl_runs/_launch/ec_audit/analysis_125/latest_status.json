@@ -1,0 +1,14 @@
+{
+  "observed_pst": "2026-12-04T04:44:15.229520-08:00",
+  "phase": "sft_ec5",
+  "ec_rl_updates": 125,
+  "sft5_step": 2826,
+  "sft5_total_steps": 3059,
+  "stop_flags": {
+    "STOP_REQUESTED.json": false,
+    "ec_health/STOP.json": false
+  },
+  "final_evaluation_completed": false,
+  "disk_free_TiB": 89.2,
+  "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analysis_125/report.md"
+}

@@ -1,0 +1,52 @@
+{
+  "utc": "2026-12-09T13:29:12.885609+00:00",
+  "source_step": 150,
+  "next_update": 151,
+  "next_round": 150,
+  "ranks_verified": 8,
+  "optimizer_parameter_states_per_rank": [
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61
+  ],
+  "optimizer_internal_steps_per_rank": [
+    [
+      2376
+    ],
+    [
+      2376
+    ],
+    [
+      2376
+    ],
+    [
+      2376
+    ],
+    [
+      2376
+    ],
+    [
+      2376
+    ],
+    [
+      2376
+    ],
+    [
+      2376
+    ]
+  ],
+  "all_optimizer_tensors_equal": true,
+  "all_scheduler_states_equal": true,
+  "all_saved_rng_states_equal": true,
+  "rollout_seed_key_present": false,
+  "lr": 2e-06,
+  "scheduled_end": 250,
+  "inherited_infrastructure_groups": 1,
+  "new_training_slots": 6400,
+  "phase": "first_continuation_rollout_started"
+}

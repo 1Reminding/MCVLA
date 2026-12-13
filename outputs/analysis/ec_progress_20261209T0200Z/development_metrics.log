@@ -1,0 +1,8 @@
+e4 unseen weighted 68.742 columns {'Embodied': (67.917, 36.039), 'GUI': (70.803, 32.255), 'Combat': (46.25, 40.908)}
+e4 trained weighted 66.598 columns {'Embodied': (55.833, 34.268), 'GUI': (70.52, 30.604), 'Combat': (52.5, 32.016)}
+ec0 unseen weighted 76.233 columns {'Embodied': (68.333, 35.901), 'GUI': (80.263, 26.249), 'Combat': (51.875, 38.38)}
+ec0 trained weighted 73.418 columns {'Embodied': (59.583, 37.177), 'GUI': (78.073, 28.025), 'Combat': (60.0, 32.74)}
+ec1 unseen weighted 78.107 columns {'Embodied': (72.083, 36.039), 'GUI': (81.656, 26.306), 'Combat': (53.75, 39.745)}
+ec1 trained weighted 76.123 columns {'Embodied': (62.083, 35.131), 'GUI': (80.744, 26.164), 'Combat': (63.75, 33.284)}
+e4b unseen weighted 70.498 columns {'Embodied': (69.583, 37.871), 'GUI': (72.778, 31.506), 'Combat': (45.625, 36.288)}
+e4b trained weighted 66.902 columns {'Embodied': (55.833, 36.619), 'GUI': (70.362, 30.176), 'Combat': (59.375, 34.432)}

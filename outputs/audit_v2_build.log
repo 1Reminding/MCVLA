@@ -1,0 +1,6 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+candidate segments: Counter({('craft', 'neutral'): 1538, ('kill', 'neutral'): 1046, ('smelt', 'neutral'): 1011, ('mine', 'neutral'): 878, ('craft', 'progress'): 365, ('craft', 'regress'): 268, ('mine', 'progress'): 176, ('smelt', 'progress'): 162, ('mine', 'regress'): 146, ('smelt', 'regress'): 82, ('kill', 'progress'): 73, ('kill', 'regress'): 4})
+audit items: 279 Counter({('mine', 'regress'): 25, ('kill', 'progress'): 25, ('craft', 'progress'): 25, ('smelt', 'neutral'): 25, ('craft', 'neutral'): 25, ('mine', 'neutral'): 25, ('kill', 'neutral'): 25, ('smelt', 'regress'): 25, ('craft', 'regress'): 25, ('mine', 'progress'): 25, ('smelt', 'progress'): 25, ('kill', 'regress'): 4})

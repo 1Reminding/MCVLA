@@ -1,0 +1,10 @@
+{
+  "name": "c0g",
+  "raw_episodes": 2392,
+  "unseen_episodes": 1096,
+  "trained_episodes": 1104,
+  "paired_with": [
+    "c0g"
+  ],
+  "disk_free_GiB": 17162.0
+}

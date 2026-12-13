@@ -1,0 +1,8 @@
+{
+  "model_id": "e4b",
+  "worker": 7,
+  "episodes": 299,
+  "utc": "2026-12-09T08:05:58.266142+00:00",
+  "results_sha256": "ac475d338aca8fdcba5cd49c2a74e8a01a6e5c8b592430b55c6fe9ae755041b6",
+  "plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88"
+}

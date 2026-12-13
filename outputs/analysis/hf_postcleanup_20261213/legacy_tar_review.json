@@ -1,0 +1,22 @@
+{
+  "file": "results_20261124.tgz",
+  "archive_bytes": 413764634,
+  "regular_members": 2582,
+  "unpacked_payload_bytes": 2201184906,
+  "comparison_with_direct_files": {
+    "same_path_and_size": 2578,
+    "size_changed": 4
+  },
+  "different_member_groups": [
+    [
+      "MCVLA/outputs/rl_runs/smk",
+      3
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch",
+      1
+    ]
+  ],
+  "member_name_flags": {},
+  "method": "The historical tar holds paths relative to MCVLA/outputs. Compare member names and sizes without extracting or checking tensor content."
+}

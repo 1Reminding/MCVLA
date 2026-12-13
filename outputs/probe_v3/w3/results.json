@@ -1,0 +1,218 @@
+[
+ {
+  "task": "craft_item:red_stained_glass_pane",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 54.9,
+  "loop_sec": 75.8,
+  "model_calls": 150,
+  "model_sec": 32.3
+ },
+ {
+  "task": "craft_item:red_stained_glass_pane",
+  "success": true,
+  "steps": 311,
+  "env_start_sec": 55.2,
+  "loop_sec": 36.8,
+  "model_calls": 78,
+  "model_sec": 15.4
+ },
+ {
+  "task": "craft_item:red_stained_glass_pane",
+  "success": true,
+  "steps": 193,
+  "env_start_sec": 55.0,
+  "loop_sec": 33.1,
+  "model_calls": 49,
+  "model_sec": 12.5
+ },
+ {
+  "task": "craft_item:red_stained_glass_pane",
+  "success": true,
+  "steps": 104,
+  "env_start_sec": 56.9,
+  "loop_sec": 16.0,
+  "model_calls": 26,
+  "model_sec": 7.4
+ },
+ {
+  "task": "kill_entity:parrot",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.0,
+  "loop_sec": 118.4,
+  "model_calls": 150,
+  "model_sec": 47.5
+ },
+ {
+  "task": "kill_entity:parrot",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 55.9,
+  "loop_sec": 106.4,
+  "model_calls": 150,
+  "model_sec": 43.9
+ },
+ {
+  "task": "kill_entity:parrot",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 60.7,
+  "loop_sec": 112.5,
+  "model_calls": 150,
+  "model_sec": 48.5
+ },
+ {
+  "task": "kill_entity:parrot",
+  "success": true,
+  "steps": 31,
+  "env_start_sec": 62.5,
+  "loop_sec": 4.8,
+  "model_calls": 8,
+  "model_sec": 2.1
+ },
+ {
+  "task": "craft_item:polished_diorite_slab",
+  "success": true,
+  "steps": 57,
+  "env_start_sec": 66.7,
+  "loop_sec": 6.8,
+  "model_calls": 15,
+  "model_sec": 2.9
+ },
+ {
+  "task": "craft_item:polished_diorite_slab",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 61.2,
+  "loop_sec": 82.2,
+  "model_calls": 150,
+  "model_sec": 31.8
+ },
+ {
+  "task": "craft_item:polished_diorite_slab",
+  "success": true,
+  "steps": 62,
+  "env_start_sec": 61.5,
+  "loop_sec": 8.4,
+  "model_calls": 16,
+  "model_sec": 3.5
+ },
+ {
+  "task": "craft_item:polished_diorite_slab",
+  "success": true,
+  "steps": 371,
+  "env_start_sec": 58.5,
+  "loop_sec": 51.1,
+  "model_calls": 93,
+  "model_sec": 21.1
+ },
+ {
+  "task": "craft_item:green_banner",
+  "success": true,
+  "steps": 295,
+  "env_start_sec": 58.2,
+  "loop_sec": 37.4,
+  "model_calls": 74,
+  "model_sec": 15.2
+ },
+ {
+  "task": "craft_item:green_banner",
+  "success": true,
+  "steps": 98,
+  "env_start_sec": 61.3,
+  "loop_sec": 13.2,
+  "model_calls": 25,
+  "model_sec": 5.8
+ },
+ {
+  "task": "craft_item:green_banner",
+  "success": true,
+  "steps": 182,
+  "env_start_sec": 57.4,
+  "loop_sec": 22.2,
+  "model_calls": 46,
+  "model_sec": 9.6
+ },
+ {
+  "task": "craft_item:green_banner",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 60.5,
+  "loop_sec": 84.1,
+  "model_calls": 150,
+  "model_sec": 35.0
+ },
+ {
+  "task": "craft_item:pumpkin_seeds",
+  "success": true,
+  "steps": 101,
+  "env_start_sec": 60.6,
+  "loop_sec": 13.0,
+  "model_calls": 26,
+  "model_sec": 5.3
+ },
+ {
+  "task": "craft_item:pumpkin_seeds",
+  "success": true,
+  "steps": 115,
+  "env_start_sec": 57.3,
+  "loop_sec": 14.8,
+  "model_calls": 29,
+  "model_sec": 6.5
+ },
+ {
+  "task": "craft_item:pumpkin_seeds",
+  "success": true,
+  "steps": 93,
+  "env_start_sec": 61.6,
+  "loop_sec": 11.8,
+  "model_calls": 24,
+  "model_sec": 4.9
+ },
+ {
+  "task": "craft_item:pumpkin_seeds",
+  "success": true,
+  "steps": 90,
+  "env_start_sec": 56.4,
+  "loop_sec": 11.9,
+  "model_calls": 23,
+  "model_sec": 5.4
+ },
+ {
+  "task": "mine_block:stonecutter",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 55.1,
+  "loop_sec": 107.0,
+  "model_calls": 150,
+  "model_sec": 47.2
+ },
+ {
+  "task": "mine_block:stonecutter",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.0,
+  "loop_sec": 88.2,
+  "model_calls": 150,
+  "model_sec": 39.5
+ },
+ {
+  "task": "mine_block:stonecutter",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 54.0,
+  "loop_sec": 79.7,
+  "model_calls": 150,
+  "model_sec": 38.0
+ },
+ {
+  "task": "mine_block:stonecutter",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 55.6,
+  "loop_sec": 81.3,
+  "model_calls": 150,
+  "model_sec": 39.4
+ }
+]

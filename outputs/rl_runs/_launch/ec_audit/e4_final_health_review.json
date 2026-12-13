@@ -1,0 +1,87 @@
+{
+  "checked_utc": "2026-12-03T14:29:56.448131+00:00",
+  "event": "e4_final_health_review",
+  "e4_updates": 150,
+  "raw_training_episodes": 9600,
+  "valid_training_episodes": 9592,
+  "excluded_training_groups": 1,
+  "valid_training_wins": 6237,
+  "task_seed_mismatches": 0,
+  "validation_curve": [
+    [
+      0,
+      31,
+      64
+    ],
+    [
+      25,
+      35,
+      64
+    ],
+    [
+      50,
+      36,
+      64
+    ],
+    [
+      75,
+      41,
+      64
+    ],
+    [
+      100,
+      41,
+      64
+    ],
+    [
+      125,
+      43,
+      64
+    ],
+    [
+      150,
+      39,
+      64
+    ]
+  ],
+  "first20_last20": {
+    "first20": {
+      "train_success_rate": 0.57775,
+      "entropy_token_mean": 0.58185,
+      "pg_loss": -0.5344,
+      "grad_norm": 4.4532,
+      "traj_positive_credit_fraction": 0.76215,
+      "step_seconds": 517.8558
+    },
+    "last20": {
+      "train_success_rate": 0.69535,
+      "entropy_token_mean": 0.47495,
+      "pg_loss": -0.4295,
+      "grad_norm": 3.0844,
+      "traj_positive_credit_fraction": 0.73895,
+      "step_seconds": 514.5708
+    }
+  },
+  "validation_initial_final_paired": {
+    "gain_pp": 12.5,
+    "task_cluster_ci95_pp": [
+      -4.6875,
+      28.125
+    ],
+    "gain_pairs": 15,
+    "loss_pairs": 7
+  },
+  "completed_wall_hours": 22.783372977181667,
+  "allocated_GPU_hours": 182.26698381745334,
+  "claim_limit": "32 training-pool tasks x2 seeds only; final unseen/trained paired evaluation pending; do not select step125 by interim validation.",
+  "restart_cause": "Pipeline frozen-input guard detected appended runbook section8 after successful e4 completion; no algorithm/runtime/config had changed during e4.",
+  "resolution": "Reviewed section8 implemented; seven CPU tests passed; resumed without rerunning e4; 384 extra diagnostic EC episodes and zero extra training episodes.",
+  "artifacts": {
+    "summary": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T142826Z/health_summary.json",
+    "png": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T142826Z/e4_health.png",
+    "pdf": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T142826Z/e4_health.pdf",
+    "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T142826Z/e4_steps.csv",
+    "validation_csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T142826Z/validation_steps.csv"
+  },
+  "disk_free_TiB": 128.12208557128906
+}

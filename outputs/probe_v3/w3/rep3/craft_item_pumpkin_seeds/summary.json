@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:pumpkin_seeds",
+ "success": true,
+ "steps": 90,
+ "env_start_sec": 56.4,
+ "loop_sec": 11.9,
+ "model_calls": 23,
+ "model_sec": 5.4
+}

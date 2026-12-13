@@ -1,0 +1,18 @@
+{
+  "name": "diagnostics_e4b",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/ec_training_diagnostics.py",
+    "--experiment",
+    "e4b",
+    "--expected-steps",
+    "150",
+    "--out-dir",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/diagnostics"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.552701668813825,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-08T16:52:46.612277+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/diagnostics_e4b.log"
+}

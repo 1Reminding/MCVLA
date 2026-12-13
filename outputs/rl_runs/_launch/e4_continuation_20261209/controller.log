@@ -1,0 +1,12 @@
+{"event": "stage_started", "utc": "2026-12-09T13:04:09.422606+00:00", "client_time": "2026-12-09T05:04:09.423970-08:00", "disk_free_GiB": 98033.5, "name": "train_e4L", "pid": 1175845, "proc_start_ticks": "123252232", "command": ["bash", "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209/train_e4L.sh", "e4L", "grow", "trainer.resume_mode=resume_path", "trainer.resume_from_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150", "trainer.del_local_ckpt_after_load=False", "trainer.total_training_steps=250"], "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209/train_e4L.log"}
+{"event": "e4_continuation_failed", "utc": "2026-12-09T13:04:39.508918+00:00", "client_time": "2026-12-09T05:04:39.508927-08:00", "disk_free_GiB": 98023.6, "error": "RuntimeError('e4L training exited 1; no automatic retry')"}
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_e4_continuation.py", line 301, in <module>
+    prepare() if args.prepare else run()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_e4_continuation.py", line 266, in run
+    train()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_e4_continuation.py", line 195, in train
+    require(proc.returncode == 0, f'e4L training exited {proc.returncode}; no automatic retry')
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 78, in require
+    raise RuntimeError(message)
+RuntimeError: e4L training exited 1; no automatic retry

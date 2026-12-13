@@ -1,0 +1,19 @@
+{
+  "experiment": "eor",
+  "local_step": 150,
+  "global_step": 150,
+  "round": 149,
+  "scheduled_training_slots": 64,
+  "retained_training_slots": 64,
+  "successes": 45,
+  "diagnostic_slots": 64,
+  "cumulative_excluded_groups": 3,
+  "metrics": {
+    "actor/entropy_loss": 0.4160294234752655,
+    "actor/pg_loss": -0.45900856505613774,
+    "actor/grad_norm": 3.4329833984375,
+    "actor/lr": 2e-06,
+    "episode/success_rate": 0.703125
+  },
+  "utc": "2026-12-12T17:25:59.545218+00:00"
+}

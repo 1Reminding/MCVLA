@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:cyan_bed",
+ "success": true,
+ "steps": 413,
+ "env_start_sec": 58.4,
+ "loop_sec": 63.2,
+ "model_calls": 104,
+ "model_sec": 28.7
+}

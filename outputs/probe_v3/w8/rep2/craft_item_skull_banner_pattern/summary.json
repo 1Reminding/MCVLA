@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:skull_banner_pattern",
+ "success": true,
+ "steps": 153,
+ "env_start_sec": 55.4,
+ "loop_sec": 19.5,
+ "model_calls": 39,
+ "model_sec": 8.1
+}

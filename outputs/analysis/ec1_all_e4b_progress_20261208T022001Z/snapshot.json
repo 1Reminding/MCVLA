@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-12-07T18:20:01.727663-08:00",
+  "requested_cutoff_update": 49,
+  "checkpoint": 25,
+  "source_metrics_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/train.log",
+  "original_metrics_log_bytes": 62459411,
+  "source_notes": "docs/claude_notes_20261207.md"
+}

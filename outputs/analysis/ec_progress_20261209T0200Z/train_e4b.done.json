@@ -1,0 +1,16 @@
+{
+  "name": "train_e4b",
+  "command": [
+    "bash",
+    "scripts/rl/launch_clean.sh",
+    "e4b",
+    "base",
+    "150",
+    "2e-6"
+  ],
+  "returncode": 0,
+  "wall_seconds": 79071.58841575799,
+  "allocated_GPU_hours": 175.71464092390664,
+  "completed_utc": "2026-12-08T16:52:12.568479+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/train_e4b.log"
+}

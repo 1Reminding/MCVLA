@@ -1,0 +1,87 @@
+2026-11-27 10:20:22 stage1 start
+2026-11-27 10:20:23 extra plain collection: 998 / 998 episodes, 998 frame dirs
+sanity (same tasks, GROW, no hint): new machine 0.618 vs round-1 collection 0.646 over 499 tasks
+2026-11-27 10:20:31 sft v1c: train_runtime': 998.5738
+2026-11-27 10:20:31 sft rftc: train_runtime': 980.5482
+2026-11-27 10:20:32 eval_clean grow done
+2026-11-27 10:20:34 eval_clean grow done
+2026-11-27 10:20:37 eval_clean v1c done
+2026-11-27 10:20:40 eval_clean v1c done
+
+=== v1c [unseen tasks]
+  vs GROW: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.681 -> 0.672   -0.8 [ -6.4,  +4.7]
+    craft2x2    25 tasks   200 eps  0.635 -> 0.695   +6.0 [ -1.0, +13.5]
+    mine        30 tasks   240 eps  0.642 -> 0.679   +3.7 [ -2.1, +10.0]
+    kill        20 tasks   160 eps  0.388 -> 0.394   +0.6 [ -5.0,  +5.6]
+    smelt       17 tasks   136 eps  0.228 -> 0.338  +11.0 [ +4.4, +17.6]
+    all        137 tasks  1096 eps  0.565 -> 0.596   +3.1 [ +0.2,  +6.1]
+    weighted by the 811-task pool: 0.625 -> 0.647 (+2.2)
+
+=== v1c [trained tasks]
+  vs GROW: 1104 paired episodes
+    craft3x3    45 tasks   360 eps  0.642 -> 0.614   -2.8 [ -7.5,  +2.0]
+    craft2x2    25 tasks   200 eps  0.655 -> 0.645   -1.0 [ -9.0,  +7.0]
+    mine        30 tasks   240 eps  0.450 -> 0.537   +8.7 [ +1.2, +15.8]
+    kill        20 tasks   160 eps  0.525 -> 0.494   -3.1 [-13.1,  +6.9]
+    smelt       18 tasks   144 eps  0.354 -> 0.375   +2.1 [ -9.7, +13.9]
+    all        138 tasks  1104 eps  0.548 -> 0.554   +0.6 [ -3.0,  +4.0]
+    weighted by the 811-task pool: 0.588 -> 0.588 (+0.0)
+
+=== v1 [unseen tasks]
+  vs GROW: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.681 -> 0.697   +1.7 [ -3.1,  +6.7]
+    craft2x2    25 tasks   200 eps  0.635 -> 0.735  +10.0 [ +2.5, +18.5]
+    mine        30 tasks   240 eps  0.642 -> 0.650   +0.8 [ -4.2,  +5.8]
+    kill        20 tasks   160 eps  0.388 -> 0.444   +5.6 [ -1.9, +13.8]
+    smelt       17 tasks   136 eps  0.228 -> 0.449  +22.1 [+11.0, +33.1]
+    all        137 tasks  1096 eps  0.565 -> 0.626   +6.1 [ +2.9,  +9.4]
+    weighted by the 811-task pool: 0.625 -> 0.670 (+4.5)
+
+=== v1 [trained tasks]
+  vs GROW: 144 paired episodes
+    smelt       18 tasks   144 eps  0.354 -> 0.521  +16.7 [ +4.9, +27.8]
+    all         18 tasks   144 eps  0.354 -> 0.521  +16.7 [ +4.9, +27.8]
+    weighted by the 811-task pool: 0.354 -> 0.521 (+16.7)
+
+=== r5 [unseen tasks]
+  vs GROW: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.681 -> 0.803  +12.2 [ +6.4, +18.6]
+    craft2x2    25 tasks   200 eps  0.635 -> 0.755  +12.0 [ +4.0, +19.5]
+    mine        30 tasks   240 eps  0.642 -> 0.688   +4.6 [ -1.7, +11.7]
+    kill        20 tasks   160 eps  0.388 -> 0.469   +8.1 [ +0.6, +15.6]
+    smelt       17 tasks   136 eps  0.228 -> 0.412  +18.4 [ +8.1, +28.7]
+    all        137 tasks  1096 eps  0.565 -> 0.672  +10.7 [ +7.3, +14.1]
+    weighted by the 811-task pool: 0.625 -> 0.732 (+10.7)
+
+=== r5 [trained tasks]
+  vs GROW: 144 paired episodes
+    smelt       18 tasks   144 eps  0.354 -> 0.389   +3.5 [ -6.2, +13.9]
+    all         18 tasks   144 eps  0.354 -> 0.389   +3.5 [ -6.2, +13.9]
+    weighted by the 811-task pool: 0.354 -> 0.389 (+3.5)
+mc/delta_mean:0.032
+mc/delta_pos_frac:0.529
+mc/delta_pos_frac:0.537
+mc/delta_std:0.288
+mc/delta_std:0.292
+mc/hint_rows:1661.000
+mc/hint_rows:1664.000
+mc/rows:3328.000
+mc/w_gt2_frac:0.002
+mc/w_max:2.257
+mc/w_max:2.480
+== steps
+step:1 
+step:2 
+== errors
+662:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.f4285d:[10:24:55] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+665:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.447307:[10:24:55] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+675:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.ac077e:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+677:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.19c0b8:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+680:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.37d46a:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+682:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.9b01c7:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+685:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.9e3029:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+687:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e416e6:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+690:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e6d8d3:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+695:[36m(TaskRunner pid=1816044)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.029e37:[10:24:56] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+2026-11-27 10:39:43 stage1 done

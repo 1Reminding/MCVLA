@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-13T06:36:35.553969+00:00",
+  "suite": "pilot",
+  "model": "GROW",
+  "checked": 64,
+  "retries": [
+    {
+      "rank": 6,
+      "trial_id": "pilot_openha606efc6_0189_r1",
+      "reset_seed": 1210000065,
+      "task": "kill_entity:drowned",
+      "before_retry_steps": 50,
+      "rebuilt": true,
+      "observed_state_hashes": [
+        "9225cc3b5fa84d1c1850c243393e9e4b7a4b74333b4b89c726357e25a02d0d14",
+        "9225cc3b5fa84d1c1850c243393e9e4b7a4b74333b4b89c726357e25a02d0d14"
+      ],
+      "calls_by_valid_reset": [
+        13,
+        30
+      ],
+      "final": "invalid"
+    }
+  ],
+  "requests": 7845,
+  "invalid_actions_final_attempt": 0,
+  "terminal": {
+    "success": 17,
+    "time_limit": 46,
+    "infra_error": 1
+  },
+  "time_limit_steps": [
+    600
+  ]
+}

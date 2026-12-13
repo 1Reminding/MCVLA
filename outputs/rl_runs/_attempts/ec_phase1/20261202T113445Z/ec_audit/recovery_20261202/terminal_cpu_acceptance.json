@@ -1,0 +1,49 @@
+{
+  "accepted": true,
+  "tests": {
+    "death": {
+      "reason": "death",
+      "block_stopped_after_actions": 2,
+      "metadata_episode_log_equal": true,
+      "won": false
+    },
+    "death_stat": {
+      "reason": "death",
+      "block_stopped_after_actions": 2,
+      "metadata_episode_log_equal": true,
+      "won": false
+    },
+    "success_death": {
+      "reason": "success",
+      "block_stopped_after_actions": 2,
+      "metadata_episode_log_equal": true,
+      "won": true
+    },
+    "terminated": {
+      "reason": "environment_terminated",
+      "block_stopped_after_actions": 2,
+      "metadata_episode_log_equal": true,
+      "won": false
+    },
+    "truncated": {
+      "reason": "environment_truncated",
+      "block_stopped_after_actions": 2,
+      "metadata_episode_log_equal": true,
+      "won": false
+    },
+    "time_limit": {
+      "reason": "time_limit",
+      "block_stopped_after_actions": 2,
+      "metadata_episode_log_equal": true,
+      "won": false
+    },
+    "infrastructure": {
+      "rejected_before_bad_transition_recorded": true,
+      "metadata_not_committed": true
+    },
+    "legacy": {
+      "old_behavior_unchanged": true
+    }
+  },
+  "minecraft_launched": false
+}

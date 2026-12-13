@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-07T04:23:58.759187+00:00",
+  "workers": [
+    {
+      "initializations": 8,
+      "requests": 526,
+      "results": 0
+    },
+    {
+      "initializations": 8,
+      "requests": 487,
+      "results": 0
+    },
+    {
+      "initializations": 8,
+      "requests": 372,
+      "results": 0
+    },
+    {
+      "initializations": 8,
+      "requests": 390,
+      "results": 0
+    },
+    {
+      "initializations": 8,
+      "requests": 422,
+      "results": 0
+    },
+    {
+      "initializations": 8,
+      "requests": 448,
+      "results": 0
+    },
+    {
+      "initializations": 8,
+      "requests": 595,
+      "results": 8
+    },
+    {
+      "initializations": 8,
+      "requests": 492,
+      "results": 0
+    }
+  ],
+  "initial_configs_checked": 64,
+  "completed": 8,
+  "successful": 6,
+  "invalid": 0,
+  "disk_free_TiB": 109.09087371826172,
+  "accepted": true,
+  "scope": "First scheduled GROW All batch, no extra episodes",
+  "plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88"
+}

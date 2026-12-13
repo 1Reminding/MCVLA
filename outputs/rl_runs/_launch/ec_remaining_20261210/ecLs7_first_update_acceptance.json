@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "experiment": "ecLs7",
+  "local_step": 1,
+  "global_step": 151,
+  "round": 150,
+  "scheduled_training_slots": 64,
+  "retained_training_slots": 64,
+  "successes": 59,
+  "diagnostic_slots": 0,
+  "cumulative_excluded_groups": 1,
+  "metrics": {
+    "actor/entropy_loss": 0.46344441175460815,
+    "actor/pg_loss": -0.3326086690982005,
+    "actor/grad_norm": 5.401785714285714,
+    "actor/lr": 2e-06,
+    "episode/success_rate": 0.921875
+  },
+  "utc": "2026-12-10T17:55:59.353737+00:00"
+}

@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:slime",
+ "success": true,
+ "steps": 49,
+ "env_start_sec": 54.4,
+ "loop_sec": 6.5,
+ "model_calls": 13,
+ "model_sec": 3.0
+}

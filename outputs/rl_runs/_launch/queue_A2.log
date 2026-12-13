@@ -1,0 +1,3 @@
+2026-11-20 11:31:56 launch gigpo on 0,1,2,3 (try 1, ckpt step 1)
+pilot_gigpo: pid 3621418 gpus 0,1,2,3 adv gigpo lam 0.3
+2026-11-20 11:33:56 gigpo running (ckpt step 1); waiting

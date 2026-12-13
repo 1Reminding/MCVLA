@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-12-12T03:31:00.402883+00:00",
+  "classification_complete": true,
+  "deleted_files": 0,
+  "next_scope": "Only listed payload files; retain all research models, records and metadata",
+  "artifacts": [
+    {
+      "path": "docs/disposable_payloads_20261211.md",
+      "bytes": 6142,
+      "sha256": "f89420e848be9f0d6205cb7bb1759eda80e610ab91a7a9bd0267f969b96a6efd"
+    },
+    {
+      "path": "outputs/analysis/disposable_payload_audit_20261211/candidate_payload_files.json",
+      "bytes": 28450,
+      "sha256": "7d5fb26017ec13065327b4a574cb9bcfc5f42df420abbf42698c0999fcbc1e2c"
+    },
+    {
+      "path": "outputs/analysis/disposable_payload_audit_20261211/candidate_payload_files.tsv",
+      "bytes": 11895,
+      "sha256": "f7982239b970b4da09efbfffdd02220f6d0c2eb02907f30002d5769c0445949c"
+    },
+    {
+      "path": "outputs/analysis/disposable_payload_audit_20261211/candidate_payload_paths.txt",
+      "bytes": 6648,
+      "sha256": "56abaa73b55f07c03955dca05b75527de8f7aea0f9e48cf3b90d612cc4433e7c"
+    },
+    {
+      "path": "outputs/analysis/disposable_payload_audit_20261211/process_reference_snapshot.json",
+      "bytes": 261,
+      "sha256": "cef6ce08e63951d4c34149d2c47e659debb207b4b14fdd2679473a6576af8d91"
+    },
+    {
+      "path": "outputs/analysis/disposable_payload_audit_20261211/summary.json",
+      "bytes": 2867,
+      "sha256": "0c304e20ad541ab134ea39072fd8c4d4d11b6cc09ca22fc6570ab7329f1d05f1"
+    }
+  ]
+}

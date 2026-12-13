@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:tropical_fish",
+ "success": true,
+ "steps": 88,
+ "env_start_sec": 54.0,
+ "loop_sec": 14.9,
+ "model_calls": 22,
+ "model_sec": 6.7
+}

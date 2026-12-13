@@ -1,0 +1,29 @@
+[2026-12-01 08:11:24,032] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+{
+  "modes": {
+    "A": {
+      "samples": 119303,
+      "images_per_sample": 1,
+      "max_len_limit": 1536,
+      "max_sequence_length": 514,
+      "p99_sequence_length": 505.0,
+      "over_limit": 0,
+      "sample_keys_md5": "964bc1224ba4811ed7a2c16b23971745",
+      "data_md5": "07b802300f6820dabcc901e95111eeee"
+    },
+    "B": {
+      "samples": 119303,
+      "images_per_sample": 4,
+      "max_len_limit": 2560,
+      "max_sequence_length": 1012,
+      "p99_sequence_length": 981.0,
+      "over_limit": 0,
+      "sample_keys_md5": "964bc1224ba4811ed7a2c16b23971745",
+      "data_md5": "07b802300f6820dabcc901e95111eeee"
+    }
+  },
+  "same_sample_keys": true,
+  "length_method": "Full tokenizer scan, image token counts from actual Qwen processor grids; verified on real images by prompt check",
+  "disk_free_GiB": 11265.8
+}

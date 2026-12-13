@@ -1,0 +1,20 @@
+{
+  "name": "diagnostics_eor",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/ec_training_diagnostics.py",
+    "--experiment",
+    "eor",
+    "--offset",
+    "0",
+    "--expected-steps",
+    "150",
+    "--out-dir",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/diagnostics"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.093607593793422,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-12T17:27:34.584485+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/diagnostics_eor.log"
+}

@@ -1,0 +1,140 @@
+source	kind	category	batch	files	bytes	model_shards	optimizer_shards	same_step_HF	issues
+MCVLA/outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4/ckpt/global_step_1	metadata_only	historical_metadata	now	19	16125015	0	0		
+MCVLA/outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/e4/ckpt/global_step_1	metadata_only	historical_metadata	now	19	16125015	0	0		
+MCVLA/outputs/rl_runs/c0g/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125772	0	0		
+MCVLA/outputs/rl_runs/c0g/ckpt/global_step_100	model_only_FSDP	FSDP_model_unique	now	28	16602017231	8	0		
+MCVLA/outputs/rl_runs/c0g/ckpt/global_step_125	model_only_FSDP	FSDP_model_unique	now	28	16602017039	8	0		
+MCVLA/outputs/rl_runs/c0g/ckpt/global_step_150	model_only_FSDP	FSDP_model_exported	now	28	16602017103	8	0	MCVLA/outputs/rl_runs/c0g/hf/step_150	
+MCVLA/outputs/rl_runs/c0g/ckpt/global_step_25	model_only_FSDP	FSDP_model_unique	now	28	16602016974	8	0		
+MCVLA/outputs/rl_runs/c0g/ckpt/global_step_50	model_only_FSDP	FSDP_model_unique	now	28	16602017038	8	0		
+MCVLA/outputs/rl_runs/c0g/ckpt/global_step_75	model_only_FSDP	FSDP_model_unique	now	28	16602017358	8	0		
+MCVLA/outputs/rl_runs/c0g/hf/step_150	HF	HF_research	now	16	16598894133	4	0		
+MCVLA/outputs/rl_runs/c0gb/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125773	0	0		
+MCVLA/outputs/rl_runs/c0gb/ckpt/global_step_25	model_only_FSDP	FSDP_model_unique	now	28	16602017167	8	0		
+MCVLA/outputs/rl_runs/c0gb/ckpt/global_step_50	model_only_FSDP	FSDP_model_unique	now	28	16602017039	8	0		
+MCVLA/outputs/rl_runs/c2g/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125772	0	0		
+MCVLA/outputs/rl_runs/c2g/ckpt/global_step_100	model_only_FSDP	FSDP_model_unique	now	28	16602016975	8	0		
+MCVLA/outputs/rl_runs/c2g/ckpt/global_step_125	model_only_FSDP	FSDP_model_unique	now	28	16602017295	8	0		
+MCVLA/outputs/rl_runs/c2g/ckpt/global_step_150	model_only_FSDP	FSDP_model_exported	now	28	16602017231	8	0	MCVLA/outputs/rl_runs/c2g/hf/step_150	
+MCVLA/outputs/rl_runs/c2g/ckpt/global_step_25	model_only_FSDP	FSDP_model_unique	now	28	16602017038	8	0		
+MCVLA/outputs/rl_runs/c2g/ckpt/global_step_50	model_only_FSDP	FSDP_model_unique	now	28	16602017038	8	0		
+MCVLA/outputs/rl_runs/c2g/ckpt/global_step_75	model_only_FSDP	FSDP_model_unique	now	28	16602017358	8	0		
+MCVLA/outputs/rl_runs/c2g/hf/step_150	HF	HF_research	now	16	16598894053	4	0		
+MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125773	0	0		
+MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_100	model_only_FSDP	FSDP_model_unique	now	28	16602016976	8	0		
+MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_125	model_only_FSDP	FSDP_model_unique	now	28	16602017040	8	0		
+MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_150	model_only_FSDP	FSDP_model_exported	now	28	16602017168	8	0	MCVLA/outputs/rl_runs/c2gb/hf/step_150	
+MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_25	model_only_FSDP	FSDP_model_unique	now	28	16602017103	8	0		
+MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_50	model_only_FSDP	FSDP_model_unique	now	28	16602017103	8	0		
+MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_75	model_only_FSDP	FSDP_model_unique	now	28	16602017423	8	0		
+MCVLA/outputs/rl_runs/c2gb/hf/step_150	HF	HF_research	now	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/e4/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125771	0	0		
+MCVLA/outputs/rl_runs/e4/ckpt/global_step_100	model_only_FSDP	FSDP_model_unique	now	28	16602017230	8	0		
+MCVLA/outputs/rl_runs/e4/ckpt/global_step_125	model_only_FSDP	FSDP_model_unique	now	28	16602017102	8	0		
+MCVLA/outputs/rl_runs/e4/ckpt/global_step_150	complete_FSDP	FSDP_resume	now	35	49767954359	8	8	MCVLA/outputs/rl_runs/e4/hf/step_150	
+MCVLA/outputs/rl_runs/e4/ckpt/global_step_25	model_only_FSDP	FSDP_model_unique	now	28	16602017357	8	0		
+MCVLA/outputs/rl_runs/e4/ckpt/global_step_50	model_only_FSDP	FSDP_model_unique	now	28	16602017357	8	0		
+MCVLA/outputs/rl_runs/e4/ckpt/global_step_75	model_only_FSDP	FSDP_model_unique	now	28	16602017421	8	0		
+MCVLA/outputs/rl_runs/e4/hf/step_150	HF	HF_research	now	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/e4L/ckpt/global_step_172	model_only_FSDP	FSDP_model_exported	now	30	16602031710	8	0	MCVLA/outputs/rl_runs/e4L/hf/step_172	
+MCVLA/outputs/rl_runs/e4L/ckpt/global_step_175	model_only_FSDP	FSDP_model_unique	now	30	16602031774	8	0		
+MCVLA/outputs/rl_runs/e4L/ckpt/global_step_200	model_only_FSDP	FSDP_model_unique	now	30	16602031646	8	0		
+MCVLA/outputs/rl_runs/e4L/ckpt/global_step_225	model_only_FSDP	FSDP_model_unique	now	30	16602031454	8	0		
+MCVLA/outputs/rl_runs/e4L/ckpt/global_step_250	complete_FSDP	FSDP_resume	now	37	49767968902	8	8	MCVLA/outputs/rl_runs/e4L/hf/step_250	
+MCVLA/outputs/rl_runs/e4L/hf/step_172	HF	HF_research	now	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/e4L/hf/step_250	HF	HF_research	now	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/e4b/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125772	0	0		
+MCVLA/outputs/rl_runs/e4b/ckpt/global_step_100	model_only_FSDP	FSDP_model_unique	now	28	16602017359	8	0		
+MCVLA/outputs/rl_runs/e4b/ckpt/global_step_125	model_only_FSDP	FSDP_model_unique	now	28	16602017167	8	0		
+MCVLA/outputs/rl_runs/e4b/ckpt/global_step_150	complete_FSDP	FSDP_resume	now	35	49767954231	8	8	MCVLA/outputs/rl_runs/e4b/hf/step_150	
+MCVLA/outputs/rl_runs/e4b/ckpt/global_step_25	model_only_FSDP	FSDP_model_unique	now	28	16602017230	8	0		
+MCVLA/outputs/rl_runs/e4b/ckpt/global_step_50	model_only_FSDP	FSDP_model_unique	now	28	16602017294	8	0		
+MCVLA/outputs/rl_runs/e4b/ckpt/global_step_75	model_only_FSDP	FSDP_model_unique	now	28	16602017358	8	0		
+MCVLA/outputs/rl_runs/e4b/hf/step_150	HF	HF_research	now	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/ec0s1/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125774	0	0		
+MCVLA/outputs/rl_runs/ec0s1/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602016976	8	0	MCVLA/outputs/rl_runs/ec0s1/hf/step_25	
+MCVLA/outputs/rl_runs/ec0s1/hf/step_25	HF	HF_research	now	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/ec0s2/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec0s2/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017343	8	0	MCVLA/outputs/rl_runs/ec0s2/hf/step_25	
+MCVLA/outputs/rl_runs/ec0s2/hf/step_25	HF	HF_research	now	21	16598979728	4	0		
+MCVLA/outputs/rl_runs/ec0s3/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec0s3/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017407	8	0	MCVLA/outputs/rl_runs/ec0s3/hf/step_25	
+MCVLA/outputs/rl_runs/ec0s3/hf/step_25	HF	HF_research	now	21	16599042663	4	0		
+MCVLA/outputs/rl_runs/ec0s4/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec0s4/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec0s4/hf/step_25	
+MCVLA/outputs/rl_runs/ec0s4/hf/step_25	HF	HF_research	now	21	16599105942	4	0		
+MCVLA/outputs/rl_runs/ec0s5/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec0s5/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec0s5/hf/step_25	
+MCVLA/outputs/rl_runs/ec0s5/hf/step_25	HF	HF_research	now	21	16599156106	4	0		
+MCVLA/outputs/rl_runs/ec0s6/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec0s6/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec0s6/hf/step_25	
+MCVLA/outputs/rl_runs/ec0s6/hf/step_25	HF	HF_research	now	21	16599182355	4	0		
+MCVLA/outputs/rl_runs/ec1s1/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125774	0	0		
+MCVLA/outputs/rl_runs/ec1s1/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017296	8	0	MCVLA/outputs/rl_runs/ec1s1/hf/step_25	
+MCVLA/outputs/rl_runs/ec1s1/hf/step_25	HF	HF_research	now	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/ec1s2/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec1s2/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec1s2/hf/step_25	
+MCVLA/outputs/rl_runs/ec1s2/hf/step_25	HF	HF_research	now	21	16598981506	4	0		
+MCVLA/outputs/rl_runs/ec1s3/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec1s3/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec1s3/hf/step_25	
+MCVLA/outputs/rl_runs/ec1s3/hf/step_25	HF	HF_research	now	21	16599044945	4	0		
+MCVLA/outputs/rl_runs/ec1s4/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec1s4/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec1s4/hf/step_25	
+MCVLA/outputs/rl_runs/ec1s4/hf/step_25	HF	HF_research	now	21	16599109053	4	0		
+MCVLA/outputs/rl_runs/ec1s5/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec1s5/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec1s5/hf/step_25	
+MCVLA/outputs/rl_runs/ec1s5/hf/step_25	HF	HF_research	now	21	16599160956	4	0		
+MCVLA/outputs/rl_runs/ec1s6/ckpt/global_step_1	metadata_only	historical_metadata	now	20	16125821	0	0		
+MCVLA/outputs/rl_runs/ec1s6/ckpt/global_step_25	model_only_FSDP	FSDP_model_exported	now	28	16602017471	8	0	MCVLA/outputs/rl_runs/ec1s6/hf/step_25	
+MCVLA/outputs/rl_runs/ec1s6/hf/step_25	HF	HF_research	now	21	16599190594	4	0		
+MCVLA/outputs/rl_runs/ecLs10/ckpt/global_step_1	complete_FSDP	FSDP_ecL	now	35	49767954214	8	8		
+MCVLA/outputs/rl_runs/ecLs10/ckpt/global_step_25	complete_FSDP	FSDP_ecL	now	35	49767954726	8	8	MCVLA/outputs/rl_runs/ecLs10/hf/step_25	
+MCVLA/outputs/rl_runs/ecLs10/hf/step_25	HF	HF_ecL	now	21	16599258343	4	0		
+MCVLA/outputs/rl_runs/ecLs7/ckpt/global_step_1	complete_FSDP	FSDP_ecL	now	35	49767954598	8	8		
+MCVLA/outputs/rl_runs/ecLs7/ckpt/global_step_25	complete_FSDP	FSDP_ecL	now	35	49767954726	8	8	MCVLA/outputs/rl_runs/ecLs7/hf/step_25	
+MCVLA/outputs/rl_runs/ecLs7/hf/step_25	HF	HF_ecL	now	21	16599209675	4	0		
+MCVLA/outputs/rl_runs/ecLs8/ckpt/global_step_1	complete_FSDP	FSDP_ecL	now	35	49767954214	8	8		
+MCVLA/outputs/rl_runs/ecLs8/ckpt/global_step_25	complete_FSDP	FSDP_ecL	now	35	49767954726	8	8	MCVLA/outputs/rl_runs/ecLs8/hf/step_25	
+MCVLA/outputs/rl_runs/ecLs8/hf/step_25	HF	HF_ecL	now	21	16599231641	4	0		
+MCVLA/outputs/rl_runs/ecLs9/ckpt/global_step_1	complete_FSDP	FSDP_ecL	now	35	49767954214	8	8		
+MCVLA/outputs/rl_runs/ecLs9/ckpt/global_step_25	complete_FSDP	FSDP_ecL	now	35	49767954726	8	8	MCVLA/outputs/rl_runs/ecLs9/hf/step_25	
+MCVLA/outputs/rl_runs/ecLs9/hf/step_25	HF	HF_ecL	now	21	16599250044	4	0		
+MCVLA/outputs/rl_runs/eor/ckpt/global_step_1	complete_FSDP	FSDP_resume	eor	35	49767954167	8	8		
+MCVLA/outputs/rl_runs/eor/ckpt/global_step_100	complete_FSDP	FSDP_resume	eor	35	49767954359	8	8		
+MCVLA/outputs/rl_runs/eor/ckpt/global_step_125	complete_FSDP	FSDP_resume	eor	35	49767954295	8	8		
+MCVLA/outputs/rl_runs/eor/ckpt/global_step_150	complete_FSDP	FSDP_resume	eor	35	49767954487	8	8	MCVLA/outputs/rl_runs/eor/hf/step_150	
+MCVLA/outputs/rl_runs/eor/ckpt/global_step_25	complete_FSDP	FSDP_resume	eor	35	49767954487	8	8		
+MCVLA/outputs/rl_runs/eor/ckpt/global_step_50	complete_FSDP	FSDP_resume	eor	35	49767954551	8	8		
+MCVLA/outputs/rl_runs/eor/ckpt/global_step_75	complete_FSDP	FSDP_resume	eor	35	49767954615	8	8		
+MCVLA/outputs/rl_runs/eor/hf/step_150	HF	HF_research	eor	16	16598894109	4	0		
+MCVLA/outputs/rl_runs/esmk1/ckpt/global_step_1	metadata_only	historical_metadata	now	19	16125527	0	0		
+MCVLA/outputs/rl_runs/esmk1/hf/step_1	metadata_only	historical_metadata	now	12	16062925	0	0		
+MCVLA/outputs/rl_runs/esmk2/ckpt/global_step_1	metadata_only	historical_metadata	now	19	16125574	0	0		
+MCVLA/outputs/rl_runs/rl5_v1/ckpt/global_step_100	model_only_FSDP	FSDP_model_unique	now	27	16602016470	8	0		
+MCVLA/outputs/rl_runs/rl5_v1/ckpt/global_step_150	model_only_FSDP	FSDP_model_exported	now	28	16602017217	8	0	MCVLA/outputs/rl_runs/rl5_v1/hf/step_150	
+MCVLA/outputs/rl_runs/rl5_v1/hf/step_150	HF	HF_research	now	19	16599029094	4	0		
+MCVLA/outputs/rl_runs/rl5_v1/hf/step_50	HF	HF_research	now	19	16599029182	4	0		
+MCVLA/outputs/sft/e4bF	HF	HF_research	now	21	16599205384	4	0		
+MCVLA/outputs/sft/ec0_s1	HF	HF_research	now	21	16598979728	4	0		
+MCVLA/outputs/sft/ec0_s2	HF	HF_research	now	21	16599042663	4	0		
+MCVLA/outputs/sft/ec0_s3	HF	HF_research	now	21	16599105942	4	0		
+MCVLA/outputs/sft/ec0_s4	HF	HF_research	now	21	16599156106	4	0		
+MCVLA/outputs/sft/ec0_s5	HF	HF_research	now	21	16599182355	4	0		
+MCVLA/outputs/sft/ec0_s6	HF	HF_research	now	21	16599209675	4	0		
+MCVLA/outputs/sft/ec1_s1	HF	HF_research	now	21	16598981506	4	0		
+MCVLA/outputs/sft/ec1_s2	HF	HF_research	now	21	16599044945	4	0		
+MCVLA/outputs/sft/ec1_s3	HF	HF_research	now	21	16599109053	4	0		
+MCVLA/outputs/sft/ec1_s4	HF	HF_research	now	21	16599160956	4	0		
+MCVLA/outputs/sft/ec1_s5	HF	HF_research	now	21	16599190594	4	0		
+MCVLA/outputs/sft/ec1_s6	HF	HF_research	now	21	16599216591	4	0		
+MCVLA/outputs/sft/ecL_s10	HF	HF_ecL	now	21	16599266373	4	0		
+MCVLA/outputs/sft/ecL_s7	HF	HF_ecL	now	21	16599231641	4	0		
+MCVLA/outputs/sft/ecL_s8	HF	HF_ecL	now	21	16599250044	4	0		
+MCVLA/outputs/sft/ecL_s9	HF	HF_ecL	now	21	16599258343	4	0		
+MCVLA/outputs/sft/ec_smoke	metadata_only	historical_metadata	now	17	16092339	0	0		
+MCVLA/outputs/sft/ec_smoke2	metadata_only	historical_metadata	now	17	16090470	0	0		
+MCVLA/outputs/sft/memprobe_a	HF	HF_research	now	19	16599072146	4	0		
+MCVLA/outputs/sft/memprobe_b	HF	HF_research	now	19	16599072252	4	0		
+MCVLA/outputs/sft/rft1_v1	HF	HF_research	now	20	16599030752	4	0		
+MCVLA/outputs/sft/rftc	HF	HF_research	now	20	16599010875	4	0		
+MCVLA/outputs/sft/v1c	HF	HF_research	now	20	16599011831	4	0		

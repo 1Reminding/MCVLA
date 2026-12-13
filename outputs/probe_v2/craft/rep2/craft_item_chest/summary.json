@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:chest",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 49.7,
+ "loop_sec": 62.5,
+ "model_calls": 150,
+ "model_sec": 26.8
+}

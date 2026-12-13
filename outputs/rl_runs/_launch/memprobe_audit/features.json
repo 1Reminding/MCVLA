@@ -1,0 +1,218 @@
+{
+  "episodes": 4048,
+  "window": "before turns 0..39 only; terminal frames excluded",
+  "all_episodes": {
+    "families": {
+      "mine": {
+        "failure": {
+          "episodes": 354,
+          "known": 354,
+          "unknown": 0,
+          "flagged": 124,
+          "feature_rate_known": 0.3502824858757062,
+          "full40_episodes": 354
+        },
+        "success": {
+          "episodes": 462,
+          "known": 462,
+          "unknown": 0,
+          "flagged": 71,
+          "feature_rate_known": 0.15367965367965367,
+          "full40_episodes": 135
+        },
+        "failure_at_least_twice_success": true
+      },
+      "kill": {
+        "failure": {
+          "episodes": 99,
+          "known": 28,
+          "unknown": 71,
+          "flagged": 20,
+          "feature_rate_known": 0.7142857142857143,
+          "full40_episodes": 99
+        },
+        "success": {
+          "episodes": 109,
+          "known": 44,
+          "unknown": 65,
+          "flagged": 17,
+          "feature_rate_known": 0.38636363636363635,
+          "full40_episodes": 59
+        },
+        "failure_at_least_twice_success": false
+      },
+      "craft2x2": {
+        "failure": {
+          "episodes": 275,
+          "known": 275,
+          "unknown": 0,
+          "flagged": 159,
+          "feature_rate_known": 0.5781818181818181,
+          "full40_episodes": 275
+        },
+        "success": {
+          "episodes": 605,
+          "known": 605,
+          "unknown": 0,
+          "flagged": 288,
+          "feature_rate_known": 0.47603305785123967,
+          "full40_episodes": 294
+        },
+        "failure_at_least_twice_success": false
+      },
+      "craft3x3": {
+        "failure": {
+          "episodes": 559,
+          "known": 559,
+          "unknown": 0,
+          "flagged": 451,
+          "feature_rate_known": 0.8067978533094812,
+          "full40_episodes": 559
+        },
+        "success": {
+          "episodes": 1441,
+          "known": 1441,
+          "unknown": 0,
+          "flagged": 803,
+          "feature_rate_known": 0.5572519083969466,
+          "full40_episodes": 565
+        },
+        "failure_at_least_twice_success": false
+      },
+      "smelt": {
+        "failure": {
+          "episodes": 94,
+          "known": 94,
+          "unknown": 0,
+          "flagged": 41,
+          "feature_rate_known": 0.43617021276595747,
+          "full40_episodes": 94
+        },
+        "success": {
+          "episodes": 50,
+          "known": 50,
+          "unknown": 0,
+          "flagged": 14,
+          "feature_rate_known": 0.28,
+          "full40_episodes": 50
+        },
+        "failure_at_least_twice_success": false
+      }
+    },
+    "benchmark_weighted_featured_fraction_of_failures_bounds": [
+      0.5675522037951856,
+      0.6282966069291506
+    ],
+    "families_failure_at_least_twice_success": 1
+  },
+  "full40_sensitivity": {
+    "families": {
+      "mine": {
+        "failure": {
+          "episodes": 354,
+          "known": 354,
+          "unknown": 0,
+          "flagged": 124,
+          "feature_rate_known": 0.3502824858757062,
+          "full40_episodes": 354
+        },
+        "success": {
+          "episodes": 135,
+          "known": 135,
+          "unknown": 0,
+          "flagged": 46,
+          "feature_rate_known": 0.34074074074074073,
+          "full40_episodes": 135
+        },
+        "failure_at_least_twice_success": false
+      },
+      "kill": {
+        "failure": {
+          "episodes": 99,
+          "known": 28,
+          "unknown": 71,
+          "flagged": 20,
+          "feature_rate_known": 0.7142857142857143,
+          "full40_episodes": 99
+        },
+        "success": {
+          "episodes": 59,
+          "known": 22,
+          "unknown": 37,
+          "flagged": 14,
+          "feature_rate_known": 0.6363636363636364,
+          "full40_episodes": 59
+        },
+        "failure_at_least_twice_success": false
+      },
+      "craft2x2": {
+        "failure": {
+          "episodes": 275,
+          "known": 275,
+          "unknown": 0,
+          "flagged": 159,
+          "feature_rate_known": 0.5781818181818181,
+          "full40_episodes": 275
+        },
+        "success": {
+          "episodes": 294,
+          "known": 294,
+          "unknown": 0,
+          "flagged": 196,
+          "feature_rate_known": 0.6666666666666666,
+          "full40_episodes": 294
+        },
+        "failure_at_least_twice_success": false
+      },
+      "craft3x3": {
+        "failure": {
+          "episodes": 559,
+          "known": 559,
+          "unknown": 0,
+          "flagged": 451,
+          "feature_rate_known": 0.8067978533094812,
+          "full40_episodes": 559
+        },
+        "success": {
+          "episodes": 565,
+          "known": 565,
+          "unknown": 0,
+          "flagged": 482,
+          "feature_rate_known": 0.8530973451327434,
+          "full40_episodes": 565
+        },
+        "failure_at_least_twice_success": false
+      },
+      "smelt": {
+        "failure": {
+          "episodes": 94,
+          "known": 94,
+          "unknown": 0,
+          "flagged": 41,
+          "feature_rate_known": 0.43617021276595747,
+          "full40_episodes": 94
+        },
+        "success": {
+          "episodes": 50,
+          "known": 50,
+          "unknown": 0,
+          "flagged": 14,
+          "feature_rate_known": 0.28,
+          "full40_episodes": 50
+        },
+        "failure_at_least_twice_success": false
+      }
+    },
+    "benchmark_weighted_featured_fraction_of_failures_bounds": [
+      0.5851141492195426,
+      0.6350709836822189
+    ],
+    "families_failure_at_least_twice_success": 0
+  },
+  "limitations": [
+    "GUI occupancy/state recurrence is an image-based proxy; ghost filtering and layout detection are imperfect. Review evidence frames before accepting gate 1.",
+    "A target never reported by the mobs API is marked unknown, not invisible.",
+    "Short successes have fewer opportunities; full40 sensitivity is also reported and is selected by episode length.",
+    "These descriptive signals do not identify absence of memory as the cause of failure."
+  ]
+}

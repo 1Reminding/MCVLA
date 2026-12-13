@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:prismarine_brick_stairs",
+ "success": true,
+ "steps": 162,
+ "env_start_sec": 61.2,
+ "loop_sec": 20.0,
+ "model_calls": 41,
+ "model_sec": 8.6
+}

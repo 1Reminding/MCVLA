@@ -1,0 +1,146 @@
+{
+  "samples": 376,
+  "tasks": 3,
+  "success_episodes": 26,
+  "min_sequence_length": 486,
+  "max_sequence_length": 506,
+  "p99_sequence_length": 504,
+  "total_sequence_tokens": 185160,
+  "over_limit": 0,
+  "image_dimensions": {
+    "(640, 360)": 376
+  },
+  "actual_processor_checks": [
+    {
+      "row": 20,
+      "prompt_tokens": 470,
+      "full_tokens": 489,
+      "tokens_equal": true
+    },
+    {
+      "row": 48,
+      "prompt_tokens": 470,
+      "full_tokens": 489,
+      "tokens_equal": true
+    },
+    {
+      "row": 71,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "tokens_equal": true
+    },
+    {
+      "row": 111,
+      "prompt_tokens": 470,
+      "full_tokens": 493,
+      "tokens_equal": true
+    },
+    {
+      "row": 128,
+      "prompt_tokens": 469,
+      "full_tokens": 488,
+      "tokens_equal": true
+    },
+    {
+      "row": 132,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "tokens_equal": true
+    },
+    {
+      "row": 144,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "tokens_equal": true
+    },
+    {
+      "row": 155,
+      "prompt_tokens": 469,
+      "full_tokens": 494,
+      "tokens_equal": true
+    },
+    {
+      "row": 183,
+      "prompt_tokens": 469,
+      "full_tokens": 494,
+      "tokens_equal": true
+    },
+    {
+      "row": 197,
+      "prompt_tokens": 469,
+      "full_tokens": 493,
+      "tokens_equal": true
+    },
+    {
+      "row": 207,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "tokens_equal": true
+    },
+    {
+      "row": 215,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "tokens_equal": true
+    },
+    {
+      "row": 244,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "tokens_equal": true
+    },
+    {
+      "row": 248,
+      "prompt_tokens": 469,
+      "full_tokens": 493,
+      "tokens_equal": true
+    },
+    {
+      "row": 258,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "tokens_equal": true
+    },
+    {
+      "row": 261,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "tokens_equal": true
+    },
+    {
+      "row": 272,
+      "prompt_tokens": 469,
+      "full_tokens": 487,
+      "tokens_equal": true
+    },
+    {
+      "row": 298,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "tokens_equal": true
+    },
+    {
+      "row": 316,
+      "prompt_tokens": 469,
+      "full_tokens": 487,
+      "tokens_equal": true
+    },
+    {
+      "row": 361,
+      "prompt_tokens": 469,
+      "full_tokens": 487,
+      "tokens_equal": true
+    }
+  ],
+  "max_verified_prompt_tokens": 470,
+  "length_method": "All tokenizer sequences with exact image-grid token counts; sampled complete token-ID comparison.",
+  "data_sha256": "0dd2f738e2df0084aabbd7ba32fcdea9f7faaf75b3d2fae142e404ff7b0a7864",
+  "processor_sha256": "63fa73a5ed3cf329c621f38efe4924fec07130c6c3a9726103acdf8545d0047e",
+  "max_len_limit": 1536,
+  "history": false,
+  "audit_version": 1,
+  "accepted": true,
+  "truncated_samples": 0,
+  "scan_seconds": 0.7850120229413733,
+  "immutable_input_contract": "Do not modify completed episode dumps or data JSONL."
+}

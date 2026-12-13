@@ -1,0 +1,115 @@
+--- before/scripts/rl/run_ec_pipeline.py
++++ after/scripts/rl/run_ec_pipeline.py
+@@ -26,12 +26,14 @@
+ AUDIT = RUNS / '_launch/ec_audit'
+ PLAN = ROOT / 'configs/ec_stage1_plan.json'
+ PYTHON = ROOT / '.venv-rl/bin/python'
++PLOT_PYTHON = Path('/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-uitars-sft64/bin/python')
+ GROW = ROOT / 'assets/models/GROW-b7d0a0b886b8'
+ FRAMES = RUNS / 'ec0_frames'
+ STATE = {'phase': 'starting', 'completed': [], 'children': []}
+ CLEAN = dict(PYTHONHASHSEED='0', GROW_MODEL_OVERRIDE='', MCVLA_PAIRED_INIT='1', MCVLA_HISTORY='', MCVLA_HINT='', MCVLA_SCHED='', MCVLA_SCHED_HINT='',
+              MCVLA_PROMPT_SWAP='', MCVLA_DELTA_W='', MCVLA_DUMP_DIR='',
+              MCVLA_DUMP_DIR_OVERRIDE='', MCVLA_DUMP_TRAIN_ONLY='', MCVLA_TRAJ_NORM='',
++             MCVLA_EC_HEALTH_STAGE='', MCVLA_EC_HEALTH_DIR='', MCVLA_EC_HEALTH_PREVIOUS_EPISODES='',
+              MCVLA_STRICT_EPISODE_BUDGET='1', MCVLA_INFRA_POLICY='exclude_group', MCVLA_INFRA_GROUP_LOG='', MCVLA_FAULT_INJECTION_FILE='', MCVLA_START_ROUND='0', MCVLA_SEGMENT_BASE_ROUND='0',
+              MAX_STEPS='600', GEN_BATCHES='1', MCVLA_VAL_SEED_BASE='10000019', MAX_STEPS_OVERRIDE='600', VAL_TASK_PATH_OVERRIDE=str(ROOT/'configs/clean_val_tasks.json'),
+              VAL_BEFORE_OVERRIDE='True', SAVE_FREQ_OVERRIDE='25', EVAL_EXP='', EVAL_STEP='')
+@@ -130,6 +132,8 @@
+     if done.exists():
+         receipt = json.loads(done.read_text())
+         require(receipt['command'] == [str(c) for c in command], f'Completed stage command changed: {name}')
++        if name not in STATE['completed']:
++            STATE['completed'].append(name)
+         return receipt
+     require(not (AUDIT / 'STOP_REQUESTED.json').exists(), 'EC stop marker exists')
+     guard_disk()
+@@ -148,7 +152,8 @@
+     ticks = Path(f'/proc/{proc.pid}/stat').read_text().rsplit(')', 1)[1].split()[19]
+     child = dict(name=name, pid=proc.pid, proc_start_ticks=ticks, log=str(log), command=[str(c) for c in command])
+     STATE['children'].append(child)
+-    snapshot(phase=name, training_log=str(training_log) if training_log else None)
++    snapshot(phase=name, training_log=str(training_log) if training_log else None,
++             completed_local_updates=0 if training_log else None, latest_training_metrics=None)
+     event('stage_started', **child)
+     while proc.poll() is None:
+         if disk() < 1200:
+@@ -163,6 +168,7 @@
+         # A stop request prevents the NEXT phase; stopping an active job is a
+         # separate targeted operation so checkpoints/results are not destroyed.
+         time.sleep(30)
++    progress()  # Include the final update even when it arrived after the last poll.
+     seconds = time.monotonic() - started
+     receipt = dict(name=name, command=child['command'], returncode=proc.returncode, wall_seconds=seconds,
+                    allocated_GPU_hours=seconds * (8 if gpu else 0) / 3600, completed_utc=now(), log=str(log))
+@@ -212,7 +218,7 @@
+     require(step == iterations, f'{experiment}: checkpoint {step}, expected {iterations}')
+     all_rows = [json.loads(x) for x in (out / 'episodes.jsonl').read_text().splitlines()]
+     validation = [r for r in all_rows if r['split'] == 'val']
+-    expected_validation = 64 * (iterations // 25 + int(offset == 0))
++    expected_validation = 64 * (iterations // 25 + 1)
+     require(len(validation) == expected_validation, f'{experiment}: unexpected diagnostic validation budget')
+     rows = [r for r in all_rows if r['split'] == 'train']
+     arm = 'e4' if experiment == 'e4' else 'ec0'
+@@ -264,6 +270,14 @@
+                    initialization_note='Requested configurations and RNG are paired; actual infrastructure exclusion sets and Java state differences are separately reported.')
+     write_json(AUDIT / (experiment + '_train_acceptance.json'), receipt)
+     event('training_accepted', **receipt)
++    if experiment.startswith('ec0s'):
++        stage = int(experiment.removeprefix('ec0s'))
++        first5 = json.loads((AUDIT/f'ec_health/stage{stage}_first5.json').read_text())
++        require(first5['complete'] and first5['entropy_mean'] >= 0.30, 'EC first-five health guard was not satisfied')
++        event('segment_health_accepted', stage=stage, first5=first5,
++              before_sft=json.loads((AUDIT/f'ec_health/stage{stage}_before_sft.json').read_text()))
++        if stage > 1:
++            event('consolidation_health_accepted', health=json.loads((AUDIT/f'ec_health/consolidation{stage-1}.json').read_text()))
+     run('diagnostics_' + experiment, [PYTHON, 'scripts/rl/ec_training_diagnostics.py', '--experiment', experiment, '--offset', str(offset), '--expected-steps', str(iterations)])
+     return rows
+ 
+@@ -380,6 +394,7 @@
+     require(sha(pool) == plan['sha256']['train_pool'], 'Task pool changed')
+     require(sha(AUDIT / 'paired_schedule.json') == plan['sha256']['paired_schedule'], 'Schedule changed')
+     require(len(expected_rows(0, 150)) == 9600, 'Wrong schedule budget')
++    require(plan['diagnostic_validation_episodes_by_arm'] == {'e4': 448, 'ec0': 832}, 'Wrong section8 validation budget')
+     for k in range(6):
+         require(len(expected_rows(k*25, 25)) == 1600, 'Wrong segment schedule')
+     model_ready(GROW)
+@@ -410,18 +425,36 @@
+     for k in range(6):
+         experiment = f'ec0s{k+1}'
+         offset = 25*k
+-        env = {**common, 'MCVLA_INFRA_GROUP_LOG':str(AUDIT/'ec0_infra_groups.jsonl'), 'VAL_BEFORE_OVERRIDE': 'True' if k == 0 else 'False', 'GROW_MODEL_OVERRIDE': str(base), 'MCVLA_START_ROUND': str(offset), 'MCVLA_SEGMENT_BASE_ROUND': str(offset), 'MCVLA_DUMP_DIR_OVERRIDE': str(FRAMES), 'MCVLA_DUMP_MOD': '1', 'MCVLA_DUMP_TRAIN_ONLY': '1'}
++        env = {**common, 'MCVLA_INFRA_GROUP_LOG':str(AUDIT/'ec0_infra_groups.jsonl'), 'VAL_BEFORE_OVERRIDE': 'True', 'GROW_MODEL_OVERRIDE': str(base), 'MCVLA_START_ROUND': str(offset), 'MCVLA_SEGMENT_BASE_ROUND': str(offset), 'MCVLA_DUMP_DIR_OVERRIDE': str(FRAMES), 'MCVLA_DUMP_MOD': '1', 'MCVLA_DUMP_TRAIN_ONLY': '1',
++               'MCVLA_EC_HEALTH_STAGE': str(k+1), 'MCVLA_EC_HEALTH_DIR': str(AUDIT/'ec_health'),
++               'MCVLA_EC_HEALTH_PREVIOUS_EPISODES': str(RUNS/f'ec0s{k}'/'episodes.jsonl') if k else ''}
+         run(f'train_{experiment}', ['bash', 'scripts/rl/launch_clean.sh', experiment, 'base', '25', '2e-6'], env=env, gpu=True, training_log=RUNS/experiment/'train.log')
+         all_rows.extend(accept_training(experiment, offset, 25))
+         accept_frames(offset+25, all_rows)
+         base = consolidate(k+1, merge(experiment, 25, base))
+     require(len(all_rows) == 9600, 'Wrong total EC interaction budget')
++    # The preceding segment's initial validation checks SFT1..5. SFT6 needs
++    # one64-episode validation-only process; it performs zero RL updates.
++    run('health_ec0_final', ['bash', 'scripts/rl/train_grow.sh', 'ec0v6', 'grow', '+trainer.val_only=True'],
++        env={**common, 'GROW_MODEL_OVERRIDE': str(base), 'MCVLA_EC_HEALTH_STAGE': '7',
++             'MCVLA_EC_HEALTH_DIR': str(AUDIT/'ec_health'),
++             'MCVLA_EC_HEALTH_PREVIOUS_EPISODES': str(RUNS/'ec0s6/episodes.jsonl'),
++             'MCVLA_INFRA_GROUP_LOG': str(AUDIT/'ec0_infra_groups.jsonl'),
++             'VAL_BEFORE': 'True', 'VAL_TASK_PATH': str(ROOT/'configs/clean_val_tasks.json'), 'VAL_REPEAT': '2',
++             'TASK_PATH': str(ROOT/'configs/ec_train_pool_tasks.json'), 'N_TASKS': '8', 'GROUP_N': '8',
++             'N_GPUS': '8', 'EPOCHS': '1', 'SAVE_FREQ': '-1', 'TEST_FREQ': '-1',
++             'PPO_MINI': '256', 'MAX_UPDATE_ROWS': '4096', 'LR': '2e-6', 'ENFORCE_EAGER': 'False',
++             'MCVLA_PLASMA_DIR': '/tmp/mcvla_plasma/ec0v6', 'MCVLA_OBJ_STORE_GB': '64'}, gpu=True)
++    final_health_rows = list(map(json.loads, (RUNS/'ec0v6/episodes.jsonl').read_text().splitlines()))
++    require(len(final_health_rows) == 64 and all(r['split'] == 'val' for r in final_health_rows), 'Final EC health check must have64 validation slots and zero training')
++    event('consolidation_health_accepted', health=json.loads((AUDIT/'ec_health/consolidation6.json').read_text()))
+     write_json(AUDIT/'ec0_train_acceptance.json', dict(scheduled_episodes=9600, retained_training_episodes=sum(not r.get('excluded_from_update') for r in all_rows), infra_groups_excluded=len(group_exclusions('ec0')), schedule_mismatches=0, model=str(base), observed_environment_steps=sum(r['steps'] for r in all_rows), environment_step_count_is_lower_bound=any(r.get('steps_lower_bound') for r in all_rows)))
+     evaluate('e4', e4)
+     evaluate('ec0', base)
+     run('analyze_e4_vs_c0g', [PYTHON, 'scripts/rl/analyze_clean.py', '--name', 'e4', '--ref', 'c0g', '--invalid-models', 'ec0', '--out', AUDIT/'analyze_e4_vs_c0g.json'])
+     run('analyze_ec0_vs_e4', [PYTHON, 'scripts/rl/analyze_clean.py', '--name', 'ec0', '--ref', 'e4', '--invalid-models', 'c0g', '--out', AUDIT/'analyze_ec0_vs_e4.json'])
+-    run('diagnostics_all', [PYTHON, 'scripts/rl/ec_training_diagnostics.py', '--require-complete'])
++    run('diagnostics_all', [PLOT_PYTHON, 'scripts/rl/ec_training_diagnostics.py', '--require-complete'],
++        env={'MPLCONFIGDIR': '/tmp/mcvla_ec_mpl', 'OPENBLAS_NUM_THREADS': '2', 'OMP_NUM_THREADS': '2'})
+     run('passk_and_cost', [PYTHON, 'scripts/rl/check_ec_pipeline.py', 'results'])
+     snapshot(phase='phase1_complete_awaiting_interpretation', final_e4_model=str(e4), final_ec0_model=str(base))
+     event('phase1_complete', full_analysis=str(AUDIT/'analyze_ec0_vs_e4.log'), next='User interpretation; no further training launched')

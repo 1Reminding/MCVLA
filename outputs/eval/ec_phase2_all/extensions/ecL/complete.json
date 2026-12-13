@@ -1,0 +1,25 @@
+{
+  "phase": "All_extension_complete",
+  "model": "ecL",
+  "utc": "2026-12-11T18:52:18.756775+00:00",
+  "episodes": 2394,
+  "wall_seconds": 8627.313546908088,
+  "allocated_GPU_hours": 19.171807882017973,
+  "plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88",
+  "analysis": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_phase2_all/extensions/ecL/analysis.json",
+  "exclusions": {
+    "rule": "union_of_final_invalid_trial_ids",
+    "union_trials": 1,
+    "by_model": {
+      "GROW": 1,
+      "e4": 0,
+      "ec0": 0,
+      "ec1": 0,
+      "e4b": 0,
+      "ecL": 0
+    },
+    "trial_ids": [
+      "openha606efc6_0047_r0"
+    ]
+  }
+}

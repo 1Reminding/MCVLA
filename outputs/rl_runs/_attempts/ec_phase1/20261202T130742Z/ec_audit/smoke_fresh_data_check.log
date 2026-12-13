@@ -1,0 +1,13 @@
+[2026-12-02 17:42:44,485] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-12-02 17:42:44,485] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/sft/check_ec_data.py", line 188, in <module>
+    main()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/sft/check_ec_data.py", line 180, in main
+    report=unit_checks() if args.unit_only else validate(args)
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/sft/check_ec_data.py", line 108, in validate
+    require(len(keys)==len(set(keys)), 'Duplicate SFT state/action keys')
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/sft/check_ec_data.py", line 22, in require
+    raise ValueError(message)
+ValueError: Duplicate SFT state/action keys

@@ -1,0 +1,8 @@
+{
+  "pid": 2929338,
+  "proc_start_ticks": "61609027",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/gpu_smoke_reload.log",
+  "started_utc": "2026-12-02T09:50:17.371314+00:00",
+  "experiment": "esmk2",
+  "purpose": "SFT HF reload->RL and paired-init/strict dump acceptance; engineering only;32episodes cap80 oneupdate globaloffset25"
+}

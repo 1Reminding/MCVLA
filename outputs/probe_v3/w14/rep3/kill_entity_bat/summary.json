@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:bat",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 50.4,
+ "loop_sec": 85.9,
+ "model_calls": 150,
+ "model_sec": 37.2
+}

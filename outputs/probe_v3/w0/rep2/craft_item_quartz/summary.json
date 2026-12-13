@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:quartz",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 59.2,
+ "loop_sec": 79.4,
+ "model_calls": 150,
+ "model_sec": 37.7
+}

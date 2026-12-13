@@ -1,0 +1,11 @@
+2026-11-22 11:27:45 start eval_r2_grow_s0_hintoff_c0 (64 episodes, try 1)
+2026-11-22 11:41:11 eval_r2_grow_s0_hintoff_c0 exited with 64/64 val episodes
+2026-11-22 11:41:11 start eval_r2_grow_s0_hintoff_c1 (64 episodes, try 1)
+2026-11-22 11:54:44 eval_r2_grow_s0_hintoff_c1 exited with 64/64 val episodes
+2026-11-22 11:54:44 start eval_r2_grow_s0_hintoff_c2 (64 episodes, try 1)
+2026-11-22 12:07:08 eval_r2_grow_s0_hintoff_c2 exited with 64/64 val episodes
+2026-11-22 12:07:08 start eval_r2_grow_s0_hintoff_c3 (64 episodes, try 1)
+2026-11-22 12:20:14 eval_r2_grow_s0_hintoff_c3 exited with 64/64 val episodes
+2026-11-22 12:20:14 start eval_r2_grow_s0_hintoff_c4 (64 episodes, try 1)
+2026-11-22 12:32:40 eval_r2_grow_s0_hintoff_c4 exited with 64/64 val episodes
+2026-11-22 12:32:40 probe queue done

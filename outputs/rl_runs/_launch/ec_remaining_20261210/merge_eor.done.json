@@ -1,0 +1,15 @@
+{
+  "name": "merge_eor",
+  "command": [
+    "bash",
+    "scripts/rl/merge_ckpt.sh",
+    "eor",
+    "150",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8"
+  ],
+  "returncode": 0,
+  "wall_seconds": 60.17625569598749,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-12T17:28:35.394448+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/merge_eor.log"
+}

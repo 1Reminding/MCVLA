@@ -1,0 +1,218 @@
+[
+ {
+  "task": "craft_item:stripped_dark_oak_wood",
+  "success": true,
+  "steps": 135,
+  "env_start_sec": 52.4,
+  "loop_sec": 18.9,
+  "model_calls": 34,
+  "model_sec": 8.7
+ },
+ {
+  "task": "craft_item:stripped_dark_oak_wood",
+  "success": true,
+  "steps": 122,
+  "env_start_sec": 52.1,
+  "loop_sec": 13.3,
+  "model_calls": 31,
+  "model_sec": 5.8
+ },
+ {
+  "task": "craft_item:stripped_dark_oak_wood",
+  "success": true,
+  "steps": 421,
+  "env_start_sec": 53.6,
+  "loop_sec": 58.4,
+  "model_calls": 106,
+  "model_sec": 23.7
+ },
+ {
+  "task": "craft_item:stripped_dark_oak_wood",
+  "success": true,
+  "steps": 115,
+  "env_start_sec": 56.7,
+  "loop_sec": 14.9,
+  "model_calls": 29,
+  "model_sec": 6.8
+ },
+ {
+  "task": "kill_entity:rabbit",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.1,
+  "loop_sec": 91.5,
+  "model_calls": 150,
+  "model_sec": 41.8
+ },
+ {
+  "task": "kill_entity:rabbit",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.0,
+  "loop_sec": 110.6,
+  "model_calls": 150,
+  "model_sec": 44.7
+ },
+ {
+  "task": "kill_entity:rabbit",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.2,
+  "loop_sec": 106.0,
+  "model_calls": 150,
+  "model_sec": 41.3
+ },
+ {
+  "task": "kill_entity:rabbit",
+  "success": true,
+  "steps": 27,
+  "env_start_sec": 62.4,
+  "loop_sec": 3.4,
+  "model_calls": 7,
+  "model_sec": 1.7
+ },
+ {
+  "task": "craft_item:iron_door",
+  "success": true,
+  "steps": 369,
+  "env_start_sec": 64.9,
+  "loop_sec": 51.3,
+  "model_calls": 93,
+  "model_sec": 20.8
+ },
+ {
+  "task": "craft_item:iron_door",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.8,
+  "loop_sec": 81.5,
+  "model_calls": 150,
+  "model_sec": 32.9
+ },
+ {
+  "task": "craft_item:iron_door",
+  "success": true,
+  "steps": 243,
+  "env_start_sec": 60.7,
+  "loop_sec": 29.0,
+  "model_calls": 61,
+  "model_sec": 12.0
+ },
+ {
+  "task": "craft_item:iron_door",
+  "success": true,
+  "steps": 425,
+  "env_start_sec": 62.7,
+  "loop_sec": 58.4,
+  "model_calls": 107,
+  "model_sec": 24.8
+ },
+ {
+  "task": "craft_item:red_carpet",
+  "success": true,
+  "steps": 389,
+  "env_start_sec": 58.1,
+  "loop_sec": 54.2,
+  "model_calls": 98,
+  "model_sec": 24.8
+ },
+ {
+  "task": "craft_item:red_carpet",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.0,
+  "loop_sec": 79.1,
+  "model_calls": 150,
+  "model_sec": 31.3
+ },
+ {
+  "task": "craft_item:red_carpet",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.7,
+  "loop_sec": 79.8,
+  "model_calls": 150,
+  "model_sec": 32.0
+ },
+ {
+  "task": "craft_item:red_carpet",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.9,
+  "loop_sec": 82.5,
+  "model_calls": 150,
+  "model_sec": 34.8
+ },
+ {
+  "task": "craft_item:warped_hyphae",
+  "success": true,
+  "steps": 183,
+  "env_start_sec": 56.7,
+  "loop_sec": 24.2,
+  "model_calls": 46,
+  "model_sec": 10.2
+ },
+ {
+  "task": "craft_item:warped_hyphae",
+  "success": true,
+  "steps": 105,
+  "env_start_sec": 55.7,
+  "loop_sec": 12.4,
+  "model_calls": 27,
+  "model_sec": 5.3
+ },
+ {
+  "task": "craft_item:warped_hyphae",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.9,
+  "loop_sec": 93.3,
+  "model_calls": 150,
+  "model_sec": 42.0
+ },
+ {
+  "task": "craft_item:warped_hyphae",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 52.6,
+  "loop_sec": 73.9,
+  "model_calls": 150,
+  "model_sec": 29.3
+ },
+ {
+  "task": "mine_block:clay",
+  "success": true,
+  "steps": 24,
+  "env_start_sec": 54.0,
+  "loop_sec": 3.4,
+  "model_calls": 6,
+  "model_sec": 1.2
+ },
+ {
+  "task": "mine_block:clay",
+  "success": true,
+  "steps": 36,
+  "env_start_sec": 54.2,
+  "loop_sec": 4.9,
+  "model_calls": 9,
+  "model_sec": 1.9
+ },
+ {
+  "task": "mine_block:clay",
+  "success": true,
+  "steps": 27,
+  "env_start_sec": 52.6,
+  "loop_sec": 4.0,
+  "model_calls": 7,
+  "model_sec": 1.5
+ },
+ {
+  "task": "mine_block:clay",
+  "success": true,
+  "steps": 34,
+  "env_start_sec": 51.3,
+  "loop_sec": 4.8,
+  "model_calls": 9,
+  "model_sec": 1.8
+ }
+]

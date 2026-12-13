@@ -1,0 +1,39 @@
+{"mode": "noop", "repeat": 1, "steps": 50, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 100, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 150, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 200, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 250, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 300, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 350, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 400, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 450, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 500, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 550, "done": false}
+{"mode": "noop", "repeat": 1, "steps": 600, "done": true}
+{"task": "kill_entity:witch", "assigned_seed": 700027, "max_steps": 600, "mode": "noop", "paired_init": true, "repeat": 0, "started_utc": "2026-12-02T14:32:15.998835+00:00", "python_hash_seed": "0", "death_behavior": "MineStudio default respawn", "policy_model": null, "policy_sampling": {"temperature": 1.0, "top_p": 0.99, "max_tokens": 64, "seed_base": 900000}, "run_tag": "ec_witch_diag_3061375_noop_0", "source_hashes": {"scripts/audit/reproduce_ec_witch.py": "1149c4830036b3a63ab0662eb40d2120533b55b9edd61ba4024418093143d8d9", "src/mcvla/rl/grow_env.py": "e499ef3a319a7aa949e3790fd9eccd9e2f92dbc0d5b620501b52332d0653518c", "src/mcvla/rl/paired_init.py": "dd02ff48df73c44e31ad2e903686ead71de9b41f6d02e630ab1cd01b8a626f37"}, "status": "completed", "steps": 600, "turns": 600, "won": false, "terminal_reason": "time_limit", "ended_utc": "2026-12-02T14:33:30.521326+00:00", "elapsed_sec": 74.52086580602918, "java_logs": ["java/logs/mc_2026-12-02_22-32-42_2916.log"], "disk_free_GiB": 26613.1}
+{"mode": "noop", "repeat": 2, "steps": 50, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 100, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 150, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 200, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 250, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 300, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 350, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 400, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 450, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 500, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 550, "done": false}
+{"mode": "noop", "repeat": 2, "steps": 600, "done": true}
+{"task": "kill_entity:witch", "assigned_seed": 700027, "max_steps": 600, "mode": "noop", "paired_init": true, "repeat": 1, "started_utc": "2026-12-02T14:33:30.529309+00:00", "python_hash_seed": "0", "death_behavior": "MineStudio default respawn", "policy_model": null, "policy_sampling": {"temperature": 1.0, "top_p": 0.99, "max_tokens": 64, "seed_base": 901000}, "run_tag": "ec_witch_diag_3061375_noop_1", "source_hashes": {"scripts/audit/reproduce_ec_witch.py": "1149c4830036b3a63ab0662eb40d2120533b55b9edd61ba4024418093143d8d9", "src/mcvla/rl/grow_env.py": "e499ef3a319a7aa949e3790fd9eccd9e2f92dbc0d5b620501b52332d0653518c", "src/mcvla/rl/paired_init.py": "dd02ff48df73c44e31ad2e903686ead71de9b41f6d02e630ab1cd01b8a626f37"}, "status": "completed", "steps": 600, "turns": 600, "won": false, "terminal_reason": "time_limit", "ended_utc": "2026-12-02T14:34:41.947919+00:00", "elapsed_sec": 71.41692843392957, "java_logs": ["java/logs/mc_2026-12-02_22-33-53_38.log"], "disk_free_GiB": 26560.5}
+{"mode": "noop", "repeat": 3, "steps": 50, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 100, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 150, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 200, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 250, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 300, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 350, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 400, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 450, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 500, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 550, "done": false}
+{"mode": "noop", "repeat": 3, "steps": 600, "done": true}
+{"task": "kill_entity:witch", "assigned_seed": 700027, "max_steps": 600, "mode": "noop", "paired_init": true, "repeat": 2, "started_utc": "2026-12-02T14:34:41.987564+00:00", "python_hash_seed": "0", "death_behavior": "MineStudio default respawn", "policy_model": null, "policy_sampling": {"temperature": 1.0, "top_p": 0.99, "max_tokens": 64, "seed_base": 902000}, "run_tag": "ec_witch_diag_3061375_noop_2", "source_hashes": {"scripts/audit/reproduce_ec_witch.py": "1149c4830036b3a63ab0662eb40d2120533b55b9edd61ba4024418093143d8d9", "src/mcvla/rl/grow_env.py": "e499ef3a319a7aa949e3790fd9eccd9e2f92dbc0d5b620501b52332d0653518c", "src/mcvla/rl/paired_init.py": "dd02ff48df73c44e31ad2e903686ead71de9b41f6d02e630ab1cd01b8a626f37"}, "status": "completed", "steps": 600, "turns": 600, "won": false, "terminal_reason": "time_limit", "ended_utc": "2026-12-02T14:35:58.292310+00:00", "elapsed_sec": 76.30285847000778, "java_logs": ["java/logs/mc_2026-12-02_22-35-08_3710.log"], "disk_free_GiB": 26528.2}

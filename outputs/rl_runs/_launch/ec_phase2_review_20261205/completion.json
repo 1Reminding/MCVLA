@@ -1,0 +1,43 @@
+{
+  "event": "ec_phase2_cpu_review_completed",
+  "client_time": "2026-12-05T00:29:05.843646-08:00",
+  "review": "docs/codex_ec_phase2_review_20261205.md",
+  "data": "outputs/rl_runs/_launch/ec_phase2_review_20261205/review.json",
+  "new_artifacts": [
+    "audit.py",
+    "audit.log",
+    "review.json",
+    "corrected_paper_preview.csv",
+    "preview_train_seq0_240.csv",
+    "preview_train_seq1_240.csv"
+  ],
+  "training_or_environment_launched": false,
+  "frozen_training_or_runbook_files_changed": false,
+  "main_result_recheck": {
+    "unseen": {
+      "gain_pp": 7.4908994299474285,
+      "task_cluster_ci95_pp": [
+        4.5536428643094675,
+        10.522116335569317
+      ]
+    },
+    "trained": {
+      "gain_pp": 6.820175438596488,
+      "task_cluster_ci95_pp": [
+        4.073828233778893,
+        9.602735136452242
+      ]
+    }
+  },
+  "issues": [
+    "240_vs_250_updates",
+    "GPU_hour_units",
+    "fixed21_not_guaranteed_compute_match",
+    "e4r_extra4048_interactions",
+    "paper_columns_weighting_mismatch",
+    "replicate_requires_seq1_baseline",
+    "official_evaluation_adapter_and_mapping_pending",
+    "phase2_needs_independent_orchestration"
+  ],
+  "disk_free_TiB": 113.63906478881836
+}

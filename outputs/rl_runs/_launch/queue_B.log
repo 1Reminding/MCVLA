@@ -1,0 +1,13 @@
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_phiseg03/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-19 16:13:58 launch phiseg03 on 4,5,6,7 (try 1, ckpt step 0)
+pilot_phiseg03: pid 3059357 gpus 4,5,6,7 adv phi_seg lam 0.3
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_phiseg03/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-19 16:15:58 phiseg03 running (ckpt step 0); waiting
+2026-11-20 00:17:16 phiseg03 complete (step 60)
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_pbrs1/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-20 00:17:46 launch pbrs1 on 4,5,6,7 (try 1, ckpt step 0)
+pilot_pbrs1: pid 3388199 gpus 4,5,6,7 adv phi_pbrs lam 1.0
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_pbrs1/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-20 00:19:46 pbrs1 running (ckpt step 0); waiting
+2026-11-20 08:10:48 pbrs1 complete (step 60)
+2026-11-20 08:11:18 queue on 4,5,6,7 done

@@ -1,0 +1,71 @@
+{
+  "observed_utc": "2026-11-28T07:57:38.637326+00:00",
+  "eval_completed_chunks": 37,
+  "eval_expected_chunks": 38,
+  "last_chunk_episodes": 0,
+  "last_chunk_expected": 64,
+  "c0g_directory_exists": false,
+  "queue_tail": [
+    "2026-11-27 12:47:31 stage2 start",
+    "2026-11-27 12:47:31 [c2g] train arm=full base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=/mnt/liyang/xingqinghua/MCVLA/configs/clean_sched_prior_grow.json train_seq=0",
+    "2026-11-28 12:16:20 [c2g] merge step 150",
+    "2026-11-28 12:17:08 [c2g] eval as c2g"
+  ],
+  "unseen_complete": true,
+  "unseen_results": {
+    "families": {
+      "craft3x3": {
+        "a": 0.725,
+        "b": 0.7583333333333333,
+        "ci95": [
+          -0.011111111111111112,
+          0.08611111111111111
+        ]
+      },
+      "craft2x2": {
+        "a": 0.655,
+        "b": 0.71,
+        "ci95": [
+          0.005,
+          0.115
+        ]
+      },
+      "mine": {
+        "a": 0.6458333333333334,
+        "b": 0.6833333333333333,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ]
+      },
+      "kill": {
+        "a": 0.43125,
+        "b": 0.4625,
+        "ci95": [
+          0.0,
+          0.06875
+        ]
+      },
+      "smelt": {
+        "a": 0.2867647058823529,
+        "b": 0.4264705882352941,
+        "ci95": [
+          0.058823529411764705,
+          0.22794117647058823
+        ]
+      },
+      "all": {
+        "a": 0.5976277372262774,
+        "b": 0.6487226277372263,
+        "ci95": [
+          0.02737226277372263,
+          0.07664233576642336
+        ]
+      }
+    },
+    "weighted": [
+      0.6565983893557423,
+      0.7002096540370534
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-05T09:22:41.634091+00:00",
+  "running": true,
+  "stage": 1,
+  "global_updates_observed": 1,
+  "metrics": {
+    "training/global_step": 1.0,
+    "actor/entropy_loss": 0.586,
+    "actor/grad_norm": 3.183,
+    "episode/success_rate": 0.391,
+    "mcvla/infra_groups_excluded_cumulative": 0.0,
+    "mcvla/traj_norm_trajectories": 64.0,
+    "mcvla/real_actor_rows": 4096.0,
+    "prompt_length/max": 472.0,
+    "response_length/max": 41.0,
+    "prompt_length/clip_ratio": 0.0,
+    "response_length/clip_ratio": 0.0
+  },
+  "frozen_files_verified": 1506,
+  "disk_free_TiB": 111.48
+}

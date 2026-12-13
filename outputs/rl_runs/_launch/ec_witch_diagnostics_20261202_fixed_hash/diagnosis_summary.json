@@ -1,0 +1,182 @@
+{
+  "updated_utc": "2026-12-02T16:13:07.740552+00:00",
+  "protocol": {
+    "task": "kill_entity:witch",
+    "seed": 700027,
+    "max_steps": 600,
+    "python_hash_seed": 0,
+    "death_behavior": "default respawn and continue"
+  },
+  "fixed_protocol_trials": [
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/noop_01",
+      "status": "completed",
+      "won": false,
+      "completed_steps": 600,
+      "attempted_step": null,
+      "initial_state_sha256": "6bf4b4fe5be91d539f052e9790a6fb5f85ae61ba4bbb993533c4d59af07d09eb",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": null,
+      "cpu_threads": null,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/noop_02",
+      "status": "completed",
+      "won": false,
+      "completed_steps": 600,
+      "attempted_step": null,
+      "initial_state_sha256": "6bf4b4fe5be91d539f052e9790a6fb5f85ae61ba4bbb993533c4d59af07d09eb",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": null,
+      "cpu_threads": null,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/noop_03",
+      "status": "completed",
+      "won": false,
+      "completed_steps": 600,
+      "attempted_step": null,
+      "initial_state_sha256": "6bf4b4fe5be91d539f052e9790a6fb5f85ae61ba4bbb993533c4d59af07d09eb",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": null,
+      "cpu_threads": null,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/grow_01",
+      "status": "completed",
+      "won": false,
+      "completed_steps": 600,
+      "attempted_step": null,
+      "initial_state_sha256": "6bf4b4fe5be91d539f052e9790a6fb5f85ae61ba4bbb993533c4d59af07d09eb",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": "vllm",
+      "cpu_threads": null,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/grow_02",
+      "status": "completed",
+      "won": true,
+      "completed_steps": 224,
+      "attempted_step": null,
+      "initial_state_sha256": "6bf4b4fe5be91d539f052e9790a6fb5f85ae61ba4bbb993533c4d59af07d09eb",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": "vllm",
+      "cpu_threads": null,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/grow_03",
+      "status": "completed",
+      "won": true,
+      "completed_steps": 276,
+      "attempted_step": null,
+      "initial_state_sha256": "f2ebd1e37fe95b3f6ea98f2e685a1819bc1180d9707243c5ce4f6577f7f549c7",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": "transformers-cpu",
+      "cpu_threads": 4,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/grow-unpaired_01",
+      "status": "completed",
+      "won": true,
+      "completed_steps": 318,
+      "attempted_step": null,
+      "initial_state_sha256": "2fb73690ee043de85ad5620f825c9e790ac479637eba060676f1a2d781b3d213",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": "transformers-cpu",
+      "cpu_threads": 4,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/grow-unpaired_02",
+      "status": "completed",
+      "won": true,
+      "completed_steps": 254,
+      "attempted_step": null,
+      "initial_state_sha256": "2fb73690ee043de85ad5620f825c9e790ac479637eba060676f1a2d781b3d213",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": "transformers-cpu",
+      "cpu_threads": 4,
+      "error": null
+    },
+    {
+      "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/grow-unpaired_03",
+      "status": "completed",
+      "won": true,
+      "completed_steps": 361,
+      "attempted_step": null,
+      "initial_state_sha256": "2fb73690ee043de85ad5620f825c9e790ac479637eba060676f1a2d781b3d213",
+      "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+      "effective_reset_seed": 700027,
+      "done_on_death_enabled": false,
+      "policy_backend": "transformers-cpu",
+      "cpu_threads": 4,
+      "error": null
+    }
+  ],
+  "remaining": [],
+  "control_use_once_then_noop": {
+    "directory": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_book_use_control_20261202/book-use_01",
+    "status": "infra_error",
+    "won": false,
+    "completed_steps": 5,
+    "attempted_step": 6,
+    "initial_state_sha256": "6bf4b4fe5be91d539f052e9790a6fb5f85ae61ba4bbb993533c4d59af07d09eb",
+    "task_config_sha256": "c131cc2c33efc1680565146f14d6ab79c051a2d3986fdf3d30cfc5021590a7c0",
+    "effective_reset_seed": 700027,
+    "done_on_death_enabled": false,
+    "max_deaths": 0,
+    "gui_steps": [
+      5
+    ],
+    "java_pausing_messages": 2
+  },
+  "findings": [
+    "The three fixed-initialization no-op trials all completed 600 steps with one death followed by respawn and no environment error.",
+    "Model diagnostic trials finished: 6/6. Individual outcomes and inference backends are recorded in fixed_protocol_trials; incomplete trials remain pending.",
+    "A separate CPU control changed only the first action from no-op to use=1; subsequent actions were no-ops. It opened a GUI at step 5 with health=20 and deaths=0; step 6 blocked and timed out after 120 seconds.",
+    "During that block, a live Java class histogram contained ReadBookScreen and WrittenBookInfo; thread dump showed EnvServer.waitForNextObservation waiting while the render thread still ran.",
+    "The engine bytecode shows written-book use opens a book; ReadBookScreen inherits Screen.isPauseScreen=true; IntegratedServer skips ticking while paused; EnvServer waits for recorder tick advancement.",
+    "The low-level timeout was followed by the existing MineStudio fallback Text.sample / np.dtype TypeError, matching the failure chain observed in interrupted training.",
+    "Startup Saving and pausing messages also occur in healthy no-op trials; that text alone is not diagnostic.",
+    "This establishes an action-triggered book-GUI pause failure for this task/initialization. It does not prove both earlier training failures had identical actions, nor guarantee identical excluded groups across different policies."
+  ],
+  "evidence": {
+    "steps": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_book_use_control_20261202/book-use_01/steps.jsonl",
+    "initialization": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_book_use_control_20261202/book-use_01/initialization.json",
+    "java_thread_dump": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_book_use_control_20261202/book-use_01/java_hang_threads.txt",
+    "java_class_histogram": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_book_use_control_20261202/book-use_01/java_hang_class_histogram.txt",
+    "java_logs": [
+      "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_book_use_control_20261202/book-use_01/java/logs/mc_2026-12-02_22-40-02_3905.log"
+    ],
+    "pause_bytecode": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/book_pause_bytecode.txt",
+    "server_bytecode": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_witch_diagnostics_20261202_fixed_hash/book_server_bytecode.txt"
+  },
+  "excluded_pilot": "Sibling ec_witch_diagnostics_20261202 omitted PYTHONHASHSEED=0; preserved but excluded from the fixed nine-trial protocol.",
+  "formal_training_changes": "None from diagnostic work; no task or action removed, and no engine patched.",
+  "disk_free_GiB": 59454.8,
+  "formal_nine_trial_protocol_complete": true,
+  "mixed_inference_backend_note": "Initial GROW trials use vLLM; resumed trials may use Transformers CPU. Weights, prompt, sampling settings and environment-step cap match, but backend/RNG numerics differ. These are failure diagnostics, never formal performance scores.",
+  "model_trials_finished": 6
+}

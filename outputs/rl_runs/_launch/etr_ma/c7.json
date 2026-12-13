@@ -1,0 +1,10 @@
+[
+"craft_item:bucket",
+"craft_item:leather_boots",
+"craft_item:shulker_box",
+"craft_item:flint_and_steel",
+"craft_item:torch",
+"mine_block:oak_fence",
+"mine_block:white_carpet",
+"kill_entity:silverfish"
+]

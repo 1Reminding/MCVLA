@@ -1,0 +1,28 @@
+{
+  "experiment": "ec0s2",
+  "offset": 25,
+  "iterations": 25,
+  "episodes": 1600,
+  "retained_training_episodes": 1600,
+  "excluded_training_episodes": 0,
+  "infra_groups_excluded": 0,
+  "infra_groups_excluded_cumulative": 1,
+  "train_success_rate": 0.681875,
+  "mismatched_schedule_slots": 0,
+  "unique_tasks": 191,
+  "observed_environment_steps": 512100,
+  "environment_step_count_is_lower_bound": false,
+  "actual_decision_rows": 128445,
+  "terminal_reasons": {
+    "time_limit": 509,
+    "success": 1091
+  },
+  "diagnostic_validation_episodes": 128,
+  "diagnostic_validation_attempts": 128,
+  "invalid_validation_episodes": 0,
+  "reset_retry_attempts": 0,
+  "requested_initialization_mismatches": 0,
+  "compared_initializations": 1600,
+  "observed_initial_state_mismatches": 112,
+  "initialization_note": "Requested configurations and RNG are paired; actual infrastructure exclusion sets and Java state differences are separately reported."
+}

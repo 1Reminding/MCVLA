@@ -1,0 +1,9 @@
+{
+  "rank": 4,
+  "ray_gpu_ids": [
+    "4"
+  ],
+  "cuda_visible_devices": "4",
+  "device_uuid": "dc138584-cd49-3a53-dd49-620333d4eece",
+  "checkpoint_audit_installed": true
+}

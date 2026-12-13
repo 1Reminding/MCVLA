@@ -1,0 +1,28 @@
+{
+  "phase": "stopped_on_failure",
+  "completed": [],
+  "children": [
+    {
+      "name": "train_e4L",
+      "pid": 1185924,
+      "proc_start_ticks": "123333381",
+      "command": [
+        "bash",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r2/train_e4L.sh",
+        "e4L",
+        "grow",
+        "trainer.resume_mode=resume_path",
+        "trainer.resume_from_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+        "trainer.del_local_ckpt_after_load=False",
+        "trainer.total_training_steps=250"
+      ],
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r2/train_e4L.log"
+    }
+  ],
+  "arm": "e4L",
+  "train_sequence": 0,
+  "training_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/train.log",
+  "observed_utc": "2026-12-09T13:21:11.272062+00:00",
+  "disk_free_GiB": 95675.0,
+  "error": "RuntimeError('e4L training exited 1; no automatic retry')"
+}

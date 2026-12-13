@@ -1,0 +1,28 @@
+--- before/scripts/rl/check_ec_pipeline.py
++++ after/scripts/rl/check_ec_pipeline.py
+@@ -72,11 +72,12 @@
+     trained=set(json.loads((ROOT/'configs/clean_eval_trained_tasks.json').read_text()))
+     excluded, exclusions=evaluation_exclusions(['','e4','ec0','c0g'])
+     scores={name:{split:passk(ds,meta['pool_sizes']) for split,ds in model(name,meta['category'],test,trained,excluded).items()} for name in ('e4','ec0')}
+-    costs={name:{'RL':0.,'SFT':0.,'evaluation':0.} for name in ('e4','ec0')}
++    costs={name:{'RL_including_in_process_validation':0.,'SFT':0.,'separate_diagnostic_validation':0.,'evaluation':0.} for name in ('e4','ec0')}
+     for p in AUDIT.glob('*.done.json'):
+         x=json.loads(p.read_text());name=x['name'];value=x['allocated_GPU_hours']
+-        if name=='train_e4':costs['e4']['RL']+=value
+-        elif name.startswith('train_ec0s'):costs['ec0']['RL']+=value
++        if name=='train_e4':costs['e4']['RL_including_in_process_validation']+=value
++        elif name.startswith('train_ec0s'):costs['ec0']['RL_including_in_process_validation']+=value
++        elif name=='health_ec0_final':costs['ec0']['separate_diagnostic_validation']+=value
+         elif name.startswith('sft_ec'):costs['ec0']['SFT']+=value
+         elif name=='eval_e4':costs['e4']['evaluation']+=value
+         elif name=='eval_ec0':costs['ec0']['evaluation']+=value
+@@ -90,7 +91,8 @@
+         recommendation='Does not pass the EC practical gate; stop this recipe and return results for paper/engineering decision.'
+     else:
+         recommendation='Inconclusive/borderline; return full intervals and paired-seed repeat recommendation. No automatic extra run.'
+-    report={'scores':scores,'allocated_GPU_hours':costs,'EC_SFT_over_RL_ratio':costs['ec0']['SFT']/costs['ec0']['RL'] if costs['ec0']['RL'] else None,'unseen_gain_pp':gain,'trained_gain_pp':seen_gain,'unseen_ci95_pp':[100*v for v in unseen['weighted_ci95']],'recommendation':recommendation,'limitations':['EC also resets the RL optimizer between segments; the contrast estimates the whole recipe.','Timing includes stage setup and allocated eight-GPU wall time, not measured hardware utilization.','Pass@8 is observed8-trial coverage at the specified initial conditions.']}
++    report={'scores':scores,'allocated_GPU_hours':costs,'EC_SFT_over_RL_ratio':costs['ec0']['SFT']/costs['ec0']['RL_including_in_process_validation'] if costs['ec0']['RL_including_in_process_validation'] else None,'unseen_gain_pp':gain,'trained_gain_pp':seen_gain,'unseen_ci95_pp':[100*v for v in unseen['weighted_ci95']],'recommendation':recommendation,'limitations':['EC also resets the RL optimizer between segments; the contrast estimates the whole recipe.','Timing includes stage setup and allocated eight-GPU wall time, not measured hardware utilization. RL timing includes in-process diagnostic validation.','Section8 adds384 EC diagnostic episodes; neither arm gains training episodes or uses validation for checkpoint selection.','Pass@8 is observed8-trial coverage at the specified initial conditions.']}
++    report['diagnostic_validation_episodes_by_arm']=json.loads((ROOT/'configs/ec_stage1_plan.json').read_text())['diagnostic_validation_episodes_by_arm']
+     report['evaluation_exclusions']=exclusions
+     group_sets={name:{(r['round'],r['group_id']) for r in map(json.loads,(AUDIT/f'{name}_infra_groups.jsonl').read_text().splitlines())} for name in ('e4','ec0')}
+     report['training_group_exclusions']={'e4':len(group_sets['e4']),'ec0':len(group_sets['ec0']),'intersection':len(group_sets['e4'] & group_sets['ec0']),'e4_only':sorted(group_sets['e4']-group_sets['ec0']),'ec0_only':sorted(group_sets['ec0']-group_sets['e4']),'note':'Equal scheduled seeds do not guarantee equal exclusions for different policies; scheduled and retained budgets are both reported.'}

@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:stone_pressure_plate",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 53.8,
+ "loop_sec": 84.7,
+ "model_calls": 150,
+ "model_sec": 38.0
+}

@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:mossy_cobblestone_slab",
+ "success": true,
+ "steps": 111,
+ "env_start_sec": 55.4,
+ "loop_sec": 13.9,
+ "model_calls": 28,
+ "model_sec": 6.7
+}

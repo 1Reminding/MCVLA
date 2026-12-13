@@ -1,0 +1,84 @@
+{
+  "observed_utc": "2026-11-27T12:15:40.192182+00:00",
+  "c2g": {
+    "state": "started",
+    "checkpoint_step": 25,
+    "latest_training_rollout": {
+      "episodes": 64,
+      "success_rate": 0.515625,
+      "hinted_episodes": 8,
+      "complete_groups": 8,
+      "all_failed_groups": 2,
+      "all_successful_groups": 2
+    },
+    "validation_change_from_initial_pp": -15.6,
+    "latest_validation_short_failures": [
+      {
+        "task": "mine_block:gold_ore",
+        "env_id": 53,
+        "seed": 10000072,
+        "steps": 28,
+        "turns": 7
+      }
+    ],
+    "early_failed_episode_counts": {
+      "val": 1
+    },
+    "environment_step_error_count": 1,
+    "warnings": [
+      "latest_validation_down_at_least_10pp_from_initial",
+      "latest_validation_has_early_failed_episodes"
+    ],
+    "metrics": {
+      "step": 47.0,
+      "val/success_rate": 0.438,
+      "episode/success_rate": 0.516,
+      "actor/entropy_loss": 0.618,
+      "actor/grad_norm": 1.63,
+      "timing_s/step": 544.052,
+      "mc/hint_rows": 1085.0,
+      "mc/rows": 6144.0,
+      "mc/delta_mean": 0.097,
+      "mc/delta_std": 0.44,
+      "mc/w_max": 2.973
+    },
+    "validations": [
+      {
+        "step": 0,
+        "success_rate": 0.594
+      },
+      {
+        "step": 25,
+        "success_rate": 0.438
+      }
+    ],
+    "recent_entropies": [
+      0.623,
+      0.581,
+      0.618
+    ],
+    "episodes": {
+      "val": 128,
+      "train": 3008,
+      "train_hinted": 312
+    },
+    "cumulative_success_rates": {
+      "train": 0.5658244680851063,
+      "val": 0.515625
+    },
+    "latest_episode_round": 46,
+    "last_metric_observed_utc": "2026-11-27T12:15:40.071117+00:00",
+    "train_log_age_seconds": 0,
+    "traceback_last_observed_utc": "2026-11-27T12:15:39.693586+00:00",
+    "alerts": []
+  },
+  "last10_completed_training": {
+    "episodes": 640,
+    "wins": 332.0,
+    "success_rate": 0.51875,
+    "hinted": 80,
+    "groups": 80,
+    "all_failed": 10,
+    "all_succeeded": 9
+  }
+}

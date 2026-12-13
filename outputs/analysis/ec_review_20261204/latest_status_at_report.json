@@ -1,0 +1,8 @@
+{
+  "phase": "train_ec0s5",
+  "completed_local_updates": 12,
+  "observed_utc": "2026-12-04T09:43:46.993898+00:00",
+  "disk_free_GiB": 100514.8,
+  "observed_client_time": "2026-12-04T01:43:46.993898-08:00",
+  "completed_global_updates": 112
+}

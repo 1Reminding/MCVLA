@@ -1,0 +1,21 @@
+{
+  "model": "GROW",
+  "options": {
+    "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+    "tensor_parallel_size": 1,
+    "trust_remote_code": true,
+    "gpu_memory_utilization": 0.8,
+    "max_model_len": 32768,
+    "enable_prefix_caching": false,
+    "limit_mm_per_prompt": {
+      "image": 1
+    },
+    "enforce_eager": true
+  },
+  "utc": "2026-12-13T06:25:25.565630+00:00",
+  "pid": 389649,
+  "gpu": 6,
+  "suite": "pilot",
+  "level": "hard",
+  "digest": "f21f286a1991eab38ec37f9e275a87bd3446b0685746196db5fb943ded5dadab"
+}

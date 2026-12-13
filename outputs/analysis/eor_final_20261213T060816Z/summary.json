@@ -1,0 +1,616 @@
+{
+  "completed": {
+    "phase": "ecL_eor_complete",
+    "utc": "2026-12-12T21:00:02.267581+00:00",
+    "ecL_update": 250,
+    "eor_update": 150,
+    "new_training_slots": 16000,
+    "diagnostic_slots": 960,
+    "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/final/report.md",
+    "next": "Other benchmarks not started by this queue"
+  },
+  "train": {
+    "accepted": true,
+    "experiment": "eor",
+    "updates": 150,
+    "offset": 0,
+    "training_slots": 9600,
+    "retained_training_slots": 9576,
+    "diagnostic_slots": 448,
+    "train_sequence": 0,
+    "task_seed_mismatches": 0,
+    "cumulative_excluded_groups": 3
+  },
+  "eval": {
+    "name": "eor",
+    "scheduled_episodes": 2392,
+    "executed_episode_attempts": 2394,
+    "full_episode_retries": 2,
+    "invalid_episodes": 1,
+    "nominal_scored_unseen": 1096,
+    "nominal_scored_trained": 1104,
+    "scoring": "analyze_clean.py removes union of invalid task/seed pairs from all compared models"
+  },
+  "exclusions": {
+    "policy": "union_of_invalid_task_seed_pairs_across_all_compared_models",
+    "invalid_pairs_by_model": {
+      "e4": 0,
+      "ec0": 0,
+      "ec1": 0,
+      "e4b": 0,
+      "ebf": 0,
+      "e4c": 0,
+      "e4L": 1,
+      "ecL": 0,
+      "eor": 1
+    },
+    "union_invalid_pairs": 1,
+    "excluded_task_seed_pairs": [
+      [
+        "mine_block:cracked_stone_bricks_stairs",
+        60000047
+      ]
+    ],
+    "note": "An invalid episode requires a failed full-episode retry. Earlier logs without validity fields cannot retrospectively identify infrastructure failures."
+  },
+  "models": {
+    "e4": {
+      "unseen": {
+        "tasks": 137,
+        "episodes": 1096,
+        "ASR": 0.6874198158795679,
+        "task_SD": 0.3410502247272451,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 171.0898379970545,
+        "FT_task_equal": 0.8394160583941606,
+        "all8_success_task_equal": 0.3284671532846715,
+        "all8_eligible_tasks": 137,
+        "success_by_budget": {
+          "100": 0.2785848301308827,
+          "200": 0.49493890977443605,
+          "300": 0.5855094230674728,
+          "400": 0.622872192736744,
+          "600": 0.6874198158795679
+        },
+        "AUC_grid10": 0.503133195870941,
+        "AUC_exact": 0.4968179558884957,
+        "pass_at_k": {
+          "1": {
+            "tasks": 137,
+            "value": 0.6874198158795688
+          },
+          "2": {
+            "tasks": 137,
+            "value": 0.8000581665414715
+          },
+          "3": {
+            "tasks": 137,
+            "value": 0.842047064439812
+          },
+          "4": {
+            "tasks": 137,
+            "value": 0.860948826314152
+          },
+          "5": {
+            "tasks": 137,
+            "value": 0.871202859798891
+          },
+          "6": {
+            "tasks": 137,
+            "value": 0.8772849256661736
+          },
+          "7": {
+            "tasks": 137,
+            "value": 0.8811366242403401
+          },
+          "8": {
+            "tasks": 137,
+            "value": 0.8837458843186401
+          }
+        }
+      },
+      "trained": {
+        "tasks": 138,
+        "episodes": 1103,
+        "ASR": 0.6659788359788363,
+        "task_SD": 0.3214848339162959,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 193.78454680534918,
+        "FT_task_equal": 0.9057971014492754,
+        "all8_success_task_equal": 0.19708029197080293,
+        "all8_eligible_tasks": 137,
+        "success_by_budget": {
+          "100": 0.22217644806460596,
+          "200": 0.45037263297131724,
+          "300": 0.5497646895015316,
+          "400": 0.6093186090225569,
+          "600": 0.6659788359788363
+        },
+        "AUC_grid10": 0.4714178530817788,
+        "AUC_exact": 0.46552021953030726,
+        "pass_at_k": {
+          "1": {
+            "tasks": 138,
+            "value": 0.6659788359788371
+          },
+          "2": {
+            "tasks": 138,
+            "value": 0.8020914389147474
+          },
+          "3": {
+            "tasks": 138,
+            "value": 0.8525292646298291
+          },
+          "4": {
+            "tasks": 138,
+            "value": 0.8781807892747753
+          },
+          "5": {
+            "tasks": 138,
+            "value": 0.8938511208577007
+          },
+          "6": {
+            "tasks": 138,
+            "value": 0.9044868619962609
+          },
+          "7": {
+            "tasks": 138,
+            "value": 0.9119252993595097
+          },
+          "8": {
+            "tasks": 137,
+            "value": 0.9229425036084135
+          }
+        }
+      }
+    },
+    "eor": {
+      "unseen": {
+        "tasks": 137,
+        "episodes": 1096,
+        "ASR": 0.6863947962225824,
+        "task_SD": 0.34753418992609975,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 160.86425339366517,
+        "FT_task_equal": 0.8248175182481752,
+        "all8_success_task_equal": 0.25547445255474455,
+        "all8_eligible_tasks": 137,
+        "success_by_budget": {
+          "100": 0.29888244917850176,
+          "200": 0.5240806878306878,
+          "300": 0.5951235728209411,
+          "400": 0.6331425377168409,
+          "600": 0.6863947962225824
+        },
+        "AUC_grid10": 0.5146903605009255,
+        "AUC_exact": 0.5083343388598128,
+        "pass_at_k": {
+          "1": {
+            "tasks": 137,
+            "value": 0.6863947962225833
+          },
+          "2": {
+            "tasks": 137,
+            "value": 0.7943684725352144
+          },
+          "3": {
+            "tasks": 137,
+            "value": 0.8300475511842174
+          },
+          "4": {
+            "tasks": 137,
+            "value": 0.8478004886164999
+          },
+          "5": {
+            "tasks": 137,
+            "value": 0.8581822144062312
+          },
+          "6": {
+            "tasks": 137,
+            "value": 0.8644590497017528
+          },
+          "7": {
+            "tasks": 137,
+            "value": 0.8683381349615877
+          },
+          "8": {
+            "tasks": 137,
+            "value": 0.8711019378511642
+          }
+        }
+      },
+      "trained": {
+        "tasks": 138,
+        "episodes": 1103,
+        "ASR": 0.6837849832915623,
+        "task_SD": 0.3320073231156229,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 178.56622998544395,
+        "FT_task_equal": 0.8695652173913043,
+        "all8_success_task_equal": 0.23357664233576642,
+        "all8_eligible_tasks": 137,
+        "success_by_budget": {
+          "100": 0.2482175925925926,
+          "200": 0.4834718741297688,
+          "300": 0.5712593984962405,
+          "400": 0.6355466791979949,
+          "600": 0.6837849832915623
+        },
+        "AUC_grid10": 0.49502136997586543,
+        "AUC_exact": 0.48869631892230603,
+        "pass_at_k": {
+          "1": {
+            "tasks": 138,
+            "value": 0.6837849832915631
+          },
+          "2": {
+            "tasks": 138,
+            "value": 0.8049212316505558
+          },
+          "3": {
+            "tasks": 138,
+            "value": 0.8452064436885875
+          },
+          "4": {
+            "tasks": 138,
+            "value": 0.8648533635676502
+          },
+          "5": {
+            "tasks": 138,
+            "value": 0.8771048902016956
+          },
+          "6": {
+            "tasks": 138,
+            "value": 0.885681565023671
+          },
+          "7": {
+            "tasks": 138,
+            "value": 0.8919931773879143
+          },
+          "8": {
+            "tasks": 137,
+            "value": 0.9025111755720912
+          }
+        }
+      }
+    },
+    "ec0": {
+      "unseen": {
+        "tasks": 137,
+        "episodes": 1096,
+        "ASR": 0.762328810179042,
+        "task_SD": 0.3021076087357589,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 175.38364779874215,
+        "FT_task_equal": 0.9051094890510949,
+        "all8_success_task_equal": 0.35036496350364965,
+        "all8_eligible_tasks": 137,
+        "success_by_budget": {
+          "100": 0.350639097744361,
+          "200": 0.5756982734614312,
+          "300": 0.6519867991056074,
+          "400": 0.698526514406932,
+          "600": 0.762328810179042
+        },
+        "AUC_grid10": 0.5686193127835928,
+        "AUC_exact": 0.5618078758135808,
+        "pass_at_k": {
+          "1": {
+            "tasks": 137,
+            "value": 0.762328810179043
+          },
+          "2": {
+            "tasks": 137,
+            "value": 0.865088339429339
+          },
+          "3": {
+            "tasks": 137,
+            "value": 0.8916607549452538
+          },
+          "4": {
+            "tasks": 137,
+            "value": 0.9005519997472674
+          },
+          "5": {
+            "tasks": 137,
+            "value": 0.9043979243744282
+          },
+          "6": {
+            "tasks": 137,
+            "value": 0.90640455304929
+          },
+          "7": {
+            "tasks": 137,
+            "value": 0.9077751670843777
+          },
+          "8": {
+            "tasks": 137,
+            "value": 0.9089264828738514
+          }
+        }
+      },
+      "trained": {
+        "tasks": 138,
+        "episodes": 1103,
+        "ASR": 0.7341805903648011,
+        "task_SD": 0.31326532356049297,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 188.5638432364096,
+        "FT_task_equal": 0.9130434782608695,
+        "all8_success_task_equal": 0.291970802919708,
+        "all8_eligible_tasks": 137,
+        "success_by_budget": {
+          "100": 0.305078842940685,
+          "200": 0.5249744152046782,
+          "300": 0.6153534878863831,
+          "400": 0.6688829713171827,
+          "600": 0.7341805903648011
+        },
+        "AUC_grid10": 0.5348596230158732,
+        "AUC_exact": 0.5278465582358673,
+        "pass_at_k": {
+          "1": {
+            "tasks": 138,
+            "value": 0.7341805903648019
+          },
+          "2": {
+            "tasks": 138,
+            "value": 0.8450654911087249
+          },
+          "3": {
+            "tasks": 138,
+            "value": 0.8791269841269844
+          },
+          "4": {
+            "tasks": 138,
+            "value": 0.8954289493575207
+          },
+          "5": {
+            "tasks": 138,
+            "value": 0.9054967279309382
+          },
+          "6": {
+            "tasks": 138,
+            "value": 0.9122684687910251
+          },
+          "7": {
+            "tasks": 138,
+            "value": 0.916742550821498
+          },
+          "8": {
+            "tasks": 137,
+            "value": 0.9253948235030336
+          }
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "split": "unseen",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_100",
+      "delta_x100": 2.0297619047619015,
+      "ci_lower_x100": -1.4150476016429963,
+      "ci_upper_x100": 5.476111285157336
+    },
+    {
+      "split": "unseen",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_200",
+      "delta_x100": 2.914177805625175,
+      "ci_lower_x100": -0.47378254664438874,
+      "ci_upper_x100": 6.188673941798941
+    },
+    {
+      "split": "unseen",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_300",
+      "delta_x100": 0.961414975346865,
+      "ci_lower_x100": -2.2866271581732103,
+      "ci_upper_x100": 4.192644960030796
+    },
+    {
+      "split": "unseen",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_400",
+      "delta_x100": 1.0270344980097303,
+      "ci_lower_x100": -2.086130205005979,
+      "ci_upper_x100": 4.241452768973086
+    },
+    {
+      "split": "unseen",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_600",
+      "delta_x100": -0.10250196569855968,
+      "ci_lower_x100": -2.927304500016381,
+      "ci_upper_x100": 2.7635526725309996
+    },
+    {
+      "split": "unseen",
+      "method": "eor",
+      "base": "e4",
+      "metric": "AUC",
+      "delta_x100": 1.1516382971317207,
+      "ci_lower_x100": -1.0811053599071205,
+      "ci_upper_x100": 3.365613126549352
+    },
+    {
+      "split": "unseen",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_100",
+      "delta_x100": 5.175664856585907,
+      "ci_lower_x100": 1.010818278334726,
+      "ci_upper_x100": 9.554968149540517
+    },
+    {
+      "split": "unseen",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_200",
+      "delta_x100": 5.161758563074352,
+      "ci_lower_x100": 1.2384659565580622,
+      "ci_upper_x100": 9.058753219855193
+    },
+    {
+      "split": "unseen",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_300",
+      "delta_x100": 5.686322628466598,
+      "ci_lower_x100": 1.9588197413468313,
+      "ci_upper_x100": 9.51395223659639
+    },
+    {
+      "split": "unseen",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_400",
+      "delta_x100": 6.53839766900913,
+      "ci_lower_x100": 2.8733758671597296,
+      "ci_upper_x100": 10.065753691827602
+    },
+    {
+      "split": "unseen",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_600",
+      "delta_x100": 7.593401395645974,
+      "ci_lower_x100": 4.347117077825282,
+      "ci_upper_x100": 10.794158778277392
+    },
+    {
+      "split": "unseen",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "AUC",
+      "delta_x100": 5.347353695376785,
+      "ci_lower_x100": 2.549244933548468,
+      "ci_upper_x100": 8.114576775160598
+    },
+    {
+      "split": "unseen",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_600_excluding_smelt_exploratory",
+      "delta_x100": 5.344582787243306,
+      "ci_lower_x100": 2.0175972950342214,
+      "ci_upper_x100": 8.665108034804136
+    },
+    {
+      "split": "trained",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_100",
+      "delta_x100": 2.6041144527986635,
+      "ci_lower_x100": -0.9169355680868841,
+      "ci_upper_x100": 6.233289386661096
+    },
+    {
+      "split": "trained",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_200",
+      "delta_x100": 3.3099241158451704,
+      "ci_lower_x100": -0.09849362990810315,
+      "ci_upper_x100": 6.755239661654135
+    },
+    {
+      "split": "trained",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_300",
+      "delta_x100": 2.149470899470899,
+      "ci_lower_x100": -1.3064832219437483,
+      "ci_upper_x100": 5.670140194235589
+    },
+    {
+      "split": "trained",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_400",
+      "delta_x100": 2.62280701754386,
+      "ci_lower_x100": -0.4262109266221107,
+      "ci_upper_x100": 5.7400945941242005
+    },
+    {
+      "split": "trained",
+      "method": "eor",
+      "base": "e4",
+      "metric": "ASR_600",
+      "delta_x100": 1.7806147312726255,
+      "ci_lower_x100": -0.7808871136173768,
+      "ci_upper_x100": 4.313160070314674
+    },
+    {
+      "split": "trained",
+      "method": "eor",
+      "base": "e4",
+      "metric": "AUC",
+      "delta_x100": 2.317609939199851,
+      "ci_lower_x100": 0.09904092697020399,
+      "ci_upper_x100": 4.519501546835839
+    },
+    {
+      "split": "trained",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_100",
+      "delta_x100": 5.68612503480925,
+      "ci_lower_x100": 1.3660453216374266,
+      "ci_upper_x100": 10.003224206349206
+    },
+    {
+      "split": "trained",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_200",
+      "delta_x100": 4.150254107490953,
+      "ci_lower_x100": -0.1933479532163742,
+      "ci_upper_x100": 8.420410836118071
+    },
+    {
+      "split": "trained",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_300",
+      "delta_x100": 4.409408939014208,
+      "ci_lower_x100": 0.4713659147869673,
+      "ci_upper_x100": 8.391986911723755
+    },
+    {
+      "split": "trained",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_400",
+      "delta_x100": 3.333629211918691,
+      "ci_lower_x100": -0.1545913394597603,
+      "ci_upper_x100": 6.800191885964911
+    },
+    {
+      "split": "trained",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "ASR_600",
+      "delta_x100": 5.039560707323877,
+      "ci_lower_x100": 2.2866750208855477,
+      "ci_upper_x100": 7.726924516151488
+    },
+    {
+      "split": "trained",
+      "method": "ec0",
+      "base": "eor",
+      "metric": "AUC",
+      "delta_x100": 3.915023931356164,
+      "ci_lower_x100": 1.2816088622888238,
+      "ci_upper_x100": 6.530006474519631
+    }
+  ],
+  "note": "Paired task clusters stratified by family, 10000 replicates, fixed training runs. Budget-specific intervals are pointwise. Non-smelting sensitivity analysis is exploratory."
+}

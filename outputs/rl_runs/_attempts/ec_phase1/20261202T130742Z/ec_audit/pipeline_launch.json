@@ -1,0 +1,11 @@
+{
+  "pid": 3003610,
+  "proc_start_ticks": "62348800",
+  "started_utc": "2026-12-02T11:53:35.097936+00:00",
+  "attempt": 2,
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/pipeline.log",
+  "entrypoint": "scripts/rl/run_ec_pipeline.py --run",
+  "scope": "Repaired e4 from official GROW then ec0 phase1; same150updates/9600episodes each",
+  "previous_attempt": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z",
+  "old_c0gb_stop_marker_preserved": true
+}

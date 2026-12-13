@@ -1,0 +1,43 @@
+{
+  "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ecL/report.md",
+  "gain_contrast": {
+    "unseen": {
+      "difference_pp": 1.0251568463642768,
+      "ci95_pp": [
+        -2.6698356645289696,
+        4.8098670133257935
+      ],
+      "paired_episodes": 1096
+    },
+    "trained": {
+      "difference_pp": 0.9461326928432191,
+      "ci95_pp": [
+        -3.2209286236424393,
+        5.181010686438317
+      ],
+      "paired_episodes": 1103
+    }
+  },
+  "cost": {
+    "ecL": {
+      "new_training_and_diagnostic_GPU_hours": 146.1478533498472,
+      "stages": [
+        "sft_ecL_s10",
+        "train_ecLv10",
+        "sft_ecL_s7",
+        "sft_ecL_s8",
+        "train_ecLs7",
+        "train_ecLs9",
+        "train_ecLs10",
+        "sft_ecL_s9",
+        "train_ecLs8"
+      ],
+      "original_ec0_GPU_hours": 207.1988,
+      "cumulative_GPU_hours": 353.3466533498472
+    },
+    "eor": {
+      "new_training_and_diagnostic_GPU_hours": 0,
+      "stages": []
+    }
+  }
+}

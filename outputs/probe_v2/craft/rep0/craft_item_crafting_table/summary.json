@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:crafting_table",
+ "success": true,
+ "steps": 173,
+ "env_start_sec": 51.9,
+ "loop_sec": 20.4,
+ "model_calls": 44,
+ "model_sec": 10.3
+}

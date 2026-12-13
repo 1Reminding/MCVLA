@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:terracotta",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 62.6,
+ "loop_sec": 72.5,
+ "model_calls": 150,
+ "model_sec": 30.2
+}

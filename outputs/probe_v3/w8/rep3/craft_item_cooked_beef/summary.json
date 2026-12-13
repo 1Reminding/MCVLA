@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:cooked_beef",
+ "success": true,
+ "steps": 312,
+ "env_start_sec": 59.8,
+ "loop_sec": 40.0,
+ "model_calls": 78,
+ "model_sec": 16.0
+}

@@ -1,0 +1,40 @@
+{
+  "phase": "running",
+  "model": "GROW",
+  "utc": "2026-12-07T04:14:34.163295+00:00",
+  "children": [
+    {
+      "pid": 2709216,
+      "returncode": null
+    },
+    {
+      "pid": 2709217,
+      "returncode": null
+    },
+    {
+      "pid": 2709218,
+      "returncode": null
+    },
+    {
+      "pid": 2709219,
+      "returncode": null
+    },
+    {
+      "pid": 2709220,
+      "returncode": null
+    },
+    {
+      "pid": 2709221,
+      "returncode": null
+    },
+    {
+      "pid": 2709222,
+      "returncode": null
+    },
+    {
+      "pid": 2709223,
+      "returncode": null
+    }
+  ],
+  "disk_free_GiB": 111790.53125
+}

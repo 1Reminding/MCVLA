@@ -1,0 +1,25 @@
+{
+  "phase": "STOP",
+  "completed": [],
+  "children": [
+    {
+      "name": "train_e4",
+      "pid": 2935839,
+      "proc_start_ticks": "61670942",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "e4",
+        "base",
+        "150",
+        "2e-6"
+      ]
+    }
+  ],
+  "training_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/train.log",
+  "observed_utc": "2026-12-02T11:35:14.326044+00:00",
+  "disk_free_GiB": 14080.9,
+  "latest_training_metrics": "al_seqlen/minmax_diff:5172.000 - global_seqlen/balanced_min:331667.000 - global_seqlen/balanced_max:331667.000 - global_seqlen/mean:331667.000 - actor/entropy_loss:0.558 - training/rollout_probs_diff_max:0.233 - training/rollout_probs_diff_mean:0.005 - training/rollout_probs_diff_std:0.009 - mcvla/rows_before_subsample:5162.000 - mcvla/real_actor_rows:4096.000 - mcvla/actor_padding_rows:0.000 - mcvla/actor_padding_scale:1.000 - mcvla/actor_sampling_seed:7.000 - mcvla/actor_weight_mean:1.001 - actor/pg_loss:-0.400 - actor/pg_clipfrac:0.001 - actor/ppo_kl:0.000 - actor/pg_clipfrac_lower:0.000 - actor/grad_norm:2.831 - perf/mfu/actor:1.075 - perf/max_memory_allocated_gb:82.159 - perf/max_memory_reserved_gb:153.361 - perf/cpu_memory_used_gb:320.501 - actor/lr:0.000 - training/global_step:7.000 - training/epoch:6.000 - training/length_per_rewards:63.583 - training/grounding_motion_prop:0.000 - training/motion_prop:0.000 - training/grounding_prop:0.000 - training/action_prop:0.000 - training/avg_length:80.656 - training/traj_level_batch_size:64.000 - training/step_level_batch_size:5162.000 - training/finished_ratio:1.000 - critic/score/mean:0.560 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/ppl:1.721 - critic/rewards/mean:0.560 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.029 - critic/advantages/max:2.287 - critic/advantages/min:-2.935 - critic/returns/mean:-0.029 - critic/returns/max:2.287 - critic/returns/min:-2.935 - response_length/mean:23.069 - response_length/max:37.000 - response_length/min:17.000 - response_length/clip_ratio:0.000 - prompt_length/mean:470.579 - prompt_length/max:472.000 - prompt_length/min:469.000 - prompt_length/clip_ratio:0.000 - episode/reward/mean:0.766 - episode/reward/max:1.000 - episode/reward/min:0.000 - episode/length/mean:80.656 - episode/length/max:150.000 - episode/length/min:12.000 - episode/success_rate:0.766 - episode/success_rate/craft_item:0.771 - episode/success_rate/mine_block:0.750 - timing_s/gen:293.883 - timing_s/reward:1.045 - timing_s/old_log_prob:76.699 - timing_s/adv:0.001 - timing_s/update_actor:97.228 - timing_s/step:469.548 - timing_per_token_ms/adv:0.000 - timing_per_token_ms/gen:3.110 - timing_per_token_ms/update_actor:0.048 - perf/total_num_tokens:2021982.000 - perf/time_per_step:469.548 - perf/throughput:538.279",
+  "error": "RuntimeError('train_e4 exited -15; artifacts preserved at /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log')"
+}

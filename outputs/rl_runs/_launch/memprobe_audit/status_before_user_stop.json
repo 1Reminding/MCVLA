@@ -1,0 +1,260 @@
+{
+  "phase": "c0gb",
+  "completed": [
+    "check_collection",
+    "build_data",
+    "check_lengths",
+    "check_prompts_before_sft",
+    "sft_A",
+    "sft_B",
+    "check_prompts_before_eval",
+    "eval_ma",
+    "check_eval_ma",
+    "eval_mb",
+    "check_eval_mb",
+    "analyze_ma_mb_vs_c0g",
+    "analyze_mb_vs_ma"
+  ],
+  "children": [
+    {
+      "name": "check_collection",
+      "pid": 1948067,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/check_collection.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/check_memprobe.py",
+        "collection"
+      ]
+    },
+    {
+      "name": "build_data",
+      "pid": 1948163,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/build_data.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/build_rft_data.py",
+        "--frames",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl"
+      ]
+    },
+    {
+      "name": "check_lengths",
+      "pid": 1948180,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/check_lengths.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/check_memprobe.py",
+        "lengths"
+      ]
+    },
+    {
+      "name": "check_prompts_before_sft",
+      "pid": 1948390,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/check_prompts_before_sft.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/check_memprobe.py",
+        "prompts"
+      ]
+    },
+    {
+      "name": "sft_A",
+      "pid": 1948521,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/sft_A.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_a",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "1536",
+        "--seed",
+        "0"
+      ]
+    },
+    {
+      "name": "sft_B",
+      "pid": 1950399,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/sft_B.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_b",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "2560",
+        "--seed",
+        "0",
+        "--history"
+      ]
+    },
+    {
+      "name": "check_prompts_before_eval",
+      "pid": 1952481,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/check_prompts_before_eval.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/check_memprobe.py",
+        "prompts"
+      ]
+    },
+    {
+      "name": "eval_ma",
+      "pid": 1952611,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/eval_ma.log",
+      "command": [
+        "bash",
+        "scripts/rl/eval_clean.sh",
+        "ma",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_a"
+      ]
+    },
+    {
+      "name": "check_eval_ma",
+      "pid": 2254804,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/check_eval_ma.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/check_memprobe.py",
+        "evaluation",
+        "--name",
+        "ma",
+        "--ref",
+        "c0g"
+      ]
+    },
+    {
+      "name": "eval_mb",
+      "pid": 2254815,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/eval_mb.log",
+      "command": [
+        "bash",
+        "scripts/rl/eval_clean.sh",
+        "mb",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_b"
+      ]
+    },
+    {
+      "name": "check_eval_mb",
+      "pid": 2575850,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/check_eval_mb.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/check_memprobe.py",
+        "evaluation",
+        "--name",
+        "mb",
+        "--ref",
+        "c0g"
+      ]
+    },
+    {
+      "name": "c0gb",
+      "pid": 2575861,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/c0gb.log",
+      "command": [
+        "bash",
+        "-c",
+        "source scripts/rl/stage2_queue.sh\nunset GROW_MODEL_OVERRIDE\nexport MCVLA_HISTORY=\nrun_arm c0gb base GROW configs/clean_sched_prior_grow.json c0b 1"
+      ]
+    },
+    {
+      "name": "analyze_ma_mb_vs_c0g",
+      "pid": 2575864,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/analyze_ma_mb_vs_c0g.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "ma",
+        "mb",
+        "--ref",
+        "c0g",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/analyze_ma_mb_vs_c0g.json"
+      ]
+    },
+    {
+      "name": "analyze_mb_vs_ma",
+      "pid": 2576586,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/analyze_mb_vs_ma.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "mb",
+        "--ref",
+        "ma",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/analyze_mb_vs_ma.json"
+      ]
+    },
+    {
+      "name": "memory_features",
+      "pid": 2576875,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/memory_features.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/analysis/memprobe_features.py",
+        "--workers",
+        "8"
+      ]
+    }
+  ],
+  "collection": {
+    "episodes_logged": 3992,
+    "completed_frame_metadata": 4043,
+    "completed_chunks": 63,
+    "target_episodes": 4048,
+    "queues_alive": [
+      "A"
+    ]
+  },
+  "observed_utc": "2026-12-01T16:59:53.398069+00:00",
+  "disk_free_GiB": 917.0,
+  "data_sha256": "39249e97c52a520dc5e372a895237a2cb5c2376467940a699d6bb4aecb0cdc64",
+  "lengths": {
+    "A": {
+      "samples": 119303,
+      "images_per_sample": 1,
+      "max_len_limit": 1536,
+      "max_sequence_length": 514,
+      "p99_sequence_length": 505.0,
+      "over_limit": 0,
+      "sample_keys_md5": "964bc1224ba4811ed7a2c16b23971745",
+      "data_md5": "07b802300f6820dabcc901e95111eeee"
+    },
+    "B": {
+      "samples": 119303,
+      "images_per_sample": 4,
+      "max_len_limit": 2560,
+      "max_sequence_length": 1012,
+      "p99_sequence_length": 981.0,
+      "over_limit": 0,
+      "sample_keys_md5": "964bc1224ba4811ed7a2c16b23971745",
+      "data_md5": "07b802300f6820dabcc901e95111eeee"
+    }
+  },
+  "samples": 119303,
+  "unseen_B_minus_A_pp": -0.05943269120515238,
+  "repeat_seed_required": false,
+  "c0gb_checkpoint_step": 50
+}

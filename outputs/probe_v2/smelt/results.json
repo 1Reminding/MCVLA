@@ -1,0 +1,110 @@
+[
+ {
+  "task": "craft_item:iron_ingot",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.4,
+  "loop_sec": 68.6,
+  "model_calls": 150,
+  "model_sec": 32.1
+ },
+ {
+  "task": "craft_item:iron_ingot",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 51.2,
+  "loop_sec": 65.5,
+  "model_calls": 150,
+  "model_sec": 28.4
+ },
+ {
+  "task": "craft_item:iron_ingot",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 51.0,
+  "loop_sec": 68.4,
+  "model_calls": 150,
+  "model_sec": 29.0
+ },
+ {
+  "task": "craft_item:cooked_cod",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.9,
+  "loop_sec": 70.7,
+  "model_calls": 150,
+  "model_sec": 28.7
+ },
+ {
+  "task": "craft_item:cooked_cod",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.5,
+  "loop_sec": 70.3,
+  "model_calls": 150,
+  "model_sec": 28.1
+ },
+ {
+  "task": "craft_item:cooked_cod",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 51.3,
+  "loop_sec": 65.9,
+  "model_calls": 150,
+  "model_sec": 27.9
+ },
+ {
+  "task": "craft_item:brick",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.1,
+  "loop_sec": 79.9,
+  "model_calls": 150,
+  "model_sec": 34.8
+ },
+ {
+  "task": "craft_item:brick",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 49.9,
+  "loop_sec": 64.1,
+  "model_calls": 150,
+  "model_sec": 26.0
+ },
+ {
+  "task": "craft_item:brick",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.6,
+  "loop_sec": 63.9,
+  "model_calls": 150,
+  "model_sec": 26.8
+ },
+ {
+  "task": "craft_item:smooth_quartz",
+  "success": true,
+  "steps": 438,
+  "env_start_sec": 50.2,
+  "loop_sec": 47.8,
+  "model_calls": 110,
+  "model_sec": 19.5
+ },
+ {
+  "task": "craft_item:smooth_quartz",
+  "success": true,
+  "steps": 514,
+  "env_start_sec": 50.0,
+  "loop_sec": 54.7,
+  "model_calls": 129,
+  "model_sec": 21.3
+ },
+ {
+  "task": "craft_item:smooth_quartz",
+  "success": true,
+  "steps": 566,
+  "env_start_sec": 50.7,
+  "loop_sec": 60.5,
+  "model_calls": 142,
+  "model_sec": 23.0
+ }
+]

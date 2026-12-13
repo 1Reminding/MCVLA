@@ -1,0 +1,17 @@
+[
+"kill_entity:drowned",
+"kill_entity:phantom",
+"kill_entity:spider",
+"mine_block:acacia_door",
+"mine_block:birch_log",
+"mine_block:coal_ore",
+"mine_block:dark_oak_leaves",
+"mine_block:gold_block",
+"mine_block:kelp_plant",
+"mine_block:mushroom_stem",
+"mine_block:oxeye_daisy",
+"mine_block:red_mushroom_block",
+"mine_block:spruce_door",
+"mine_block:stripped_oak_log",
+"mine_block:white_stained_glass_pane"
+]

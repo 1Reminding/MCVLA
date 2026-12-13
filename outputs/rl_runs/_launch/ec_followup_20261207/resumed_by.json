@@ -1,0 +1,7 @@
+{
+  "control": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209",
+  "logical_model": "e4bF",
+  "evaluation_alias": "ebf",
+  "original_failure_preserved": true,
+  "read_current_status_from": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/status.json"
+}

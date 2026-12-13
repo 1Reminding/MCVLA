@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:pufferfish",
+ "success": true,
+ "steps": 81,
+ "env_start_sec": 57.5,
+ "loop_sec": 13.9,
+ "model_calls": 21,
+ "model_sec": 6.1
+}

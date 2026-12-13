@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:end_stone_brick_slab",
+ "success": true,
+ "steps": 126,
+ "env_start_sec": 61.2,
+ "loop_sec": 15.6,
+ "model_calls": 32,
+ "model_sec": 6.2
+}

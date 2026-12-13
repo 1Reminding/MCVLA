@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s8",
+  "first_global_update": 201,
+  "first_round": 200,
+  "updates": 25,
+  "train_sequence": 0,
+  "GPUs": 8,
+  "optimizer": "fresh at EC segment start",
+  "rollout_seed_override": false,
+  "initial_validation": true
+}

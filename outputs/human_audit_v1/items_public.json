@@ -1,0 +1,542 @@
+[
+ {
+  "hid": "h00",
+  "image": "img/h00.png",
+  "task": "mine block stonecutter",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 18/20 steps, sprint held 12/20 steps, use held 8/20 steps, right held 3/20 steps, left held 3/20 steps; total camera rotation: 15 (vertical) / 88 (horizontal) degrees"
+ },
+ {
+  "hid": "h01",
+  "image": "img/h01.png",
+  "task": "mine block redstone torch",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, jump held 20/20 steps, sprint held 16/20 steps, right held 9/20 steps, left held 4/20 steps; total camera rotation: 20 (vertical) / 97 (horizontal) degrees"
+ },
+ {
+  "hid": "h02",
+  "image": "img/h02.png",
+  "task": "kill entity bat",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 16/20 steps, right held 4/20 steps; total camera rotation: 25 (vertical) / 113 (horizontal) degrees"
+ },
+ {
+  "hid": "h03",
+  "image": "img/h03.png",
+  "task": "craft item quartz",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "no keys pressed; total mouse/cursor movement: 1 (vertical) / 2 (horizontal) degrees"
+ },
+ {
+  "hid": "h04",
+  "image": "img/h04.png",
+  "task": "mine block kelp",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 13/20 steps, jump held 8/20 steps, attack held 4/20 steps; total camera rotation: 68 (vertical) / 109 (horizontal) degrees"
+ },
+ {
+  "hid": "h05",
+  "image": "img/h05.png",
+  "task": "craft item cooked beef",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "inventory held 4/20 steps, forward held 4/20 steps, right held 4/20 steps, jump held 4/20 steps, sprint held 4/20 steps; total mouse/cursor movement: 24 (vertical) / 72 (horizontal) degrees"
+ },
+ {
+  "hid": "h06",
+  "image": "img/h06.png",
+  "task": "craft item cooked rabbit",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "no keys pressed; total mouse/cursor movement: 0 (vertical) / 0 (horizontal) degrees"
+ },
+ {
+  "hid": "h07",
+  "image": "img/h07.png",
+  "task": "kill entity tropical fish",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, jump held 8/20 steps, sprint held 4/20 steps; total camera rotation: 19 (vertical) / 40 (horizontal) degrees"
+ },
+ {
+  "hid": "h08",
+  "image": "img/h08.png",
+  "task": "craft item quartz",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "no keys pressed; total mouse/cursor movement: 6 (vertical) / 3 (horizontal) degrees"
+ },
+ {
+  "hid": "h09",
+  "image": "img/h09.png",
+  "task": "craft item magenta glazed terracotta",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 8/20 steps, attack held 7/20 steps; total mouse/cursor movement: 15 (vertical) / 38 (horizontal) degrees"
+ },
+ {
+  "hid": "h10",
+  "image": "img/h10.png",
+  "task": "kill entity villager",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 4/20 steps, left held 2/20 steps, attack held 2/20 steps; total camera rotation: 13 (vertical) / 56 (horizontal) degrees"
+ },
+ {
+  "hid": "h11",
+  "image": "img/h11.png",
+  "task": "craft item pink banner",
+  "n_steps": 8,
+  "seconds": 0.4,
+  "gui": true,
+  "actions": "attack held 4/8 steps; total mouse/cursor movement: 2 (vertical) / 7 (horizontal) degrees"
+ },
+ {
+  "hid": "h12",
+  "image": "img/h12.png",
+  "task": "craft item honey bottle",
+  "n_steps": 16,
+  "seconds": 0.8,
+  "gui": true,
+  "actions": "attack held 4/16 steps; total mouse/cursor movement: 5 (vertical) / 7 (horizontal) degrees"
+ },
+ {
+  "hid": "h13",
+  "image": "img/h13.png",
+  "task": "craft item yellow dye",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "attack held 8/20 steps; total mouse/cursor movement: 15 (vertical) / 13 (horizontal) degrees"
+ },
+ {
+  "hid": "h14",
+  "image": "img/h14.png",
+  "task": "mine block spruce stairs",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, right held 12/20 steps, sprint held 5/20 steps; total camera rotation: 52 (vertical) / 97 (horizontal) degrees"
+ },
+ {
+  "hid": "h15",
+  "image": "img/h15.png",
+  "task": "mine block spruce stairs",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 18/20 steps, sprint held 16/20 steps, jump held 4/20 steps, right held 3/20 steps; total camera rotation: 67 (vertical) / 76 (horizontal) degrees"
+ },
+ {
+  "hid": "h16",
+  "image": "img/h16.png",
+  "task": "kill entity fox",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 15/20 steps, sprint held 10/20 steps, jump held 8/20 steps, inventory held 5/20 steps; total camera rotation: 29 (vertical) / 85 (horizontal) degrees"
+ },
+ {
+  "hid": "h17",
+  "image": "img/h17.png",
+  "task": "kill entity turtle",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 16/20 steps, sprint held 12/20 steps, attack held 4/20 steps, back held 3/20 steps; total camera rotation: 39 (vertical) / 73 (horizontal) degrees"
+ },
+ {
+  "hid": "h18",
+  "image": "img/h18.png",
+  "task": "mine block white bed",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 11/20 steps, left held 5/20 steps, sprint held 4/20 steps, attack held 3/20 steps, right held 2/20 steps; total camera rotation: 80 (vertical) / 125 (horizontal) degrees"
+ },
+ {
+  "hid": "h19",
+  "image": "img/h19.png",
+  "task": "mine block white bed",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, jump held 20/20 steps, sprint held 20/20 steps, right held 1/20 steps; total camera rotation: 11 (vertical) / 65 (horizontal) degrees"
+ },
+ {
+  "hid": "h20",
+  "image": "img/h20.png",
+  "task": "craft item cooked chicken",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "attack held 4/20 steps, sneak held 1/20 steps; total mouse/cursor movement: 7 (vertical) / 32 (horizontal) degrees"
+ },
+ {
+  "hid": "h21",
+  "image": "img/h21.png",
+  "task": "mine block red carpet",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 12/20 steps; total camera rotation: 39 (vertical) / 58 (horizontal) degrees"
+ },
+ {
+  "hid": "h22",
+  "image": "img/h22.png",
+  "task": "craft item warped stairs",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "no keys pressed; total mouse/cursor movement: 8 (vertical) / 36 (horizontal) degrees"
+ },
+ {
+  "hid": "h23",
+  "image": "img/h23.png",
+  "task": "craft item magenta glazed terracotta",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 4/20 steps, attack held 2/20 steps; total mouse/cursor movement: 12 (vertical) / 15 (horizontal) degrees"
+ },
+ {
+  "hid": "h24",
+  "image": "img/h24.png",
+  "task": "craft item skull banner pattern",
+  "n_steps": 12,
+  "seconds": 0.6,
+  "gui": true,
+  "actions": "attack held 4/12 steps; total mouse/cursor movement: 13 (vertical) / 12 (horizontal) degrees"
+ },
+ {
+  "hid": "h25",
+  "image": "img/h25.png",
+  "task": "mine block kelp",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, jump held 11/20 steps, attack held 8/20 steps, sprint held 8/20 steps, left held 4/20 steps; total camera rotation: 21 (vertical) / 31 (horizontal) degrees"
+ },
+ {
+  "hid": "h26",
+  "image": "img/h26.png",
+  "task": "mine block crying obsidian",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "attack held 20/20 steps; total camera rotation: 0 (vertical) / 0 (horizontal) degrees"
+ },
+ {
+  "hid": "h27",
+  "image": "img/h27.png",
+  "task": "craft item quartz",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 3/20 steps; total mouse/cursor movement: 0 (vertical) / 0 (horizontal) degrees"
+ },
+ {
+  "hid": "h28",
+  "image": "img/h28.png",
+  "task": "mine block mossy stone bricks stairs",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 8/20 steps, back held 6/20 steps, jump held 4/20 steps, attack held 4/20 steps, left held 3/20 steps, right held 1/20 steps; total camera rotation: 72 (vertical) / 89 (horizontal) degrees"
+ },
+ {
+  "hid": "h29",
+  "image": "img/h29.png",
+  "task": "craft item pink glazed terracotta",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 12/20 steps, attack held 3/20 steps; total mouse/cursor movement: 1 (vertical) / 2 (horizontal) degrees"
+ },
+ {
+  "hid": "h30",
+  "image": "img/h30.png",
+  "task": "kill entity parrot",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 16/20 steps, jump held 7/20 steps, right held 4/20 steps; total camera rotation: 41 (vertical) / 135 (horizontal) degrees"
+ },
+ {
+  "hid": "h31",
+  "image": "img/h31.png",
+  "task": "craft item pink glazed terracotta",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 4/20 steps, attack held 3/20 steps; total mouse/cursor movement: 6 (vertical) / 40 (horizontal) degrees"
+ },
+ {
+  "hid": "h32",
+  "image": "img/h32.png",
+  "task": "kill entity tropical fish",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "attack held 8/20 steps, forward held 8/20 steps, jump held 7/20 steps, back held 4/20 steps; total camera rotation: 80 (vertical) / 62 (horizontal) degrees"
+ },
+ {
+  "hid": "h33",
+  "image": "img/h33.png",
+  "task": "craft item mossy cobblestone slab",
+  "n_steps": 13,
+  "seconds": 0.7,
+  "gui": true,
+  "actions": "sneak held 7/13 steps; total mouse/cursor movement: 4 (vertical) / 38 (horizontal) degrees"
+ },
+ {
+  "hid": "h34",
+  "image": "img/h34.png",
+  "task": "kill entity fox",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 14/20 steps; total camera rotation: 19 (vertical) / 100 (horizontal) degrees"
+ },
+ {
+  "hid": "h35",
+  "image": "img/h35.png",
+  "task": "craft item cooked rabbit",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "no keys pressed; total mouse/cursor movement: 1 (vertical) / 2 (horizontal) degrees"
+ },
+ {
+  "hid": "h36",
+  "image": "img/h36.png",
+  "task": "craft item polished diorite slab",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 8/20 steps, attack held 1/20 steps; total mouse/cursor movement: 23 (vertical) / 31 (horizontal) degrees"
+ },
+ {
+  "hid": "h37",
+  "image": "img/h37.png",
+  "task": "mine block stripped oak log",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "attack held 16/20 steps, jump held 4/20 steps, forward held 1/20 steps; total camera rotation: 10 (vertical) / 14 (horizontal) degrees"
+ },
+ {
+  "hid": "h38",
+  "image": "img/h38.png",
+  "task": "kill entity fox",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, jump held 20/20 steps, sprint held 18/20 steps; total camera rotation: 8 (vertical) / 17 (horizontal) degrees"
+ },
+ {
+  "hid": "h39",
+  "image": "img/h39.png",
+  "task": "craft item warped stairs",
+  "n_steps": 12,
+  "seconds": 0.6,
+  "gui": true,
+  "actions": "attack held 5/12 steps; total mouse/cursor movement: 5 (vertical) / 7 (horizontal) degrees"
+ },
+ {
+  "hid": "h40",
+  "image": "img/h40.png",
+  "task": "craft item polished granite slab",
+  "n_steps": 16,
+  "seconds": 0.8,
+  "gui": true,
+  "actions": "sneak held 8/16 steps, attack held 3/16 steps; total mouse/cursor movement: 4 (vertical) / 42 (horizontal) degrees"
+ },
+ {
+  "hid": "h41",
+  "image": "img/h41.png",
+  "task": "mine block bricks",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, left held 15/20 steps, sprint held 8/20 steps; total camera rotation: 30 (vertical) / 95 (horizontal) degrees"
+ },
+ {
+  "hid": "h42",
+  "image": "img/h42.png",
+  "task": "kill entity tropical fish",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 14/20 steps, attack held 5/20 steps; total camera rotation: 40 (vertical) / 43 (horizontal) degrees"
+ },
+ {
+  "hid": "h43",
+  "image": "img/h43.png",
+  "task": "craft item iron door",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 9/20 steps, attack held 3/20 steps; total mouse/cursor movement: 9 (vertical) / 20 (horizontal) degrees"
+ },
+ {
+  "hid": "h44",
+  "image": "img/h44.png",
+  "task": "craft item lime glazed terracotta",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "left held 7/20 steps, forward held 6/20 steps, right held 4/20 steps; total mouse/cursor movement: 87 (vertical) / 154 (horizontal) degrees"
+ },
+ {
+  "hid": "h45",
+  "image": "img/h45.png",
+  "task": "craft item terracotta",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "forward held 4/20 steps, left held 4/20 steps, inventory held 3/20 steps, use held 1/20 steps; total mouse/cursor movement: 18 (vertical) / 48 (horizontal) degrees"
+ },
+ {
+  "hid": "h46",
+  "image": "img/h46.png",
+  "task": "kill entity parrot",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, right held 8/20 steps, sprint held 8/20 steps; total camera rotation: 59 (vertical) / 114 (horizontal) degrees"
+ },
+ {
+  "hid": "h47",
+  "image": "img/h47.png",
+  "task": "mine block grass",
+  "n_steps": 8,
+  "seconds": 0.4,
+  "gui": false,
+  "actions": "forward held 8/8 steps, jump held 8/8 steps, sprint held 8/8 steps, right held 4/8 steps; total camera rotation: 21 (vertical) / 9 (horizontal) degrees"
+ },
+ {
+  "hid": "h48",
+  "image": "img/h48.png",
+  "task": "mine block bricks",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 16/20 steps, jump held 10/20 steps, left held 5/20 steps, sprint held 4/20 steps, attack held 3/20 steps; total camera rotation: 153 (vertical) / 121 (horizontal) degrees"
+ },
+ {
+  "hid": "h49",
+  "image": "img/h49.png",
+  "task": "craft item chain",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 3/20 steps; total mouse/cursor movement: 7 (vertical) / 34 (horizontal) degrees"
+ },
+ {
+  "hid": "h50",
+  "image": "img/h50.png",
+  "task": "craft item cooked rabbit",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "attack held 3/20 steps; total mouse/cursor movement: 0 (vertical) / 0 (horizontal) degrees"
+ },
+ {
+  "hid": "h51",
+  "image": "img/h51.png",
+  "task": "kill entity horse",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 17/20 steps; total camera rotation: 65 (vertical) / 117 (horizontal) degrees"
+ },
+ {
+  "hid": "h52",
+  "image": "img/h52.png",
+  "task": "craft item blue stained glass pane",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 4/20 steps, attack held 2/20 steps; total mouse/cursor movement: 22 (vertical) / 62 (horizontal) degrees"
+ },
+ {
+  "hid": "h53",
+  "image": "img/h53.png",
+  "task": "mine block grass",
+  "n_steps": 12,
+  "seconds": 0.6,
+  "gui": false,
+  "actions": "forward held 12/12 steps, jump held 12/12 steps, sprint held 12/12 steps, left held 4/12 steps; total camera rotation: 25 (vertical) / 70 (horizontal) degrees"
+ },
+ {
+  "hid": "h54",
+  "image": "img/h54.png",
+  "task": "craft item yellow wool",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "sneak held 6/20 steps, attack held 5/20 steps; total mouse/cursor movement: 7 (vertical) / 15 (horizontal) degrees"
+ },
+ {
+  "hid": "h55",
+  "image": "img/h55.png",
+  "task": "mine block potted dead bush",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "attack held 17/20 steps, forward held 4/20 steps, jump held 4/20 steps; total camera rotation: 34 (vertical) / 59 (horizontal) degrees"
+ },
+ {
+  "hid": "h56",
+  "image": "img/h56.png",
+  "task": "kill entity rabbit",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 12/20 steps, right held 8/20 steps; total camera rotation: 34 (vertical) / 107 (horizontal) degrees"
+ },
+ {
+  "hid": "h57",
+  "image": "img/h57.png",
+  "task": "kill entity villager",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 11/20 steps, jump held 4/20 steps, left held 4/20 steps; total camera rotation: 31 (vertical) / 163 (horizontal) degrees"
+ },
+ {
+  "hid": "h58",
+  "image": "img/h58.png",
+  "task": "craft item bowl",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": true,
+  "actions": "attack held 1/20 steps; total mouse/cursor movement: 11 (vertical) / 38 (horizontal) degrees"
+ },
+ {
+  "hid": "h59",
+  "image": "img/h59.png",
+  "task": "kill entity rabbit",
+  "n_steps": 20,
+  "seconds": 1.0,
+  "gui": false,
+  "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 16/20 steps; total camera rotation: 45 (vertical) / 40 (horizontal) degrees"
+ }
+]

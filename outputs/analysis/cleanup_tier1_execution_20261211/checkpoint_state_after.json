@@ -1,0 +1,853 @@
+{
+  "observed_utc": "2026-12-12T05:09:39.073488+00:00",
+  "counts": {
+    "old_metadata_only": 22,
+    "old_model_only": 48,
+    "old_complete_by_file_presence": 3,
+    "current_queue_complete_by_file_presence": 11
+  },
+  "states": [
+    {
+      "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "cleanup_receipt": "outputs/analysis/disposable_payload_cleanup_20261211/receipt.json"
+    },
+    {
+      "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/e4/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "cleanup_receipt": "outputs/analysis/disposable_payload_cleanup_20261211/receipt.json"
+    },
+    {
+      "path": "outputs/rl_runs/c0g/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0g/ckpt/global_step_100",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0g/ckpt/global_step_125",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0g/ckpt/global_step_150",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0g/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0g/ckpt/global_step_50",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0g/ckpt/global_step_75",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0gb/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0gb/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c0gb/ckpt/global_step_50",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2g/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2g/ckpt/global_step_100",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2g/ckpt/global_step_125",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2g/ckpt/global_step_150",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2g/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2g/ckpt/global_step_50",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2g/ckpt/global_step_75",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2gb/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2gb/ckpt/global_step_100",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2gb/ckpt/global_step_125",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2gb/ckpt/global_step_150",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2gb/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2gb/ckpt/global_step_50",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/c2gb/ckpt/global_step_75",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_100",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_125",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_150",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_50",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4/ckpt/global_step_75",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4L/ckpt/global_step_172",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4L/ckpt/global_step_175",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4L/ckpt/global_step_200",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4L/ckpt/global_step_225",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4L/ckpt/global_step_250",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_100",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_125",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_150",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_50",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/e4b/ckpt/global_step_75",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s1/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s2/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s3/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s4/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s5/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s6/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s1/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s2/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s3/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s4/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s5/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s6/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    },
+    {
+      "path": "outputs/rl_runs/ecLs10/ckpt/global_step_1",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/ecLs10/ckpt/global_step_25",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/ecLs7/ckpt/global_step_1",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/ecLs7/ckpt/global_step_25",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/ecLs8/ckpt/global_step_1",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/ecLs8/ckpt/global_step_25",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/ecLs9/ckpt/global_step_1",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/ecLs9/ckpt/global_step_25",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/eor/ckpt/global_step_1",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/eor/ckpt/global_step_25",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/eor/ckpt/global_step_50",
+      "status": "complete_by_file_presence",
+      "model_shards": 8,
+      "optimizer_shards": 8,
+      "extra_state_shards": 8,
+      "current_queue_protected": true,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/esmk1/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/esmk2/ckpt/global_step_1",
+      "status": "metadata_only",
+      "model_shards": 0,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_100",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": false,
+      "marker_means_not_directly_resumable": false
+    },
+    {
+      "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150",
+      "status": "model_only",
+      "model_shards": 8,
+      "optimizer_shards": 0,
+      "extra_state_shards": 8,
+      "current_queue_protected": false,
+      "cleanup_marker_present": true,
+      "marker_means_not_directly_resumable": true
+    }
+  ],
+  "validation": "File presence only. Current queue may create new saves after this snapshot. FSDP symlink aliases are not counted.",
+  "includes_first_batch_archived_metadata_only_checkpoints": true
+}

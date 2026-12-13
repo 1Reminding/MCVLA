@@ -1,0 +1,20 @@
+{
+  "name": "diagnostics_ec1s3",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/ec_training_diagnostics.py",
+    "--experiment",
+    "ec1s3",
+    "--offset",
+    "50",
+    "--expected-steps",
+    "25",
+    "--out-dir",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.162503788014874,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-05T21:18:23.718728+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics_ec1s3.log"
+}

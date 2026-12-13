@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:diorite",
+ "success": true,
+ "steps": 506,
+ "env_start_sec": 55.1,
+ "loop_sec": 67.3,
+ "model_calls": 127,
+ "model_sec": 25.9
+}

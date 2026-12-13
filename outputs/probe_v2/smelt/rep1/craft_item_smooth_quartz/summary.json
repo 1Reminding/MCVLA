@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:smooth_quartz",
+ "success": true,
+ "steps": 514,
+ "env_start_sec": 50.0,
+ "loop_sec": 54.7,
+ "model_calls": 129,
+ "model_sec": 21.3
+}

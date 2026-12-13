@@ -1,0 +1,36 @@
+{
+  "stage": 8,
+  "updates": [
+    {
+      "step": 1,
+      "entropy": 0.415951132774353,
+      "train_success_rate": 0.921875
+    },
+    {
+      "step": 2,
+      "entropy": 0.4308108389377594,
+      "train_success_rate": 0.578125
+    },
+    {
+      "step": 3,
+      "entropy": 0.4394471049308777,
+      "train_success_rate": 0.734375
+    },
+    {
+      "step": 4,
+      "entropy": 0.4011082649230957,
+      "train_success_rate": 0.5625
+    },
+    {
+      "step": 5,
+      "entropy": 0.3233685791492462,
+      "train_success_rate": 0.734375
+    }
+  ],
+  "complete": true,
+  "entropy_mean": 0.40213718414306643,
+  "train_success_mean": 0.70625,
+  "entropy_definition": "actor/entropy_loss; unchanged original diagnostic",
+  "utc": "2026-12-10T23:09:30.465327+00:00",
+  "disk_free_GiB": 66099.265625
+}

@@ -1,0 +1,5 @@
+2026-11-28 16:04:13 train_seq=0 arm=base sched=0 hint=0 swap=0 deltaw=0 tasks=/mnt/liyang/xingqinghua/MCVLA/configs/clean_train_pool_tasks.json
+scripts/rl/launch_clean.sh: line 28: outputs/rl_runs/c0g/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-28 16:04:13 launch c0g try 1 from step 0 (base GROW)
+2026-11-29 15:08:40 c0g complete (step 150)
+2026-11-29 15:08:40 c0g launcher exit (step 150)

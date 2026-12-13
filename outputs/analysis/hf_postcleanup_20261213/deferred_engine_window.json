@@ -1,0 +1,8 @@
+{
+  "observed_utc": "2026-12-13T18:49:22.516682+00:00",
+  "engine_logs_excluded_at_snapshot": 23617,
+  "size_at_snapshot": 772678866,
+  "eor_window_files": 12441,
+  "eor_window_logical_bytes": 355342374,
+  "notes": "Estimated attribution by elapsed training/evaluation window for generic OpenHA logs. All such post-cutoff logs are outside the current upload scope."
+}

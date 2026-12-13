@@ -1,0 +1,5 @@
+{
+  "through_update": 50,
+  "train_success_mean": 0.66928,
+  "entropy_mean": 0.5711999999999999
+}

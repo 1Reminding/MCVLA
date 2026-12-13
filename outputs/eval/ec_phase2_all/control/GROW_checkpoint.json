@@ -1,0 +1,66 @@
+{
+  "model": "GROW",
+  "path": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8",
+  "files": {
+    "added_tokens.json": {
+      "bytes": 11017,
+      "sha256": "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+    },
+    "chat_template.json": {
+      "bytes": 1049,
+      "sha256": "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+    },
+    "config.json": {
+      "bytes": 1162,
+      "sha256": "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e"
+    },
+    "generation_config.json": {
+      "bytes": 220,
+      "sha256": "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff"
+    },
+    "merges.txt": {
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4949745256,
+      "sha256": "f0c82a7c0c2eb3554b12ec6f0fb1e26b8753f61d271c12e9c6a336cc891449e6"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4991370256,
+      "sha256": "9a9c6d5fa282b6e037a579d04d663460fedf837266ef59ed25c3c4b3bb473c3a"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4928255120,
+      "sha256": "cddc9dce31078c11e05aa40870060060b3d68ab7d885dd7556437acb723bc80a"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 1713460464,
+      "sha256": "f845a2335bbb2c5a299c1859ebd1d17f4f0fb54ce8c50d2c365b53bf4188fd77"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 56470,
+      "sha256": "8e5041cbce8dcfc0b284eb465527e8cb2f9f57219c8e24e820b3dbcb851f61b8"
+    },
+    "preprocessor_config.json": {
+      "bytes": 570,
+      "sha256": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+    },
+    "special_tokens_map.json": {
+      "bytes": 9448,
+      "sha256": "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+    },
+    "tokenizer.json": {
+      "bytes": 11471909,
+      "sha256": "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+    },
+    "tokenizer_config.json": {
+      "bytes": 62190,
+      "sha256": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  }
+}

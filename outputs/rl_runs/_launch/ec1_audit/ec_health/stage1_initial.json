@@ -1,0 +1,14 @@
+{
+  "stage": 1,
+  "validation": {
+    "call": 1,
+    "slots": 64,
+    "valid": 64,
+    "wins": 33,
+    "success_rate": 0.515625,
+    "invalid": 0,
+    "retries": 0
+  },
+  "utc": "2026-12-05T09:08:39.202163+00:00",
+  "disk_free_GiB": 114602.0703125
+}

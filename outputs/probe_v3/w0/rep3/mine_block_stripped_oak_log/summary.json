@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:stripped_oak_log",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 52.8,
+ "loop_sec": 72.1,
+ "model_calls": 150,
+ "model_sec": 33.1
+}

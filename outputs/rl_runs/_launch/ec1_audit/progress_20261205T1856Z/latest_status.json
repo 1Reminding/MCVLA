@@ -1,0 +1,7 @@
+{
+  "observed_UTC": "2026-12-05T18:57:54.070042+00:00",
+  "observed_PST": "2026-12-05T10:57:54.070042-08:00",
+  "phase": "train_ec1s3",
+  "completed_updates": 59,
+  "disk_free_TiB": 121.81707763671875
+}

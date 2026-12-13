@@ -1,0 +1,103 @@
+{
+  "status": "launch_accepted",
+  "created_utc": "2026-12-02T09:27:30.447280+00:00",
+  "arms": [
+    "e4",
+    "ec0"
+  ],
+  "initial_model": "assets/models/GROW-b7d0a0b886b8",
+  "train_pool": "configs/ec_train_pool_tasks.json",
+  "weighted_entries": 752,
+  "unique_tasks": 506,
+  "updates_per_arm": 150,
+  "episodes_per_update": 64,
+  "episodes_per_arm": 9600,
+  "train_sequence": 0,
+  "max_environment_steps": 600,
+  "rl_lr": 2e-06,
+  "max_update_rows": 4096,
+  "ppo_mini_batch": 256,
+  "top_p": 0.99,
+  "sampling_temperature": 1.0,
+  "trajectory_normalization": true,
+  "collection": "ec0 training episodes only; all success and failed episode material retained; no additional collection",
+  "consolidation": {
+    "after_updates": [
+      25,
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "data": "cumulative successful training episodes from valid complete groups only; at most600rows/task; newest episodes first",
+    "seed": 0,
+    "lr": 3e-06,
+    "epochs": 1,
+    "effective_batch": 64,
+    "scheduler": "cosine",
+    "warmup_ratio": 0.03,
+    "freeze_visual": true,
+    "max_len": 1536,
+    "allow_truncation": false,
+    "reset_rl_optimizer_between_segments": true
+  },
+  "evaluation": {
+    "names": [
+      "e4",
+      "ec0"
+    ],
+    "scored_per_model": 2200,
+    "raw_per_model": 2392,
+    "unseen_tasks": 137,
+    "trained_tasks": 138,
+    "repeats": 8,
+    "scoring": "Paired union-invalid exclusion; nominal2200 scored before exclusions; task-mean weighted pass1, complete8-task coverage for pass8"
+  },
+  "decision": {
+    "expand": "unseen_delta_pp>=3 and CI lower>0 and trained_delta_pp>0",
+    "repeat": "1<unseen_delta_pp<3; also >=3 but CI crosses0 or trained gain nonpositive is inconclusive, not a pass",
+    "stop_recipe": "unseen_delta_pp<=1",
+    "authority": "Return complete results for user interpretation; no automatic stage2 or new research arms"
+  },
+  "cost": "RL and SFT allocated GPU-hours measured separately;10percent overhead not assumed",
+  "resume": "Environment faults use section7 exclusion policy; unexpected process/code failure does not auto-resume or recollect previously scheduled slots",
+  "sources": {
+    "runbook": "docs/codex_runbook_ec.md",
+    "plan": "docs/plan_20261201.md"
+  },
+  "sha256": {
+    "train_pool": "d996c28e59983145f359636eaae9181a846c2f1c44a364ca6032e0449f188c99",
+    "paired_schedule": "12d0451e4917ed8008d46c37491198cae78a2601bf7aa230c4e98e63f4a64fe8"
+  },
+  "paired_initialization": {
+    "enabled": true,
+    "pythonhashseed": 0,
+    "task_config_and_callback_rng_streams": "Each seeded independently from assigned reset seed; no world seed change",
+    "retry": "same assigned seed; record count",
+    "cross_arm_gate": "same task,reset seed,callback seed,and requested task_config_sha256; observed state differences reported"
+  },
+  "diagnostic_validation_episodes_per_arm": 448,
+  "historical_reference": "c0g uses old initialization code; e4-versus-c0g is contextual, not a strict paired ablation",
+  "cost_estimate_historical_sft_total_rows": 819633,
+  "attempt": 3,
+  "previous_attempt": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z",
+  "terminal_protocol": {
+    "version": 2,
+    "done_on_death": false,
+    "death_behavior": "MineStudio default respawn and continue",
+    "infrastructure_errors": "End episode, rebuild process without step replay, exclude whole8-episode group from training metrics/update/consolidation",
+    "per_iteration_max_excluded_groups": 2,
+    "cumulative_max_excluded_groups": 36,
+    "evaluation": "One complete same-seed fresh-process retry; persistent invalid pair union removed from every compared model"
+  },
+  "active_free_space_minimum_GiB": 1200,
+  "execution_order": [
+    "e4 RL150",
+    "ec0 six(RL25+consolidation)",
+    "e4 evaluation",
+    "ec0 evaluation",
+    "shared-invalid-mask analysis"
+  ],
+  "accepted_utc": "2026-12-02T14:55:25.155399+00:00"
+}

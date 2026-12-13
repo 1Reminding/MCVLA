@@ -1,0 +1,5 @@
+2026-11-27 10:06:17 arm=full sched=1 hint=1 swap=1 deltaw=1 tasks=/mnt/liyang/xingqinghua/MCVLA/configs/smoke_tasks.json
+scripts/rl/launch_clean.sh: line 28: outputs/rl_runs/smk/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-27 10:06:17 launch smk try 1 from step 0 (base /mnt/liyang/xingqinghua/MCVLA/outputs/sft/rft1_v1)
+scripts/rl/launch_clean.sh: line 28: outputs/rl_runs/smk/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-27 10:17:07 launch smk try 2 from step 0 (base /mnt/liyang/xingqinghua/MCVLA/outputs/sft/rft1_v1)

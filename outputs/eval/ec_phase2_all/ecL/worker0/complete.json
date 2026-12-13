@@ -1,0 +1,8 @@
+{
+  "model_id": "ecL",
+  "worker": 0,
+  "episodes": 300,
+  "utc": "2026-12-11T18:46:00.047301+00:00",
+  "results_sha256": "7e21939b2e1a42621a1831d7a8016b3ef4c3d5eea26569446a8ddbe2a7a2a62d",
+  "plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88"
+}

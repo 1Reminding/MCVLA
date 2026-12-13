@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:oak_slab",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 56.5,
+ "loop_sec": 83.1,
+ "model_calls": 150,
+ "model_sec": 39.1
+}

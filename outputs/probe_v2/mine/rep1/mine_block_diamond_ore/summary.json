@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:diamond_ore",
+ "success": true,
+ "steps": 16,
+ "env_start_sec": 48.4,
+ "loop_sec": 1.5,
+ "model_calls": 4,
+ "model_sec": 0.8
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "task": "kill_entity:fox",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.8,
+  "loop_sec": 80.6,
+  "model_calls": 150,
+  "model_sec": 39.7
+ },
+ {
+  "task": "kill_entity:fox",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.0,
+  "loop_sec": 82.9,
+  "model_calls": 150,
+  "model_sec": 38.3
+ },
+ {
+  "task": "kill_entity:fox",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 66.7,
+  "loop_sec": 90.9,
+  "model_calls": 150,
+  "model_sec": 42.2
+ },
+ {
+  "task": "kill_entity:fox",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 55.0,
+  "loop_sec": 97.4,
+  "model_calls": 150,
+  "model_sec": 49.2
+ },
+ {
+  "task": "kill_entity:salmon",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.8,
+  "loop_sec": 95.2,
+  "model_calls": 150,
+  "model_sec": 39.3
+ },
+ {
+  "task": "kill_entity:salmon",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.8,
+  "loop_sec": 109.7,
+  "model_calls": 150,
+  "model_sec": 39.4
+ },
+ {
+  "task": "kill_entity:salmon",
+  "success": true,
+  "steps": 32,
+  "env_start_sec": 61.4,
+  "loop_sec": 5.2,
+  "model_calls": 8,
+  "model_sec": 2.1
+ },
+ {
+  "task": "kill_entity:salmon",
+  "success": true,
+  "steps": 34,
+  "env_start_sec": 61.1,
+  "loop_sec": 6.3,
+  "model_calls": 9,
+  "model_sec": 2.7
+ },
+ {
+  "task": "kill_entity:horse",
+  "success": true,
+  "steps": 511,
+  "env_start_sec": 57.3,
+  "loop_sec": 67.2,
+  "model_calls": 128,
+  "model_sec": 30.5
+ },
+ {
+  "task": "kill_entity:horse",
+  "success": true,
+  "steps": 362,
+  "env_start_sec": 58.8,
+  "loop_sec": 48.1,
+  "model_calls": 91,
+  "model_sec": 22.4
+ },
+ {
+  "task": "kill_entity:horse",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 54.6,
+  "loop_sec": 91.9,
+  "model_calls": 150,
+  "model_sec": 43.3
+ },
+ {
+  "task": "kill_entity:horse",
+  "success": true,
+  "steps": 187,
+  "env_start_sec": 53.1,
+  "loop_sec": 21.8,
+  "model_calls": 47,
+  "model_sec": 9.9
+ },
+ {
+  "task": "craft_item:light_blue_carpet",
+  "success": true,
+  "steps": 58,
+  "env_start_sec": 58.3,
+  "loop_sec": 7.5,
+  "model_calls": 15,
+  "model_sec": 3.2
+ },
+ {
+  "task": "craft_item:light_blue_carpet",
+  "success": true,
+  "steps": 105,
+  "env_start_sec": 56.2,
+  "loop_sec": 12.3,
+  "model_calls": 27,
+  "model_sec": 5.9
+ },
+ {
+  "task": "craft_item:light_blue_carpet",
+  "success": true,
+  "steps": 140,
+  "env_start_sec": 60.7,
+  "loop_sec": 18.4,
+  "model_calls": 35,
+  "model_sec": 7.3
+ },
+ {
+  "task": "craft_item:light_blue_carpet",
+  "success": true,
+  "steps": 89,
+  "env_start_sec": 57.8,
+  "loop_sec": 12.1,
+  "model_calls": 23,
+  "model_sec": 5.2
+ },
+ {
+  "task": "craft_item:fire_charge",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.7,
+  "loop_sec": 78.3,
+  "model_calls": 150,
+  "model_sec": 32.9
+ },
+ {
+  "task": "craft_item:fire_charge",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.7,
+  "loop_sec": 98.1,
+  "model_calls": 150,
+  "model_sec": 45.8
+ },
+ {
+  "task": "craft_item:fire_charge",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.2,
+  "loop_sec": 69.1,
+  "model_calls": 150,
+  "model_sec": 29.2
+ },
+ {
+  "task": "craft_item:fire_charge",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.6,
+  "loop_sec": 73.2,
+  "model_calls": 150,
+  "model_sec": 30.2
+ },
+ {
+  "task": "craft_item:cooked_chicken",
+  "success": true,
+  "steps": 477,
+  "env_start_sec": 54.4,
+  "loop_sec": 58.3,
+  "model_calls": 120,
+  "model_sec": 22.2
+ },
+ {
+  "task": "craft_item:cooked_chicken",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.0,
+  "loop_sec": 75.0,
+  "model_calls": 150,
+  "model_sec": 28.5
+ },
+ {
+  "task": "craft_item:cooked_chicken",
+  "success": true,
+  "steps": 333,
+  "env_start_sec": 53.2,
+  "loop_sec": 37.7,
+  "model_calls": 84,
+  "model_sec": 14.3
+ },
+ {
+  "task": "craft_item:cooked_chicken",
+  "success": true,
+  "steps": 371,
+  "env_start_sec": 50.1,
+  "loop_sec": 40.7,
+  "model_calls": 93,
+  "model_sec": 16.0
+ }
+]

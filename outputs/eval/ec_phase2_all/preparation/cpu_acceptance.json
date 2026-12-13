@@ -1,0 +1,196 @@
+{
+  "accepted": true,
+  "utc": "2026-12-07T04:16:27.055307+00:00",
+  "python_hash_seed": 0,
+  "tests": {
+    "worker_coverage": 2394,
+    "inference_streams_disjoint": true,
+    "rejected_bad_seed_plans": [
+      "reset_seed",
+      "inference_seed"
+    ],
+    "config_replay": {
+      "python_hash_seed": 0,
+      "matched_configurations": 2394,
+      "fresh_process": true
+    },
+    "prompts": [
+      {
+        "task": "craft_item:light_blue_carpet",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__light_blue_carpet_r0137_e0002_s13700411/t037.jpg",
+        "tokens": 471,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "mine_block:spruce_stairs",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/mine_block__spruce_stairs_r0137_e0038_s13700415/t021.jpg",
+        "tokens": 471,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:iron_block",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__iron_block_r0078_e0044_s7800239/t017.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:warped_fence",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__warped_fence_r0005_e0014_s500016/t071.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:brown_glazed_terracotta",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__brown_glazed_terracotta_r0146_e0000_s14600438/t040.jpg",
+        "tokens": 473,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:cut_red_sandstone_slab",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__cut_red_sandstone_slab_r0121_e0012_s12100364/t046.jpg",
+        "tokens": 473,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:emerald_block",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__emerald_block_r0050_e0049_s5000156/t013.jpg",
+        "tokens": 471,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:iron_block",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__iron_block_r0078_e0045_s7800239/t008.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:smooth_red_sandstone_stairs",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__smooth_red_sandstone_stairs_r0057_e0044_s5700176/t047.jpg",
+        "tokens": 473,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "mine_block:smoker",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/mine_block__smoker_r0146_e0061_s14600445/t013.jpg",
+        "tokens": 469,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "mine_block:wall_torch",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/mine_block__wall_torch_r0102_e0029_s10200309/t023.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:oak_button",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__oak_button_r0120_e0000_s12000360/t021.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "mine_block:coal_ore",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/mine_block__coal_ore_r0119_e0010_s11900358/t011.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:stone_bricks",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__stone_bricks_r0124_e0026_s12400375/t006.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:blue_concrete_powder",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__blue_concrete_powder_r0064_e0049_s6400198/t085.jpg",
+        "tokens": 471,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:spruce_wood",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__spruce_wood_r0137_e0051_s13700417/t015.jpg",
+        "tokens": 471,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:light_gray_stained_glass_pane",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__light_gray_stained_glass_pane_r0127_e0012_s12700382/t021.jpg",
+        "tokens": 473,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:orange_wool",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__orange_wool_r0062_e0054_s6200192/t005.jpg",
+        "tokens": 470,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:white_terracotta",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__white_terracotta_r0071_e0047_s7100218/t051.jpg",
+        "tokens": 472,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      },
+      {
+        "task": "craft_item:light_blue_glazed_terracotta",
+        "image": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames/craft_item__light_blue_glazed_terracotta_r0030_e0062_s3000097/t128.jpg",
+        "tokens": 474,
+        "image_equal": true,
+        "official_prompt_equal": true,
+        "action_equal": true
+      }
+    ],
+    "fault_handling": {
+      "reset_fault_recovered": true,
+      "step_fault_retried_from_start": true,
+      "double_error_invalid": true,
+      "invalid_observation_never_generated": true,
+      "same_reset_and_sampling_seeds": true
+    }
+  },
+  "files": {
+    "scripts/eval/ec_all.py": "8f0dcdf1e6c5afe9f66cb1b0ff0bde76e856d3fbe83ed37eb055f8d636d3823b",
+    "scripts/eval/check_ec_all.py": "ce69252c5fbe148d655b79a73d151fd3d7640d4e586867b2045eb585992cb73c",
+    "outputs/eval/ec_phase2_all/preparation/plan.json": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88"
+  },
+  "runtime_verified": false,
+  "GPU_environment_episodes": 0,
+  "remaining": "First real scheduled All trials must pass runtime protocol acceptance",
+  "disk_free_GiB": 112427.8
+}

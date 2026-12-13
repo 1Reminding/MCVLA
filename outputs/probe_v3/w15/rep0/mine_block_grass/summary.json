@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:grass",
+ "success": true,
+ "steps": 5,
+ "env_start_sec": 60.4,
+ "loop_sec": 0.9,
+ "model_calls": 2,
+ "model_sec": 0.5
+}

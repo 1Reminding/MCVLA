@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-11T18:43:16.615158-08:00",
+  "phase": "train_eor",
+  "eor_updates": 51,
+  "last_update_utc": "2026-12-12T02:38:53.486503+00:00",
+  "latest_entropy": 0.46061763167381287,
+  "controller_alive": true,
+  "train_process_alive": true,
+  "stop_marker": false,
+  "disk_free_GiB": 65702.5,
+  "ecL_complete": true
+}

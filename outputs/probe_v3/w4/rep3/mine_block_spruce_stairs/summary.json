@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:spruce_stairs",
+ "success": true,
+ "steps": 156,
+ "env_start_sec": 47.1,
+ "loop_sec": 20.6,
+ "model_calls": 39,
+ "model_sec": 9.4
+}

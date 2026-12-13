@@ -1,0 +1,36 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+{
+  "cpu_only": true,
+  "minecraft_launched": false,
+  "summon": {
+    "real_callback_with_mock_simulator": true,
+    "paired_summon_commands": [
+      "/execute as @p at @p run summon minecraft:sheep ~0.3647037264962869 ~ ~2.2691050940111133 {Age:0}"
+    ],
+    "world_seed_unchanged": true,
+    "legacy_callback_uses_independent_entropy": true,
+    "cold_and_warm_constructor_rng_consumption_neutralized": true
+  },
+  "reset": {
+    "paired_retry_preserves_effective_seed_and_config": true,
+    "legacy_retry_seed_plus_attempt_unchanged": true,
+    "requested_and_observed_signatures_separate": true,
+    "terminal_info_frame_meta_and_episode_log_equal": true
+  },
+  "inventory_callbacks": {
+    "tasks": [
+      "mine_block:oak_log",
+      "kill_entity:sheep",
+      "craft_item:crafting_table",
+      "craft_item:chest",
+      "craft_item:green_dye"
+    ],
+    "seeds_per_task": 32,
+    "paired_cases": 160,
+    "real_task_configs_and_inventory_and_summon_callbacks": true,
+    "constructor_rng_consumption_neutralized": true
+  }
+}

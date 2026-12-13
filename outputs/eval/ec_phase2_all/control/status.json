@@ -1,0 +1,40 @@
+{
+  "phase": "running",
+  "model": "ec0",
+  "utc": "2026-12-07T11:43:46.030041+00:00",
+  "children": [
+    {
+      "pid": 3142194,
+      "returncode": 0
+    },
+    {
+      "pid": 3142195,
+      "returncode": 0
+    },
+    {
+      "pid": 3142196,
+      "returncode": 0
+    },
+    {
+      "pid": 3142197,
+      "returncode": 0
+    },
+    {
+      "pid": 3142200,
+      "returncode": 0
+    },
+    {
+      "pid": 3142202,
+      "returncode": null
+    },
+    {
+      "pid": 3142205,
+      "returncode": 0
+    },
+    {
+      "pid": 3142209,
+      "returncode": 0
+    }
+  ],
+  "disk_free_GiB": 148323.765625
+}

@@ -1,0 +1,6536 @@
+[
+  {
+    "path": "outputs/sft/e4bF",
+    "disposition": "keep_first_batch_main_results",
+    "files": [
+      {
+        "path": "outputs/sft/e4bF/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796752792881564800,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796752792429564202,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796752792872564788,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796752781538549799,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796752781539549800,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796752792480564269,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796752783650552592,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/e4bF/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796752786758556702,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/e4bF/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796752789674560559,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/e4bF/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796752791448562905,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/e4bF/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796752792328564068,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796752792405564170,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/rft_args.json",
+        "bytes": 466,
+        "mtime_ns": 1796752792882564801,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/sft_preflight.json",
+        "bytes": 3164,
+        "mtime_ns": 1796749672544456046,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/sft_report.json",
+        "bytes": 637,
+        "mtime_ns": 1796752792883564802,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796752792428564201,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796752792544564354,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796752792427564199,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/train.log",
+        "bytes": 300377,
+        "mtime_ns": 1796752795943568849,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796752792330564071,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/e4bF/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796752792450564230,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599205384,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "主线结果和后续基准",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec0_s1",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec0_s1/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796323065140795506,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796323064673794941,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796323065131795495,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796323053796781786,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796323053797781787,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796323064725795004,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796323055939784378,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796323058740787765,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796323061784791447,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796323063691793754,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796323064569794816,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796323064628794887,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796323065141795507,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/sft_preflight.json",
+        "bytes": 3144,
+        "mtime_ns": 1796322419814015004,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/sft_report.json",
+        "bytes": 620,
+        "mtime_ns": 1796323065142795509,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796323064672794940,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796323064792795085,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796323064671794939,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/train.log",
+        "bytes": 74753,
+        "mtime_ns": 1796323068277799300,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796323064571794818,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s1/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796323064695794968,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598979728,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec0_s2",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec0_s2/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796338188947979226,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796338188498978605,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796338188935979209,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796338177500963393,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796338177501963394,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796338188551978678,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796338179632966342,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796338182769970681,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796338185724974768,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796338187592977352,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796338188426978505,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796338188492978596,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796338188950979230,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/sft_preflight.json",
+        "bytes": 3148,
+        "mtime_ns": 1796336866949166820,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/sft_report.json",
+        "bytes": 639,
+        "mtime_ns": 1796338188951979231,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796338188496978602,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796338188618978771,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796338188495978601,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/train.log",
+        "bytes": 137665,
+        "mtime_ns": 1796338191448982685,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796338188427978507,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s2/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796338188520978635,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599042663,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec0_s3",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec0_s3/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796354142368306902,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796354141930306315,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796354142356306886,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796354130919291557,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796354130920291558,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796354141987306391,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796354132972294308,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796354136141298556,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796354139174302621,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796354140996305063,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796354141839306193,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796354141898306272,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796354142370306905,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/sft_preflight.json",
+        "bytes": 3159,
+        "mtime_ns": 1796352134072621799,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/sft_report.json",
+        "bytes": 641,
+        "mtime_ns": 1796354142373306909,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796354141929306314,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796354142051306477,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796354141928306312,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/train.log",
+        "bytes": 200931,
+        "mtime_ns": 1796354145878311606,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796354141841306195,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s3/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796354141955306348,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599105942,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec0_s4",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec0_s4/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796370966815654576,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796370966343653970,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796370966775654524,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796370954795639145,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796370954796639146,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796370966407654052,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796370956906641855,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796370960340646263,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796370963416650212,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796370965400652759,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796370966243653841,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796370966309653926,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796370966816654577,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/sft_preflight.json",
+        "bytes": 3162,
+        "mtime_ns": 1796368370515344379,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/sft_report.json",
+        "bytes": 640,
+        "mtime_ns": 1796370966820654582,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796370966342653969,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796370966469654132,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796370966341653967,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/train.log",
+        "bytes": 251093,
+        "mtime_ns": 1796370970269659010,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796370966244653843,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s4/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796370966377654013,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599156106,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec0_s5",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec0_s5/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796388484755981780,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796388484184981083,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796388484685981695,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796388471973966180,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796388471977966185,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796388484284981205,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796388474024968684,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796388477787973276,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796388481153977384,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796388483209979893,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796388484113980996,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796388484178981076,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796388484756981781,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/sft_preflight.json",
+        "bytes": 3161,
+        "mtime_ns": 1796385619650494579,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796388484758981784,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796388484183981082,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796388484352981288,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796388484182981081,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/train.log",
+        "bytes": 277358,
+        "mtime_ns": 1796388488623986501,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796388484116981000,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s5/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796388484253981167,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599182355,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec0_s6",
+    "disposition": "keep_first_batch_main_results",
+    "files": [
+      {
+        "path": "outputs/sft/ec0_s6/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796405872774192782,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796405872266192175,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796405872764192770,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796405860755178412,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796405860756178413,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796405872318192237,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796405862951181037,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796405866063184758,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796405869320188652,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796405871157190849,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796405872002191859,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796405872260192168,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796405872775192783,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/sft_preflight.json",
+        "bytes": 3164,
+        "mtime_ns": 1796402726235554084,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796405872778192787,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796405872265192174,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796405872380192311,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796405872263192171,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/train.log",
+        "bytes": 304675,
+        "mtime_ns": 1796405876402197120,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796405872004191862,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec0_s6/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796405872288192201,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599209675,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "主线结果和后续基准",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec1_s1",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec1_s1/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796476299214911635,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796476298719910971,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796476299205911623,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796476287817896354,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796476287817896354,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796476298793911070,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796476289852899082,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796476292936903217,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796476295907907201,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796476297777909708,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796476298633910856,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796476298693910936,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796476299215911636,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/sft_preflight.json",
+        "bytes": 3144,
+        "mtime_ns": 1796475620135001113,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/sft_report.json",
+        "bytes": 636,
+        "mtime_ns": 1796476299216911638,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796476298718910970,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796476298862911163,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796476298717910969,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/train.log",
+        "bytes": 76515,
+        "mtime_ns": 1796476302199915637,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796476298635910859,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s1/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796476298762911029,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598981506,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec1_s2",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec1_s2/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796492064114185698,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796492063663185082,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796492064085185658,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796492052542169885,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796492052544169887,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796492063716185154,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796492054641172753,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796492057725176967,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796492060852181240,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796492062712183782,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796492063586184976,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796492063655185071,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796492064115185699,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/sft_preflight.json",
+        "bytes": 3148,
+        "mtime_ns": 1796490718419300455,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/sft_report.json",
+        "bytes": 638,
+        "mtime_ns": 1796492064118185703,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796492063662185080,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796492063779185240,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796492063661185079,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/train.log",
+        "bytes": 139948,
+        "mtime_ns": 1796492066683189208,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796492063588184979,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s2/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796492063685185111,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599044945,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec1_s3",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec1_s3/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796508137529745625,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796508137036744967,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796508137504745591,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796508122472725550,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796508122473725551,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796508137094745045,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796508124598728384,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796508127744732579,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796508130811736668,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796508132636739101,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796508136938744837,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796508137016744941,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796508137532745629,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/sft_preflight.json",
+        "bytes": 3160,
+        "mtime_ns": 1796506095368016005,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796508137533745630,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796508137035744966,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796508137158745130,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796508137033744963,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/train.log",
+        "bytes": 204057,
+        "mtime_ns": 1796508140047748983,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796508136939744838,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s3/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796508137064745005,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599109053,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec1_s4",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec1_s4/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796524877078863954,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796524876577863292,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796524877065863937,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796524865346848446,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796524865347848448,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796524876640863375,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796524867484851272,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796524870700855523,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796524873862859703,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796524875623862031,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796524876472863153,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796524876531863231,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796524877080863957,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/sft_preflight.json",
+        "bytes": 3162,
+        "mtime_ns": 1796522278202423445,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/sft_report.json",
+        "bytes": 611,
+        "mtime_ns": 1796524877083863961,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796524876575863289,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796524876709863466,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796524876574863288,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/train.log",
+        "bytes": 255972,
+        "mtime_ns": 1796524880415868365,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796524876474863156,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s4/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796524876607863331,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599160956,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec1_s5",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/ec1_s5/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796541577818862107,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796541577376861521,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796541577804862089,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796541566204846702,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796541566205846703,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796541577428861590,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796541568261849430,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796541571459853672,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796541574504857711,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796541576453860297,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796541577311861435,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796541577370861513,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796541577823862114,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/sft_preflight.json",
+        "bytes": 3163,
+        "mtime_ns": 1796538634868976840,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/sft_report.json",
+        "bytes": 623,
+        "mtime_ns": 1796541577823862114,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796541577374861518,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796541577494861678,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796541577374861518,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/train.log",
+        "bytes": 285597,
+        "mtime_ns": 1796541581312866743,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796541577313861438,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s5/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796541577397861549,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599190594,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec1_s6",
+    "disposition": "keep_first_batch_main_results",
+    "files": [
+      {
+        "path": "outputs/sft/ec1_s6/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796558506616853680,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796558506122853040,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796558506602853662,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796558494950838577,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796558494951838579,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796558506198853139,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796558496966841187,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796558500401845634,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796558503468849604,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796558505172851810,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796558506026852916,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796558506087852995,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796558506618853682,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/sft_preflight.json",
+        "bytes": 3165,
+        "mtime_ns": 1796555238737692778,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/sft_report.json",
+        "bytes": 634,
+        "mtime_ns": 1796558506620853685,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796558506121853039,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796558506264853224,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796558506120853038,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/train.log",
+        "bytes": 311581,
+        "mtime_ns": 1796558513235862249,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796558506028852919,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec1_s6/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796558506167853098,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599216591,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "主线结果和后续基准",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ecL_s10",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/sft/ecL_s10/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796992988693680931,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796992988260680394,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796992988682680918,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796992976936666328,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796992976937666329,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796992988311680457,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796992979182669118,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796992982459673188,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796992985340676767,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796992987206679084,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796992988047680129,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796992988254680386,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/rft_args.json",
+        "bytes": 474,
+        "mtime_ns": 1796992988703680944,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/sft_preflight.json",
+        "bytes": 3168,
+        "mtime_ns": 1796989204433976801,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/sft_report.json",
+        "bytes": 638,
+        "mtime_ns": 1796992988704680945,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796992988259680392,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796992988375680536,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796992988258680391,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/train.log",
+        "bytes": 361353,
+        "mtime_ns": 1796992992420685561,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796992988049680131,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s10/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796992988281680420,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599266373,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ecL_s7",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/sft/ecL_s7/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796941168411253287,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796941167936252703,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796941168400253274,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796941157154239442,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796941157155239443,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796941167989252769,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796941159261242034,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796941162445245950,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796941165279249435,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796941167041251602,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796941167827252569,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796941167888252644,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796941168413253290,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/sft_preflight.json",
+        "bytes": 3164,
+        "mtime_ns": 1796937760046050397,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/sft_report.json",
+        "bytes": 637,
+        "mtime_ns": 1796941168416253294,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796941167935252702,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796941168059252855,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796941167933252700,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/train.log",
+        "bytes": 326629,
+        "mtime_ns": 1796941171954257645,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796941167829252572,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s7/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796941167959252731,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599231641,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ecL_s8",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/sft/ecL_s8/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796958602527726728,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796958602036726124,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796958602517726716,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796958590791712285,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796958590792712286,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796958602102726205,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796958592888714866,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796958595993718687,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796958599103722514,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796958601070724935,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796958601929725992,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796958601999726078,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796958602529726731,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/sft_preflight.json",
+        "bytes": 3168,
+        "mtime_ns": 1796954992104271712,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796958602532726734,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796958602035726123,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796958602170726289,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796958602034726121,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/train.log",
+        "bytes": 345040,
+        "mtime_ns": 1796958606993732224,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796958601931725995,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s8/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796958602069726165,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599250044,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ecL_s9",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/sft/ecL_s9/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796975725925534303,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796975725476533756,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796975725916534292,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796975714452520325,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796975714453520327,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796975725529533821,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796975716568522903,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796975719983527064,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796975723209530994,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796975724540532616,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796975725388533649,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796975725468533746,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796975725927534306,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/sft_preflight.json",
+        "bytes": 3168,
+        "mtime_ns": 1796972077828089266,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/sft_report.json",
+        "bytes": 622,
+        "mtime_ns": 1796975725930534309,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796975725475533755,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796975725595533901,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796975725474533754,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/train.log",
+        "bytes": 353342,
+        "mtime_ns": 1796975729584538761,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796975725390533651,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ecL_s9/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796975725498533783,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599258343,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec_smoke",
+    "disposition": "smoke_not_selected_no_deletion_authorized",
+    "files": [
+      {
+        "path": "outputs/sft/ec_smoke/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796204677083662539,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796204676657661964,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796204677082662538,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796204666122647746,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796204666123647748,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796204676710662036,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796204668127650452,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796204671094654457,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796204673914658262,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796204675747660736,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796204676588661871,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796204676648661952,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796204677083662539,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/sft_preflight.json",
+        "bytes": 3074,
+        "mtime_ns": 1796204607784569014,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/sft_report.json",
+        "bytes": 609,
+        "mtime_ns": 1796204677083662539,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796204676656661963,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796204676773662121,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796204676655661962,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/train.log",
+        "bytes": 18629,
+        "mtime_ns": 1796204679350665599,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796204676589661873,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796204676679661994,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598923523,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "自检产物，保留记录；本轮不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/ec_smoke2",
+    "disposition": "smoke_not_selected_no_deletion_authorized",
+    "files": [
+      {
+        "path": "outputs/sft/ec_smoke2/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796204819992855408,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796204819563854830,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796204819991855407,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796204808916840461,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796204808917840462,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796204819614854898,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796204810960843219,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796204813859847131,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796204816809851113,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796204818684853643,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796204819504854750,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796204819559854824,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/rft_args.json",
+        "bytes": 474,
+        "mtime_ns": 1796204819993855410,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/sft_preflight.json",
+        "bytes": 3085,
+        "mtime_ns": 1796204776459796657,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/sft_report.json",
+        "bytes": 597,
+        "mtime_ns": 1796204819993855410,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796204819562854828,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796204819677854983,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796204819562854828,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/train.log",
+        "bytes": 16758,
+        "mtime_ns": 1796204822050858186,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796204819506854753,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/ec_smoke2/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796204819583854857,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598921654,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "自检产物，保留记录；本轮不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/memprobe_a",
+    "disposition": "keep_first_batch_history_endpoints",
+    "files": [
+      {
+        "path": "outputs/sft/memprobe_a/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796086033952238892,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796086033517238293,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796086033947238886,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796086022767223472,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796086022767223472,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796086033570238366,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796086024904226418,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796086028019230713,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796086031103234965,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796086032618237053,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796086033451238202,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796086033512238286,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/rft_args.json",
+        "bytes": 423,
+        "mtime_ns": 1796086033953238894,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796086033516238291,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796086033632238451,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796086033515238290,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/train.log",
+        "bytes": 170983,
+        "mtime_ns": 1796086036369242225,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796086033453238204,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_a/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796086033538238322,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599072146,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "用户确认保留的历史对照终点",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/memprobe_b",
+    "disposition": "keep_first_batch_history_endpoints",
+    "files": [
+      {
+        "path": "outputs/sft/memprobe_b/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796088509174574590,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796088508741573974,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796088509168574582,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796088492726551192,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796088492727551193,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796088508793574048,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1796088495051554499,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1796088497870558509,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1796088500923562852,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1796088502665565331,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796088508680573887,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796088508736573967,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/rft_args.json",
+        "bytes": 422,
+        "mtime_ns": 1796088509175574592,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796088508740573973,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796088508857574139,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796088508739573971,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/train.log",
+        "bytes": 171090,
+        "mtime_ns": 1796088512013578629,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796088508682573890,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/memprobe_b/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796088508762574004,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599072252,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "用户确认保留的历史对照终点",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/rft1_v1",
+    "disposition": "protect_legacy_endpoints_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/sft/rft1_v1/.gitattributes",
+        "bytes": 1570,
+        "mtime_ns": 1795402305554820446,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/README.md",
+        "bytes": 28,
+        "mtime_ns": 1795402305563238751,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1795402305079646058,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1795402305544178571,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1795402295899370679,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1795402295906131760,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1795402305140281230,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1795402298766760867,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1795402301732791643,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1795402304087834752,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1795402304968276748,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1795402304981312895,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1795402305055447927,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/rft_args.json",
+        "bytes": 291,
+        "mtime_ns": 1795402305570544463,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1795402305072537983,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1795402305227156145,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1795402305067006889,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/train.log",
+        "bytes": 128215,
+        "mtime_ns": 1795402308183466331,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/training_args.bin",
+        "bytes": 6520,
+        "mtime_ns": 1795402304990478430,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rft1_v1/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1795402305149759889,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599030752,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "旧协议 v1/r50/r5 的补测与历史审计",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/rftc",
+    "disposition": "keep_first_batch_history_endpoints",
+    "files": [
+      {
+        "path": "outputs/sft/rftc/.gitattributes",
+        "bytes": 1570,
+        "mtime_ns": 1795726142543444480,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/README.md",
+        "bytes": 28,
+        "mtime_ns": 1795726142545444482,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1795726142107443938,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1795726142536444471,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1795726131104430283,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1795726131105430285,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1795726142158444002,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1795726133375433102,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rftc/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1795726136600437104,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rftc/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1795726139549440764,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rftc/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1795726141381443037,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/rftc/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1795726142040443855,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1795726142102443932,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/rft_args.json",
+        "bytes": 298,
+        "mtime_ns": 1795726142546444483,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1795726142106443937,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1795726142222444081,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1795726142105443936,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/train.log",
+        "bytes": 108331,
+        "mtime_ns": 1795726145477448121,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/training_args.bin",
+        "bytes": 6520,
+        "mtime_ns": 1795726142041443856,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/rftc/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1795726142127443963,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599010875,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "用户确认保留的历史对照终点",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/sft/v1c",
+    "disposition": "keep_first_batch_history_endpoints",
+    "files": [
+      {
+        "path": "outputs/sft/v1c/.gitattributes",
+        "bytes": 1570,
+        "mtime_ns": 1795725080603125715,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/README.md",
+        "bytes": 28,
+        "mtime_ns": 1795725080607125720,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1795725080122125117,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1795725080598125709,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1795725068964111236,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1795725068966111239,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1795725080189125200,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/model-00001-of-00004.safetensors",
+        "bytes": 4966659944,
+        "mtime_ns": 1795725071269114104,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/v1c/model-00002-of-00004.safetensors",
+        "bytes": 4991495816,
+        "mtime_ns": 1795725074418118021,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/v1c/model-00003-of-00004.safetensors",
+        "bytes": 4932751040,
+        "mtime_ns": 1795725077403121735,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/v1c/model-00004-of-00004.safetensors",
+        "bytes": 1691924384,
+        "mtime_ns": 1795725079174123938,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/sft/v1c/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1795725080012124980,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1795725080078125062,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/rft_args.json",
+        "bytes": 290,
+        "mtime_ns": 1795725080608125722,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1795725080120125115,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1795725080257125285,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1795725080119125113,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/train.log",
+        "bytes": 109295,
+        "mtime_ns": 1795725083239128995,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/training_args.bin",
+        "bytes": 6520,
+        "mtime_ns": 1795725080014124983,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/sft/v1c/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1795725080155125158,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599011831,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "用户确认保留的历史对照终点",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/c0g/hf/step_150",
+    "disposition": "keep_first_batch_history_endpoints",
+    "files": [
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/README.md",
+        "bytes": 28,
+        "mtime_ns": 1795936166043852413,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1795936164801850755,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1795936164797850749,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1795936152426834228,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1795936152426834228,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1795936164845850814,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/model-00001-of-00004.safetensors",
+        "bytes": 4983655832,
+        "mtime_ns": 1795936154421836892,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/model-00002-of-00004.safetensors",
+        "bytes": 4673373784,
+        "mtime_ns": 1795936157498841002,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/model-00003-of-00004.safetensors",
+        "bytes": 4865469544,
+        "mtime_ns": 1795936160628845182,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/model-00004-of-00004.safetensors",
+        "bytes": 2060332048,
+        "mtime_ns": 1795936162562847764,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1795936163453848955,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1795936164384850198,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1795936164800850753,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1795936164906850895,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1795936164799850752,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c0g/hf/step_150/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1795936164818850777,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894133,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "用户确认保留的历史对照终点",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/c2g/hf/step_150",
+    "disposition": "keep_first_batch_history_endpoints",
+    "files": [
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/README.md",
+        "bytes": 28,
+        "mtime_ns": 1795839428602646595,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1795839427445645079,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1795839427441645074,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1795839415047628831,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1795839415047628831,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1795839427489645136,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/model-00001-of-00004.safetensors",
+        "bytes": 4511621776,
+        "mtime_ns": 1795839416945631318,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/model-00002-of-00004.safetensors",
+        "bytes": 4930928216,
+        "mtime_ns": 1795839420060635401,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/model-00003-of-00004.safetensors",
+        "bytes": 4890215944,
+        "mtime_ns": 1795839423195639509,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/model-00004-of-00004.safetensors",
+        "bytes": 2250065192,
+        "mtime_ns": 1795839425246642197,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1795839426064643269,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1795839427017644518,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1795839427444645078,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1795839427552645219,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1795839427443645076,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2g/hf/step_150/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1795839427463645102,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894053,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "用户确认保留的历史对照终点",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/c2gb/hf/step_150",
+    "disposition": "keep_first_batch_history_endpoints",
+    "files": [
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796033773130633096,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796033771894631339,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796033771890631333,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796033756830609929,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796033756831609930,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796033771938631401,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/model-00001-of-00004.safetensors",
+        "bytes": 4996035608,
+        "mtime_ns": 1796033758954612948,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/model-00002-of-00004.safetensors",
+        "bytes": 4952129616,
+        "mtime_ns": 1796033762094617411,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/model-00003-of-00004.safetensors",
+        "bytes": 4870342664,
+        "mtime_ns": 1796033765157621764,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/model-00004-of-00004.safetensors",
+        "bytes": 1764323296,
+        "mtime_ns": 1796033766997624379,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796033770486629338,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796033771465630729,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796033771893631337,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796033772001631491,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796033771892631336,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/hf/step_150/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796033771912631364,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894109,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "用户确认保留的历史对照终点",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/e4/hf/step_150",
+    "disposition": "keep_first_batch_main_results",
+    "files": [
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796308158288107368,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796308157184105973,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796308157180105968,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796308145119090722,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796308145120090723,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796308157225106024,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796308147043093154,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796308150103097022,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796308153055100754,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796308154885103067,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796308155780104198,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796308156776105457,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796308157183105971,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796308157286106102,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796308157182105970,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4/hf/step_150/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796308157199105992,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894109,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "主线结果和后续基准",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/e4L/hf/step_172",
+    "disposition": "keep_first_batch_main_results",
+    "files": [
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796873652933462749,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796873651747461224,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796873651743461219,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796873639444445486,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796873639444445486,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796873651791461281,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796873641782448462,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796873645323452969,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796873647726456053,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796873649542458389,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796873650402459494,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796873651325460681,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796873651746461223,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796873651857461366,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796873651746461223,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_172/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796873651765461247,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894109,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "主线结果和后续基准",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/e4L/hf/step_250",
+    "disposition": "keep_first_batch_main_results",
+    "files": [
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796886916681342129,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796886915547340694,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796886915543340689,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796886903510325461,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796886903511325463,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796886915590340749,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796886905305327733,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796886908530331814,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796886911541335625,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796886913358337924,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796886914220339015,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796886915130340166,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796886915546340693,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796886915652340827,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796886915545340692,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4L/hf/step_250/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796886915564340716,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894109,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "主线结果和后续基准",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/e4b/hf/step_150",
+    "disposition": "keep_first_batch_main_results",
+    "files": [
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796749220430861619,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796749219195859995,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796749219190859988,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796749195200828432,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796749195201828434,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796749219239860053,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796749197272831158,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796749200245835068,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796749214677854052,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796749216548856513,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796749217434857678,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796749218779859447,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796749219193859992,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796749219303860137,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796749219193859992,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/e4b/hf/step_150/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796749219211860016,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894109,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "主线结果和后续基准",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec0s1/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796322239076796379,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796322237985795059,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796322237979795052,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796322226229780835,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796322226230780836,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796322238031795114,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796322228122783126,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796322231046786663,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796322233982790216,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796322235875792506,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796322236634793424,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796322237566794552,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796322237981795054,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796322238093795189,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796322237981795054,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796322238004795082,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894109,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec0s2/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796336554967746437,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796336553911745019,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796336553906745012,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796336542616729846,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796336542617729847,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796336553955745078,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796336544453732313,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796336547417736295,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796336550195740026,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796336551961742399,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796336552589743242,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796336553505744473,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796336555038746533,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/sft_preflight.json",
+        "bytes": 3144,
+        "mtime_ns": 1796336555049746548,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/sft_report.json",
+        "bytes": 620,
+        "mtime_ns": 1796336555060746563,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796336553909745016,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796336554016745160,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796336553908745014,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/train.log",
+        "bytes": 74753,
+        "mtime_ns": 1796336555086746597,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796336555099746615,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796336553928745041,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598979728,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec0s3/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796351728969080441,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796351727857078956,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796351727853078950,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796351715940063030,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796351715940063030,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796351727901079014,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796351717843065573,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796351720733069435,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796351723807073543,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796351725652076009,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796351726504077147,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796351727446078406,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796351729052080552,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/sft_preflight.json",
+        "bytes": 3148,
+        "mtime_ns": 1796351729067080572,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/sft_report.json",
+        "bytes": 639,
+        "mtime_ns": 1796351729080080590,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796351727856078954,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796351727963079097,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796351727855078953,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/train.log",
+        "bytes": 137665,
+        "mtime_ns": 1796351729111080631,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796351729122080646,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796351727874078978,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599042663,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec0s4/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796367812945648133,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796367811719646555,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796367811715646550,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796367799226630476,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796367799227630478,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796367811763646612,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796367801344633202,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796367804478637236,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796367807575641222,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796367809432643612,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796367810278644700,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796367811309646027,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796367813023648233,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/sft_preflight.json",
+        "bytes": 3159,
+        "mtime_ns": 1796367813036648250,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/sft_report.json",
+        "bytes": 641,
+        "mtime_ns": 1796367813050648268,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796367811718646554,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796367811830646698,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796367811717646552,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/train.log",
+        "bytes": 200931,
+        "mtime_ns": 1796367813080648307,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796367813095648326,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796367811737646578,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599105942,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec0s5/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796384769347417113,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796384768198415651,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796384768193415645,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796384755043398914,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796384755043398914,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796384768242415707,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796384757170401620,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796384760304405608,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796384763377409517,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796384765634412389,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796384766631413658,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796384767780415119,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796384769444417237,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/sft_preflight.json",
+        "bytes": 3162,
+        "mtime_ns": 1796384769458417254,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/sft_report.json",
+        "bytes": 640,
+        "mtime_ns": 1796384769470417270,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796384768196415649,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796384768305415787,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796384768195415648,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/train.log",
+        "bytes": 251093,
+        "mtime_ns": 1796384769544417364,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796384769565417391,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796384768216415674,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599156106,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec0s6/hf/step_25",
+    "disposition": "keep_first_batch_pre_final_SFT",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796401922095591330,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796401920886589855,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796401920881589849,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796401908762575071,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796401908763575072,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796401920927589905,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796401910676577405,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796401913806581222,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796401916778584846,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796401918618587090,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796401919464588121,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796401920471589349,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796401922186591441,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/sft_preflight.json",
+        "bytes": 3161,
+        "mtime_ns": 1796401922201591459,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796401922216591477,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796401920884589853,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796401920989589981,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796401920884589853,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/train.log",
+        "bytes": 277358,
+        "mtime_ns": 1796401922249591517,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796401922264591536,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796401920901589874,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599182355,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "最终一次 SFT 的实际输入，补做巩固无需重跑 RL",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec1s1/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796475473707804781,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796475472616803318,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796475472612803313,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796475460682787317,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796475460682787317,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796475472659803376,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796475462593789879,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796475465623793942,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796475468667798023,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796475470504800486,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796475471265801506,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796475472196802755,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796475472615803317,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796475472720803458,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796475472615803317,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796475472632803340,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894109,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec1s2/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796490374773827095,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796490373474825306,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796490373470825300,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796490360612807589,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796490360612807589,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796490373520825369,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796490362687810447,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796490365936814922,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796490369092819270,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796490371138822088,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796490371985823255,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796490373035824701,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796490374880827242,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/sft_preflight.json",
+        "bytes": 3144,
+        "mtime_ns": 1796490374891827258,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/sft_report.json",
+        "bytes": 636,
+        "mtime_ns": 1796490374906827278,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796490373473825304,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796490373587825461,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796490373473825304,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/train.log",
+        "bytes": 76515,
+        "mtime_ns": 1796490374937827321,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796490374952827342,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796490373492825331,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598981506,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec1s3/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796505792226610930,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796505790850609091,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796505790846609086,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796505766376576387,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796505766376576387,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796505790897609154,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796505768271578920,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796505771216582855,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796505774157586785,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796505788638606135,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796505789476607255,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796505790439608542,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796505792301611030,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/sft_preflight.json",
+        "bytes": 3148,
+        "mtime_ns": 1796505792314611047,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/sft_report.json",
+        "bytes": 638,
+        "mtime_ns": 1796505792328611066,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796505790849609090,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796505790959609237,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796505790848609088,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/train.log",
+        "bytes": 139948,
+        "mtime_ns": 1796505792358611106,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796505792371611123,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796505790871609119,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599044945,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec1s4/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796521869222881087,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796521868113879617,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796521868109879612,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796521856141863752,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796521856141863752,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796521868158879677,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796521858067866304,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796521861003870195,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796521864036874214,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796521865875876651,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796521866727877780,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796521867687879053,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796521869290881177,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/sft_preflight.json",
+        "bytes": 3160,
+        "mtime_ns": 1796521869302881193,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796521869314881209,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796521868112879616,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796521868222879762,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796521868111879615,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/train.log",
+        "bytes": 204057,
+        "mtime_ns": 1796521869340881243,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796521869352881259,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796521868131879641,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599109053,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec1s5/hf/step_25",
+    "disposition": "protect_stage_series_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796538139987327656,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796538138795326092,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796538138791326087,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796538126778310323,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796538126779310325,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796538138840326151,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796538128929313146,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796538131513316537,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796538134906320989,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796538136659323289,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796538137408324272,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796538138366325529,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796538140072327768,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/sft_preflight.json",
+        "bytes": 3162,
+        "mtime_ns": 1796538140087327788,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/sft_report.json",
+        "bytes": 611,
+        "mtime_ns": 1796538140101327806,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796538138794326091,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796538138902326233,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796538138793326090,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/train.log",
+        "bytes": 255972,
+        "mtime_ns": 1796538140137327853,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796538140153327874,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796538138813326116,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599160956,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "阶段曲线、巩固前后比较；等待容量后安排扩展上传",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ec1s6/hf/step_25",
+    "disposition": "keep_first_batch_pre_final_SFT",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796554765759088423,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796554764643086981,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796554764638086975,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796554752645071478,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796554752645071478,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796554764685087035,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796554754607074013,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796554757571077843,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796554760496081622,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796554762437084130,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796554763294085238,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796554764228086445,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796554765828088512,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/sft_preflight.json",
+        "bytes": 3163,
+        "mtime_ns": 1796554765839088526,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/sft_report.json",
+        "bytes": 623,
+        "mtime_ns": 1796554765851088542,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796554764641086978,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796554764745087113,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796554764641086978,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/train.log",
+        "bytes": 285597,
+        "mtime_ns": 1796554765877088575,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796554765890088592,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796554764659087002,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599190594,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "最终一次 SFT 的实际输入，补做巩固无需重跑 RL",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ecLs10/hf/step_25",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796988369040949963,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796988367976948657,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796988367971948651,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796988356261934279,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796988356262934280,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796988368017948707,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796988358192936649,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796988361066940176,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796988363990943765,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796988365797945983,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796988366630947005,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796988367563948150,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796988369115950055,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/sft_preflight.json",
+        "bytes": 3168,
+        "mtime_ns": 1796988369129950072,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/sft_report.json",
+        "bytes": 622,
+        "mtime_ns": 1796988369140950086,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796988367974948654,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796988368078948782,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796988367974948654,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/train.log",
+        "bytes": 353342,
+        "mtime_ns": 1796988369172950125,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796988369186950142,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs10/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796988367991948675,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599258343,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ecLs7/hf/step_25",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796937032739154067,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796937031659152736,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796937031654152730,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796937019922138272,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796937019922138272,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796937031701152787,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796937021773140553,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796937024659144109,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796937027592147724,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796937029444150006,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796937030298151058,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796937031238152217,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796937032816154162,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/sft_preflight.json",
+        "bytes": 3164,
+        "mtime_ns": 1796937032829154178,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796937032841154192,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796937031657152733,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796937031763152864,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796937031656152732,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/train.log",
+        "bytes": 304675,
+        "mtime_ns": 1796937032878154238,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796937032892154255,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs7/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796937031674152754,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599209675,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ecLs8/hf/step_25",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796954224199324414,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796954222965322893,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796954222961322888,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796954210788307884,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796954210788307884,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796954223010322949,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796954212985310592,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796954215978314281,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796954218862317836,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796954220669320063,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796954221556321156,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796954222543322373,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796954224280324514,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/sft_preflight.json",
+        "bytes": 3164,
+        "mtime_ns": 1796954224294324531,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/sft_report.json",
+        "bytes": 637,
+        "mtime_ns": 1796954224306324546,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796954222964322892,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796954223074323028,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796954222963322891,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/train.log",
+        "bytes": 326629,
+        "mtime_ns": 1796954224335324582,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796954224347324597,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs8/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796954222982322914,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599231641,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/ecLs9/hf/step_25",
+    "disposition": "protect_defer_new_queue_models",
+    "files": [
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796971275565114022,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796971274387112592,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796971274383112587,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1796971261971097520,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1796971261971097520,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796971274433112648,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/model-00001-of-00004.safetensors",
+        "bytes": 4980094776,
+        "mtime_ns": 1796971263991099972,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/model-00002-of-00004.safetensors",
+        "bytes": 4920475968,
+        "mtime_ns": 1796971267076103717,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/model-00003-of-00004.safetensors",
+        "bytes": 4946821696,
+        "mtime_ns": 1796971270088107373,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/model-00004-of-00004.safetensors",
+        "bytes": 1735438744,
+        "mtime_ns": 1796971271969109657,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796971272879110761,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796971273947112058,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/rft_args.json",
+        "bytes": 471,
+        "mtime_ns": 1796971275635114107,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/sft_preflight.json",
+        "bytes": 3168,
+        "mtime_ns": 1796971275646114120,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/sft_report.json",
+        "bytes": 625,
+        "mtime_ns": 1796971275658114135,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796971274386112591,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796971274496112724,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796971274385112589,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/train.log",
+        "bytes": 345040,
+        "mtime_ns": 1796971275685114168,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/training_args.bin",
+        "bytes": 6584,
+        "mtime_ns": 1796971275697114182,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/ecLs9/hf/step_25/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796971274406112615,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599250044,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "当前 ecL/eor 队列产物，按要求后补，不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/esmk1/hf/step_1",
+    "disposition": "smoke_not_selected_no_deletion_authorized",
+    "files": [
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/README.md",
+        "bytes": 28,
+        "mtime_ns": 1796204539320476616,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1796204538049474900,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1796204538045474895,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/config.json",
+        "bytes": 1343,
+        "mtime_ns": 1796204525795458363,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/generation_config.json",
+        "bytes": 215,
+        "mtime_ns": 1796204525796458364,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1796204538093474960,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/model-00001-of-00004.safetensors",
+        "bytes": 4988851296,
+        "mtime_ns": 1796204527677460902,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/model-00002-of-00004.safetensors",
+        "bytes": 4826142488,
+        "mtime_ns": 1796204530383464554,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/model-00003-of-00004.safetensors",
+        "bytes": 4951650024,
+        "mtime_ns": 1796204533400468626,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/model-00004-of-00004.safetensors",
+        "bytes": 1816187368,
+        "mtime_ns": 1796204535777471834,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1796204536692473069,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1796204537624474327,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1796204538048474899,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1796204538156475045,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1796204538047474898,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/esmk1/hf/step_1/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1796204538066474923,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16598894101,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "自检产物，保留记录；本轮不删除",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/rl5_v1/hf/step_150",
+    "disposition": "protect_legacy_endpoints_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/README.md",
+        "bytes": 28,
+        "mtime_ns": 1795499341628808526,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1795499340416680723,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1795499340395126798,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1795499330749557688,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1795499330755626952,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1795499340467586015,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/model-00001-of-00004.safetensors",
+        "bytes": 4885899400,
+        "mtime_ns": 1795499333103766903,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/model-00002-of-00004.safetensors",
+        "bytes": 4996918760,
+        "mtime_ns": 1795499335602663035,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/model-00003-of-00004.safetensors",
+        "bytes": 4953368464,
+        "mtime_ns": 1795499338040553920,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/model-00004-of-00004.safetensors",
+        "bytes": 1746644472,
+        "mtime_ns": 1795499338951233909,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1795499338970352770,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1795499339906544394,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/rft_args.json",
+        "bytes": 291,
+        "mtime_ns": 1795499341685637706,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1795499340408606813,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1795499340553604419,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1795499340401011724,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/train.log",
+        "bytes": 128215,
+        "mtime_ns": 1795499341712307066,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/training_args.bin",
+        "bytes": 6520,
+        "mtime_ns": 1795499341726654792,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_150/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1795499340475059621,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599029094,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "旧协议 v1/r50/r5 的补测与历史审计",
+    "delete_allowed": false
+  },
+  {
+    "path": "outputs/rl_runs/rl5_v1/hf/step_50",
+    "disposition": "protect_legacy_endpoints_capacity_extension",
+    "files": [
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/README.md",
+        "bytes": 28,
+        "mtime_ns": 1795523181633307805,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/added_tokens.json",
+        "bytes": 11017,
+        "mtime_ns": 1795523180420733544,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/chat_template.json",
+        "bytes": 1049,
+        "mtime_ns": 1795523180380420078,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/config.json",
+        "bytes": 1344,
+        "mtime_ns": 1795523170862448589,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/generation_config.json",
+        "bytes": 261,
+        "mtime_ns": 1795523170867678383,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/merges.txt",
+        "bytes": 1671853,
+        "mtime_ns": 1795523180471208419,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/model-00001-of-00004.safetensors",
+        "bytes": 4987639032,
+        "mtime_ns": 1795523173338403170,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/model-00002-of-00004.safetensors",
+        "bytes": 4992041784,
+        "mtime_ns": 1795523175706089675,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/model-00003-of-00004.safetensors",
+        "bytes": 4892449888,
+        "mtime_ns": 1795523177975613638,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/model-00004-of-00004.safetensors",
+        "bytes": 1710700480,
+        "mtime_ns": 1795523178885464843,
+        "mode": "0o600"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/model.safetensors.index.json",
+        "bytes": 56470,
+        "mtime_ns": 1795523178896112065,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/preprocessor_config.json",
+        "bytes": 570,
+        "mtime_ns": 1795523179864384758,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/rft_args.json",
+        "bytes": 291,
+        "mtime_ns": 1795523181697087429,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/special_tokens_map.json",
+        "bytes": 9448,
+        "mtime_ns": 1795523180410234210,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/tokenizer.json",
+        "bytes": 11471909,
+        "mtime_ns": 1795523180565367833,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/tokenizer_config.json",
+        "bytes": 62190,
+        "mtime_ns": 1795523180395009284,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/train.log",
+        "bytes": 128215,
+        "mtime_ns": 1795523181724736164,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/training_args.bin",
+        "bytes": 6520,
+        "mtime_ns": 1795523181742596538,
+        "mode": "0o644"
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/hf/step_50/vocab.json",
+        "bytes": 2776833,
+        "mtime_ns": 1795523180487610562,
+        "mode": "0o644"
+      }
+    ],
+    "bytes": 16599029182,
+    "shard_count": 4,
+    "header_errors": [],
+    "validation": "headers/index/size only; payload SHA256 and load test pending",
+    "reason": "旧协议 v1/r50/r5 的补测与历史审计",
+    "delete_allowed": false
+  }
+]

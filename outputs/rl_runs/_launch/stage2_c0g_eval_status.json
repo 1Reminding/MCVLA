@@ -1,0 +1,255 @@
+{
+  "observed_utc": "2026-11-29T07:30:58.345686+00:00",
+  "phase": "stage2_c0g_independent_evaluation",
+  "c0g_eval_progress": [
+    {
+      "tag": "atlas_c0g",
+      "episodes": 128,
+      "expected_episodes": 960,
+      "complete_chunks": 2,
+      "total_chunks": 15,
+      "active_chunks": [
+        2,
+        3
+      ],
+      "early_failed": []
+    },
+    {
+      "tag": "r4probe2_c0g",
+      "episodes": 0,
+      "expected_episodes": 472,
+      "complete_chunks": 0,
+      "total_chunks": 8,
+      "active_chunks": [],
+      "early_failed": []
+    },
+    {
+      "tag": "etr_c0g",
+      "episodes": 0,
+      "expected_episodes": 960,
+      "complete_chunks": 0,
+      "total_chunks": 15,
+      "active_chunks": [],
+      "early_failed": []
+    }
+  ],
+  "eval_issues": [],
+  "c0g_final_health": {
+    "state": "trained",
+    "checkpoint_step": 150,
+    "latest_training_rollout": {
+      "episodes": 64,
+      "success_rate": 0.59375,
+      "hinted_episodes": 0,
+      "complete_groups": 8,
+      "all_failed_groups": 0,
+      "all_successful_groups": 2
+    },
+    "validation_change_from_initial_pp": 12.5,
+    "latest_validation_short_failures": [],
+    "early_failed_episode_counts": {
+      "val": 3
+    },
+    "environment_step_error_count": 3,
+    "warnings": [],
+    "metrics": {
+      "step": 150.0,
+      "val/success_rate": 0.672,
+      "episode/success_rate": 0.594,
+      "actor/entropy_loss": 0.602,
+      "actor/grad_norm": 2.276,
+      "timing_s/step": 873.74
+    },
+    "validations": [
+      {
+        "step": 0,
+        "success_rate": 0.547
+      },
+      {
+        "step": 25,
+        "success_rate": 0.5
+      },
+      {
+        "step": 50,
+        "success_rate": 0.484
+      },
+      {
+        "step": 75,
+        "success_rate": 0.609
+      },
+      {
+        "step": 100,
+        "success_rate": 0.609
+      },
+      {
+        "step": 125,
+        "success_rate": 0.609
+      },
+      {
+        "step": 150,
+        "success_rate": 0.672
+      }
+    ],
+    "recent_entropies": [
+      0.583,
+      0.586,
+      0.602
+    ],
+    "episodes": {
+      "val": 448,
+      "train": 9600
+    },
+    "cumulative_success_rates": {
+      "train": 0.63375,
+      "val": 0.5758928571428571
+    },
+    "latest_episode_round": 149,
+    "last_metric_observed_utc": "2026-11-29T07:30:58.210659+00:00",
+    "train_log_age_seconds": 1399,
+    "traceback_last_observed_utc": "2026-11-29T07:30:57.766680+00:00",
+    "alerts": []
+  },
+  "c2g_results": {
+    "unseen": {
+      "expected_tasks": 137,
+      "expected_episodes": 1096,
+      "observed_tasks": 137,
+      "observed_episodes": 1096,
+      "complete": true,
+      "baseline_episodes": 1096,
+      "wins": {
+        "grow": 655.0,
+        "c2g": 711.0
+      },
+      "comparison": {
+        "families": {
+          "craft3x3": {
+            "a": 0.725,
+            "b": 0.7583333333333333,
+            "ci95": [
+              -0.011111111111111112,
+              0.08611111111111111
+            ]
+          },
+          "craft2x2": {
+            "a": 0.655,
+            "b": 0.71,
+            "ci95": [
+              0.005,
+              0.115
+            ]
+          },
+          "mine": {
+            "a": 0.6458333333333334,
+            "b": 0.6833333333333333,
+            "ci95": [
+              0.0,
+              0.08333333333333333
+            ]
+          },
+          "kill": {
+            "a": 0.43125,
+            "b": 0.4625,
+            "ci95": [
+              0.0,
+              0.06875
+            ]
+          },
+          "smelt": {
+            "a": 0.2867647058823529,
+            "b": 0.4264705882352941,
+            "ci95": [
+              0.058823529411764705,
+              0.22794117647058823
+            ]
+          },
+          "all": {
+            "a": 0.5976277372262774,
+            "b": 0.6487226277372263,
+            "ci95": [
+              0.02737226277372263,
+              0.07664233576642336
+            ]
+          }
+        },
+        "weighted": [
+          0.6565983893557423,
+          0.7002096540370534
+        ]
+      }
+    },
+    "trained": {
+      "expected_tasks": 138,
+      "expected_episodes": 1104,
+      "observed_tasks": 138,
+      "observed_episodes": 1104,
+      "complete": true,
+      "baseline_episodes": 1104,
+      "wins": {
+        "grow": 658.0,
+        "c2g": 689.0
+      },
+      "comparison": {
+        "families": {
+          "craft3x3": {
+            "a": 0.7083333333333334,
+            "b": 0.7333333333333333,
+            "ci95": [
+              -0.019444444444444445,
+              0.06944444444444445
+            ]
+          },
+          "craft2x2": {
+            "a": 0.665,
+            "b": 0.69,
+            "ci95": [
+              -0.02,
+              0.08
+            ]
+          },
+          "mine": {
+            "a": 0.4791666666666667,
+            "b": 0.5083333333333333,
+            "ci95": [
+              -0.004166666666666667,
+              0.06666666666666667
+            ]
+          },
+          "kill": {
+            "a": 0.575,
+            "b": 0.5875,
+            "ci95": [
+              -0.06875,
+              0.09375
+            ]
+          },
+          "smelt": {
+            "a": 0.4375,
+            "b": 0.4930555555555556,
+            "ci95": [
+              -0.013888888888888888,
+              0.13194444444444445
+            ]
+          },
+          "all": {
+            "a": 0.5960144927536232,
+            "b": 0.6240942028985508,
+            "ci95": [
+              0.004528985507246377,
+              0.051630434782608696
+            ]
+          }
+        },
+        "weighted": [
+          0.6344465329991646,
+          0.6608180172653857
+        ]
+      }
+    }
+  },
+  "remaining_training_arms": [
+    "c2gb",
+    "c0gb",
+    "c2v"
+  ]
+}

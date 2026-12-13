@@ -1,0 +1,30 @@
+Got device mesh tensor([0, 1, 2, 3, 4, 5, 6, 7], dtype=torch.int32), mesh_dim_names ('fsdp',)
+Processing model shards with 8 (8,) in total
+Loading 8 FSDP shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading 8 FSDP shards:  12%|█▎        | 1/8 [00:01<00:07,  1.11s/it]Loading 8 FSDP shards:  25%|██▌       | 2/8 [00:03<00:10,  1.80s/it]Loading 8 FSDP shards:  38%|███▊      | 3/8 [00:03<00:05,  1.16s/it]Loading 8 FSDP shards: 100%|██████████| 8/8 [00:03<00:00,  2.07it/s]
+[2026-12-06 18:59:09,444] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-12-06 18:59:09,448] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+Saving model to outputs/rl_runs/ec1s6/hf/step_25
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Saving processor to outputs/rl_runs/ec1s6/hf/step_25
+Saving tokenizer to outputs/rl_runs/ec1s6/hf/step_25
+README.md
+added_tokens.json
+chat_template.json
+config.json
+generation_config.json
+merges.txt
+model-00001-of-00004.safetensors
+model-00002-of-00004.safetensors
+model-00003-of-00004.safetensors
+model-00004-of-00004.safetensors
+model.safetensors.index.json
+preprocessor_config.json
+rft_args.json
+sft_preflight.json
+sft_report.json
+special_tokens_map.json
+tokenizer.json
+tokenizer_config.json
+train.log
+training_args.bin
+vocab.json

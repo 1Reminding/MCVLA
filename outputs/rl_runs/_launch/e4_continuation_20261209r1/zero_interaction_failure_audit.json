@@ -1,0 +1,10 @@
+{
+  "reason": "Setup hook imported CUDA before Ray actor GPU assignment, NCCL duplicate GPU rejected model initialization",
+  "training_interactions": 0,
+  "diagnostic_interactions": 0,
+  "restore_rank_records": 0,
+  "controller_exited": true,
+  "preserved_artifacts": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r1/failed_preflight_e4L",
+  "next_audit": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r2",
+  "allocated_GPU_hours": 0.33387955802441055
+}

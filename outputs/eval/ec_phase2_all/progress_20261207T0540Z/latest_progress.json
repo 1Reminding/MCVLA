@@ -1,0 +1,17 @@
+{
+  "client_time": "2026-12-06T21:43:39.149541-08:00",
+  "completed": 1160,
+  "planned_GROW": 2394,
+  "percentage_GROW": 48.45446950710109,
+  "by_group": {
+    "collection": 459,
+    "gui": 554,
+    "combat": 147
+  },
+  "invalid": 1,
+  "retries": 1,
+  "disk_TiB": 117.93086242675781,
+  "all_workers_alive": true,
+  "queue_model": "GROW",
+  "e4_and_ec0": "not_started"
+}

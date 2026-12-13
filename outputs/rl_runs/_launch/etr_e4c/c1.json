@@ -1,0 +1,10 @@
+[
+"craft_item:beacon",
+"craft_item:dispenser",
+"craft_item:painting",
+"craft_item:chiseled_polished_blackstone",
+"craft_item:polished_basalt",
+"mine_block:diamond_ore",
+"mine_block:smooth_stone",
+"kill_entity:husk"
+]

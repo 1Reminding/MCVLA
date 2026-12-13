@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:oxeye_daisy",
+ "success": true,
+ "steps": 37,
+ "env_start_sec": 56.4,
+ "loop_sec": 5.4,
+ "model_calls": 10,
+ "model_sec": 2.3
+}

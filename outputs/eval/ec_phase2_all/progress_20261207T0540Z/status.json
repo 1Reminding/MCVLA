@@ -1,0 +1,271 @@
+{
+  "utc": "2026-12-07T05:39:36.908399+00:00",
+  "client_time": "2026-12-06T21:39:36.908974-08:00",
+  "completed": 1096,
+  "planned": 2394,
+  "wins": 647,
+  "invalid": 1,
+  "retries": 1,
+  "initializations_checked": 1145,
+  "infra_events": [
+    {
+      "split": "val",
+      "env_id": 1,
+      "seed": 1200000160,
+      "task": "mine_block:brewing_stand",
+      "attempt": 0,
+      "steps": 255,
+      "turns": 64,
+      "eval_retry_count": 0,
+      "final": false,
+      "time": 1796618203.5519903,
+      "task_name": "mine_block:brewing_stand",
+      "task_description": "mine block brewing stand",
+      "task_text_plain": "mine block brewing stand",
+      "step_count": 255,
+      "won": false,
+      "is_action_valid": true,
+      "family": "mine",
+      "hinted": false,
+      "paired_init": true,
+      "initial_signature_version": 1,
+      "reset_attempt": 0,
+      "effective_reset_seed": 1200000160,
+      "callback_rng_seed": 1200000160,
+      "task_config_sha256": "d7afa3e6eea0c4bb435e1c7dfaf56409670f2ed1efcac15e07821235f4387972",
+      "initial_state_sha256": "d9113fa5e06d71217def10a97f40ff90b859816cd972f12509cf32fdf8a1c140",
+      "terminal_protocol_version": 2,
+      "terminal_reason": "infra_error",
+      "last_health": 20.0,
+      "environment_terminated": false,
+      "environment_truncated": false,
+      "initial_deaths": 0.0,
+      "last_deaths": 0.0,
+      "done_on_death_enabled": false,
+      "infra_policy": "exclude_group",
+      "infra_error": true,
+      "steps_lower_bound": true,
+      "round": 0,
+      "train_seq": null,
+      "eval_attempt": 0,
+      "eval_invalid": false,
+      "invalid_observation": false,
+      "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+      "error_kind": "environment_exception",
+      "original_error": "TypeError('Cannot convert np.dtype into a dtype.')",
+      "worker_rebuilt": true,
+      "worker_respawns": 1,
+      "error_traceback": "Traceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/env/_multiagent.py\", line 331, in step\n    obs = comms.recv_message(instance.client_socket)\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/env/comms.py\", line 63, in recv_message\n    lengthbuf = recvall(sock, 4)\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/env/comms.py\", line 73, in recvall\n    newbuf = sock.recv(count)\nTimeoutError: timed out\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 339, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 340, in <listcomp>\n    (k, v.sample(bs)) for k, v in self.spaces.items()\nTypeError: Text.sample() takes 1 positional argument but 2 were given\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 339, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 340, in <listcomp>\n    (k, v.sample(bs)) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 343, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 344, in <listcomp>\n    (k, v.sample()) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 497, in sample\n    return np.array(np.reshape(strings, self.shape), np.dtype)\nTypeError: Cannot convert np.dtype into a dtype.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 339, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 340, in <listcomp>\n    (k, v.sample(bs)) for k, v in self.spaces.items()\nTypeError: Text.sample() takes 1 positional argument but 2 were given\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 339, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 340, in <listcomp>\n    (k, v.sample(bs)) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 343, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 344, in <listcomp>\n    (k, v.sample()) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 343, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 344, in <listcomp>\n    (k, v.sample()) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 497, in sample\n    return np.array(np.reshape(strings, self.shape), np.dtype)\nTypeError: Cannot convert np.dtype into a dtype.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 339, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 340, in <listcomp>\n    (k, v.sample(bs)) for k, v in self.spaces.items()\nTypeError: Text.sample() takes 1 positional argument but 2 were given\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 339, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 340, in <listcomp>\n    (k, v.sample(bs)) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 343, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 344, in <listcomp>\n    (k, v.sample()) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 497, in sample\n    return np.array(np.reshape(strings, self.shape), np.dtype)\nTypeError: Cannot convert np.dtype into a dtype.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 339, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 340, in <listcomp>\n    (k, v.sample(bs)) for k, v in self.spaces.items()\nTypeError: Text.sample() takes 1 positional argument but 2 were given\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/grow_env.py\", line 423, in step\n    obs, reward, terminated, truncated, info = self.env.step(a)\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/entry.py\", line 199, in step\n    obs, reward, done, info = self.env.step(action.copy())\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/env/_singleagent.py\", line 31, in step\n    obs, rew, done, info = super().step(multi_agent_action)\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/env/_multiagent.py\", line 372, in step\n    {agent: self.observation_space.sample() for agent in actions},\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/env/_multiagent.py\", line 372, in <dictcomp>\n    {agent: self.observation_space.sample() for agent in actions},\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 343, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 344, in <listcomp>\n    (k, v.sample()) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 343, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 344, in <listcomp>\n    (k, v.sample()) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 343, in sample\n    return OrderedDict([\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 344, in <listcomp>\n    (k, v.sample()) for k, v in self.spaces.items()\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/minestudio/simulator/minerl/herobraine/hero/spaces.py\", line 497, in sample\n    return np.array(np.reshape(strings, self.shape), np.dtype)\nTypeError: Cannot convert np.dtype into a dtype.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/grow_env.py\", line 607, in _proc_main\n    res = (True, getattr(env, name)(*args))\n  File \"/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/grow_env.py\", line 427, in step\n    raise EnvironmentInfrastructureError(f\"Environment step raised {type(exc).__name__}: {exc}\",\nmcvla.rl.infra_policy.EnvironmentInfrastructureError: Environment step raised TypeError: Cannot convert np.dtype into a dtype.\n"
+    }
+  ],
+  "workers": [
+    {
+      "rank": 0,
+      "complete": 152,
+      "results_mtime": "2026-12-07T05:36:45.104011+00:00",
+      "requests_mtime": "2026-12-07T05:39:36.037226+00:00",
+      "request_bytes": 60814499
+    },
+    {
+      "rank": 1,
+      "complete": 128,
+      "results_mtime": "2026-12-07T05:37:06.236037+00:00",
+      "requests_mtime": "2026-12-07T05:39:32.170221+00:00",
+      "request_bytes": 51591556
+    },
+    {
+      "rank": 2,
+      "complete": 136,
+      "results_mtime": "2026-12-07T05:35:42.405931+00:00",
+      "requests_mtime": "2026-12-07T05:39:36.641227+00:00",
+      "request_bytes": 57844255
+    },
+    {
+      "rank": 3,
+      "complete": 152,
+      "results_mtime": "2026-12-07T05:36:14.310972+00:00",
+      "requests_mtime": "2026-12-07T05:39:36.057226+00:00",
+      "request_bytes": 52687773
+    },
+    {
+      "rank": 4,
+      "complete": 136,
+      "results_mtime": "2026-12-07T05:38:52.566171+00:00",
+      "requests_mtime": "2026-12-07T05:38:44.110160+00:00",
+      "request_bytes": 51932268
+    },
+    {
+      "rank": 5,
+      "complete": 120,
+      "results_mtime": "2026-12-07T05:38:44.601161+00:00",
+      "requests_mtime": "2026-12-07T05:38:36.514151+00:00",
+      "request_bytes": 48804133
+    },
+    {
+      "rank": 6,
+      "complete": 136,
+      "results_mtime": "2026-12-07T05:35:49.047940+00:00",
+      "requests_mtime": "2026-12-07T05:39:36.717227+00:00",
+      "request_bytes": 60294137
+    },
+    {
+      "rank": 7,
+      "complete": 136,
+      "results_mtime": "2026-12-07T05:35:41.540931+00:00",
+      "requests_mtime": "2026-12-07T05:39:36.692227+00:00",
+      "request_bytes": 59348511
+    }
+  ],
+  "groups": {
+    "collection": {
+      "planned_records": 153,
+      "planned_episodes": 459,
+      "completed_episodes": 459,
+      "touched_records": 153,
+      "fully_completed_records": 153,
+      "partial_statistics": {
+        "records": 153,
+        "unique_task_names": 153,
+        "retained_episodes": 458,
+        "ASR": 0.6154684095860565,
+        "task_std": 0.39572931014841756,
+        "Steps_success_pooled": 123.16312056737588,
+        "Steps_success_task_equal": 139.03221288515408,
+        "Steps_failure_capped_record_equal": 306.80610021786487,
+        "FT_record": 0.7777777777777778,
+        "FT_distinct_task": 0.7777777777777778,
+        "success_by_budget": {
+          "100": 0.3899782135076253,
+          "200": 0.477124183006536,
+          "300": 0.5424836601307189,
+          "400": 0.5893246187363834,
+          "600": 0.6154684095860565
+        },
+        "normalized_AUC_0_600": 0.48865649963689184,
+        "pass_at_k": {
+          "1": 0.6154684095860565,
+          "2": 0.7363834422657952,
+          "3": 0.7763157894736842
+        },
+        "pass_at_8": null,
+        "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+      }
+    },
+    "gui": {
+      "planned_records": 596,
+      "planned_episodes": 1788,
+      "completed_episodes": 490,
+      "touched_records": 192,
+      "fully_completed_records": 137,
+      "partial_statistics": {
+        "records": 192,
+        "unique_task_names": 190,
+        "retained_episodes": 490,
+        "ASR": 0.609375,
+        "task_std": 0.384018202362037,
+        "Steps_success_pooled": 208.29310344827587,
+        "Steps_success_task_equal": 218.0505376344086,
+        "Steps_failure_capped_record_equal": 355.0807291666667,
+        "FT_record": 0.8072916666666666,
+        "FT_distinct_task": 0.8052631578947368,
+        "success_by_budget": {
+          "100": 0.20572916666666666,
+          "200": 0.37934027777777773,
+          "300": 0.44965277777777773,
+          "400": 0.525173611111111,
+          "600": 0.609375
+        },
+        "normalized_AUC_0_600": 0.4081987847222222,
+        "pass_at_k": {
+          "1": 0.6093750000000001,
+          "2": 0.7536231884057971,
+          "3": 0.8175182481751825
+        },
+        "pass_at_8": null,
+        "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+      }
+    },
+    "combat": {
+      "planned_records": 49,
+      "planned_episodes": 147,
+      "completed_episodes": 147,
+      "touched_records": 49,
+      "fully_completed_records": 49,
+      "partial_statistics": {
+        "records": 49,
+        "unique_task_names": 49,
+        "retained_episodes": 147,
+        "ASR": 0.5102040816326531,
+        "task_std": 0.39326553558624855,
+        "Steps_success_pooled": 199.52,
+        "Steps_success_task_equal": 210.21428571428572,
+        "Steps_failure_capped_record_equal": 395.6734693877551,
+        "FT_record": 0.7142857142857143,
+        "FT_distinct_task": 0.7142857142857143,
+        "success_by_budget": {
+          "100": 0.14965986394557823,
+          "200": 0.29931972789115646,
+          "300": 0.3877551020408163,
+          "400": 0.4489795918367347,
+          "600": 0.5102040816326531
+        },
+        "normalized_AUC_0_600": 0.3405442176870748,
+        "pass_at_k": {
+          "1": 0.5102040816326531,
+          "2": 0.6530612244897959,
+          "3": 0.7142857142857143
+        },
+        "pass_at_8": null,
+        "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+      }
+    }
+  },
+  "families": {
+    "craft2x2": {
+      "completed": 127,
+      "planned": 546,
+      "wins": 78,
+      "success_rate": 0.6141732283464567
+    },
+    "craft3x3": {
+      "completed": 258,
+      "planned": 1137,
+      "wins": 169,
+      "success_rate": 0.6550387596899225
+    },
+    "kill": {
+      "completed": 147,
+      "planned": 147,
+      "wins": 75,
+      "success_rate": 0.5102040816326531
+    },
+    "mine": {
+      "completed": 459,
+      "planned": 459,
+      "wins": 282,
+      "success_rate": 0.6143790849673203
+    },
+    "smelt": {
+      "completed": 105,
+      "planned": 105,
+      "wins": 43,
+      "success_rate": 0.4095238095238095
+    }
+  },
+  "terminal_reasons": {
+    "success": 647,
+    "time_limit": 448,
+    "infra_error": 1
+  },
+  "total_model_calls_completed": 95019,
+  "invalid_action_calls": 0,
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.99,
+    "top_k": -1,
+    "max_tokens": 1024,
+    "skip_special_tokens": false,
+    "seed": 2000000019
+  },
+  "disk_TiB": 117.87730026245117
+}

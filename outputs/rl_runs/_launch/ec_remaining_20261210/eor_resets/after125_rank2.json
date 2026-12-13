@@ -1,0 +1,13 @@
+{
+  "rank": 2,
+  "after_update": 125,
+  "before_update": 126,
+  "utc": "2026-12-12T13:55:53.281019+00:00",
+  "state_entries_before": 61,
+  "state_entries_after": 0,
+  "adam_step_min_before": 400,
+  "adam_step_max_before": 400,
+  "weights_unchanged": true,
+  "parameter_groups_unchanged": true,
+  "rng_unchanged": true
+}

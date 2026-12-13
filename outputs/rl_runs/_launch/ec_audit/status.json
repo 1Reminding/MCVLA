@@ -1,0 +1,850 @@
+{
+  "phase": "phase1_complete_awaiting_interpretation",
+  "completed": [
+    "train_e4",
+    "diagnostics_e4",
+    "merge_e4",
+    "train_ec0s1",
+    "diagnostics_ec0s1",
+    "merge_ec0s1",
+    "build_ec1",
+    "check_ec1_data",
+    "sft_ec1",
+    "train_ec0s2",
+    "diagnostics_ec0s2",
+    "merge_ec0s2",
+    "build_ec2",
+    "check_ec2_data",
+    "sft_ec2",
+    "train_ec0s3",
+    "diagnostics_ec0s3",
+    "merge_ec0s3",
+    "build_ec3",
+    "check_ec3_data",
+    "sft_ec3",
+    "train_ec0s4",
+    "diagnostics_ec0s4",
+    "merge_ec0s4",
+    "build_ec4",
+    "check_ec4_data",
+    "sft_ec4",
+    "train_ec0s5",
+    "diagnostics_ec0s5",
+    "merge_ec0s5",
+    "build_ec5",
+    "check_ec5_data",
+    "sft_ec5",
+    "train_ec0s6",
+    "diagnostics_ec0s6",
+    "merge_ec0s6",
+    "build_ec6",
+    "check_ec6_data",
+    "sft_ec6",
+    "health_ec0_final",
+    "eval_e4",
+    "eval_ec0",
+    "analyze_e4_vs_c0g",
+    "analyze_ec0_vs_e4",
+    "diagnostics_all",
+    "passk_and_cost"
+  ],
+  "children": [
+    {
+      "name": "diagnostics_e4",
+      "pid": 4020343,
+      "proc_start_ticks": "71915373",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_e4.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--experiment",
+        "e4",
+        "--offset",
+        "0",
+        "--expected-steps",
+        "150"
+      ]
+    },
+    {
+      "name": "merge_e4",
+      "pid": 4020367,
+      "proc_start_ticks": "71918456",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_e4.log",
+      "command": [
+        "bash",
+        "scripts/rl/merge_ckpt.sh",
+        "e4",
+        "150",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8"
+      ]
+    },
+    {
+      "name": "train_ec0s1",
+      "pid": 4020674,
+      "proc_start_ticks": "71924599",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s1.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s1",
+        "base",
+        "25",
+        "2e-6"
+      ]
+    },
+    {
+      "name": "diagnostics_ec0s1",
+      "pid": 4184746,
+      "proc_start_ticks": "73315907",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_ec0s1.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--experiment",
+        "ec0s1",
+        "--offset",
+        "0",
+        "--expected-steps",
+        "25"
+      ]
+    },
+    {
+      "name": "merge_ec0s1",
+      "pid": 4184773,
+      "proc_start_ticks": "73326896",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s1.log",
+      "command": [
+        "bash",
+        "scripts/rl/merge_ckpt.sh",
+        "ec0s1",
+        "25",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8"
+      ]
+    },
+    {
+      "name": "build_ec1",
+      "pid": 4184915,
+      "proc_start_ticks": "73333026",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/build_ec1.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/build_rft_data.py",
+        "--frames",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1_data.jsonl",
+        "--max-per-task",
+        "600",
+        "--seed",
+        "0",
+        "--newest-first",
+        "--train-only",
+        "--plain-only",
+        "--strict",
+        "--through-round",
+        "24",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "check_ec1_data",
+      "pid": 4184925,
+      "proc_start_ticks": "73336127",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/check_ec1_data.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/check_ec_data.py",
+        "--data",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1_data.jsonl",
+        "--model",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s1/hf/step_25",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec1_data_check.json",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "sft_ec1",
+      "pid": 4185038,
+      "proc_start_ticks": "73342266",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec1.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "1536",
+        "--seed",
+        "0"
+      ]
+    },
+    {
+      "name": "train_ec0s2",
+      "pid": 4186677,
+      "proc_start_ticks": "73417568",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s2.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s2",
+        "base",
+        "25",
+        "2e-6"
+      ]
+    },
+    {
+      "name": "diagnostics_ec0s2",
+      "pid": 147256,
+      "proc_start_ticks": "74742738",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_ec0s2.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--experiment",
+        "ec0s2",
+        "--offset",
+        "25",
+        "--expected-steps",
+        "25"
+      ]
+    },
+    {
+      "name": "merge_ec0s2",
+      "pid": 147282,
+      "proc_start_ticks": "74758878",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s2.log",
+      "command": [
+        "bash",
+        "scripts/rl/merge_ckpt.sh",
+        "ec0s2",
+        "25",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1"
+      ]
+    },
+    {
+      "name": "build_ec2",
+      "pid": 147429,
+      "proc_start_ticks": "74765019",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/build_ec2.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/build_rft_data.py",
+        "--frames",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl",
+        "--max-per-task",
+        "600",
+        "--seed",
+        "0",
+        "--newest-first",
+        "--train-only",
+        "--plain-only",
+        "--strict",
+        "--through-round",
+        "49",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "check_ec2_data",
+      "pid": 147439,
+      "proc_start_ticks": "74771230",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/check_ec2_data.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/check_ec_data.py",
+        "--data",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl",
+        "--model",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s2/hf/step_25",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec2_data_check.json",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "sft_ec2",
+      "pid": 147559,
+      "proc_start_ticks": "74783491",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec2.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "1536",
+        "--seed",
+        "0"
+      ]
+    },
+    {
+      "name": "train_ec0s3",
+      "pid": 149391,
+      "proc_start_ticks": "74927879",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s3.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s3",
+        "base",
+        "25",
+        "2e-6"
+      ]
+    },
+    {
+      "name": "diagnostics_ec0s3",
+      "pid": 306558,
+      "proc_start_ticks": "76253135",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_ec0s3.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--experiment",
+        "ec0s3",
+        "--offset",
+        "50",
+        "--expected-steps",
+        "25"
+      ]
+    },
+    {
+      "name": "merge_ec0s3",
+      "pid": 306607,
+      "proc_start_ticks": "76275877",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s3.log",
+      "command": [
+        "bash",
+        "scripts/rl/merge_ckpt.sh",
+        "ec0s3",
+        "25",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2"
+      ]
+    },
+    {
+      "name": "build_ec3",
+      "pid": 306761,
+      "proc_start_ticks": "76282011",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/build_ec3.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/build_rft_data.py",
+        "--frames",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3_data.jsonl",
+        "--max-per-task",
+        "600",
+        "--seed",
+        "0",
+        "--newest-first",
+        "--train-only",
+        "--plain-only",
+        "--strict",
+        "--through-round",
+        "74",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "check_ec3_data",
+      "pid": 306851,
+      "proc_start_ticks": "76291283",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/check_ec3_data.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/check_ec_data.py",
+        "--data",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3_data.jsonl",
+        "--model",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s3/hf/step_25",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec3_data_check.json",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "sft_ec3",
+      "pid": 307050,
+      "proc_start_ticks": "76306374",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec3.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "1536",
+        "--seed",
+        "0"
+      ]
+    },
+    {
+      "name": "train_ec0s4",
+      "pid": 309057,
+      "proc_start_ticks": "76522866",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s4.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s4",
+        "base",
+        "25",
+        "2e-6"
+      ]
+    },
+    {
+      "name": "diagnostics_ec0s4",
+      "pid": 467935,
+      "proc_start_ticks": "77845438",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_ec0s4.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--experiment",
+        "ec0s4",
+        "--offset",
+        "75",
+        "--expected-steps",
+        "25"
+      ]
+    },
+    {
+      "name": "merge_ec0s4",
+      "pid": 468011,
+      "proc_start_ticks": "77883494",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s4.log",
+      "command": [
+        "bash",
+        "scripts/rl/merge_ckpt.sh",
+        "ec0s4",
+        "25",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3"
+      ]
+    },
+    {
+      "name": "build_ec4",
+      "pid": 468159,
+      "proc_start_ticks": "77889677",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/build_ec4.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/build_rft_data.py",
+        "--frames",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4_data.jsonl",
+        "--max-per-task",
+        "600",
+        "--seed",
+        "0",
+        "--newest-first",
+        "--train-only",
+        "--plain-only",
+        "--strict",
+        "--through-round",
+        "99",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "check_ec4_data",
+      "pid": 468326,
+      "proc_start_ticks": "77908134",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/check_ec4_data.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/check_ec_data.py",
+        "--data",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4_data.jsonl",
+        "--model",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s4/hf/step_25",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec4_data_check.json",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "sft_ec4",
+      "pid": 468460,
+      "proc_start_ticks": "77926449",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec4.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "1536",
+        "--seed",
+        "0"
+      ]
+    },
+    {
+      "name": "train_ec0s5",
+      "pid": 472449,
+      "proc_start_ticks": "78206431",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s5.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s5",
+        "base",
+        "25",
+        "2e-6"
+      ]
+    },
+    {
+      "name": "diagnostics_ec0s5",
+      "pid": 628845,
+      "proc_start_ticks": "79494543",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_ec0s5.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--experiment",
+        "ec0s5",
+        "--offset",
+        "100",
+        "--expected-steps",
+        "25"
+      ]
+    },
+    {
+      "name": "merge_ec0s5",
+      "pid": 629108,
+      "proc_start_ticks": "79577651",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s5.log",
+      "command": [
+        "bash",
+        "scripts/rl/merge_ckpt.sh",
+        "ec0s5",
+        "25",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4"
+      ]
+    },
+    {
+      "name": "build_ec5",
+      "pid": 629269,
+      "proc_start_ticks": "79586980",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/build_ec5.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/build_rft_data.py",
+        "--frames",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s5_data.jsonl",
+        "--max-per-task",
+        "600",
+        "--seed",
+        "0",
+        "--newest-first",
+        "--train-only",
+        "--plain-only",
+        "--strict",
+        "--through-round",
+        "124",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "check_ec5_data",
+      "pid": 629402,
+      "proc_start_ticks": "79626617",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/check_ec5_data.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/check_ec_data.py",
+        "--data",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s5_data.jsonl",
+        "--model",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s5/hf/step_25",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec5_data_check.json",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "sft_ec5",
+      "pid": 629567,
+      "proc_start_ticks": "79648051",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec5.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s5_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s5",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "1536",
+        "--seed",
+        "0"
+      ]
+    },
+    {
+      "name": "train_ec0s6",
+      "pid": 632246,
+      "proc_start_ticks": "79958363",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_ec0s6.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "ec0s6",
+        "base",
+        "25",
+        "2e-6"
+      ]
+    },
+    {
+      "name": "diagnostics_ec0s6",
+      "pid": 786246,
+      "proc_start_ticks": "81203732",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_ec0s6.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--experiment",
+        "ec0s6",
+        "--offset",
+        "125",
+        "--expected-steps",
+        "25"
+      ]
+    },
+    {
+      "name": "merge_ec0s6",
+      "pid": 786465,
+      "proc_start_ticks": "81294284",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s6.log",
+      "command": [
+        "bash",
+        "scripts/rl/merge_ckpt.sh",
+        "ec0s6",
+        "25",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s5"
+      ]
+    },
+    {
+      "name": "build_ec6",
+      "pid": 786619,
+      "proc_start_ticks": "81300512",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/build_ec6.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/build_rft_data.py",
+        "--frames",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6_data.jsonl",
+        "--max-per-task",
+        "600",
+        "--seed",
+        "0",
+        "--newest-first",
+        "--train-only",
+        "--plain-only",
+        "--strict",
+        "--through-round",
+        "149",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "check_ec6_data",
+      "pid": 786698,
+      "proc_start_ticks": "81334046",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/check_ec6_data.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/sft/check_ec_data.py",
+        "--data",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6_data.jsonl",
+        "--model",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s6/hf/step_25",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec6_data_check.json",
+        "--excluded-groups",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+      ]
+    },
+    {
+      "name": "sft_ec6",
+      "pid": 786860,
+      "proc_start_ticks": "81358340",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec6.log",
+      "command": [
+        "bash",
+        "scripts/sft/run_rft.sh",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6_data.jsonl",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6",
+        "--lr",
+        "3e-6",
+        "--epochs",
+        "1",
+        "--per-device-bs",
+        "4",
+        "--grad-accum",
+        "2",
+        "--max-len",
+        "1536",
+        "--seed",
+        "0"
+      ]
+    },
+    {
+      "name": "health_ec0_final",
+      "pid": 789152,
+      "proc_start_ticks": "81698240",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_ec0_final.log",
+      "command": [
+        "bash",
+        "scripts/rl/train_grow.sh",
+        "ec0v6",
+        "grow",
+        "+trainer.val_only=True"
+      ]
+    },
+    {
+      "name": "eval_e4",
+      "pid": 798246,
+      "proc_start_ticks": "81761841",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/eval_e4.log",
+      "command": [
+        "bash",
+        "scripts/rl/eval_clean.sh",
+        "e4",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/hf/step_150"
+      ]
+    },
+    {
+      "name": "eval_ec0",
+      "pid": 1101289,
+      "proc_start_ticks": "83108347",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/eval_ec0.log",
+      "command": [
+        "bash",
+        "scripts/rl/eval_clean.sh",
+        "ec0",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6"
+      ]
+    },
+    {
+      "name": "analyze_e4_vs_c0g",
+      "pid": 1402287,
+      "proc_start_ticks": "84397409",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analyze_e4_vs_c0g.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "e4",
+        "--ref",
+        "c0g",
+        "--invalid-models",
+        "ec0",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analyze_e4_vs_c0g.json"
+      ]
+    },
+    {
+      "name": "analyze_ec0_vs_e4",
+      "pid": 1402296,
+      "proc_start_ticks": "84400466",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analyze_ec0_vs_e4.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "ec0",
+        "--ref",
+        "e4",
+        "--invalid-models",
+        "c0g",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analyze_ec0_vs_e4.json"
+      ]
+    },
+    {
+      "name": "diagnostics_all",
+      "pid": 1402305,
+      "proc_start_ticks": "84403593",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_all.log",
+      "command": [
+        "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-uitars-sft64/bin/python",
+        "scripts/rl/ec_training_diagnostics.py",
+        "--require-complete"
+      ]
+    },
+    {
+      "name": "passk_and_cost",
+      "pid": 1402314,
+      "proc_start_ticks": "84406655",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/passk_and_cost.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/check_ec_pipeline.py",
+        "results"
+      ]
+    }
+  ],
+  "training_log": null,
+  "completed_local_updates": null,
+  "latest_training_metrics": null,
+  "observed_utc": "2026-12-05T01:10:23.761696+00:00",
+  "disk_free_GiB": 97376.5,
+  "final_e4_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/hf/step_150",
+  "final_ec0_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6"
+}

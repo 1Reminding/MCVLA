@@ -1,0 +1,38 @@
+{
+  "checked_utc": "2026-12-02T15:00:59.563050+00:00",
+  "phase": "train_e4",
+  "completed_updates": 0,
+  "fresh_from_step0": true,
+  "taskrunner_pid": 3078488,
+  "verified_environment": {
+    "MCVLA_INFRA_POLICY": "exclude_group",
+    "MCVLA_INFRA_GROUP_LOG": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/e4_infra_groups.jsonl",
+    "MCVLA_FAULT_INJECTION_FILE": "",
+    "MCVLA_PAIRED_INIT": "1",
+    "MCVLA_TRAJ_NORM": "1",
+    "MCVLA_START_ROUND": "0",
+    "MCVLA_TRAIN_SEQ": "0",
+    "PYTHONHASHSEED": "0",
+    "MAX_STEPS": "600",
+    "MAX_UPDATE_ROWS": "4096",
+    "N_TASKS": "8",
+    "GROUP_N": "8",
+    "EPOCHS": "150",
+    "PPO_MINI": "256",
+    "LR": "2e-6"
+  },
+  "gpu_snapshot": [
+    "0, 61871 MiB, 0 %",
+    "1, 62027 MiB, 0 %",
+    "2, 61989 MiB, 0 %",
+    "3, 61987 MiB, 0 %",
+    "4, 61991 MiB, 0 %",
+    "5, 61987 MiB, 0 %",
+    "6, 62021 MiB, 0 %",
+    "7, 61787 MiB, 0 %"
+  ],
+  "launch_errors_detected": false,
+  "initial_validation_started": true,
+  "frozen_execution_files": 1500,
+  "disk_free_GiB": 42933.58203125
+}

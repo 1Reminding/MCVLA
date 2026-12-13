@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:magenta_glazed_terracotta",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 54.7,
+ "loop_sec": 77.8,
+ "model_calls": 150,
+ "model_sec": 30.9
+}

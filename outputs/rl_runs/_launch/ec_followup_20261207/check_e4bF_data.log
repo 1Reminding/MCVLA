@@ -1,0 +1,296 @@
+[2026-12-09 01:03:11,823] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-12-09 01:03:11,825] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+{
+  "accepted": true,
+  "samples": 213194,
+  "tasks": 463,
+  "success_episodes": 5324,
+  "max_sequence_length": 513,
+  "truncated_samples": 0,
+  "train_test_disjoint": true,
+  "action_labels_match_meta": true,
+  "prompt_token_ids_equal": true,
+  "pixels_equal": true,
+  "checks": [
+    {
+      "row": 100989,
+      "prompt_tokens": 469,
+      "full_tokens": 496,
+      "equal": true
+    },
+    {
+      "row": 198693,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "row": 110250,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "row": 10612,
+      "prompt_tokens": 472,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "row": 67873,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "row": 134027,
+      "prompt_tokens": 473,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "row": 127383,
+      "prompt_tokens": 472,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "row": 106151,
+      "prompt_tokens": 470,
+      "full_tokens": 488,
+      "equal": true
+    },
+    {
+      "row": 205468,
+      "prompt_tokens": 472,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "row": 79511,
+      "prompt_tokens": 471,
+      "full_tokens": 503,
+      "equal": true
+    },
+    {
+      "row": 124937,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "row": 93860,
+      "prompt_tokens": 471,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "row": 152930,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "row": 57263,
+      "prompt_tokens": 472,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "row": 132300,
+      "prompt_tokens": 469,
+      "full_tokens": 486,
+      "equal": true
+    },
+    {
+      "row": 36509,
+      "prompt_tokens": 472,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "row": 73882,
+      "prompt_tokens": 473,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "row": 36633,
+      "prompt_tokens": 471,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "row": 198129,
+      "prompt_tokens": 470,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "row": 24859,
+      "prompt_tokens": 473,
+      "full_tokens": 494,
+      "equal": true
+    }
+  ],
+  "length_report": {
+    "samples": 213194,
+    "tasks": 463,
+    "success_episodes": 5324,
+    "min_sequence_length": 486,
+    "max_sequence_length": 513,
+    "p99_sequence_length": 504,
+    "total_sequence_tokens": 104934861,
+    "over_limit": 0,
+    "image_dimensions": {
+      "(640, 360)": 213194
+    },
+    "actual_processor_checks": [
+      {
+        "row": 10612,
+        "prompt_tokens": 472,
+        "full_tokens": 493,
+        "tokens_equal": true
+      },
+      {
+        "row": 24859,
+        "prompt_tokens": 473,
+        "full_tokens": 494,
+        "tokens_equal": true
+      },
+      {
+        "row": 36509,
+        "prompt_tokens": 472,
+        "full_tokens": 492,
+        "tokens_equal": true
+      },
+      {
+        "row": 36633,
+        "prompt_tokens": 471,
+        "full_tokens": 490,
+        "tokens_equal": true
+      },
+      {
+        "row": 57263,
+        "prompt_tokens": 472,
+        "full_tokens": 493,
+        "tokens_equal": true
+      },
+      {
+        "row": 67873,
+        "prompt_tokens": 470,
+        "full_tokens": 491,
+        "tokens_equal": true
+      },
+      {
+        "row": 73882,
+        "prompt_tokens": 473,
+        "full_tokens": 498,
+        "tokens_equal": true
+      },
+      {
+        "row": 79511,
+        "prompt_tokens": 471,
+        "full_tokens": 503,
+        "tokens_equal": true
+      },
+      {
+        "row": 93860,
+        "prompt_tokens": 471,
+        "full_tokens": 490,
+        "tokens_equal": true
+      },
+      {
+        "row": 100989,
+        "prompt_tokens": 469,
+        "full_tokens": 496,
+        "tokens_equal": true
+      },
+      {
+        "row": 106151,
+        "prompt_tokens": 470,
+        "full_tokens": 488,
+        "tokens_equal": true
+      },
+      {
+        "row": 110250,
+        "prompt_tokens": 470,
+        "full_tokens": 491,
+        "tokens_equal": true
+      },
+      {
+        "row": 124937,
+        "prompt_tokens": 471,
+        "full_tokens": 492,
+        "tokens_equal": true
+      },
+      {
+        "row": 127383,
+        "prompt_tokens": 472,
+        "full_tokens": 493,
+        "tokens_equal": true
+      },
+      {
+        "row": 132300,
+        "prompt_tokens": 469,
+        "full_tokens": 486,
+        "tokens_equal": true
+      },
+      {
+        "row": 134027,
+        "prompt_tokens": 473,
+        "full_tokens": 492,
+        "tokens_equal": true
+      },
+      {
+        "row": 152930,
+        "prompt_tokens": 469,
+        "full_tokens": 490,
+        "tokens_equal": true
+      },
+      {
+        "row": 198129,
+        "prompt_tokens": 470,
+        "full_tokens": 493,
+        "tokens_equal": true
+      },
+      {
+        "row": 198693,
+        "prompt_tokens": 471,
+        "full_tokens": 492,
+        "tokens_equal": true
+      },
+      {
+        "row": 205468,
+        "prompt_tokens": 472,
+        "full_tokens": 493,
+        "tokens_equal": true
+      }
+    ],
+    "max_verified_prompt_tokens": 473,
+    "length_method": "All tokenizer sequences with exact image-grid token counts; sampled complete token-ID comparison.",
+    "data_sha256": "581fae3b316afc6c79fca880edb9c6973a0d62e410139874a46664676576f5aa",
+    "processor_sha256": "783794a67cccca42c23bb55fb4862b3daa5a9063fbf3b4acd661e5e7cfa52bf0",
+    "max_len_limit": 1536,
+    "history": false,
+    "audit_version": 1,
+    "accepted": true,
+    "truncated_samples": 0,
+    "scan_seconds": 41.38245046301745,
+    "immutable_input_contract": "Do not modify completed episode dumps or data JSONL."
+  },
+  "infrastructure_mask": {
+    "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/e4b_infra_groups.jsonl",
+    "sha256": "72761266e2f0b430618fea5f6edfeef7591d213dd60a90d0f1ade2d4fd855144",
+    "logged_groups": 3,
+    "excluded_rows_remaining": 0,
+    "selection_stats": {
+      "infra_excluded_episodes": 18,
+      "infra_excluded_success_episodes": 11,
+      "infra_excluded_samples": 267,
+      "infra_excluded_groups": 3
+    }
+  },
+  "disk_free_GiB": 128885.1
+}

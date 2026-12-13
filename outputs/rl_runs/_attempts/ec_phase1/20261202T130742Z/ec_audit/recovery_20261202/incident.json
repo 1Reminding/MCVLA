@@ -1,0 +1,43 @@
+{
+  "observed_utc": "2026-12-02T11:39:31.836011+00:00",
+  "pipeline_stopped": true,
+  "completed_updates": 9,
+  "collected_training_episodes": 640,
+  "diagnostic_validation_episodes": 64,
+  "affected": [
+    {
+      "round": 7,
+      "env_id": 48,
+      "task": "kill_entity:witch",
+      "seed": 700027,
+      "steps": 264,
+      "turns": 66,
+      "won": 0.0,
+      "time": 1796210154.1165485
+    },
+    {
+      "round": 7,
+      "env_id": 50,
+      "task": "kill_entity:witch",
+      "seed": 700027,
+      "steps": 84,
+      "turns": 21,
+      "won": 0.0,
+      "time": 1796210154.1167166
+    },
+    {
+      "round": 7,
+      "env_id": 51,
+      "task": "kill_entity:witch",
+      "seed": 700027,
+      "steps": 196,
+      "turns": 49,
+      "won": 0.0,
+      "time": 1796210154.116727
+    }
+  ],
+  "new_evidence": "Exactly three of eight Java witch logs report MineRLAgent0 was killed by Witch using magic. Wrapper ignored death/termination and continued stepping; downstream timeout was incorrectly swallowed. Exact Java file-to-env mapping still being audited.",
+  "interpretation": "Real task failures require legitimate terminal metadata; system exceptions must abort before optimizer update. This attempt is retained for diagnosis, not accepted as a completed formal comparison.",
+  "next": "Implement terminal handling and failclosed rollout, run CPU fault/death tests before a fresh formal launch.",
+  "disk_free_TiB": 13.23
+}

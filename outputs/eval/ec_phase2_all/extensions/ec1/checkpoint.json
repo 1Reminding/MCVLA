@@ -1,0 +1,78 @@
+{
+  "model": "ec1",
+  "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6",
+  "files": {
+    "added_tokens.json": {
+      "bytes": 11017,
+      "sha256": "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+    },
+    "chat_template.json": {
+      "bytes": 1049,
+      "sha256": "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+    },
+    "config.json": {
+      "bytes": 1344,
+      "sha256": "520de72cbaedf15c155bc162dadeb4cb16eb4002401968de37ad96d1702ac44f"
+    },
+    "generation_config.json": {
+      "bytes": 261,
+      "sha256": "398c1a92c241072f95c3be25ff03fb96cdd197af6125813de3729208b7a62e15"
+    },
+    "merges.txt": {
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4966659944,
+      "sha256": "057c26c3c6fa6eaad4a13efda37a4e6e6f866449219a19ea0ba45797e6f52629"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4991495816,
+      "sha256": "18c475d48769d6c3e8be7ab3344f5dd4840a275da0f4b59f46479f8b08825191"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4932751040,
+      "sha256": "640277ca1304d6037fa5b91b4257c8f8586908ce3b398c54571711e03d0d0f13"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 1691924384,
+      "sha256": "a61f4651a5149d7a4185b3216eab633e84a465c1fbaec95e26c0e1658546ede5"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 56470,
+      "sha256": "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a"
+    },
+    "preprocessor_config.json": {
+      "bytes": 570,
+      "sha256": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+    },
+    "rft_args.json": {
+      "bytes": 471,
+      "sha256": "3748caf858b029a4c4446eec5c0a86d24ad43044a718979d158059c747216062"
+    },
+    "sft_preflight.json": {
+      "bytes": 3165,
+      "sha256": "62e552e52baaf32ac44e243a9feb61841866866adf8271d092d9b453fa042d4b"
+    },
+    "sft_report.json": {
+      "bytes": 634,
+      "sha256": "6ab14c1df4e4a7e75b2f29a6a5660676c41f1baf74eb17bd57eb1142a488ed60"
+    },
+    "special_tokens_map.json": {
+      "bytes": 9448,
+      "sha256": "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+    },
+    "tokenizer.json": {
+      "bytes": 11471909,
+      "sha256": "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+    },
+    "tokenizer_config.json": {
+      "bytes": 62190,
+      "sha256": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  }
+}

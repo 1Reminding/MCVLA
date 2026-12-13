@@ -1,0 +1,15 @@
+{
+  "name": "train_eor",
+  "command": [
+    "bash",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_remaining.sh",
+    "eor",
+    "grow",
+    "trainer.resume_mode=disable"
+  ],
+  "returncode": 0,
+  "wall_seconds": 81276.68395432387,
+  "allocated_GPU_hours": 180.61485323183084,
+  "completed_utc": "2026-12-12T17:27:00.678075+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_eor.log"
+}

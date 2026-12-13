@@ -1,0 +1,11 @@
+{
+  "rank": 1,
+  "completed_updates": 150,
+  "reset_after_updates": [
+    25,
+    50,
+    75,
+    100,
+    125
+  ]
+}

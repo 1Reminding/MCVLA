@@ -1,0 +1,19 @@
+{
+  "experiment": "ecLs9",
+  "local_step": 25,
+  "global_step": 225,
+  "round": 224,
+  "scheduled_training_slots": 64,
+  "retained_training_slots": 64,
+  "successes": 48,
+  "diagnostic_slots": 64,
+  "cumulative_excluded_groups": 2,
+  "metrics": {
+    "actor/entropy_loss": 0.3136281669139862,
+    "actor/pg_loss": -0.4482680519577116,
+    "actor/grad_norm": 7.564453125,
+    "actor/lr": 2e-06,
+    "episode/success_rate": 0.75
+  },
+  "utc": "2026-12-11T06:36:19.522381+00:00"
+}

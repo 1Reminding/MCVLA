@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:cooked_chicken",
+ "success": true,
+ "steps": 333,
+ "env_start_sec": 53.2,
+ "loop_sec": 37.7,
+ "model_calls": 84,
+ "model_sec": 14.3
+}

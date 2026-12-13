@@ -1,0 +1,11 @@
+{
+  "phase": "updated_step3_complete",
+  "utc": "2026-12-10T10:57:07.758151+00:00",
+  "e4c_update": 172,
+  "e4L_update": 250,
+  "e4c": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/hf/step_172",
+  "e4L": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/hf/step_250",
+  "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/report.md",
+  "metrics": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/paper_metrics.json",
+  "next_planned_stage": "ecL; not launched by this queue"
+}

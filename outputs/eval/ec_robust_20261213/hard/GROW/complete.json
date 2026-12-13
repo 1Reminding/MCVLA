@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-13T09:45:53.051195+00:00",
+  "suite": "hard",
+  "model": "GROW",
+  "completed": 2394,
+  "scheduled": 2394,
+  "children": {
+    "493106": 0,
+    "493107": 0,
+    "493108": 0,
+    "493109": 0,
+    "493110": 0,
+    "493111": 0,
+    "493112": 0,
+    "493113": 0
+  },
+  "engines": 8,
+  "phase": "model_complete",
+  "accepted_first_batch": true,
+  "wall_seconds": 9655.683517951984,
+  "invalid": 1,
+  "retries": 4,
+  "reserved_GPU_hours": 21.457074484337742
+}

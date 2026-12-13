@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:spider",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 47.4,
+ "loop_sec": 90.9,
+ "model_calls": 150,
+ "model_sec": 37.4
+}

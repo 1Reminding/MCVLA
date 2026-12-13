@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+  "first_global_update": 1,
+  "first_round": 0,
+  "updates": 150,
+  "train_sequence": 0,
+  "GPUs": 8,
+  "optimizer": "five planned in-process Adam resets",
+  "rollout_seed_override": false,
+  "initial_validation": true
+}

@@ -1,0 +1,318 @@
+[
+  {
+    "run": "c0g",
+    "all_saved_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "retain_complete_latest_step": 150,
+    "tier_A_optimizer_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125
+    ],
+    "tier_A_optimizer_bytes": 198995628000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "c0gb",
+    "all_saved_steps": [
+      1,
+      25,
+      50
+    ],
+    "retain_complete_latest_step": 50,
+    "tier_A_optimizer_steps": [
+      1,
+      25
+    ],
+    "tier_A_optimizer_bytes": 66331876000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "c2g",
+    "all_saved_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "retain_complete_latest_step": 150,
+    "tier_A_optimizer_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125
+    ],
+    "tier_A_optimizer_bytes": 198995628000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "c2gb",
+    "all_saved_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "retain_complete_latest_step": 150,
+    "tier_A_optimizer_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125
+    ],
+    "tier_A_optimizer_bytes": 198995628000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "e4",
+    "all_saved_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "retain_complete_latest_step": 150,
+    "tier_A_optimizer_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125
+    ],
+    "tier_A_optimizer_bytes": 198995628000,
+    "tier_B_optimizer_bytes": 0
+  },
+  {
+    "run": "e4L",
+    "all_saved_steps": [
+      172,
+      175,
+      200,
+      225,
+      250
+    ],
+    "retain_complete_latest_step": 250,
+    "tier_A_optimizer_steps": [
+      172,
+      175,
+      200,
+      225
+    ],
+    "tier_A_optimizer_bytes": 132663752000,
+    "tier_B_optimizer_bytes": 0
+  },
+  {
+    "run": "e4b",
+    "all_saved_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125,
+      150
+    ],
+    "retain_complete_latest_step": 150,
+    "tier_A_optimizer_steps": [
+      1,
+      25,
+      50,
+      75,
+      100,
+      125
+    ],
+    "tier_A_optimizer_bytes": 198995628000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec0s1",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec0s2",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec0s3",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec0s4",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec0s5",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec0s6",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec1s1",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec1s2",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec1s3",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec1s4",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec1s5",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "ec1s6",
+    "all_saved_steps": [
+      1,
+      25
+    ],
+    "retain_complete_latest_step": 25,
+    "tier_A_optimizer_steps": [
+      1
+    ],
+    "tier_A_optimizer_bytes": 33165938000,
+    "tier_B_optimizer_bytes": 33165938000
+  },
+  {
+    "run": "rl5_v1",
+    "all_saved_steps": [
+      100,
+      150
+    ],
+    "retain_complete_latest_step": 150,
+    "tier_A_optimizer_steps": [],
+    "tier_A_optimizer_bytes": 0,
+    "tier_B_optimizer_bytes": 33165938000
+  }
+]

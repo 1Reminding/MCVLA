@@ -1,0 +1,493 @@
+{
+ "seed": 0,
+ "quota": {
+  "mine": 24,
+  "kill": 16,
+  "craft2x2": 14,
+  "craft3x3": 22,
+  "smelt": 12
+ },
+ "pool_sizes": {
+  "mine": 153,
+  "kill": 49,
+  "craft2x2": 182,
+  "craft3x3": 379,
+  "smelt": 35
+ },
+ "tasks": [
+  {
+   "task": "craft_item:blue_glazed_terracotta",
+   "fam": "smelt"
+  },
+  {
+   "task": "craft_item:stripped_dark_oak_wood",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "craft_item:lime_glazed_terracotta",
+   "fam": "smelt"
+  },
+  {
+   "task": "craft_item:red_stained_glass_pane",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:stone_pressure_plate",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "craft_item:blue_stained_glass_pane",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:yellow_dye",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "kill_entity:fox",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:cooked_beef",
+   "fam": "smelt"
+  },
+  {
+   "task": "craft item crafting_table",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "kill_entity:pillager",
+   "fam": "kill"
+  },
+  {
+   "task": "mine_block:bricks",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:netherrack",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:chain",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:cooked_rabbit",
+   "fam": "smelt"
+  },
+  {
+   "task": "craft_item:leather",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "mine_block:lime_bed",
+   "fam": "mine"
+  },
+  {
+   "task": "kill_entity:rabbit",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:gold_nugget",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "kill_entity:parrot",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:pink_glazed_terracotta",
+   "fam": "smelt"
+  },
+  {
+   "task": "kill_entity:turtle",
+   "fam": "kill"
+  },
+  {
+   "task": "mine_block:spruce_log",
+   "fam": "mine"
+  },
+  {
+   "task": "kill_entity:salmon",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:skull_banner_pattern",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "mine_block:potted_dead_bush",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:cooked_cod",
+   "fam": "smelt"
+  },
+  {
+   "task": "craft_item:prismarine_brick_stairs",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:composter",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "kill_entity:mooshroom",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:terracotta",
+   "fam": "smelt"
+  },
+  {
+   "task": "mine_block:stone",
+   "fam": "mine"
+  },
+  {
+   "task": "kill_entity:pufferfish",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:iron_door",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:bowl",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:polished_diorite_slab",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:polished_granite_slab",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:light_gray_glazed_terracotta",
+   "fam": "smelt"
+  },
+  {
+   "task": "kill_entity:cod",
+   "fam": "kill"
+  },
+  {
+   "task": "kill_entity:horse",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:pink_banner",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "kill_entity:villager",
+   "fam": "kill"
+  },
+  {
+   "task": "mine_block:bee_nest",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:diorite",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "mine_block:oxeye_daisy",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:red_carpet",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:ladder",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:diamond_axe",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:quartz",
+   "fam": "smelt"
+  },
+  {
+   "task": "craft_item:red_carpet",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "mine_block:sunflower",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:green_banner",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:smooth_quartz",
+   "fam": "smelt"
+  },
+  {
+   "task": "mine_block:mossy_stone_bricks_stairs",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:cyan_bed",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:light_blue_carpet",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "mine_block:redstone_torch",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:chiseled_sandstone",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:crying_obsidian",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:end_stone_brick_slab",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "mine_block:oak_slab",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:yellow_wool",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "kill_entity:bat",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:oak_trapdoor",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "mine_block:white_bed",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:warped_hyphae",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "craft_item:magenta_glazed_terracotta",
+   "fam": "smelt"
+  },
+  {
+   "task": "craft_item:pumpkin_seeds",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "craft_item:brown_stained_glass",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:mossy_cobblestone_slab",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:granite_stairs",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:fire_charge",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "kill_entity:tropical_fish",
+   "fam": "kill"
+  },
+  {
+   "task": "kill_entity:slime",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:gray_banner",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "kill_entity:cave_spider",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:warped_stairs",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "craft_item:book",
+   "fam": "craft2x2"
+  },
+  {
+   "task": "craft_item:powered_rail",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "mine_block:grass",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:stripped_oak_log",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:clay",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:kelp",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:stonecutter",
+   "fam": "mine"
+  },
+  {
+   "task": "mine_block:spruce_stairs",
+   "fam": "mine"
+  },
+  {
+   "task": "craft_item:honey_bottle",
+   "fam": "craft3x3"
+  },
+  {
+   "task": "kill_entity:skeleton",
+   "fam": "kill"
+  },
+  {
+   "task": "craft_item:cooked_chicken",
+   "fam": "smelt"
+  }
+ ],
+ "shards": [
+  [
+   "craft_item:blue_glazed_terracotta",
+   "mine_block:lime_bed",
+   "kill_entity:pufferfish",
+   "craft_item:quartz",
+   "mine_block:white_bed",
+   "mine_block:stripped_oak_log"
+  ],
+  [
+   "craft_item:stripped_dark_oak_wood",
+   "kill_entity:rabbit",
+   "craft_item:iron_door",
+   "craft_item:red_carpet",
+   "craft_item:warped_hyphae",
+   "mine_block:clay"
+  ],
+  [
+   "craft_item:lime_glazed_terracotta",
+   "craft_item:gold_nugget",
+   "craft_item:bowl",
+   "mine_block:sunflower",
+   "craft_item:magenta_glazed_terracotta",
+   "mine_block:kelp"
+  ],
+  [
+   "craft_item:red_stained_glass_pane",
+   "kill_entity:parrot",
+   "craft_item:polished_diorite_slab",
+   "craft_item:green_banner",
+   "craft_item:pumpkin_seeds",
+   "mine_block:stonecutter"
+  ],
+  [
+   "craft_item:stone_pressure_plate",
+   "craft_item:pink_glazed_terracotta",
+   "craft_item:polished_granite_slab",
+   "craft_item:smooth_quartz",
+   "craft_item:brown_stained_glass",
+   "mine_block:spruce_stairs"
+  ],
+  [
+   "craft_item:blue_stained_glass_pane",
+   "kill_entity:turtle",
+   "craft_item:light_gray_glazed_terracotta",
+   "mine_block:mossy_stone_bricks_stairs",
+   "craft_item:mossy_cobblestone_slab",
+   "craft_item:honey_bottle"
+  ],
+  [
+   "craft_item:yellow_dye",
+   "mine_block:spruce_log",
+   "kill_entity:cod",
+   "mine_block:cyan_bed",
+   "craft_item:granite_stairs",
+   "kill_entity:skeleton"
+  ],
+  [
+   "kill_entity:fox",
+   "kill_entity:salmon",
+   "kill_entity:horse",
+   "craft_item:light_blue_carpet",
+   "craft_item:fire_charge",
+   "craft_item:cooked_chicken"
+  ],
+  [
+   "craft_item:cooked_beef",
+   "craft_item:skull_banner_pattern",
+   "craft_item:pink_banner",
+   "mine_block:redstone_torch",
+   "kill_entity:tropical_fish"
+  ],
+  [
+   "craft item crafting_table",
+   "mine_block:potted_dead_bush",
+   "kill_entity:villager",
+   "mine_block:chiseled_sandstone",
+   "kill_entity:slime"
+  ],
+  [
+   "kill_entity:pillager",
+   "craft_item:cooked_cod",
+   "mine_block:bee_nest",
+   "mine_block:crying_obsidian",
+   "craft_item:gray_banner"
+  ],
+  [
+   "mine_block:bricks",
+   "craft_item:prismarine_brick_stairs",
+   "craft_item:diorite",
+   "craft_item:end_stone_brick_slab",
+   "kill_entity:cave_spider"
+  ],
+  [
+   "mine_block:netherrack",
+   "craft_item:composter",
+   "mine_block:oxeye_daisy",
+   "mine_block:oak_slab",
+   "craft_item:warped_stairs"
+  ],
+  [
+   "craft_item:chain",
+   "kill_entity:mooshroom",
+   "mine_block:red_carpet",
+   "craft_item:yellow_wool",
+   "craft_item:book"
+  ],
+  [
+   "craft_item:cooked_rabbit",
+   "craft_item:terracotta",
+   "mine_block:ladder",
+   "kill_entity:bat",
+   "craft_item:powered_rail"
+  ],
+  [
+   "craft_item:leather",
+   "mine_block:stone",
+   "craft_item:diamond_axe",
+   "craft_item:oak_trapdoor",
+   "mine_block:grass"
+  ]
+ ]
+}

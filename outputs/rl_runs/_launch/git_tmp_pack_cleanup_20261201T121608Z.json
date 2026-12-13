@@ -1,0 +1,1256 @@
+{
+  "started_utc": "2026-12-01T12:16:09.345521+00:00",
+  "authorization": "User explicitly authorized deleting the files assessed as definitely useless; scope restricted to 187 stale Git tmp_pack files.",
+  "status": "complete",
+  "audit_manifest": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/git_v2a_cleanup_audit_20261201.json",
+  "planned_count": 187,
+  "planned_allocated_bytes": 604212808704,
+  "free_bytes_before": 3618715467776,
+  "protected_before": {
+    "repository_metadata_hashes": {
+      "HEAD": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+      "index": "6eec7b2481ebf578563744880258fc4696cf8ed8a4b6a21b315406ec85ee51d0",
+      "config": "3c8318495681b3226237e89bb1c03e33c8fc4ee91e3de31f94f1af465ba23410",
+      "refs/heads/main": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/deltaevolve-phase2-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/epievolve-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/evovoi-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/evoready-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/remotes/origin/main": "927dae8b6d96e12fecc171c706d2411027506943b45bd74cb8f1e03cb55842c2",
+      "logs/HEAD": "7ec9185a226e603df898b347449fdced0178de2dd48569b2af637cbe2d4434b2",
+      "logs/refs/heads/main": "96506ef68774f067e2745bea743ed0938ffa63c3ba12b8843bb5e1f1545577c3",
+      "logs/refs/heads/deltaevolve-phase2-longrun": "9e5ea3e71902c088c0d6c8953c10e7acf48bb04b6ce17521cc8a8756d36568f7",
+      "logs/refs/heads/epievolve-longrun": "d422d7649905c9a9eb46b1c6a6c7c32cd1c3e1daed69792f702114629f32cd51",
+      "logs/refs/heads/evovoi-longrun": "e9cdde709ea8adebf383ad2e075d176e436267489ccda10d538015a1e1c93b85",
+      "logs/refs/heads/evoready-longrun": "574f219df7421a4677a1769803122af3f09d8ffa44b8360809182a6843ab762a",
+      "logs/refs/remotes/origin/main": "a2c55326e37f1fa998b51c838f6f2758aa137e01237cd4171fa753e40d5aba4e"
+    },
+    "non_temporary_pack_files": {
+      "pack-dc866d465b6e1424f5b856e9738084a83fd0d430.pack": {
+        "device": 37,
+        "inode": 1906289275,
+        "size": 4192803980,
+        "mtime_ns": 1786421149480318970,
+        "ctime_ns": 1786421150060966574,
+        "nlink": 1
+      },
+      "pack-5306a8c1b268564a2682a4efcb6d7fda1eaa8634.pack": {
+        "device": 37,
+        "inode": 1902545455,
+        "size": 374853262,
+        "mtime_ns": 1788713898881247411,
+        "ctime_ns": 1788713898891414467,
+        "nlink": 1
+      },
+      "pack-5306a8c1b268564a2682a4efcb6d7fda1eaa8634.idx": {
+        "device": 37,
+        "inode": 1903334511,
+        "size": 1100,
+        "mtime_ns": 1788713898885352076,
+        "ctime_ns": 1788713898894951596,
+        "nlink": 1,
+        "sha256": "9bff730620890320acaf39e507995080f3c9dc78e615e5c742108c9039393dfd"
+      },
+      "pack-dc866d465b6e1424f5b856e9738084a83fd0d430.idx": {
+        "device": 37,
+        "inode": 1906289363,
+        "size": 1128,
+        "mtime_ns": 1786421149486813150,
+        "ctime_ns": 1786421150065355919,
+        "nlink": 1,
+        "sha256": "65897a155a5edc78ac7cb62221a666e703d3906ecc7fb61b7d60df5676d1a2b7"
+      }
+    }
+  },
+  "deleted": [
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_aXwvij",
+      "allocated_bytes": 4597989376,
+      "logical_bytes": 4597981885,
+      "inode": 2356419812
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_3P6Ada",
+      "allocated_bytes": 3316391936,
+      "logical_bytes": 3316383756,
+      "inode": 1562529939
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ETcHvo",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2214409169
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7hmnxr",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1924584649
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_68iJ1c",
+      "allocated_bytes": 2419474432,
+      "logical_bytes": 2419467728,
+      "inode": 600113682
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_DQ7B1j",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2872620537
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_rEn0x7",
+      "allocated_bytes": 245899264,
+      "logical_bytes": 245891084,
+      "inode": 1960268160
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_gU7USW",
+      "allocated_bytes": 1310285824,
+      "logical_bytes": 1310279566,
+      "inode": 2341424975
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_gexkWM",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2136173014
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Gpa7iA",
+      "allocated_bytes": 2765496320,
+      "logical_bytes": 2765488140,
+      "inode": 1960005181
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_9uzRfX",
+      "allocated_bytes": 1829978112,
+      "logical_bytes": 1829973780,
+      "inode": 1691585351
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_174pg3",
+      "allocated_bytes": 1875066880,
+      "logical_bytes": 1875062548,
+      "inode": 13421465
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_VQJ1CK",
+      "allocated_bytes": 780099584,
+      "logical_bytes": 780093326,
+      "inode": 2107526304
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_bssQLP",
+      "allocated_bytes": 1966424064,
+      "logical_bytes": 1966419732,
+      "inode": 1833131404
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7kEpx2",
+      "allocated_bytes": 440541184,
+      "logical_bytes": 440533004,
+      "inode": 2211777334
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_lJ23SS",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 64583143
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_tJTEdz",
+      "allocated_bytes": 692936704,
+      "logical_bytes": 692930446,
+      "inode": 2211250801
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_9clRmi",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1830236865
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_LICWef",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1720802819
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_BWH35W",
+      "allocated_bytes": 2694463488,
+      "logical_bytes": 2694456784,
+      "inode": 2341424442
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_y83CtH",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2341424870
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_CAtCUo",
+      "allocated_bytes": 13567090688,
+      "logical_bytes": 13567082697,
+      "inode": 2341687451
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_lYFLX6",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2215987444
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_0T5OAc",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2341425086
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_pwZdvX",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 769531399
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_g10k43",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 64583381
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_8BRTxE",
+      "allocated_bytes": 13508608,
+      "logical_bytes": 13500428,
+      "inode": 1229830953
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_si2Oph",
+      "allocated_bytes": 305930240,
+      "logical_bytes": 305922060,
+      "inode": 62214403
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_2A3UIv",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1848022783
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_pRWlUM",
+      "allocated_bytes": 78782464,
+      "logical_bytes": 78774284,
+      "inode": 1950250562
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_aZCR1G",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2306692788
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_vP3jV2",
+      "allocated_bytes": 2933088256,
+      "logical_bytes": 2933086313,
+      "inode": 2341687450
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Ex9vO0",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1720803114
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_6L9iok",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2215987407
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_fKPYWT",
+      "allocated_bytes": 794918912,
+      "logical_bytes": 794914208,
+      "inode": 1905236952
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_WVQAUd",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1720539507
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_87xJYK",
+      "allocated_bytes": 1219321856,
+      "logical_bytes": 1219315598,
+      "inode": 3018574951
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_so5TqG",
+      "allocated_bytes": 1966612480,
+      "logical_bytes": 1966604300,
+      "inode": 1960531253
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_veJbi2",
+      "allocated_bytes": 1489297408,
+      "logical_bytes": 1489296991,
+      "inode": 2419161390
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_WyASlb",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2212040077
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ngqRks",
+      "allocated_bytes": 146939904,
+      "logical_bytes": 146931724,
+      "inode": 1960005281
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_YHgyaw",
+      "allocated_bytes": 1559945216,
+      "logical_bytes": 1559944799,
+      "inode": 2418371864
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_JcDz7H",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1720802763
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_jZyfxU",
+      "allocated_bytes": 512,
+      "logical_bytes": 12,
+      "inode": 2577185316
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7pF2qR",
+      "allocated_bytes": 62083399680,
+      "logical_bytes": 62083396580,
+      "inode": 2109895024
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_heMi1G",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2879065147
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_SyMrXJ",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 63530228
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_bVUKrF",
+      "allocated_bytes": 1597431808,
+      "logical_bytes": 1597431391,
+      "inode": 2213618873
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_CacaJH",
+      "allocated_bytes": 2363113472,
+      "logical_bytes": 2363106768,
+      "inode": 2619841657
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_6Z205c",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1832605103
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_F2CyVN",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2341424834
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_kSMquR",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2213356462
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_kEXXD3",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2214408965
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_zPDTFz",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 1830236387
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_hTcw4R",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2213355644
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_wBh7TI",
+      "allocated_bytes": 88875008,
+      "logical_bytes": 88866828,
+      "inode": 890622911
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_BQP6eW",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2307219089
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_CC1ZUc",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2215461411
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_N7LyXu",
+      "allocated_bytes": 1483005952,
+      "logical_bytes": 1483005535,
+      "inode": 64320112
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_EvsEbH",
+      "allocated_bytes": 512,
+      "logical_bytes": 12,
+      "inode": 2577448320
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_agRkN8",
+      "allocated_bytes": 2363113472,
+      "logical_bytes": 2363106768,
+      "inode": 2341687389
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_cd9TZb",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 1829710663
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_iN2Zng",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2307481752
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_13aejj",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1720802832
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_yp9Joy",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1719749737
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Kves1m",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 2341424608
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_XPxb7U",
+      "allocated_bytes": 1796268032,
+      "logical_bytes": 1796267615,
+      "inode": 2354578053
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ItZrLi",
+      "allocated_bytes": 978411520,
+      "logical_bytes": 978405262,
+      "inode": 2619579168
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_nPZy6W",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 3046594321
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ynyO3B",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 3030327611
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_uSifTI",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 1691321482
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ziUo3A",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2211513769
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_VapzCS",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2305902981
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_V6iH66",
+      "allocated_bytes": 2012823552,
+      "logical_bytes": 2012819220,
+      "inode": 2405875781
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_DZbmcq",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2307219112
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_jDETxg",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 2875907213
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_dpfeSt",
+      "allocated_bytes": 270147584,
+      "logical_bytes": 270139404,
+      "inode": 64583262
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_kUM4aP",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1848548639
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Nnlg9a",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2214672332
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_0Tvaag",
+      "allocated_bytes": 879501312,
+      "logical_bytes": 879493132,
+      "inode": 1960005130
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_dCunkm",
+      "allocated_bytes": 1451679744,
+      "logical_bytes": 1451679327,
+      "inode": 2214408258
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_eTFVjp",
+      "allocated_bytes": 2632466432,
+      "logical_bytes": 2632459728,
+      "inode": 2341424993
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_DjMno9",
+      "allocated_bytes": 17789992960,
+      "logical_bytes": 17789991107,
+      "inode": 2753945418
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_BiouhY",
+      "allocated_bytes": 2474123264,
+      "logical_bytes": 2474115084,
+      "inode": 1247053633
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7112r3",
+      "allocated_bytes": 3997605888,
+      "logical_bytes": 3997599777,
+      "inode": 2341425062
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_EJTc5n",
+      "allocated_bytes": 4027940864,
+      "logical_bytes": 4027939176,
+      "inode": 2355630410
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7oobop",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2212040590
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_dOAmVt",
+      "allocated_bytes": 42094878720,
+      "logical_bytes": 42094876186,
+      "inode": 2961241971
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_OGTU9J",
+      "allocated_bytes": 377626624,
+      "logical_bytes": 377618444,
+      "inode": 1960268226
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_huoJQf",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2215987907
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_hE3H6I",
+      "allocated_bytes": 1561206784,
+      "logical_bytes": 1561198604,
+      "inode": 1563845909
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Ljqaqb",
+      "allocated_bytes": 2363113472,
+      "logical_bytes": 2363106768,
+      "inode": 2310540262
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_8YncG5",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 2478205761
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_QtA5PI",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 3053450900
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_iITnqu",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2136173013
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ILJhe0",
+      "allocated_bytes": 816930816,
+      "logical_bytes": 816924558,
+      "inode": 2212303702
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7CgHkR",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 64582961
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_qTy2LZ",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1720802821
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7VGq0j",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 3019365193
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_8rvLfn",
+      "allocated_bytes": 40509440,
+      "logical_bytes": 40501260,
+      "inode": 64319760
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ut7xpW",
+      "allocated_bytes": 1500045312,
+      "logical_bytes": 1500044895,
+      "inode": 2213092474
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_gc0Xsa",
+      "allocated_bytes": 1304518656,
+      "logical_bytes": 1304512398,
+      "inode": 2341424976
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_V4024F",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2478205869
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_WCi6k3",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2475047230
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_PzQgxW",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2875880344
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_zpt2bP",
+      "allocated_bytes": 1290493952,
+      "logical_bytes": 1290487694,
+      "inode": 2305113129
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_r3Yq9k",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2215460871
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_u6argf",
+      "allocated_bytes": 1554046976,
+      "logical_bytes": 1554046559,
+      "inode": 2213092446
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_K4fRnH",
+      "allocated_bytes": 2933088256,
+      "logical_bytes": 2933086313,
+      "inode": 2341425087
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_tEX1TT",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2216514119
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_CGG7Sj",
+      "allocated_bytes": 1594941440,
+      "logical_bytes": 1594941023,
+      "inode": 2212040306
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_XmNnWa",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2213619372
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Le8WXx",
+      "allocated_bytes": 664150016,
+      "logical_bytes": 664141836,
+      "inode": 2621158280
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_T50NZl",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2341424602
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_TJA7f2",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 1582501672
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_9EPtOK",
+      "allocated_bytes": 72112431104,
+      "logical_bytes": 72112426710,
+      "inode": 2813557735
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_6DZTs9",
+      "allocated_bytes": 3714359296,
+      "logical_bytes": 3714353185,
+      "inode": 1718960613
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_8HmcjD",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1721329428
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_cSc99S",
+      "allocated_bytes": 914841600,
+      "logical_bytes": 914835342,
+      "inode": 1719223583
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_DE6tr1",
+      "allocated_bytes": 1064181760,
+      "logical_bytes": 1064173580,
+      "inode": 1242316182
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Vrygqw",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 13157866
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_y2RjxQ",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2620105257
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_LuDdAw",
+      "allocated_bytes": 2933088256,
+      "logical_bytes": 2933086313,
+      "inode": 3021014025
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_eDLTBz",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2341425034
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_vjW660",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2341687366
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_mmNBxN",
+      "allocated_bytes": 1354850304,
+      "logical_bytes": 1354844046,
+      "inode": 1344951586
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_0TI1Wq",
+      "allocated_bytes": 700407808,
+      "logical_bytes": 700401550,
+      "inode": 1718171161
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_QSmgXh",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 3018574896
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_lsAZN2",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2341424609
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_9MPD9S",
+      "allocated_bytes": 664150016,
+      "logical_bytes": 664141836,
+      "inode": 1720802811
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_dM2BjX",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2941268575
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_FfIYgp",
+      "allocated_bytes": 3528597504,
+      "logical_bytes": 3528589324,
+      "inode": 1955064945
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_iPE7B1",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 2308271351
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_YIaSH1",
+      "allocated_bytes": 543956992,
+      "logical_bytes": 543948812,
+      "inode": 2212303397
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_8HKpg1",
+      "allocated_bytes": 853499904,
+      "logical_bytes": 853493646,
+      "inode": 1720802682
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_5eFxN8",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2619052878
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_IqWAHe",
+      "allocated_bytes": 2933088256,
+      "logical_bytes": 2933086313,
+      "inode": 2341425033
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_jlqbI1",
+      "allocated_bytes": 2363047936,
+      "logical_bytes": 2363043604,
+      "inode": 2341687388
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_QnCNCm",
+      "allocated_bytes": 620109824,
+      "logical_bytes": 620101644,
+      "inode": 1720802717
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Cffl1C",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2215724665
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_IhGd7O",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 1693163686
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_NGdxJ4",
+      "allocated_bytes": 1426776064,
+      "logical_bytes": 1426775647,
+      "inode": 2417582869
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_f8Vksx",
+      "allocated_bytes": 801464320,
+      "logical_bytes": 801458062,
+      "inode": 2285914698
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_iikL37",
+      "allocated_bytes": 60895944704,
+      "logical_bytes": 60895944497,
+      "inode": 2107526440
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_3RE4xn",
+      "allocated_bytes": 512,
+      "logical_bytes": 12,
+      "inode": 1950250233
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_eOhtnw",
+      "allocated_bytes": 965566464,
+      "logical_bytes": 965560206,
+      "inode": 2211776776
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_axLbx1",
+      "allocated_bytes": 3333955584,
+      "logical_bytes": 3333947404,
+      "inode": 1959625058
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_V2tQv0",
+      "allocated_bytes": 2520129536,
+      "logical_bytes": 2520121356,
+      "inode": 1960005146
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_TZVJJT",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 2215461130
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_JtVY1W",
+      "allocated_bytes": 639246336,
+      "logical_bytes": 639238156,
+      "inode": 2216250887
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ThiJoa",
+      "allocated_bytes": 1989361664,
+      "logical_bytes": 1989357332,
+      "inode": 1692374589
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_SeLvXr",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1720802761
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_lb9tsW",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2619052939
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_JlOSPt",
+      "allocated_bytes": 1532157952,
+      "logical_bytes": 1532157535,
+      "inode": 890359675
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_FUWw6n",
+      "allocated_bytes": 3503071232,
+      "logical_bytes": 3503065121,
+      "inode": 1582501714
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_dFsl7U",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 13421205
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_DkXyxZ",
+      "allocated_bytes": 2651725824,
+      "logical_bytes": 2651717644,
+      "inode": 1953223523
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_02TD7G",
+      "allocated_bytes": 39913988096,
+      "logical_bytes": 39913987094,
+      "inode": 2872883260
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_WiKFCZ",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 1721066452
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_2oUDiX",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2619316026
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_SFwXXy",
+      "allocated_bytes": 215752704,
+      "logical_bytes": 215744524,
+      "inode": 1693163722
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_VZGAON",
+      "allocated_bytes": 1549983744,
+      "logical_bytes": 1549983327,
+      "inode": 2213356017
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_2Y7eFk",
+      "allocated_bytes": 175644672,
+      "logical_bytes": 175636492,
+      "inode": 64320477
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_TqDLLB",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2341687367
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_WWJPCW",
+      "allocated_bytes": 512,
+      "logical_bytes": 12,
+      "inode": 1950250717
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ukwsug",
+      "allocated_bytes": 824139776,
+      "logical_bytes": 824133518,
+      "inode": 2211251165
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_3Hx0UE",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2212040367
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_ZBOaEL",
+      "allocated_bytes": 664150016,
+      "logical_bytes": 664141836,
+      "inode": 2285914699
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_xTXiSo",
+      "allocated_bytes": 512,
+      "logical_bytes": 12,
+      "inode": 1950250760
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_B4cX4Q",
+      "allocated_bytes": 664150016,
+      "logical_bytes": 664141836,
+      "inode": 2214671590
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_2p5557",
+      "allocated_bytes": 3550650368,
+      "logical_bytes": 3550644257,
+      "inode": 2341687395
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_iDU8RM",
+      "allocated_bytes": 2933088256,
+      "logical_bytes": 2933086313,
+      "inode": 1718960217
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_2rtZev",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 1664770630
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_hpojkw",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 13684539
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_R2KG7d",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2872985102
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_Lr2VGh",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2875880345
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_7RF34S",
+      "allocated_bytes": 1426677760,
+      "logical_bytes": 1426671502,
+      "inode": 2211250521
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_moIPJW",
+      "allocated_bytes": 877092864,
+      "logical_bytes": 877086606,
+      "inode": 1719750275
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_BMoi8j",
+      "allocated_bytes": 34611200,
+      "logical_bytes": 34603020,
+      "inode": 1960267869
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_iMnzIg",
+      "allocated_bytes": 1801248768,
+      "logical_bytes": 1801248351,
+      "inode": 1229289724
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_S8DJPD",
+      "allocated_bytes": 2023366656,
+      "logical_bytes": 2023358476,
+      "inode": 1563319571
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_kQPutQ",
+      "allocated_bytes": 1962156032,
+      "logical_bytes": 1962147852,
+      "inode": 1963952978
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_MSucc4",
+      "allocated_bytes": 1590484992,
+      "logical_bytes": 1590484575,
+      "inode": 2214934928
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_dx6flr",
+      "allocated_bytes": 168566784,
+      "logical_bytes": 168558604,
+      "inode": 890095954
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_CKb0v6",
+      "allocated_bytes": 535044096,
+      "logical_bytes": 535035916,
+      "inode": 2619842278
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_XZ2VWD",
+      "allocated_bytes": 512,
+      "logical_bytes": 12,
+      "inode": 1950250418
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/.git/objects/pack/tmp_pack_I3oTNi",
+      "allocated_bytes": 309207040,
+      "logical_bytes": 309198860,
+      "inode": 1559109320
+    }
+  ],
+  "errors": [],
+  "scope_exclusions": [
+    "all V2A files",
+    "all MCVLA checkpoints",
+    "all regular Git packs/indexes/loose objects/refs/logs/index"
+  ],
+  "protected_after": {
+    "repository_metadata_hashes": {
+      "HEAD": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+      "index": "6eec7b2481ebf578563744880258fc4696cf8ed8a4b6a21b315406ec85ee51d0",
+      "config": "3c8318495681b3226237e89bb1c03e33c8fc4ee91e3de31f94f1af465ba23410",
+      "refs/heads/main": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/deltaevolve-phase2-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/epievolve-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/evovoi-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/heads/evoready-longrun": "893081934e963fb0b18766d8a1d338e94244c5357a4ca63353cb586c28ae691f",
+      "refs/remotes/origin/main": "927dae8b6d96e12fecc171c706d2411027506943b45bd74cb8f1e03cb55842c2",
+      "logs/HEAD": "7ec9185a226e603df898b347449fdced0178de2dd48569b2af637cbe2d4434b2",
+      "logs/refs/heads/main": "96506ef68774f067e2745bea743ed0938ffa63c3ba12b8843bb5e1f1545577c3",
+      "logs/refs/heads/deltaevolve-phase2-longrun": "9e5ea3e71902c088c0d6c8953c10e7acf48bb04b6ce17521cc8a8756d36568f7",
+      "logs/refs/heads/epievolve-longrun": "d422d7649905c9a9eb46b1c6a6c7c32cd1c3e1daed69792f702114629f32cd51",
+      "logs/refs/heads/evovoi-longrun": "e9cdde709ea8adebf383ad2e075d176e436267489ccda10d538015a1e1c93b85",
+      "logs/refs/heads/evoready-longrun": "574f219df7421a4677a1769803122af3f09d8ffa44b8360809182a6843ab762a",
+      "logs/refs/remotes/origin/main": "a2c55326e37f1fa998b51c838f6f2758aa137e01237cd4171fa753e40d5aba4e"
+    },
+    "non_temporary_pack_files": {
+      "pack-dc866d465b6e1424f5b856e9738084a83fd0d430.pack": {
+        "device": 37,
+        "inode": 1906289275,
+        "size": 4192803980,
+        "mtime_ns": 1786421149480318970,
+        "ctime_ns": 1786421150060966574,
+        "nlink": 1
+      },
+      "pack-5306a8c1b268564a2682a4efcb6d7fda1eaa8634.pack": {
+        "device": 37,
+        "inode": 1902545455,
+        "size": 374853262,
+        "mtime_ns": 1788713898881247411,
+        "ctime_ns": 1788713898891414467,
+        "nlink": 1
+      },
+      "pack-5306a8c1b268564a2682a4efcb6d7fda1eaa8634.idx": {
+        "device": 37,
+        "inode": 1903334511,
+        "size": 1100,
+        "mtime_ns": 1788713898885352076,
+        "ctime_ns": 1788713898894951596,
+        "nlink": 1,
+        "sha256": "9bff730620890320acaf39e507995080f3c9dc78e615e5c742108c9039393dfd"
+      },
+      "pack-dc866d465b6e1424f5b856e9738084a83fd0d430.idx": {
+        "device": 37,
+        "inode": 1906289363,
+        "size": 1128,
+        "mtime_ns": 1786421149486813150,
+        "ctime_ns": 1786421150065355919,
+        "nlink": 1,
+        "sha256": "65897a155a5edc78ac7cb62221a666e703d3906ecc7fb61b7d60df5676d1a2b7"
+      }
+    }
+  },
+  "protected_unchanged": true,
+  "remaining_candidates": [],
+  "deleted_allocated_bytes": 604212808704,
+  "free_bytes_after": 3618702884864,
+  "completed_utc": "2026-12-01T12:16:09.970706+00:00"
+}

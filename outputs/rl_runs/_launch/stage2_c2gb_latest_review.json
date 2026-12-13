@@ -1,0 +1,231 @@
+{
+  "observed_utc": "2026-11-30T06:18:36.432736+00:00",
+  "metrics": {
+    "step": 124.0,
+    "episode/success_rate": 0.656,
+    "actor/entropy_loss": 0.617,
+    "actor/grad_norm": 2.191,
+    "timing_s/step": 526.625,
+    "mc/hint_rows": 584.0,
+    "mc/rows": 5120.0,
+    "mc/delta_mean": 0.065,
+    "mc/delta_std": 0.399,
+    "mc/w_max": 3.246
+  },
+  "recent_10_metrics": [
+    {
+      "step": 115.0,
+      "episode/success_rate": 0.719,
+      "actor/entropy_loss": 0.608,
+      "actor/grad_norm": 2.407,
+      "timing_s/step": 512.653,
+      "mc/hint_rows": 1333.0,
+      "mc/rows": 4864.0,
+      "mc/delta_mean": 0.069,
+      "mc/delta_std": 0.458,
+      "mc/w_max": 3.461
+    },
+    {
+      "step": 116.0,
+      "episode/success_rate": 0.641,
+      "actor/entropy_loss": 0.589,
+      "actor/grad_norm": 2.256,
+      "timing_s/step": 531.103,
+      "mc/hint_rows": 0.0,
+      "mc/rows": 5376.0,
+      "mc/w_max": 1.0
+    },
+    {
+      "step": 117.0,
+      "episode/success_rate": 0.688,
+      "actor/entropy_loss": 0.573,
+      "actor/grad_norm": 2.312,
+      "timing_s/step": 497.145,
+      "mc/hint_rows": 446.0,
+      "mc/rows": 4864.0,
+      "mc/delta_mean": 0.084,
+      "mc/delta_std": 0.49,
+      "mc/w_max": 4.182
+    },
+    {
+      "step": 118.0,
+      "episode/success_rate": 0.703,
+      "actor/entropy_loss": 0.584,
+      "actor/grad_norm": 2.21,
+      "timing_s/step": 497.33,
+      "mc/hint_rows": 0.0,
+      "mc/rows": 5120.0,
+      "mc/w_max": 1.0
+    },
+    {
+      "step": 119.0,
+      "episode/success_rate": 0.688,
+      "actor/entropy_loss": 0.607,
+      "actor/grad_norm": 2.243,
+      "timing_s/step": 468.727,
+      "mc/hint_rows": 0.0,
+      "mc/rows": 4864.0,
+      "mc/w_max": 1.0
+    },
+    {
+      "step": 120.0,
+      "episode/success_rate": 0.766,
+      "actor/entropy_loss": 0.513,
+      "actor/grad_norm": 2.08,
+      "timing_s/step": 507.963,
+      "mc/hint_rows": 434.0,
+      "mc/rows": 5120.0,
+      "mc/delta_mean": 0.123,
+      "mc/delta_std": 0.442,
+      "mc/w_max": 3.093
+    },
+    {
+      "step": 121.0,
+      "episode/success_rate": 0.578,
+      "actor/entropy_loss": 0.631,
+      "actor/grad_norm": 2.274,
+      "timing_s/step": 528.441,
+      "mc/hint_rows": 974.0,
+      "mc/rows": 6400.0,
+      "mc/delta_mean": 0.078,
+      "mc/delta_std": 0.442,
+      "mc/w_max": 4.388
+    },
+    {
+      "step": 122.0,
+      "episode/success_rate": 0.562,
+      "actor/entropy_loss": 0.604,
+      "actor/grad_norm": 2.292,
+      "timing_s/step": 531.995,
+      "mc/hint_rows": 502.0,
+      "mc/rows": 5888.0,
+      "mc/delta_mean": 0.099,
+      "mc/delta_std": 0.417,
+      "mc/w_max": 2.424
+    },
+    {
+      "step": 123.0,
+      "episode/success_rate": 0.594,
+      "actor/entropy_loss": 0.577,
+      "actor/grad_norm": 2.146,
+      "timing_s/step": 504.009,
+      "mc/hint_rows": 0.0,
+      "mc/rows": 5632.0,
+      "mc/w_max": 1.0
+    },
+    {
+      "step": 124.0,
+      "episode/success_rate": 0.656,
+      "actor/entropy_loss": 0.617,
+      "actor/grad_norm": 2.191,
+      "timing_s/step": 526.625,
+      "mc/hint_rows": 584.0,
+      "mc/rows": 5120.0,
+      "mc/delta_mean": 0.065,
+      "mc/delta_std": 0.399,
+      "mc/w_max": 3.246
+    }
+  ],
+  "ordinary_step_seconds": 510.5991,
+  "validations": [
+    {
+      "step": 0,
+      "episodes": 64,
+      "wins": 32,
+      "hinted": 0,
+      "early_failures": []
+    },
+    {
+      "step": 25,
+      "episodes": 64,
+      "wins": 33,
+      "hinted": 0,
+      "early_failures": [
+        {
+          "env_id": 53,
+          "task": "mine_block:gold_ore",
+          "seed": 10000072,
+          "steps": 448,
+          "turns": 112
+        }
+      ]
+    },
+    {
+      "step": 50,
+      "episodes": 64,
+      "wins": 40,
+      "hinted": 0,
+      "early_failures": []
+    },
+    {
+      "step": 75,
+      "episodes": 64,
+      "wins": 40,
+      "hinted": 0,
+      "early_failures": []
+    },
+    {
+      "step": 100,
+      "episodes": 64,
+      "wins": 44,
+      "hinted": 0,
+      "early_failures": []
+    }
+  ],
+  "train_episodes": 8000,
+  "recent_10_train": {
+    "episodes": 640,
+    "wins": 422,
+    "success_rate": 0.659375
+  },
+  "train_early_failures": 0,
+  "val_hinted": 0,
+  "invalid_train_hint_parity": 0,
+  "errors": {
+    "Failed to take a step (": 1,
+    "CUDA out of memory": 0,
+    "Failed to initialize GLFW": 0,
+    "RayTaskError": 0
+  },
+  "critical_metrics_finite": true,
+  "weight_over_5": [
+    {
+      "step": 33,
+      "w_max": 5.016
+    },
+    {
+      "step": 43,
+      "w_max": 5.006
+    },
+    {
+      "step": 52,
+      "w_max": 5.019
+    },
+    {
+      "step": 70,
+      "w_max": 5.019
+    },
+    {
+      "step": 95,
+      "w_max": 5.007
+    },
+    {
+      "step": 98,
+      "w_max": 5.018
+    },
+    {
+      "step": 100,
+      "w_max": 5.011
+    },
+    {
+      "step": 102,
+      "w_max": 5.816
+    }
+  ],
+  "checkpoint_step": 100,
+  "attempts": [
+    "c2gb.try1.log"
+  ],
+  "log_age_seconds": 0.048682451248168945,
+  "second_run_eval_dirs": []
+}

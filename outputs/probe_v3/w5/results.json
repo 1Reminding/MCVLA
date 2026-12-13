@@ -1,0 +1,218 @@
+[
+ {
+  "task": "craft_item:blue_stained_glass_pane",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.9,
+  "loop_sec": 74.1,
+  "model_calls": 150,
+  "model_sec": 32.4
+ },
+ {
+  "task": "craft_item:blue_stained_glass_pane",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.9,
+  "loop_sec": 74.6,
+  "model_calls": 150,
+  "model_sec": 31.3
+ },
+ {
+  "task": "craft_item:blue_stained_glass_pane",
+  "success": true,
+  "steps": 258,
+  "env_start_sec": 68.0,
+  "loop_sec": 31.7,
+  "model_calls": 65,
+  "model_sec": 13.5
+ },
+ {
+  "task": "craft_item:blue_stained_glass_pane",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.7,
+  "loop_sec": 79.9,
+  "model_calls": 150,
+  "model_sec": 34.6
+ },
+ {
+  "task": "kill_entity:turtle",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.9,
+  "loop_sec": 112.6,
+  "model_calls": 150,
+  "model_sec": 43.3
+ },
+ {
+  "task": "kill_entity:turtle",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.9,
+  "loop_sec": 109.4,
+  "model_calls": 150,
+  "model_sec": 39.3
+ },
+ {
+  "task": "kill_entity:turtle",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 52.9,
+  "loop_sec": 121.4,
+  "model_calls": 150,
+  "model_sec": 43.3
+ },
+ {
+  "task": "kill_entity:turtle",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 52.2,
+  "loop_sec": 119.7,
+  "model_calls": 150,
+  "model_sec": 45.0
+ },
+ {
+  "task": "craft_item:light_gray_glazed_terracotta",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 61.1,
+  "loop_sec": 82.2,
+  "model_calls": 150,
+  "model_sec": 35.3
+ },
+ {
+  "task": "craft_item:light_gray_glazed_terracotta",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 61.4,
+  "loop_sec": 83.4,
+  "model_calls": 150,
+  "model_sec": 34.2
+ },
+ {
+  "task": "craft_item:light_gray_glazed_terracotta",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 60.5,
+  "loop_sec": 83.6,
+  "model_calls": 150,
+  "model_sec": 39.1
+ },
+ {
+  "task": "craft_item:light_gray_glazed_terracotta",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.3,
+  "loop_sec": 100.9,
+  "model_calls": 150,
+  "model_sec": 46.0
+ },
+ {
+  "task": "mine_block:mossy_stone_bricks_stairs",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 63.6,
+  "loop_sec": 99.1,
+  "model_calls": 150,
+  "model_sec": 43.3
+ },
+ {
+  "task": "mine_block:mossy_stone_bricks_stairs",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 60.5,
+  "loop_sec": 89.3,
+  "model_calls": 150,
+  "model_sec": 40.0
+ },
+ {
+  "task": "mine_block:mossy_stone_bricks_stairs",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.2,
+  "loop_sec": 79.3,
+  "model_calls": 150,
+  "model_sec": 35.6
+ },
+ {
+  "task": "mine_block:mossy_stone_bricks_stairs",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 61.2,
+  "loop_sec": 98.7,
+  "model_calls": 150,
+  "model_sec": 41.0
+ },
+ {
+  "task": "craft_item:mossy_cobblestone_slab",
+  "success": true,
+  "steps": 483,
+  "env_start_sec": 55.0,
+  "loop_sec": 66.4,
+  "model_calls": 121,
+  "model_sec": 32.5
+ },
+ {
+  "task": "craft_item:mossy_cobblestone_slab",
+  "success": true,
+  "steps": 111,
+  "env_start_sec": 55.4,
+  "loop_sec": 13.9,
+  "model_calls": 28,
+  "model_sec": 6.7
+ },
+ {
+  "task": "craft_item:mossy_cobblestone_slab",
+  "success": true,
+  "steps": 254,
+  "env_start_sec": 52.8,
+  "loop_sec": 32.3,
+  "model_calls": 64,
+  "model_sec": 15.2
+ },
+ {
+  "task": "craft_item:mossy_cobblestone_slab",
+  "success": true,
+  "steps": 125,
+  "env_start_sec": 53.2,
+  "loop_sec": 13.7,
+  "model_calls": 32,
+  "model_sec": 5.8
+ },
+ {
+  "task": "craft_item:honey_bottle",
+  "success": true,
+  "steps": 73,
+  "env_start_sec": 52.3,
+  "loop_sec": 7.9,
+  "model_calls": 19,
+  "model_sec": 3.5
+ },
+ {
+  "task": "craft_item:honey_bottle",
+  "success": true,
+  "steps": 87,
+  "env_start_sec": 49.9,
+  "loop_sec": 9.3,
+  "model_calls": 22,
+  "model_sec": 4.2
+ },
+ {
+  "task": "craft_item:honey_bottle",
+  "success": true,
+  "steps": 88,
+  "env_start_sec": 50.3,
+  "loop_sec": 9.1,
+  "model_calls": 22,
+  "model_sec": 3.9
+ },
+ {
+  "task": "craft_item:honey_bottle",
+  "success": true,
+  "steps": 77,
+  "env_start_sec": 50.6,
+  "loop_sec": 8.1,
+  "model_calls": 20,
+  "model_sec": 3.6
+ }
+]

@@ -1,0 +1,15 @@
+{
+  "source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+  "global_step": 150,
+  "next_update": 151,
+  "next_round": 150,
+  "end_update": 250,
+  "ranks": 8,
+  "dataloader_equal": true,
+  "prior_excluded_groups": 1,
+  "repeated_initial_validation": false,
+  "rng_limitations": [
+    "Original checkpoint has no driver-process RNG state",
+    "Original checkpoint has no separate vLLM sharding-manager generation RNG state"
+  ]
+}

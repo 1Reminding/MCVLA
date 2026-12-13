@@ -1,0 +1,59 @@
+{
+  "accepted": true,
+  "utc": "2026-12-03T14:27:36.780831+00:00",
+  "reason": "Runbook section8 added during e4; e4 finished successfully, pipeline correctly stopped before EC. Implement diagnostic guards and resume without repeating e4.",
+  "e4_executed_receipt": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/revisions/20261203T142110Z_section8/launch_acceptance.json",
+  "changes": [
+    {
+      "path": "configs/ec_stage1_plan.json",
+      "before_sha256": "9f68ee12a3c7400325a48984e1f83c9aa5fd7663b78ef32376c92c4219d572f9",
+      "after_sha256": "63e7718c997222584272f68ecf28d76f32675a608d79a6343ee5dd865a0f0b8d"
+    },
+    {
+      "path": "docs/codex_runbook_ec.md",
+      "before_sha256": "4f40699397a4975efe9fc24a0a38371fcad04fb79a1bd317f4f42dadbaf90d18",
+      "after_sha256": "ad6939548466e884e6edce421ce91340f5f6e4110f0994705e15b9f9fdac2111"
+    },
+    {
+      "path": "scripts/rl/check_ec_pipeline.py",
+      "before_sha256": "1160672d3d8a96bd0935d6191433b2ee4d19519e43045500663db6586e2e51ee",
+      "after_sha256": "8122cd11c71dcf0e765e6ec44eaff2d6568a9c51dc87481353acb68ee3c596fa"
+    },
+    {
+      "path": "scripts/rl/patch_mtrl.py",
+      "before_sha256": "bd2eada525864e6fb36f733c4cca4bde4f08992bdce2a92001336053519aab79",
+      "after_sha256": "face6839e491a609f8ae78516b63bad1481bb29b7e6f63a9b2fd69d7ba2ab26d"
+    },
+    {
+      "path": "scripts/rl/run_ec_pipeline.py",
+      "before_sha256": "c4e96be88dec90575957da53830f81b99c512de2c25398aeba5e01b91c93c402",
+      "after_sha256": "3400804e747ac7d6a62b3d1c850af36c4fea86b8660fc32f8043218b7f0269d7"
+    },
+    {
+      "path": "third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py",
+      "before_sha256": "3e9e995246630131df65c13f7bfa698fa9b94d6e8aea3d790da05b3e8e73c948",
+      "after_sha256": "077a984674eedeeebda8a96a6cd65d1b8fed0512610d641f56ba81f26007633b"
+    },
+    {
+      "path": "src/mcvla/rl/ec_health.py",
+      "before_sha256": null,
+      "after_sha256": "b7ccc65a7cb1d3f313240f055adf7e57bdd49f076e49c26dbbce7a88fe633cf3"
+    },
+    {
+      "path": "scripts/rl/check_ec_health.py",
+      "before_sha256": null,
+      "after_sha256": "12d527ab647afab83079edb065159a474b9ef83cc1f594fd1f58f8c218c09281"
+    }
+  ],
+  "CPU_tests_passed": 7,
+  "trainer_math_unchanged": true,
+  "trainer_diff": "Exactly two optional boundary observation hooks; all other trainer bytes identical.",
+  "diagnostic_validation_episodes_by_arm": {
+    "e4": 448,
+    "ec0": 832
+  },
+  "extra_diagnostic_episodes": 384,
+  "extra_training_episodes": 0,
+  "incomplete_validation_policy": "Report common-valid outcomes as inconclusive for64-slot guard; break consecutive-drop streak.",
+  "disk_free_TiB": 128.17543411254883
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Φ 片段人工标注</title>
+<style>
+  :root { --fg:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7; --bg:#fafafa; --pick:#0b6bcb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.55 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color:var(--fg); background:var(--bg); }
+  header { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); padding:10px 20px; display:flex; gap:16px; align-items:center; z-index:2; }
+  header b { font-size:16px; }
+  .bar { flex:1; height:8px; background:#eee; border-radius:4px; overflow:hidden; }
+  .bar > div { height:100%; background:var(--pick); width:0; }
+  main { max-width:1960px; margin:0 auto; padding:16px 20px 60px; }
+  details { background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 16px; margin-bottom:14px; }
+  details summary { cursor:pointer; font-weight:600; }
+  details li { margin:3px 0; }
+  .meta { display:flex; flex-wrap:wrap; gap:8px 24px; margin:8px 0 10px; }
+  .meta .task { font-size:18px; font-weight:600; }
+  .meta span { color:var(--muted); }
+  img { width:100%; height:auto; border:1px solid var(--line); border-radius:6px; background:#000; image-rendering:auto; }
+  .actions { color:var(--muted); font-size:13px; margin:6px 0 12px; }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .btns button { font-size:15px; padding:9px 18px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+  .btns button.sel { background:var(--pick); color:#fff; border-color:var(--pick); }
+  .btns .nav { margin-left:auto; }
+  textarea { width:100%; height:48px; margin-top:10px; border:1px solid var(--line); border-radius:6px; padding:6px 8px; font:inherit; }
+  .done { color:#1b7f5a; font-weight:600; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 5px; font-size:12px; background:#fff; }
+</style>
+</head>
+<body>
+<header>
+  <b>Φ 片段人工标注</b>
+  <span id="pos"></span>
+  <div class="bar"><div id="prog"></div></div>
+  <span id="cnt"></span>
+  <button onclick="exportLabels()">导出结果</button>
+</header>
+<main>
+<details open>
+  <summary>标注说明（第一次请完整读一遍；之后可以折叠）</summary>
+  <ol>
+    <li>每条是智能体在 Minecraft 里执行任务时的一小段（约 0.5–1 秒），图片是这一段的 <b>起点 | 中点 | 终点</b> 三帧，下面附有这段时间按了哪些键。</li>
+    <li>问题只有一个：<b>和起点相比，终点时智能体离完成任务是更近了（推进）、差不多（没变）、还是更远了（倒退）？</b></li>
+    <li><b>算推进</b>：找到 / 走近 / 准星对准目标方块或生物；目标方块出现裂纹或被破坏；命中目标生物（目标闪红、出现伤害粒子）；打开<b>正确</b>的工作站；把<b>正确的原料按正确的形状</b>放进合成格；产物出现；熔炉输入槽放入正确物品、燃料槽放入燃料；熔炉点火、烧制箭头前进。</li>
+    <li><b>算倒退</b>：离开目标或丢失目标视野；把已经放对的原料拿出来；往格子里放错误的物品；关闭界面或打开错误的工作站；受到伤害。</li>
+    <li><b>算没变</b>：只是移动光标、浏览配方书、原地乱转，任务状态没有实质变化。</li>
+    <li><b>特别注意：配方书的「幽灵预览」</b>。缺材料时点击配方书，合成格会出现<b>红底、半透明</b>的预览物品，产物格也可能显示预览产物。这<b>不算</b>真的放进去了。判断方法：看背包里对应物品的数量有没有减少。没减少就是预览，不算推进。</li>
+    <li>熔炼任务（例如 cooked xxx、terracotta、glass、smooth xxx）需要用<b>熔炉</b>；合成任务用工作台（2×2 的小配方也可以直接在背包界面合成）。</li>
+    <li>如果三帧画面看不出来、确实无法判断，就选「不确定」，不要猜。可以在备注里写原因。</li>
+    <li>快捷键：<kbd>1</kbd> 推进，<kbd>2</kbd> 没变，<kbd>3</kbd> 倒退，<kbd>4</kbd> 不确定，<kbd>←</kbd>/<kbd>→</kbd> 上一条 / 下一条。选择后自动跳到下一条。进度自动保存在浏览器里，关掉页面再打开也不会丢。</li>
+    <li>全部标完后点右上角 <b>「导出结果」</b>，会下载 <code>human_labels.json</code>，把它放回这个文件夹即可。</li>
+  </ol>
+</details>
+
+<div class="meta">
+  <div class="task" id="task"></div>
+  <span id="len"></span>
+  <span id="where"></span>
+</div>
+<img id="img" alt="segment frames">
+<div class="actions" id="acts"></div>
+<div class="btns">
+  <button data-l="PROGRESS" onclick="setLabel('PROGRESS')">推进 <kbd>1</kbd></button>
+  <button data-l="NO_CHANGE" onclick="setLabel('NO_CHANGE')">没变 <kbd>2</kbd></button>
+  <button data-l="REGRESS" onclick="setLabel('REGRESS')">倒退 <kbd>3</kbd></button>
+  <button data-l="UNSURE" onclick="setLabel('UNSURE')">不确定 <kbd>4</kbd></button>
+  <span class="nav">
+    <button onclick="go(-1)">← 上一条</button>
+    <button onclick="go(1)">下一条 →</button>
+  </span>
+</div>
+<textarea id="note" placeholder="备注（可选）：比如为什么不确定、看到了什么" oninput="saveNote()"></textarea>
+<p id="fin"></p>
+</main>
+<script>
+const ITEMS = [{"hid": "h00", "image": "img/h00.png", "task": "mine block stonecutter", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 18/20 steps, sprint held 12/20 steps, use held 8/20 steps, right held 3/20 steps, left held 3/20 steps; total camera rotation: 15 (vertical) / 88 (horizontal) degrees"}, {"hid": "h01", "image": "img/h01.png", "task": "mine block redstone torch", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, jump held 20/20 steps, sprint held 16/20 steps, right held 9/20 steps, left held 4/20 steps; total camera rotation: 20 (vertical) / 97 (horizontal) degrees"}, {"hid": "h02", "image": "img/h02.png", "task": "kill entity bat", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 16/20 steps, right held 4/20 steps; total camera rotation: 25 (vertical) / 113 (horizontal) degrees"}, {"hid": "h03", "image": "img/h03.png", "task": "craft item quartz", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "no keys pressed; total mouse/cursor movement: 1 (vertical) / 2 (horizontal) degrees"}, {"hid": "h04", "image": "img/h04.png", "task": "mine block kelp", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 13/20 steps, jump held 8/20 steps, attack held 4/20 steps; total camera rotation: 68 (vertical) / 109 (horizontal) degrees"}, {"hid": "h05", "image": "img/h05.png", "task": "craft item cooked beef", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "inventory held 4/20 steps, forward held 4/20 steps, right held 4/20 steps, jump held 4/20 steps, sprint held 4/20 steps; total mouse/cursor movement: 24 (vertical) / 72 (horizontal) degrees"}, {"hid": "h06", "image": "img/h06.png", "task": "craft item cooked rabbit", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "no keys pressed; total mouse/cursor movement: 0 (vertical) / 0 (horizontal) degrees"}, {"hid": "h07", "image": "img/h07.png", "task": "kill entity tropical fish", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, jump held 8/20 steps, sprint held 4/20 steps; total camera rotation: 19 (vertical) / 40 (horizontal) degrees"}, {"hid": "h08", "image": "img/h08.png", "task": "craft item quartz", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "no keys pressed; total mouse/cursor movement: 6 (vertical) / 3 (horizontal) degrees"}, {"hid": "h09", "image": "img/h09.png", "task": "craft item magenta glazed terracotta", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 8/20 steps, attack held 7/20 steps; total mouse/cursor movement: 15 (vertical) / 38 (horizontal) degrees"}, {"hid": "h10", "image": "img/h10.png", "task": "kill entity villager", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 4/20 steps, left held 2/20 steps, attack held 2/20 steps; total camera rotation: 13 (vertical) / 56 (horizontal) degrees"}, {"hid": "h11", "image": "img/h11.png", "task": "craft item pink banner", "n_steps": 8, "seconds": 0.4, "gui": true, "actions": "attack held 4/8 steps; total mouse/cursor movement: 2 (vertical) / 7 (horizontal) degrees"}, {"hid": "h12", "image": "img/h12.png", "task": "craft item honey bottle", "n_steps": 16, "seconds": 0.8, "gui": true, "actions": "attack held 4/16 steps; total mouse/cursor movement: 5 (vertical) / 7 (horizontal) degrees"}, {"hid": "h13", "image": "img/h13.png", "task": "craft item yellow dye", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "attack held 8/20 steps; total mouse/cursor movement: 15 (vertical) / 13 (horizontal) degrees"}, {"hid": "h14", "image": "img/h14.png", "task": "mine block spruce stairs", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, right held 12/20 steps, sprint held 5/20 steps; total camera rotation: 52 (vertical) / 97 (horizontal) degrees"}, {"hid": "h15", "image": "img/h15.png", "task": "mine block spruce stairs", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 18/20 steps, sprint held 16/20 steps, jump held 4/20 steps, right held 3/20 steps; total camera rotation: 67 (vertical) / 76 (horizontal) degrees"}, {"hid": "h16", "image": "img/h16.png", "task": "kill entity fox", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 15/20 steps, sprint held 10/20 steps, jump held 8/20 steps, inventory held 5/20 steps; total camera rotation: 29 (vertical) / 85 (horizontal) degrees"}, {"hid": "h17", "image": "img/h17.png", "task": "kill entity turtle", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 16/20 steps, sprint held 12/20 steps, attack held 4/20 steps, back held 3/20 steps; total camera rotation: 39 (vertical) / 73 (horizontal) degrees"}, {"hid": "h18", "image": "img/h18.png", "task": "mine block white bed", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 11/20 steps, left held 5/20 steps, sprint held 4/20 steps, attack held 3/20 steps, right held 2/20 steps; total camera rotation: 80 (vertical) / 125 (horizontal) degrees"}, {"hid": "h19", "image": "img/h19.png", "task": "mine block white bed", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, jump held 20/20 steps, sprint held 20/20 steps, right held 1/20 steps; total camera rotation: 11 (vertical) / 65 (horizontal) degrees"}, {"hid": "h20", "image": "img/h20.png", "task": "craft item cooked chicken", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "attack held 4/20 steps, sneak held 1/20 steps; total mouse/cursor movement: 7 (vertical) / 32 (horizontal) degrees"}, {"hid": "h21", "image": "img/h21.png", "task": "mine block red carpet", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 12/20 steps; total camera rotation: 39 (vertical) / 58 (horizontal) degrees"}, {"hid": "h22", "image": "img/h22.png", "task": "craft item warped stairs", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "no keys pressed; total mouse/cursor movement: 8 (vertical) / 36 (horizontal) degrees"}, {"hid": "h23", "image": "img/h23.png", "task": "craft item magenta glazed terracotta", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 4/20 steps, attack held 2/20 steps; total mouse/cursor movement: 12 (vertical) / 15 (horizontal) degrees"}, {"hid": "h24", "image": "img/h24.png", "task": "craft item skull banner pattern", "n_steps": 12, "seconds": 0.6, "gui": true, "actions": "attack held 4/12 steps; total mouse/cursor movement: 13 (vertical) / 12 (horizontal) degrees"}, {"hid": "h25", "image": "img/h25.png", "task": "mine block kelp", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, jump held 11/20 steps, attack held 8/20 steps, sprint held 8/20 steps, left held 4/20 steps; total camera rotation: 21 (vertical) / 31 (horizontal) degrees"}, {"hid": "h26", "image": "img/h26.png", "task": "mine block crying obsidian", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "attack held 20/20 steps; total camera rotation: 0 (vertical) / 0 (horizontal) degrees"}, {"hid": "h27", "image": "img/h27.png", "task": "craft item quartz", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 3/20 steps; total mouse/cursor movement: 0 (vertical) / 0 (horizontal) degrees"}, {"hid": "h28", "image": "img/h28.png", "task": "mine block mossy stone bricks stairs", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 8/20 steps, back held 6/20 steps, jump held 4/20 steps, attack held 4/20 steps, left held 3/20 steps, right held 1/20 steps; total camera rotation: 72 (vertical) / 89 (horizontal) degrees"}, {"hid": "h29", "image": "img/h29.png", "task": "craft item pink glazed terracotta", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 12/20 steps, attack held 3/20 steps; total mouse/cursor movement: 1 (vertical) / 2 (horizontal) degrees"}, {"hid": "h30", "image": "img/h30.png", "task": "kill entity parrot", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 16/20 steps, jump held 7/20 steps, right held 4/20 steps; total camera rotation: 41 (vertical) / 135 (horizontal) degrees"}, {"hid": "h31", "image": "img/h31.png", "task": "craft item pink glazed terracotta", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 4/20 steps, attack held 3/20 steps; total mouse/cursor movement: 6 (vertical) / 40 (horizontal) degrees"}, {"hid": "h32", "image": "img/h32.png", "task": "kill entity tropical fish", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "attack held 8/20 steps, forward held 8/20 steps, jump held 7/20 steps, back held 4/20 steps; total camera rotation: 80 (vertical) / 62 (horizontal) degrees"}, {"hid": "h33", "image": "img/h33.png", "task": "craft item mossy cobblestone slab", "n_steps": 13, "seconds": 0.7, "gui": true, "actions": "sneak held 7/13 steps; total mouse/cursor movement: 4 (vertical) / 38 (horizontal) degrees"}, {"hid": "h34", "image": "img/h34.png", "task": "kill entity fox", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 14/20 steps; total camera rotation: 19 (vertical) / 100 (horizontal) degrees"}, {"hid": "h35", "image": "img/h35.png", "task": "craft item cooked rabbit", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "no keys pressed; total mouse/cursor movement: 1 (vertical) / 2 (horizontal) degrees"}, {"hid": "h36", "image": "img/h36.png", "task": "craft item polished diorite slab", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 8/20 steps, attack held 1/20 steps; total mouse/cursor movement: 23 (vertical) / 31 (horizontal) degrees"}, {"hid": "h37", "image": "img/h37.png", "task": "mine block stripped oak log", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "attack held 16/20 steps, jump held 4/20 steps, forward held 1/20 steps; total camera rotation: 10 (vertical) / 14 (horizontal) degrees"}, {"hid": "h38", "image": "img/h38.png", "task": "kill entity fox", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, jump held 20/20 steps, sprint held 18/20 steps; total camera rotation: 8 (vertical) / 17 (horizontal) degrees"}, {"hid": "h39", "image": "img/h39.png", "task": "craft item warped stairs", "n_steps": 12, "seconds": 0.6, "gui": true, "actions": "attack held 5/12 steps; total mouse/cursor movement: 5 (vertical) / 7 (horizontal) degrees"}, {"hid": "h40", "image": "img/h40.png", "task": "craft item polished granite slab", "n_steps": 16, "seconds": 0.8, "gui": true, "actions": "sneak held 8/16 steps, attack held 3/16 steps; total mouse/cursor movement: 4 (vertical) / 42 (horizontal) degrees"}, {"hid": "h41", "image": "img/h41.png", "task": "mine block bricks", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, left held 15/20 steps, sprint held 8/20 steps; total camera rotation: 30 (vertical) / 95 (horizontal) degrees"}, {"hid": "h42", "image": "img/h42.png", "task": "kill entity tropical fish", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 14/20 steps, attack held 5/20 steps; total camera rotation: 40 (vertical) / 43 (horizontal) degrees"}, {"hid": "h43", "image": "img/h43.png", "task": "craft item iron door", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 9/20 steps, attack held 3/20 steps; total mouse/cursor movement: 9 (vertical) / 20 (horizontal) degrees"}, {"hid": "h44", "image": "img/h44.png", "task": "craft item lime glazed terracotta", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "left held 7/20 steps, forward held 6/20 steps, right held 4/20 steps; total mouse/cursor movement: 87 (vertical) / 154 (horizontal) degrees"}, {"hid": "h45", "image": "img/h45.png", "task": "craft item terracotta", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "forward held 4/20 steps, left held 4/20 steps, inventory held 3/20 steps, use held 1/20 steps; total mouse/cursor movement: 18 (vertical) / 48 (horizontal) degrees"}, {"hid": "h46", "image": "img/h46.png", "task": "kill entity parrot", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, right held 8/20 steps, sprint held 8/20 steps; total camera rotation: 59 (vertical) / 114 (horizontal) degrees"}, {"hid": "h47", "image": "img/h47.png", "task": "mine block grass", "n_steps": 8, "seconds": 0.4, "gui": false, "actions": "forward held 8/8 steps, jump held 8/8 steps, sprint held 8/8 steps, right held 4/8 steps; total camera rotation: 21 (vertical) / 9 (horizontal) degrees"}, {"hid": "h48", "image": "img/h48.png", "task": "mine block bricks", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 16/20 steps, jump held 10/20 steps, left held 5/20 steps, sprint held 4/20 steps, attack held 3/20 steps; total camera rotation: 153 (vertical) / 121 (horizontal) degrees"}, {"hid": "h49", "image": "img/h49.png", "task": "craft item chain", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 3/20 steps; total mouse/cursor movement: 7 (vertical) / 34 (horizontal) degrees"}, {"hid": "h50", "image": "img/h50.png", "task": "craft item cooked rabbit", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "attack held 3/20 steps; total mouse/cursor movement: 0 (vertical) / 0 (horizontal) degrees"}, {"hid": "h51", "image": "img/h51.png", "task": "kill entity horse", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 17/20 steps; total camera rotation: 65 (vertical) / 117 (horizontal) degrees"}, {"hid": "h52", "image": "img/h52.png", "task": "craft item blue stained glass pane", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 4/20 steps, attack held 2/20 steps; total mouse/cursor movement: 22 (vertical) / 62 (horizontal) degrees"}, {"hid": "h53", "image": "img/h53.png", "task": "mine block grass", "n_steps": 12, "seconds": 0.6, "gui": false, "actions": "forward held 12/12 steps, jump held 12/12 steps, sprint held 12/12 steps, left held 4/12 steps; total camera rotation: 25 (vertical) / 70 (horizontal) degrees"}, {"hid": "h54", "image": "img/h54.png", "task": "craft item yellow wool", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "sneak held 6/20 steps, attack held 5/20 steps; total mouse/cursor movement: 7 (vertical) / 15 (horizontal) degrees"}, {"hid": "h55", "image": "img/h55.png", "task": "mine block potted dead bush", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "attack held 17/20 steps, forward held 4/20 steps, jump held 4/20 steps; total camera rotation: 34 (vertical) / 59 (horizontal) degrees"}, {"hid": "h56", "image": "img/h56.png", "task": "kill entity rabbit", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 12/20 steps, right held 8/20 steps; total camera rotation: 34 (vertical) / 107 (horizontal) degrees"}, {"hid": "h57", "image": "img/h57.png", "task": "kill entity villager", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 11/20 steps, jump held 4/20 steps, left held 4/20 steps; total camera rotation: 31 (vertical) / 163 (horizontal) degrees"}, {"hid": "h58", "image": "img/h58.png", "task": "craft item bowl", "n_steps": 20, "seconds": 1.0, "gui": true, "actions": "attack held 1/20 steps; total mouse/cursor movement: 11 (vertical) / 38 (horizontal) degrees"}, {"hid": "h59", "image": "img/h59.png", "task": "kill entity rabbit", "n_steps": 20, "seconds": 1.0, "gui": false, "actions": "forward held 20/20 steps, sprint held 20/20 steps, jump held 16/20 steps; total camera rotation: 45 (vertical) / 40 (horizontal) degrees"}];
+const KEY = "phi_human_labels_v1";
+let state = JSON.parse(localStorage.getItem(KEY) || "{}");
+let idx = Math.max(0, ITEMS.findIndex(it => !state[it.hid]));
+if (idx < 0) idx = 0;
+
+function render() {
+  const it = ITEMS[idx];
+  document.getElementById("task").textContent = "任务：" + it.task;
+  document.getElementById("len").textContent = it.n_steps + " 步（约 " + it.seconds + " 秒）";
+  document.getElementById("where").textContent = it.gui ? "在界面（GUI）里：鼠标移动 = 光标移动" : "在 3D 世界里：鼠标移动 = 转视角";
+  document.getElementById("img").src = it.image;
+  document.getElementById("acts").textContent = "按键：" + it.actions;
+  const s = state[it.hid] || {};
+  document.querySelectorAll(".btns button[data-l]").forEach(b => b.classList.toggle("sel", b.dataset.l === s.label));
+  document.getElementById("note").value = s.note || "";
+  const n = ITEMS.filter(x => state[x.hid] && state[x.hid].label).length;
+  document.getElementById("pos").textContent = "第 " + (idx + 1) + " / " + ITEMS.length + " 条";
+  document.getElementById("cnt").textContent = "已标 " + n;
+  document.getElementById("prog").style.width = (100 * n / ITEMS.length) + "%";
+  document.getElementById("fin").innerHTML = n === ITEMS.length ? '<span class="done">全部标完了，请点右上角「导出结果」。</span>' : "";
+}
+function persist() { localStorage.setItem(KEY, JSON.stringify(state)); }
+function setLabel(l) {
+  const it = ITEMS[idx];
+  state[it.hid] = Object.assign(state[it.hid] || {}, { label: l, t: new Date().toISOString() });
+  persist();
+  if (idx < ITEMS.length - 1) idx++;
+  render();
+}
+function saveNote() {
+  const it = ITEMS[idx];
+  state[it.hid] = Object.assign(state[it.hid] || {}, { note: document.getElementById("note").value });
+  persist();
+}
+function go(d) { idx = Math.min(ITEMS.length - 1, Math.max(0, idx + d)); render(); }
+function exportLabels() {
+  const out = ITEMS.map(it => Object.assign({ hid: it.hid }, state[it.hid] || {}));
+  const blob = new Blob([JSON.stringify(out, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "human_labels.json"; a.click();
+}
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") return;
+  const m = { "1": "PROGRESS", "2": "NO_CHANGE", "3": "REGRESS", "4": "UNSURE" };
+  if (m[e.key]) setLabel(m[e.key]);
+  if (e.key === "ArrowRight") go(1);
+  if (e.key === "ArrowLeft") go(-1);
+});
+render();
+</script>
+</body>
+</html>

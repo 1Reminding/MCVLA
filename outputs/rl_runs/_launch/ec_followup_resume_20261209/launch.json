@@ -1,0 +1,12 @@
+{
+  "pid": 591737,
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "-u",
+    "scripts/rl/resume_ec_followup_eval.py",
+    "--run"
+  ],
+  "control": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209",
+  "logical_model": "e4bF",
+  "evaluation_alias": "ebf"
+}

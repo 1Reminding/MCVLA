@@ -1,0 +1,19 @@
+{
+  "global_step": 172,
+  "checkpoint": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/ckpt/global_step_172",
+  "previous_boundary_GPU_hours": 206.76145053188858,
+  "selection_boundary": {
+    "elapsed_wall_seconds": 11125.455193231115,
+    "cumulative_GPU_hours": 207.91861887280442,
+    "target_GPU_hours": 207.1988,
+    "reached": true
+  },
+  "after_checkpoint": {
+    "elapsed_wall_seconds": 11138.477530618198,
+    "cumulative_GPU_hours": 207.94755740033128,
+    "target_GPU_hours": 207.1988,
+    "reached": true
+  },
+  "rule": "First complete update boundary reaching cumulative207.1988GPUh; no scores used",
+  "utc": "2026-12-09T16:30:38.691434+00:00"
+}

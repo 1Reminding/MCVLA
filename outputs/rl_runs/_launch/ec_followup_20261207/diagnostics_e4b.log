@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "steps_per_arm": {
+    "e4b": 150
+  },
+  "identical_duplicate_lines": 0,
+  "json": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/diagnostics/e4b_diagnostics.json",
+  "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/diagnostics/e4b_steps.csv",
+  "plots": {
+    "status": "not_requested"
+  }
+}

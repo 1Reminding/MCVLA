@@ -1,0 +1,17 @@
+[
+"kill_entity:creeper",
+"kill_entity:mooshroom",
+"kill_entity:skeleton",
+"kill_entity:wolf",
+"mine_block:bee_nest",
+"mine_block:chest",
+"mine_block:cut_sandstone",
+"mine_block:flower_pot",
+"mine_block:iron_ore",
+"mine_block:melon",
+"mine_block:orange_bed",
+"mine_block:purple_bed",
+"mine_block:smoker",
+"mine_block:stone_pressure_plate",
+"mine_block:white_bed"
+]

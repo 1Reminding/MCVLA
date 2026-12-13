@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-12T03:41:06.541395+00:00",
+  "files": 76,
+  "logical_bytes": 248755810152,
+  "manifest_sha256": "7d5fb26017ec13065327b4a574cb9bcfc5f42df420abbf42698c0999fcbc1e2c",
+  "frozen_check": {
+    "checked": 1628,
+    "mismatches": []
+  },
+  "queue": {
+    "phase": "train_eor",
+    "controller_pid": 2434715,
+    "controller_alive_with_same_start": true,
+    "observed_utc": "2026-12-12T03:41:05.756659+00:00"
+  },
+  "process_check": {
+    "observed_utc": "2026-12-12T03:41:06.301520+00:00",
+    "processes": 4514,
+    "fds": 11774,
+    "references": [],
+    "permission_denied": [],
+    "scope": "visible proc namespace, point-in-time snapshot"
+  },
+  "protected_conflicts": [],
+  "capacity": {
+    "available_bytes": 68078587084800,
+    "free_bytes": 68078587084800,
+    "total_bytes": 2638827906662400
+  },
+  "preserved_metadata_count": 122,
+  "status": "preflight_passed"
+}

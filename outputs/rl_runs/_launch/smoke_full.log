@@ -1,0 +1,39 @@
+2026-11-24 14:56:17 arm=full sched=1 hint=1 swap=1 deltaw=1 tasks=/mnt/liyang/xingqinghua/MCVLA/configs/smoke_tasks.json
+scripts/rl/launch_clean.sh: line 28: outputs/rl_runs/smk/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-24 14:56:17 launch smk try 1 from step 0 (base /mnt/liyang/xingqinghua/MCVLA/outputs/sft/rft1_v1)
+2026-11-24 15:17:12 smk complete (step 2)
+2026-11-24 15:17:12 smk launcher exit (step 2)
+== sched
+[36m(TaskRunner pid=3152067)[0m [sched] {'tasks': 8, 'hintable': 8, 'mean_p': 0.09999999999999999, 'mean_pmix': 0.9589875, 'hint_chosen_frac': 1.0} replayed 0 episodes before round 0
+[36m(TaskRunner pid=3152067)[0m [sched] round 0: ['craft_item:acacia_boat', 'craft_item:chiseled_polished_blackstone', 'craft_item:activator_rail', 'craft_item:chest', 'craft_item:bowl', 'craft_item:chiseled_nether_bricks', 'craft_item:chiseled_quartz_block', 'craft_item:cauldron'] hinted=['craft_item:acacia_boat', 'craft_item:chiseled_polished_blackstone', 'craft_item:activator_rail', 'craft_item:chest', 'craft_item:bowl', 'craft_item:chiseled_nether_bricks', 'craft_item:chiseled_quartz_block', 'craft_item:cauldron']
+[36m(TaskRunner pid=3152067)[0m [sched] round 1: ['craft_item:activator_rail', 'craft_item:chiseled_quartz_block', 'craft_item:bowl', 'craft_item:chiseled_polished_blackstone', 'craft_item:chest', 'craft_item:chiseled_nether_bricks', 'craft_item:cauldron', 'craft_item:acacia_boat'] hinted=['craft_item:activator_rail', 'craft_item:chiseled_quartz_block', 'craft_item:bowl', 'craft_item:chiseled_polished_blackstone', 'craft_item:chest', 'craft_item:chiseled_nether_bricks', 'craft_item:cauldron', 'craft_item:acacia_boat']
+== hinted by env parity
+{(0, False): 64, (1, True): 64}
+== mc metrics
+mc/delta_mean:0.034
+mc/delta_mean:0.035
+mc/delta_pos_frac:0.534
+mc/delta_pos_frac:0.543
+mc/delta_std:0.284
+mc/delta_std:0.288
+mc/hint_rows:1660.000
+mc/hint_rows:1661.000
+mc/rows:3328.000
+mc/w_gt2_frac:0.001
+mc/w_gt2_frac:0.002
+mc/w_max:2.164
+mc/w_max:2.349
+== steps
+step:1 
+step:2 
+== errors
+596:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.ad2c48:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+598:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.c25ea7:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+600:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.834983:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+602:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5248e4:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+604:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.214f09:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+606:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.1d7970:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+609:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.729db5:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+611:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.684012:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+615:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b44c58:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+619:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.38a664:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music

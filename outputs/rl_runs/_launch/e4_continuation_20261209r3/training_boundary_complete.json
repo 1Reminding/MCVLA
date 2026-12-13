@@ -1,0 +1,8 @@
+{
+  "global_step": 250,
+  "additional_updates": 100,
+  "new_training_slots": 6400,
+  "new_diagnostic_slots": 256,
+  "cumulative_training_slots": 16000,
+  "cumulative_GPU_hours": 296.27979339735555
+}

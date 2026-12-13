@@ -1,0 +1,26 @@
+{
+  "name": "analyze_e4L_vs_e4c",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/analyze_clean.py",
+    "--name",
+    "e4L",
+    "--ref",
+    "e4c",
+    "--invalid-models",
+    "e4",
+    "ec0",
+    "ec1",
+    "e4b",
+    "ebf",
+    "e4c",
+    "e4L",
+    "--out",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/e4L_vs_e4c.json"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.092304781079292,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-10T10:56:05.596167+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/analyze_e4L_vs_e4c.log"
+}

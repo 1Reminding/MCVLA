@@ -1,0 +1,138 @@
+{
+ "split": "all",
+ "n": 492,
+ "new": {
+  "A": {
+   "n": 265,
+   "agree_3class": 0.721,
+   "kappa_3class": 0.541,
+   "agree_bin": 0.8,
+   "kappa_bin": 0.537,
+   "precision": {
+    "PROGRESS": 0.722,
+    "NO_CHANGE": 0.736,
+    "REGRESS": 0.667
+   },
+   "precision_n": {
+    "PROGRESS": 79,
+    "NO_CHANGE": 144,
+    "REGRESS": 42
+   },
+   "recall_progress": 0.648,
+   "n_gold_progress": 88,
+   "confusion(phi->gold)": {
+    "NO_CHANGE->NO_CHANGE": 106,
+    "NO_CHANGE->PROGRESS": 23,
+    "NO_CHANGE->REGRESS": 15,
+    "PROGRESS->NO_CHANGE": 17,
+    "PROGRESS->PROGRESS": 57,
+    "PROGRESS->REGRESS": 5,
+    "REGRESS->NO_CHANGE": 6,
+    "REGRESS->PROGRESS": 8,
+    "REGRESS->REGRESS": 28
+   }
+  },
+  "B": {
+   "n": 227,
+   "agree_3class": 0.731,
+   "kappa_3class": 0.352,
+   "agree_bin": 0.841,
+   "kappa_bin": 0.367,
+   "precision": {
+    "PROGRESS": 0.577,
+    "NO_CHANGE": 0.765,
+    "REGRESS": 0.611
+   },
+   "precision_n": {
+    "PROGRESS": 26,
+    "NO_CHANGE": 183,
+    "REGRESS": 18
+   },
+   "recall_progress": 0.375,
+   "n_gold_progress": 40,
+   "confusion(phi->gold)": {
+    "NO_CHANGE->NO_CHANGE": 140,
+    "NO_CHANGE->PROGRESS": 24,
+    "NO_CHANGE->REGRESS": 19,
+    "PROGRESS->NO_CHANGE": 10,
+    "PROGRESS->PROGRESS": 15,
+    "PROGRESS->REGRESS": 1,
+    "REGRESS->NO_CHANGE": 6,
+    "REGRESS->PROGRESS": 1,
+    "REGRESS->REGRESS": 11
+   }
+  }
+ },
+ "v1": {
+  "A": {
+   "n": 265,
+   "agree_3class": 0.619,
+   "kappa_3class": 0.416,
+   "agree_bin": 0.755,
+   "kappa_bin": 0.458,
+   "precision": {
+    "PROGRESS": 0.621,
+    "NO_CHANGE": 0.742,
+    "REGRESS": 0.452
+   },
+   "precision_n": {
+    "PROGRESS": 95,
+    "NO_CHANGE": 97,
+    "REGRESS": 73
+   },
+   "recall_progress": 0.67,
+   "n_gold_progress": 88,
+   "confusion(phi->gold)": {
+    "NO_CHANGE->NO_CHANGE": 72,
+    "NO_CHANGE->PROGRESS": 15,
+    "NO_CHANGE->REGRESS": 10,
+    "PROGRESS->NO_CHANGE": 31,
+    "PROGRESS->PROGRESS": 59,
+    "PROGRESS->REGRESS": 5,
+    "REGRESS->NO_CHANGE": 26,
+    "REGRESS->PROGRESS": 14,
+    "REGRESS->REGRESS": 33
+   }
+  },
+  "B": {
+   "n": 227,
+   "agree_3class": 0.687,
+   "kappa_3class": 0.234,
+   "agree_bin": 0.833,
+   "kappa_bin": 0.299,
+   "precision": {
+    "PROGRESS": 0.545,
+    "NO_CHANGE": 0.737,
+    "REGRESS": 0.368
+   },
+   "precision_n": {
+    "PROGRESS": 22,
+    "NO_CHANGE": 186,
+    "REGRESS": 19
+   },
+   "recall_progress": 0.3,
+   "n_gold_progress": 40,
+   "confusion(phi->gold)": {
+    "NO_CHANGE->NO_CHANGE": 137,
+    "NO_CHANGE->PROGRESS": 26,
+    "NO_CHANGE->REGRESS": 23,
+    "PROGRESS->NO_CHANGE": 9,
+    "PROGRESS->PROGRESS": 12,
+    "PROGRESS->REGRESS": 1,
+    "REGRESS->NO_CHANGE": 10,
+    "REGRESS->PROGRESS": 2,
+    "REGRESS->REGRESS": 7
+   }
+  }
+ },
+ "new_by_family_bin_acc": {
+  "A/craft": 0.871,
+  "A/kill": 0.788,
+  "A/mine": 0.757,
+  "A/smelt": 0.781,
+  "B/craft": 0.879,
+  "B/kill": 0.877,
+  "B/mine": 0.759,
+  "B/smelt": 0.845
+ }
+}

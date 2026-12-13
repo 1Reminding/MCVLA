@@ -1,0 +1,79 @@
+{
+  "observed_utc": "2026-12-12T03:29:17.841061+00:00",
+  "candidate_file_count": 76,
+  "candidate_logical_bytes": 248755810152,
+  "candidate_allocated_bytes": 248756199424,
+  "groups": [
+    {
+      "name": "abandoned_e4_attempt1",
+      "directory": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4/ckpt/global_step_1",
+      "files": 16,
+      "logical_bytes": 49751829152,
+      "allocated_bytes": 49751916544,
+      "scope": "listed weight/optimizer payload files only; keep directory and metadata"
+    },
+    {
+      "name": "abandoned_e4_attempt2",
+      "directory": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/e4/ckpt/global_step_1",
+      "files": 16,
+      "logical_bytes": 49751829152,
+      "allocated_bytes": 49751916544,
+      "scope": "listed weight/optimizer payload files only; keep directory and metadata"
+    },
+    {
+      "name": "rl_smoke_esmk1",
+      "directory": "outputs/rl_runs/esmk1/ckpt/global_step_1",
+      "files": 16,
+      "logical_bytes": 49751829152,
+      "allocated_bytes": 49751916544,
+      "scope": "listed weight/optimizer payload files only; keep directory and metadata"
+    },
+    {
+      "name": "rl_smoke_esmk2",
+      "directory": "outputs/rl_runs/esmk2/ckpt/global_step_1",
+      "files": 16,
+      "logical_bytes": 49751829152,
+      "allocated_bytes": 49751916544,
+      "scope": "listed weight/optimizer payload files only; keep directory and metadata"
+    },
+    {
+      "name": "rl_smoke_esmk1_hf",
+      "directory": "outputs/rl_runs/esmk1/hf/step_1",
+      "files": 4,
+      "logical_bytes": 16582831176,
+      "allocated_bytes": 16582844416,
+      "scope": "listed weight/optimizer payload files only; keep directory and metadata"
+    },
+    {
+      "name": "sft_smoke_64",
+      "directory": "outputs/sft/ec_smoke",
+      "files": 4,
+      "logical_bytes": 16582831184,
+      "allocated_bytes": 16582844416,
+      "scope": "listed weight/optimizer payload files only; keep directory and metadata"
+    },
+    {
+      "name": "sft_smoke_128",
+      "directory": "outputs/sft/ec_smoke2",
+      "files": 4,
+      "logical_bytes": 16582831184,
+      "allocated_bytes": 16582844416,
+      "scope": "listed weight/optimizer payload files only; keep directory and metadata"
+    }
+  ],
+  "protected_path_conflicts": [],
+  "frozen_payload_conflicts": [],
+  "frozen_input_mismatches": [],
+  "formal_SFT_dependencies": [],
+  "non_single_link_files": [],
+  "duplicate_candidate_inodes": [],
+  "active_queue_phase": "train_eor",
+  "eor_completed_updates": 56,
+  "action": "classification_only_no_deletion",
+  "limits": [
+    "No whole-directory deletion",
+    "No full payload hashes computed",
+    "Allocated bytes are not a guarantee of physical reclaimed capacity on shared/reflink storage",
+    "Other FSDP checkpoints, research models, frames, logs and archives are not approved by this audit"
+  ]
+}

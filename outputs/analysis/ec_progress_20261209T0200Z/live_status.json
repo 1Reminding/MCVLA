@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-08T18:15:18.146419-08:00",
+  "control": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209",
+  "phase": "eval_ebf",
+  "controller_pid": 591737,
+  "controller_alive": true,
+  "children_alive": {
+    "eval_ebf": true
+  },
+  "STOP_requested": false,
+  "logical_model": "e4bF",
+  "alias": "ebf",
+  "completed_scheduled_slots": 128,
+  "scheduled": 2392,
+  "completed_chunks": 2,
+  "total_chunks": 38,
+  "valid_terminal_and_config_pairs_checked": 128,
+  "invalid": 0,
+  "retries": 0,
+  "actual_state_hash_differences": 14,
+  "free_TiB": 124.26537704467773,
+  "chunks": [
+    {
+      "folder": "eval_r2_grow_s0_atlas_ebf_c0",
+      "completed": 64,
+      "scheduled": 64
+    },
+    {
+      "folder": "eval_r2_grow_s0_atlas_ebf_c1",
+      "completed": 64,
+      "scheduled": 64
+    }
+  ],
+  "note": "Partial evaluation is monitored for health only; no performance extrapolation."
+}

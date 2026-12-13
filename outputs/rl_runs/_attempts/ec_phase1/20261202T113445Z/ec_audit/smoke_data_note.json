@@ -1,0 +1,7 @@
+{
+  "engineering_only": true,
+  "source_real_rows": 38,
+  "smoke_rows": 64,
+  "repeated_rows_to_fill_one_batch": 26,
+  "not_used_in_formal_experiments": true
+}

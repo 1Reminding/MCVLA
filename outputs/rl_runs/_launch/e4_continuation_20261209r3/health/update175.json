@@ -1,0 +1,30 @@
+{
+  "global_step": 175,
+  "collected_round": 174,
+  "local_update": 25,
+  "metrics": {
+    "actor/entropy_loss": 0.4175049960613251,
+    "actor/pg_loss": -0.5198913323110901,
+    "actor/grad_norm": 3.9072265625,
+    "actor/lr": 2e-06,
+    "episode/success_rate": 0.78125
+  },
+  "training_slots": 64,
+  "retained": 64,
+  "excluded": 0,
+  "successes": 50,
+  "cumulative_excluded_groups": 1,
+  "diagnostic": {
+    "slots": 64,
+    "valid": 64,
+    "successes": 45,
+    "invalid": 0,
+    "retries": 0
+  },
+  "elapsed_wall_seconds": 13009.864125524182,
+  "cumulative_GPU_hours": 212.1061942779001,
+  "target_GPU_hours": 207.1988,
+  "reached": true,
+  "utc": "2026-12-09T17:01:50.078034+00:00",
+  "after_boundary_GPU_hours": 212.10619623277984
+}

@@ -1,0 +1,182 @@
+[
+ {
+  "task": "craft_item:chain",
+  "success": true,
+  "steps": 108,
+  "env_start_sec": 70.2,
+  "loop_sec": 15.3,
+  "model_calls": 27,
+  "model_sec": 7.8
+ },
+ {
+  "task": "craft_item:chain",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.5,
+  "loop_sec": 79.4,
+  "model_calls": 150,
+  "model_sec": 33.9
+ },
+ {
+  "task": "craft_item:chain",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.9,
+  "loop_sec": 83.0,
+  "model_calls": 150,
+  "model_sec": 36.4
+ },
+ {
+  "task": "craft_item:chain",
+  "success": true,
+  "steps": 54,
+  "env_start_sec": 57.8,
+  "loop_sec": 6.5,
+  "model_calls": 14,
+  "model_sec": 2.8
+ },
+ {
+  "task": "kill_entity:mooshroom",
+  "success": true,
+  "steps": 245,
+  "env_start_sec": 54.0,
+  "loop_sec": 39.6,
+  "model_calls": 62,
+  "model_sec": 21.0
+ },
+ {
+  "task": "kill_entity:mooshroom",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.8,
+  "loop_sec": 108.2,
+  "model_calls": 150,
+  "model_sec": 45.0
+ },
+ {
+  "task": "kill_entity:mooshroom",
+  "success": true,
+  "steps": 585,
+  "env_start_sec": 60.5,
+  "loop_sec": 90.1,
+  "model_calls": 147,
+  "model_sec": 44.2
+ },
+ {
+  "task": "kill_entity:mooshroom",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 54.8,
+  "loop_sec": 95.3,
+  "model_calls": 150,
+  "model_sec": 45.0
+ },
+ {
+  "task": "mine_block:red_carpet",
+  "success": true,
+  "steps": 58,
+  "env_start_sec": 56.5,
+  "loop_sec": 8.3,
+  "model_calls": 15,
+  "model_sec": 3.4
+ },
+ {
+  "task": "mine_block:red_carpet",
+  "success": true,
+  "steps": 46,
+  "env_start_sec": 60.0,
+  "loop_sec": 7.5,
+  "model_calls": 12,
+  "model_sec": 3.3
+ },
+ {
+  "task": "mine_block:red_carpet",
+  "success": true,
+  "steps": 41,
+  "env_start_sec": 55.0,
+  "loop_sec": 7.7,
+  "model_calls": 11,
+  "model_sec": 3.3
+ },
+ {
+  "task": "mine_block:red_carpet",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.3,
+  "loop_sec": 107.6,
+  "model_calls": 150,
+  "model_sec": 44.2
+ },
+ {
+  "task": "craft_item:yellow_wool",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.8,
+  "loop_sec": 87.7,
+  "model_calls": 150,
+  "model_sec": 40.0
+ },
+ {
+  "task": "craft_item:yellow_wool",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.4,
+  "loop_sec": 82.1,
+  "model_calls": 150,
+  "model_sec": 39.1
+ },
+ {
+  "task": "craft_item:yellow_wool",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.4,
+  "loop_sec": 81.1,
+  "model_calls": 150,
+  "model_sec": 34.4
+ },
+ {
+  "task": "craft_item:yellow_wool",
+  "success": true,
+  "steps": 121,
+  "env_start_sec": 56.6,
+  "loop_sec": 14.6,
+  "model_calls": 31,
+  "model_sec": 6.2
+ },
+ {
+  "task": "craft_item:book",
+  "success": true,
+  "steps": 460,
+  "env_start_sec": 54.5,
+  "loop_sec": 59.0,
+  "model_calls": 115,
+  "model_sec": 25.2
+ },
+ {
+  "task": "craft_item:book",
+  "success": true,
+  "steps": 412,
+  "env_start_sec": 54.7,
+  "loop_sec": 53.2,
+  "model_calls": 103,
+  "model_sec": 25.4
+ },
+ {
+  "task": "craft_item:book",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.2,
+  "loop_sec": 91.0,
+  "model_calls": 150,
+  "model_sec": 43.4
+ },
+ {
+  "task": "craft_item:book",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 54.9,
+  "loop_sec": 96.0,
+  "model_calls": 150,
+  "model_sec": 43.6
+ }
+]

@@ -1,0 +1,28 @@
+{
+  "phase": "train_e4b",
+  "completed": [],
+  "children": [
+    {
+      "name": "train_e4b",
+      "pid": 3574189,
+      "proc_start_ticks": "108073388",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/train_e4b.log",
+      "command": [
+        "bash",
+        "scripts/rl/launch_clean.sh",
+        "e4b",
+        "base",
+        "150",
+        "2e-6"
+      ]
+    }
+  ],
+  "plan": "Claude 2026-12-07 steps1-2",
+  "ec1_All_completed": 2394,
+  "ec1_All_scheduled": 2394,
+  "observed_utc": "2026-12-08T02:19:48.062198+00:00",
+  "disk_free_GiB": 140669.5,
+  "training_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/train.log",
+  "completed_local_updates": 49,
+  "latest_training_metrics": "(TaskRunner pid=3574830) step:49 - mcvla/traj_norm_real_rows:5395.000 - mcvla/traj_norm_trajectories:64.000 - mcvla/traj_norm_weight_min:0.562 - mcvla/traj_norm_weight_max:7.663 - mcvla/traj_norm_weight_mean:1.000 - mcvla/row_positive_credit_fraction:0.500 - mcvla/traj_positive_credit_fraction:0.747 - mcvla/infra_groups_excluded:0.000 - mcvla/infra_groups_excluded_cumulative:1.000 - mcvla/infra_episodes_error:0.000 - mcvla/infra_episodes_excluded:0.000 - mcvla/infra_valid_rows:5395.000 - mcvla/infra_excluded_rows:0.000 - global_seqlen/min:345890.000 - global_seqlen/max:351392.000 - global_seqlen/minmax_diff:5502.000 - global_seqlen/balanced_min:348048.000 - global_seqlen/balanced_max:348048.000 - global_seqlen/mean:348048.000 - actor/entropy_loss:0.578 - training/rollout_probs_diff_max:0.232 - training/rollout_probs_diff_mean:0.005 - training/rollout_probs_diff_std:0.009 - mcvla/rows_before_subsample:5395.000 - mcvla/real_actor_rows:4096.000 - mcvla/actor_padding_rows:0.000 - mcvla/actor_padding_scale:1.000 - mcvla/actor_sampling_seed:49.000 - mcvla/actor_weight_mean:1.006 - actor/pg_loss:-0.555 - actor/pg_clipfrac:0.000 - actor/ppo_kl:0.001 - actor/pg_clipfrac_lower:0.000 - actor/grad_norm:3.542 - perf/mfu/actor:1.105 - perf/max_memory_allocated_gb:82.215 - perf/max_memory_reserved_gb:157.328 - perf/cpu_memory_used_gb:347.012 - actor/lr:0.000 - training/global_step:49.000 - training/epoch:48.000 - training/length_per_rewards:46.676 - training/grounding_motion_prop:0.000 - training/motion_prop:0.000 - training/grounding_prop:0.000 - training/action_prop:0.000 - training/avg_length:84.297 - training/traj_level_batch_size:64.000 - training/step_level_batch_size:5395.000 - training/finished_ratio:1.000 - critic/score/mean:0.338 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/ppl:1.739 - critic/rewards/mean:0.338 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.010 - critic/advantages/max:2.232 - critic/advantages/min:-2.187 - critic/returns/mean:-0.010 - critic/returns/max:2.232 - critic/returns/min:-2.187 - response_length/mean:23.329 - response_length/max:37.000 - response_length/min:17.000 - response_length/clip_ratio:0.000 - prompt_length/mean:471.039 - prompt_length/max:473.000 - prompt_length/min:470.000 - prompt_length/clip_ratio:0.000 - episode/reward/mean:0.625 - episode/reward/max:1.000 - episode/reward/min:0.000 - episode/length/mean:84.297 - episode/length/max:150.000 - episode/length/min:11.000 - episode/success_rate:0.625 - episode/success_rate/kill_entity:0.750 - episode/success_rate/craft_item:0.708 - episode/success_rate/mine_block:0.000 - timing_s/gen:328.242 - timing_s/reward:1.045 - timing_s/old_log_prob:87.777 - timing_s/adv:0.001 - timing_s/update_actor:95.061 - timing_s/step:513.015 - timing_per_token_ms/adv:0.000 - timing_per_token_ms/gen:3.435 - timing_per_token_ms/update_actor:0.047 - perf/total_num_tokens:2024929.000 - perf/time_per_step:513.015 - perf/throughput:493.390"
+}

@@ -1,0 +1,2 @@
+/mnt/liyang/xingqinghua/MCVLA/scripts/rl/train_grow.sh: line 52: /proc/2769559/environ: No such file or directory
+[cleanup] killed 0 Minecraft processes of eval_r2_grow_s0_atlas_rl5_s150_c2

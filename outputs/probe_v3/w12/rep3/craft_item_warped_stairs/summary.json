@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:warped_stairs",
+ "success": true,
+ "steps": 67,
+ "env_start_sec": 56.0,
+ "loop_sec": 8.3,
+ "model_calls": 17,
+ "model_sec": 3.9
+}

@@ -1,0 +1,4 @@
+2026-12-08 02:54:20 train_seq=1 arm=base sched=0 hint=0 swap=0 deltaw=0 tasks=/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json
+scripts/rl/launch_clean.sh: line 36: outputs/rl_runs/e4b/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-12-08 02:54:20 launch e4b try 1 from step 0 (base /mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8)
+2026-12-09 00:51:41 e4b launcher exit (step 150)

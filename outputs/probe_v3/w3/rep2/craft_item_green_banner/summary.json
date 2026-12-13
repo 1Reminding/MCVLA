@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:green_banner",
+ "success": true,
+ "steps": 182,
+ "env_start_sec": 57.4,
+ "loop_sec": 22.2,
+ "model_calls": 46,
+ "model_sec": 9.6
+}

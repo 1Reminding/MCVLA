@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# MineStudio 的 launchClient.sh 会调用 xvfb-run 启动 Minecraft；默认屏幕是 8 位色，GLFW 会初始化失败。
+# 这里统一指定 24 位色、字体和键盘布局目录。
+set -e
+mkdir -p "$MCVLA_ROOT/logs"
+exec "$V2A_RENDER/usr/bin/xvfb-run" -e "$MCVLA_ROOT/logs/xvfb_server.log" -s "-screen 0 1280x1024x24 -fp $V2A_RENDER/usr/share/fonts/X11/misc -xkbdir $XKB_CONFIG_ROOT" "$@"

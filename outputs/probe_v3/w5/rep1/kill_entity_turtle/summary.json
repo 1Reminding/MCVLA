@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:turtle",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 57.9,
+ "loop_sec": 109.4,
+ "model_calls": 150,
+ "model_sec": 39.3
+}

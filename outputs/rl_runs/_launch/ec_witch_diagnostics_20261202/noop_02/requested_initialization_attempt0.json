@@ -1,0 +1,88 @@
+{
+  "task_config": {
+    "task_name": "kill_entity:witch",
+    "task_description": "Kill a witch.",
+    "seed": 3001859308298079279,
+    "init_actions": [],
+    "maximum_steps": 600,
+    "callback": {
+      "init_inventory": {
+        "init_inventory": [
+          {
+            "slot": 0,
+            "type": "diamond_axe",
+            "quantity": 1
+          }
+        ],
+        "inventory_distraction_level": "zero",
+        "equip_distraction_level": "normal"
+      },
+      "commands": [
+        "/tp @s 331 63 5293",
+        []
+      ],
+      "mobs": [
+        {
+          "name": "witch",
+          "number": 1,
+          "range_x": [
+            -1,
+            1
+          ],
+          "range_z": [
+            2,
+            7
+          ]
+        }
+      ]
+    },
+    "rewards": [
+      {
+        "event": "kill_entity",
+        "max_reward_times": 1,
+        "reward": 1.0,
+        "objects": [
+          "witch"
+        ],
+        "identity": "kill_entity:witch"
+      }
+    ]
+  },
+  "task_config_sha256": "a5ce424770caf77731b7111b706a10bce881d5e503e98f9e07941e5c76582484",
+  "requested_init_summary": {
+    "world_seed": 3001859308298079279,
+    "task_name": "kill_entity:witch",
+    "commands": [
+      "/tp @s 331 63 5293",
+      []
+    ],
+    "inventory_spec": {
+      "init_inventory": [
+        {
+          "slot": 0,
+          "type": "diamond_axe",
+          "quantity": 1
+        }
+      ],
+      "inventory_distraction_level": "zero",
+      "equip_distraction_level": "normal"
+    },
+    "mob_spec": [
+      {
+        "name": "witch",
+        "number": 1,
+        "range_x": [
+          -1,
+          1
+        ],
+        "range_z": [
+          2,
+          7
+        ]
+      }
+    ],
+    "initial_action_count": 0,
+    "maximum_steps": 600
+  },
+  "reset_attempt": 0
+}

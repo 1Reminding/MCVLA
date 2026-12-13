@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "rl_reload_source": "outputs/sft/ec_smoke2",
+  "global_rollout_round": 25,
+  "actor_sampling_seed": 26,
+  "training_episodes": 32,
+  "saved_episode_metadata": 32,
+  "requested_configs_within_each_group_identical": true,
+  "reset_retries": 0,
+  "successes": 5.0,
+  "frame_action_alignment": true,
+  "nonfinite_metrics": false,
+  "actual_environment_steps": 2448,
+  "note": "Engineering only. Final callback RNG isolation change separately CPU-verified after this run.",
+  "disk_free_GiB": 17500.7
+}

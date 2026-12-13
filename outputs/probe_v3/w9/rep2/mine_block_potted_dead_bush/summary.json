@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:potted_dead_bush",
+ "success": true,
+ "steps": 81,
+ "env_start_sec": 59.0,
+ "loop_sec": 10.8,
+ "model_calls": 21,
+ "model_sec": 4.7
+}

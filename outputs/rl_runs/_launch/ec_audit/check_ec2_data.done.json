@@ -1,0 +1,20 @@
+{
+  "name": "check_ec2_data",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/sft/check_ec_data.py",
+    "--data",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl",
+    "--model",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s2/hf/step_25",
+    "--out",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec2_data_check.json",
+    "--excluded-groups",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/ec0_infra_groups.jsonl"
+  ],
+  "returncode": 0,
+  "wall_seconds": 120.19394305895548,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-03T22:25:59.592806+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/check_ec2_data.log"
+}

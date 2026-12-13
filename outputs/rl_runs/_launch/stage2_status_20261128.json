@@ -1,0 +1,62 @@
+{
+  "observed_utc": "2026-11-28T05:54:45.031155+00:00",
+  "queue_alive": true,
+  "phase": "c2g_independent_evaluation",
+  "validation": [
+    {
+      "step": 0,
+      "success_rate": 0.594
+    },
+    {
+      "step": 25,
+      "success_rate": 0.438
+    },
+    {
+      "step": 50,
+      "success_rate": 0.609
+    },
+    {
+      "step": 75,
+      "success_rate": 0.594
+    },
+    {
+      "step": 100,
+      "success_rate": 0.609
+    },
+    {
+      "step": 125,
+      "success_rate": 0.703
+    },
+    {
+      "step": 150,
+      "success_rate": 0.672
+    }
+  ],
+  "eval_progress": [
+    {
+      "tag": "atlas_c2g",
+      "expected_episodes": 960,
+      "recorded_episodes": 960,
+      "completed_chunks": 15,
+      "total_chunks": 15,
+      "early_failed": 0
+    },
+    {
+      "tag": "r4probe2_c2g",
+      "expected_episodes": 472,
+      "recorded_episodes": 56,
+      "completed_chunks": 1,
+      "total_chunks": 8,
+      "early_failed": 0
+    },
+    {
+      "tag": "etr_c2g",
+      "expected_episodes": 960,
+      "recorded_episodes": 0,
+      "completed_chunks": 0,
+      "total_chunks": 15,
+      "early_failed": 0
+    }
+  ],
+  "eval_log_errors": []
+}

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-13T06:24:17.937599+00:00",
+  "gpu": [
+    "0, 0, 0",
+    "1, 0, 0",
+    "2, 0, 0",
+    "3, 0, 0",
+    "4, 0, 0",
+    "5, 0, 0",
+    "6, 0, 0",
+    "7, 0, 0"
+  ],
+  "model": "GROW",
+  "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+  "sha256": "2dad51bb310f850211788d1922facc8cd4d290a0a3223f2f0434c2ab860ca2e8",
+  "episodes": 150
+}

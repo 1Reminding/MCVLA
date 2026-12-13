@@ -1,0 +1,7 @@
+{
+  "model": "GROW",
+  "utc": "2026-12-07T07:06:16.465471+00:00",
+  "wall_seconds": 10157.586199945072,
+  "allocated_GPU_hours": 22.572413783151294,
+  "manifest_plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88"
+}

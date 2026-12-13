@@ -1,0 +1,20 @@
+{
+  "name": "paired_two_sequence",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/analysis/analyze_ec_replicates.py",
+    "--arm",
+    "ec0",
+    "ec1",
+    "--base",
+    "e4",
+    "e4b",
+    "--out",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paired_two_sequence.json"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.075727014103904,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-09T05:44:30.942134+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paired_two_sequence.log"
+}

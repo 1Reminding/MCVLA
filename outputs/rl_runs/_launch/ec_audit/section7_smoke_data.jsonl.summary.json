@@ -1,0 +1,67 @@
+{
+  "stats": {
+    "episodes": 112,
+    "episodes_plain": 112,
+    "success_plain": 26,
+    "no_meta": 2,
+    "infra_excluded_episodes": 14,
+    "infra_excluded_success_episodes": 7,
+    "infra_excluded_samples": 117,
+    "capped_rows": 0,
+    "selected_success_episodes": 26,
+    "success_episodes_without_selected_rows": 0,
+    "infra_excluded_groups": 2
+  },
+  "samples": 376,
+  "tasks": 3,
+  "by_family": {
+    "mine": 70,
+    "kill": 222,
+    "craft": 84
+  },
+  "by_source": {
+    "plain": 376
+  },
+  "selection": "newest_episode_first",
+  "max_per_task": 600,
+  "seed": 0,
+  "through_round": 1,
+  "train_only": true,
+  "strict": true,
+  "candidate_samples": 376,
+  "per_task": {
+    "craft_item:crafting_table": {
+      "candidate_rows": 84,
+      "selected_rows": 84,
+      "successful_episodes": 5
+    },
+    "kill_entity:sheep": {
+      "candidate_rows": 222,
+      "selected_rows": 222,
+      "successful_episodes": 16
+    },
+    "mine_block:dirt": {
+      "candidate_rows": 70,
+      "selected_rows": 70,
+      "successful_episodes": 5
+    }
+  },
+  "excluded_groups": {
+    "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/smoke_infra_groups.jsonl",
+    "sha256": "3f46172e85bae9c6d5650877554716ca12aad84d479121b20748f6e557e7da30",
+    "logged_groups": 2,
+    "applicable_logged_groups": 2,
+    "encountered_groups": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  }
+}

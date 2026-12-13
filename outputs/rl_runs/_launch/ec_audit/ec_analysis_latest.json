@@ -1,0 +1,12 @@
+{
+  "observed_pst": "2026-12-04T22:56:03.179989-08:00",
+  "phase": "phase1_complete_awaiting_interpretation",
+  "disk_free_TiB": 120.35,
+  "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/final_analysis/report.md",
+  "analysis": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/final_analysis/analysis.json",
+  "figure": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/final_analysis/final_results.png",
+  "tasks": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/final_analysis/final_task_results.csv",
+  "full_analyze_clean_output": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analyze_ec0_vs_e4.log",
+  "primary_result_recomputed_from_raw_records": true,
+  "extra_experiments_started": false
+}

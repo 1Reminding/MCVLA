@@ -1,0 +1,36 @@
+{
+  "logical_parent": "/mnt/liyang/xingqinghua",
+  "physical_parent": "/mnt/chenhanting/liyang/xingqinghua",
+  "required_directories": [
+    "MCVLA/third_party/GROW",
+    "MCVLA/.venv-rl",
+    "MCVLA/runtime/minestudio/engine",
+    "MCVLA/runtime/render",
+    "MCVLA/runtime/cuda_stub",
+    "V2A/.storage/.conda/envs/v2a-openha",
+    "V2A/.storage/.conda/envs/v2a-jarvis",
+    "V2A/.storage/.cache/render"
+  ],
+  "plot_environment": "V2A/.storage/.conda/envs/v2a-uitars-sft64; preserve OR rebuild a dedicated plot environment and rebind on restored checkout",
+  "symlinks": [
+    {
+      "path": "V2A/.conda",
+      "target": "/mnt/liyang/xingqinghua/V2A/.storage/.conda"
+    },
+    {
+      "path": "V2A/.cache",
+      "target": "/mnt/liyang/xingqinghua/V2A/.storage/.cache"
+    }
+  ],
+  "main_editable_source": "MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL",
+  "legacy_editable_paths": [
+    "/workspace/xingqinghua/V2A/repos/JarvisVLA/jarvisvla",
+    "/mnt/liyang/xingqinghua/V2A/.storage/repos/OpenHA/openagents",
+    "/mnt/liyang/xingqinghua/V2A/.storage/repos/OpenHA/external/SAM2/sam2"
+  ],
+  "notes": [
+    "Main launcher prepends project GROW/OpenHA via PYTHONPATH. Legacy editable paths are not evidence that external baselines are runnable.",
+    "Do not copy live runtime/minestudio/tmp, worlds, sockets, credentials or the entire HF cache.",
+    "Archive real environment/source files and restore link targets, modes and path aliases. Only copy the chosen environment directories, not all V2A."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:lime_glazed_terracotta",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 55.7,
+ "loop_sec": 98.5,
+ "model_calls": 150,
+ "model_sec": 43.0
+}

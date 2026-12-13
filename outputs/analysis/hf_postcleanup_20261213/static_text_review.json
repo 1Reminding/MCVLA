@@ -1,0 +1,8 @@
+{
+  "observed_utc": "2026-12-13T18:43:31.177957+00:00",
+  "files_scanned": 16854,
+  "bytes_scanned": 2314583997,
+  "flagged_files_and_types": [],
+  "changed_while_reading": [],
+  "limits": "Static project files and direct text records up to 2,000,000 bytes. Filename exclusions and pattern matches are a preliminary check only. Large logs, archived members and binary payloads are not cleared for publication."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "merge_ec0s1",
+  "command": [
+    "bash",
+    "scripts/rl/merge_ckpt.sh",
+    "ec0s1",
+    "25",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8"
+  ],
+  "returncode": 0,
+  "wall_seconds": 60.126020984956995,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-03T18:24:16.180511+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s1.log"
+}

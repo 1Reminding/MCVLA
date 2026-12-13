@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:sunflower",
+ "success": true,
+ "steps": 83,
+ "env_start_sec": 55.5,
+ "loop_sec": 13.2,
+ "model_calls": 21,
+ "model_sec": 7.4
+}

@@ -1,0 +1,33 @@
+{
+  "consolidation": 9,
+  "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs9/episodes.jsonl",
+  "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs10/episodes.jsonl",
+  "consecutive_large_drops": 0,
+  "paired_valid": 64,
+  "before": {
+    "call": 2,
+    "slots": 64,
+    "valid": 64,
+    "wins": 50,
+    "success_rate": 0.78125,
+    "invalid": 0,
+    "retries": 0
+  },
+  "after": {
+    "call": 1,
+    "slots": 64,
+    "valid": 64,
+    "wins": 48,
+    "success_rate": 0.75,
+    "invalid": 0,
+    "retries": 0
+  },
+  "paired_before_wins": 50,
+  "paired_after_wins": 48,
+  "lost_wins": 2,
+  "eligible_for_64_episode_guard": true,
+  "large_drop": false,
+  "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+  "utc": "2026-12-11T08:04:48.670531+00:00",
+  "disk_free_GiB": 78718.0234375
+}

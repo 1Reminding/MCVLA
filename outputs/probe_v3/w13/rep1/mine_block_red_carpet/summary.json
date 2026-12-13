@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:red_carpet",
+ "success": true,
+ "steps": 46,
+ "env_start_sec": 60.0,
+ "loop_sec": 7.5,
+ "model_calls": 12,
+ "model_sec": 3.3
+}

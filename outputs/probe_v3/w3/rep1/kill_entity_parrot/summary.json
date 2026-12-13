@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:parrot",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 55.9,
+ "loop_sec": 106.4,
+ "model_calls": 150,
+ "model_sec": 43.9
+}

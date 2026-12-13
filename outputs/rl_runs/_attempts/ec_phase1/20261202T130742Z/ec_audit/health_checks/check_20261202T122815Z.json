@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-12-02T12:28:15.768030+00:00",
+  "attempt": 2,
+  "status": "running_healthy_at_check",
+  "completed_updates": 3,
+  "planned_updates": 150,
+  "train_episodes_collected": 192,
+  "validation_episodes": 64,
+  "valid_death_terminations": 2,
+  "invalid_terminal_records": 0,
+  "tracebacks": 0,
+  "all_logged_metrics_finite": true,
+  "schedule_mismatches": 0,
+  "duplicated_train_slots": 0,
+  "reset_retries": 0,
+  "disk_free_TiB": 11.07
+}

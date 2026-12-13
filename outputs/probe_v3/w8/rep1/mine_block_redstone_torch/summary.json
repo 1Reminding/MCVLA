@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:redstone_torch",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 55.7,
+ "loop_sec": 100.2,
+ "model_calls": 150,
+ "model_sec": 45.9
+}

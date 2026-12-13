@@ -1,0 +1,1441 @@
+[2026-11-19 15:07:41,609] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+2026-11-19 15:07:46,685	INFO worker.py:1832 -- Started a local Ray instance. View the dashboard at [1m[32m127.0.0.1:8265 [39m[22m
+ray init
+Ray version: 2.43.0
+Python version: 3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]
+[36m(pid=3000000)[0m [2026-11-19 15:07:56,648] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(pid=3000000)[0m [2026-11-19 15:07:56,650] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+[36m(TaskRunner pid=3000000)[0m {'actor_rollout_ref': {'actor': {'checkpoint': {'contents': ['model',
+[36m(TaskRunner pid=3000000)[0m                                                              'optimizer',
+[36m(TaskRunner pid=3000000)[0m                                                              'extra']},
+[36m(TaskRunner pid=3000000)[0m                                  'clip_ratio': 0.2,
+[36m(TaskRunner pid=3000000)[0m                                  'clip_ratio_c': 3.0,
+[36m(TaskRunner pid=3000000)[0m                                  'clip_ratio_high': 0.2,
+[36m(TaskRunner pid=3000000)[0m                                  'clip_ratio_low': 0.2,
+[36m(TaskRunner pid=3000000)[0m                                  'entropy_coeff': 0.001,
+[36m(TaskRunner pid=3000000)[0m                                  'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=3000000)[0m                                                  'model_dtype': 'bfloat16',
+[36m(TaskRunner pid=3000000)[0m                                                  'offload_policy': False,
+[36m(TaskRunner pid=3000000)[0m                                                  'optimizer_offload': False,
+[36m(TaskRunner pid=3000000)[0m                                                  'param_offload': False,
+[36m(TaskRunner pid=3000000)[0m                                                  'reshard_after_forward': True,
+[36m(TaskRunner pid=3000000)[0m                                                  'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3000000)[0m                                  'grad_clip': 1.0,
+[36m(TaskRunner pid=3000000)[0m                                  'invalid_action_penalty_coef': 0.1,
+[36m(TaskRunner pid=3000000)[0m                                  'kl_loss_coef': 0.001,
+[36m(TaskRunner pid=3000000)[0m                                  'kl_loss_type': 'low_var_kl',
+[36m(TaskRunner pid=3000000)[0m                                  'loss_agg_mode': 'token-mean',
+[36m(TaskRunner pid=3000000)[0m                                  'optim': {'lr': 1e-06,
+[36m(TaskRunner pid=3000000)[0m                                            'lr_warmup_steps': -1,
+[36m(TaskRunner pid=3000000)[0m                                            'lr_warmup_steps_ratio': 0.0,
+[36m(TaskRunner pid=3000000)[0m                                            'min_lr_ratio': 0.0,
+[36m(TaskRunner pid=3000000)[0m                                            'num_cycles': 0.5,
+[36m(TaskRunner pid=3000000)[0m                                            'total_training_steps': -1,
+[36m(TaskRunner pid=3000000)[0m                                            'warmup_style': 'constant',
+[36m(TaskRunner pid=3000000)[0m                                            'weight_decay': 0.01},
+[36m(TaskRunner pid=3000000)[0m                                  'ppo_epochs': 1,
+[36m(TaskRunner pid=3000000)[0m                                  'ppo_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=3000000)[0m                                  'ppo_micro_batch_size': None,
+[36m(TaskRunner pid=3000000)[0m                                  'ppo_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=3000000)[0m                                  'ppo_mini_batch_size': 32,
+[36m(TaskRunner pid=3000000)[0m                                  'shuffle': False,
+[36m(TaskRunner pid=3000000)[0m                                  'strategy': 'fsdp',
+[36m(TaskRunner pid=3000000)[0m                                  'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3000000)[0m                                  'use_dynamic_bsz': False,
+[36m(TaskRunner pid=3000000)[0m                                  'use_invalid_action_penalty': False,
+[36m(TaskRunner pid=3000000)[0m                                  'use_kl_loss': False,
+[36m(TaskRunner pid=3000000)[0m                                  'use_torch_compile': False},
+[36m(TaskRunner pid=3000000)[0m                        'hybrid_engine': True,
+[36m(TaskRunner pid=3000000)[0m                        'model': {'enable_activation_offload': False,
+[36m(TaskRunner pid=3000000)[0m                                  'enable_gradient_checkpointing': True,
+[36m(TaskRunner pid=3000000)[0m                                  'external_lib': None,
+[36m(TaskRunner pid=3000000)[0m                                  'lora_alpha': 16,
+[36m(TaskRunner pid=3000000)[0m                                  'lora_rank': 0,
+[36m(TaskRunner pid=3000000)[0m                                  'override_config': {},
+[36m(TaskRunner pid=3000000)[0m                                  'path': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=3000000)[0m                                  'target_modules': 'all-linear',
+[36m(TaskRunner pid=3000000)[0m                                  'trust_remote_code': False,
+[36m(TaskRunner pid=3000000)[0m                                  'use_fused_kernels': False,
+[36m(TaskRunner pid=3000000)[0m                                  'use_liger': False,
+[36m(TaskRunner pid=3000000)[0m                                  'use_remove_padding': True,
+[36m(TaskRunner pid=3000000)[0m                                  'use_shm': False},
+[36m(TaskRunner pid=3000000)[0m                        'ref': {'fsdp_config': {'param_offload': True,
+[36m(TaskRunner pid=3000000)[0m                                                'reshard_after_forward': True,
+[36m(TaskRunner pid=3000000)[0m                                                'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3000000)[0m                                'log_prob_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=3000000)[0m                                'log_prob_micro_batch_size': None,
+[36m(TaskRunner pid=3000000)[0m                                'log_prob_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=3000000)[0m                                'log_prob_use_dynamic_bsz': False,
+[36m(TaskRunner pid=3000000)[0m                                'strategy': 'fsdp',
+[36m(TaskRunner pid=3000000)[0m                                'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3000000)[0m                                'use_torch_compile': False},
+[36m(TaskRunner pid=3000000)[0m                        'rollout': {'chat_scheduler': None,
+[36m(TaskRunner pid=3000000)[0m                                    'disable_log_stats': True,
+[36m(TaskRunner pid=3000000)[0m                                    'do_sample': True,
+[36m(TaskRunner pid=3000000)[0m                                    'dtype': 'bfloat16',
+[36m(TaskRunner pid=3000000)[0m                                    'enable_chunked_prefill': False,
+[36m(TaskRunner pid=3000000)[0m                                    'enforce_eager': False,
+[36m(TaskRunner pid=3000000)[0m                                    'engine_kwargs': {'sglang': {'attention_backend': None},
+[36m(TaskRunner pid=3000000)[0m                                                      'vllm': {'swap_space': None}},
+[36m(TaskRunner pid=3000000)[0m                                    'free_cache_engine': False,
+[36m(TaskRunner pid=3000000)[0m                                    'gpu_memory_utilization': 0.4,
+[36m(TaskRunner pid=3000000)[0m                                    'ignore_eos': False,
+[36m(TaskRunner pid=3000000)[0m                                    'layered_summon': False,
+[36m(TaskRunner pid=3000000)[0m                                    'limit_images': 1,
+[36m(TaskRunner pid=3000000)[0m                                    'load_format': 'dummy_dtensor',
+[36m(TaskRunner pid=3000000)[0m                                    'log_prob_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=3000000)[0m                                    'log_prob_micro_batch_size': None,
+[36m(TaskRunner pid=3000000)[0m                                    'log_prob_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=3000000)[0m                                    'log_prob_use_dynamic_bsz': False,
+[36m(TaskRunner pid=3000000)[0m                                    'max_model_len': None,
+[36m(TaskRunner pid=3000000)[0m                                    'max_num_batched_tokens': 8192,
+[36m(TaskRunner pid=3000000)[0m                                    'max_num_seqs': 1024,
+[36m(TaskRunner pid=3000000)[0m                                    'mode': 'sync',
+[36m(TaskRunner pid=3000000)[0m                                    'multi_turn': {'enable': False,
+[36m(TaskRunner pid=3000000)[0m                                                   'format': 'chatml',
+[36m(TaskRunner pid=3000000)[0m                                                   'max_turns': None,
+[36m(TaskRunner pid=3000000)[0m                                                   'tool_config_path': None},
+[36m(TaskRunner pid=3000000)[0m                                    'n': 1,
+[36m(TaskRunner pid=3000000)[0m                                    'name': 'vllm',
+[36m(TaskRunner pid=3000000)[0m                                    'prompt_length': 1536,
+[36m(TaskRunner pid=3000000)[0m                                    'response_length': 64,
+[36m(TaskRunner pid=3000000)[0m                                    'temperature': 1.0,
+[36m(TaskRunner pid=3000000)[0m                                    'tensor_model_parallel_size': 1,
+[36m(TaskRunner pid=3000000)[0m                                    'top_k': -1,
+[36m(TaskRunner pid=3000000)[0m                                    'top_p': 0.99,
+[36m(TaskRunner pid=3000000)[0m                                    'use_fire_sampling': False,
+[36m(TaskRunner pid=3000000)[0m                                    'val_kwargs': {'do_sample': True,
+[36m(TaskRunner pid=3000000)[0m                                                   'n': 1,
+[36m(TaskRunner pid=3000000)[0m                                                   'temperature': 1.0,
+[36m(TaskRunner pid=3000000)[0m                                                   'top_k': -1,
+[36m(TaskRunner pid=3000000)[0m                                                   'top_p': 1.0}}},
+[36m(TaskRunner pid=3000000)[0m  'algorithm': {'adv_estimator': 'grow',
+[36m(TaskRunner pid=3000000)[0m                'dynamic_rollouts': True,
+[36m(TaskRunner pid=3000000)[0m                'filter_groups': {'enable': False, 'max_num_gen_batches': 1},
+[36m(TaskRunner pid=3000000)[0m                'gamma': 0.995,
+[36m(TaskRunner pid=3000000)[0m                'gigpo': {'mode': 'mean_norm', 'step_advantage_w': 1.0},
+[36m(TaskRunner pid=3000000)[0m                'kl_ctrl': {'horizon': 10000,
+[36m(TaskRunner pid=3000000)[0m                            'kl_coef': 0.001,
+[36m(TaskRunner pid=3000000)[0m                            'target_kl': 0.1,
+[36m(TaskRunner pid=3000000)[0m                            'type': 'fixed'},
+[36m(TaskRunner pid=3000000)[0m                'kl_penalty': 'kl',
+[36m(TaskRunner pid=3000000)[0m                'lam': 1.0,
+[36m(TaskRunner pid=3000000)[0m                'max_update_rows': 64,
+[36m(TaskRunner pid=3000000)[0m                'norm_adv_by_std_in_grpo': True,
+[36m(TaskRunner pid=3000000)[0m                'pf_ppo': {'reweight_method': 'pow', 'weight_pow': 2.0},
+[36m(TaskRunner pid=3000000)[0m                'phi': {'lam': 0.3, 'max_seg_turns': 5, 'time_cost': 0.002},
+[36m(TaskRunner pid=3000000)[0m                'use_kl_in_reward': False,
+[36m(TaskRunner pid=3000000)[0m                'use_pf_ppo': False},
+[36m(TaskRunner pid=3000000)[0m  'critic': {'checkpoint': {'contents': ['model', 'optimizer', 'extra']},
+[36m(TaskRunner pid=3000000)[0m             'cliprange_value': 0.5,
+[36m(TaskRunner pid=3000000)[0m             'forward_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=3000000)[0m             'forward_micro_batch_size': None,
+[36m(TaskRunner pid=3000000)[0m             'forward_micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=3000000)[0m             'grad_clip': 1.0,
+[36m(TaskRunner pid=3000000)[0m             'loss_agg_mode': 'token-mean',
+[36m(TaskRunner pid=3000000)[0m             'model': {'enable_activation_offload': False,
+[36m(TaskRunner pid=3000000)[0m                       'enable_gradient_checkpointing': True,
+[36m(TaskRunner pid=3000000)[0m                       'external_lib': None,
+[36m(TaskRunner pid=3000000)[0m                       'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=3000000)[0m                                       'offload_policy': False,
+[36m(TaskRunner pid=3000000)[0m                                       'optimizer_offload': False,
+[36m(TaskRunner pid=3000000)[0m                                       'param_offload': False,
+[36m(TaskRunner pid=3000000)[0m                                       'reshard_after_forward': True,
+[36m(TaskRunner pid=3000000)[0m                                       'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3000000)[0m                       'lora_alpha': 16,
+[36m(TaskRunner pid=3000000)[0m                       'lora_rank': 0,
+[36m(TaskRunner pid=3000000)[0m                       'override_config': {},
+[36m(TaskRunner pid=3000000)[0m                       'path': '~/models/deepseek-llm-7b-chat',
+[36m(TaskRunner pid=3000000)[0m                       'target_modules': 'all-linear',
+[36m(TaskRunner pid=3000000)[0m                       'tokenizer_path': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=3000000)[0m                       'trust_remote_code': False,
+[36m(TaskRunner pid=3000000)[0m                       'use_remove_padding': False,
+[36m(TaskRunner pid=3000000)[0m                       'use_shm': False},
+[36m(TaskRunner pid=3000000)[0m             'optim': {'lr': 1e-05,
+[36m(TaskRunner pid=3000000)[0m                       'lr_warmup_steps_ratio': 0.0,
+[36m(TaskRunner pid=3000000)[0m                       'min_lr_ratio': None,
+[36m(TaskRunner pid=3000000)[0m                       'total_training_steps': -1,
+[36m(TaskRunner pid=3000000)[0m                       'warmup_style': 'constant',
+[36m(TaskRunner pid=3000000)[0m                       'weight_decay': 0.01},
+[36m(TaskRunner pid=3000000)[0m             'ppo_epochs': 1,
+[36m(TaskRunner pid=3000000)[0m             'ppo_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=3000000)[0m             'ppo_micro_batch_size': None,
+[36m(TaskRunner pid=3000000)[0m             'ppo_micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=3000000)[0m             'ppo_mini_batch_size': 32,
+[36m(TaskRunner pid=3000000)[0m             'rollout_n': 1,
+[36m(TaskRunner pid=3000000)[0m             'shuffle': False,
+[36m(TaskRunner pid=3000000)[0m             'strategy': 'fsdp',
+[36m(TaskRunner pid=3000000)[0m             'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3000000)[0m             'use_dynamic_bsz': False},
+[36m(TaskRunner pid=3000000)[0m  'custom_reward_function': {'name': 'compute_score', 'path': None},
+[36m(TaskRunner pid=3000000)[0m  'data': {'custom_cls': {'name': None, 'path': None},
+[36m(TaskRunner pid=3000000)[0m           'filter_overlong_prompts': True,
+[36m(TaskRunner pid=3000000)[0m           'filter_overlong_prompts_workers': 1,
+[36m(TaskRunner pid=3000000)[0m           'image_key': 'images',
+[36m(TaskRunner pid=3000000)[0m           'max_prompt_length': 1536,
+[36m(TaskRunner pid=3000000)[0m           'max_response_length': 64,
+[36m(TaskRunner pid=3000000)[0m           'prompt_key': 'prompt',
+[36m(TaskRunner pid=3000000)[0m           'return_full_prompt': False,
+[36m(TaskRunner pid=3000000)[0m           'return_raw_chat': True,
+[36m(TaskRunner pid=3000000)[0m           'return_raw_input_ids': False,
+[36m(TaskRunner pid=3000000)[0m Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 1 examples [00:00, 144.34 examples/s]
+[36m(TaskRunner pid=3000000)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/1 [00:00<?, ? examples/s]Filtering prompts longer than 1536 tokens: 100%|██████████| 1/1 [00:00<00:00, 44.08 examples/s]
+[36m(TaskRunner pid=3000000)[0m Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 1 examples [00:00, 153.37 examples/s]
+[36m(TaskRunner pid=3000000)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/1 [00:00<?, ? examples/s]Filtering prompts longer than 1536 tokens: 100%|██████████| 1/1 [00:00<00:00, 76.65 examples/s]
+[36m(TaskRunner pid=3000000)[0m DeprecationWarning: `ray.state.available_resources_per_node` is a private attribute and access will be removed in a future Ray version.
+[36m(TaskRunner pid=3000000)[0m WARNING:2026-11-19 15:08:05,339:Waiting for register center actor SNkbAX_register_center to be ready. Elapsed time: 0 seconds out of 300 seconds.
+[36m(TaskRunner pid=3000000)[0m           'reward_fn_key': 'data_source',
+[36m(TaskRunner pid=3000000)[0m           'shuffle': True,
+[36m(TaskRunner pid=3000000)[0m           'tokenizer': None,
+[36m(TaskRunner pid=3000000)[0m           'train_batch_size': 1,
+[36m(TaskRunner pid=3000000)[0m           'train_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/data/train.parquet',
+[36m(TaskRunner pid=3000000)[0m           'truncation': 'error',
+[36m(TaskRunner pid=3000000)[0m           'trust_remote_code': False,
+[36m(TaskRunner pid=3000000)[0m           'use_shm': False,
+[36m(TaskRunner pid=3000000)[0m           'val_batch_size': 1,
+[36m(TaskRunner pid=3000000)[0m           'val_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/data/test.parquet',
+[36m(TaskRunner pid=3000000)[0m           'video_key': 'videos'},
+[36m(TaskRunner pid=3000000)[0m  'env': {'add_generation_prompt': True,
+[36m(TaskRunner pid=3000000)[0m          'disable_openha_format_penalty': True,
+[36m(TaskRunner pid=3000000)[0m          'env_name': 'minecraft_grow',
+[36m(TaskRunner pid=3000000)[0m          'format_penalty': 0,
+[36m(TaskRunner pid=3000000)[0m          'history_length': 2,
+[36m(TaskRunner pid=3000000)[0m          'max_infer_batch_size': 16,
+[36m(TaskRunner pid=3000000)[0m          'max_steps': 80,
+[36m(TaskRunner pid=3000000)[0m          'maximum_history_length': 0,
+[36m(TaskRunner pid=3000000)[0m          'reset_max_workers': 32,
+[36m(TaskRunner pid=3000000)[0m          'rollout': {'n': 4},
+[36m(TaskRunner pid=3000000)[0m          'rollout_done_wait': 1000000000,
+[36m(TaskRunner pid=3000000)[0m          'rollout_path': None,
+[36m(TaskRunner pid=3000000)[0m          'seed': 0,
+[36m(TaskRunner pid=3000000)[0m          'sokoban': {'dim_room': [6, 6],
+[36m(TaskRunner pid=3000000)[0m                      'mode': 'tiny_rgb_array',
+[36m(TaskRunner pid=3000000)[0m                      'num_boxes': 1,
+[36m(TaskRunner pid=3000000)[0m                      'search_depth': 30},
+[36m(TaskRunner pid=3000000)[0m          'system_prompt_tag': None,
+[36m(TaskRunner pid=3000000)[0m          'task_path': None,
+[36m(TaskRunner pid=3000000)[0m          'tasks': 'mine_block:oak_log,kill_entity:sheep',
+[36m(TaskRunner pid=3000000)[0m          'val_repeat': 1,
+[36m(TaskRunner pid=3000000)[0m          'val_task_path': None,
+[36m(TaskRunner pid=3000000)[0m          'webshop': {'human_goals': False, 'use_small': True}},
+[36m(TaskRunner pid=3000000)[0m  'ray_init': {'num_cpus': 96},
+[36m(TaskRunner pid=3000000)[0m  'reward_model': {'enable': False,
+[36m(TaskRunner pid=3000000)[0m                   'forward_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=3000000)[0m                   'launch_reward_fn_async': False,
+[36m(TaskRunner pid=3000000)[0m                   'max_length': None,
+[36m(TaskRunner pid=3000000)[0m                   'micro_batch_size': None,
+[36m(TaskRunner pid=3000000)[0m                   'micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=3000000)[0m                   'model': {'external_lib': None,
+[36m(TaskRunner pid=3000000)[0m                             'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=3000000)[0m                                             'param_offload': False,
+[36m(TaskRunner pid=3000000)[0m                                             'reshard_after_forward': True,
+[36m(TaskRunner pid=3000000)[0m                                             'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3000000)[0m                             'input_tokenizer': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=3000000)[0m                             'path': '~/models/FsfairX-LLaMA3-RM-v0.1',
+[36m(TaskRunner pid=3000000)[0m                             'trust_remote_code': False,
+[36m(TaskRunner pid=3000000)[0m                             'use_fused_kernels': False,
+[36m(TaskRunner pid=3000000)[0m                             'use_remove_padding': False,
+[36m(TaskRunner pid=3000000)[0m                             'use_shm': False},
+[36m(TaskRunner pid=3000000)[0m                   'reward_manager': 'episode',
+[36m(TaskRunner pid=3000000)[0m                   'sandbox_fusion': {'max_concurrent': 64, 'url': None},
+[36m(TaskRunner pid=3000000)[0m                   'strategy': 'fsdp',
+[36m(TaskRunner pid=3000000)[0m                   'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3000000)[0m                   'use_dynamic_bsz': False},
+[36m(TaskRunner pid=3000000)[0m  'trainer': {'balance_batch': True,
+[36m(TaskRunner pid=3000000)[0m              'critic_warmup': 0,
+[36m(TaskRunner pid=3000000)[0m              'default_hdfs_dir': None,
+[36m(TaskRunner pid=3000000)[0m              'default_local_dir': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt',
+[36m(TaskRunner pid=3000000)[0m              'del_local_ckpt_after_load': False,
+[36m(TaskRunner pid=3000000)[0m              'device': 'cuda',
+[36m(TaskRunner pid=3000000)[0m              'experiment_name': 'verify_resume',
+[36m(TaskRunner pid=3000000)[0m              'log_val_generations': 0,
+[36m(TaskRunner pid=3000000)[0m              'logger': ['console'],
+[36m(TaskRunner pid=3000000)[0m              'max_actor_ckpt_to_keep': None,
+[36m(TaskRunner pid=3000000)[0m              'max_critic_ckpt_to_keep': None,
+[36m(TaskRunner pid=3000000)[0m              'n_gpus_per_node': 4,
+[36m(TaskRunner pid=3000000)[0m              'nnodes': 1,
+[36m(TaskRunner pid=3000000)[0m              'ppl_mask_frame_ratio': 0.0,
+[36m(TaskRunner pid=3000000)[0m              'ppl_mask_ratio': 0.0,
+[36m(TaskRunner pid=3000000)[0m              'project_name': 'mcvla',
+[36m(TaskRunner pid=3000000)[0m              'ray_wait_register_center_timeout': 300,
+[36m(TaskRunner pid=3000000)[0m              'resume_from_path': None,
+[36m(TaskRunner pid=3000000)[0m              'resume_mode': 'auto',
+[36m(TaskRunner pid=3000000)[0m              'rollout_data_dir': None,
+[36m(TaskRunner pid=3000000)[0m              'save_freq': 1,
+[36m(TaskRunner pid=3000000)[0m              'test_freq': 0,
+[36m(TaskRunner pid=3000000)[0m              'total_epochs': 1,
+[36m(TaskRunner pid=3000000)[0m              'total_training_steps': None,
+[36m(TaskRunner pid=3000000)[0m              'val_before_train': False,
+[36m(TaskRunner pid=3000000)[0m              'validation_data_dir': None}}
+[36m(TaskRunner pid=3000000)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(TaskRunner pid=3000000)[0m Using dataset class: RLHFDataset
+[36m(TaskRunner pid=3000000)[0m dataset len: 1
+[36m(TaskRunner pid=3000000)[0m filter dataset len: 1
+[36m(TaskRunner pid=3000000)[0m Using dataset class: RLHFDataset
+[36m(TaskRunner pid=3000000)[0m dataset len: 1
+[36m(TaskRunner pid=3000000)[0m filter dataset len: 1
+[36m(TaskRunner pid=3000000)[0m WARNING: val_batch_size is deprecated. Validation datasets are sent to inference engines as a whole batch, which will schedule the memory themselves.
+[36m(TaskRunner pid=3000000)[0m [validate_config] All configuration checks passed successfully!
+[36m(TaskRunner pid=3000000)[0m Size of train dataloader: 1, Size of val dataloader: 1
+[36m(TaskRunner pid=3000000)[0m Total training steps: 1
+[36m(TaskRunner pid=3000000)[0m 1
+[36m(TaskRunner pid=3000000)[0m 2
+[36m(TaskRunner pid=3000000)[0m 3
+[36m(TaskRunner pid=3000000)[0m 4
+[36m(TaskRunner pid=3000000)[0m colocated worker base class <class 'verl.single_controller.base.worker.Worker'>
+[36m(pid=3000626)[0m [2026-11-19 15:08:12,869] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=3000626)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(TaskRunner pid=3000000)[0m 5
+[36m(TaskRunner pid=3000000)[0m 6
+[36m(TaskRunner pid=3000000)[0m 6.5
+[36m(TaskRunner pid=3000000)[0m 7
+[36m(WorkerDict pid=3000799)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[36m(WorkerDict pid=3000799)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+[36m(WorkerDict pid=3000799)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[36m(WorkerDict pid=3000799)[0m Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.46it/s]
+[36m(WorkerDict pid=3000626)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 19.27it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 19.26it/s]
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]
+[36m(WorkerDict pid=3000626)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000797)[0m Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.05it/s][32m [repeated 5x across cluster][0m
+[36m(WorkerDict pid=3000797)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.56it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.16it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:16,  2.11it/s]
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:00<00:13,  2.53it/s]
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:   9%|▊         | 3/35 [00:01<00:11,  2.73it/s]
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:  11%|█▏        | 4/35 [00:01<00:10,  2.91it/s]
+[36m(WorkerDict pid=3000797)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:  49%|████▊     | 17/35 [00:05<00:05,  3.22it/s][32m [repeated 43x across cluster][0m
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:10<00:01,  2.90it/s]
+[36m(WorkerDict pid=3000798)[0m Capturing CUDA graph shapes:  66%|██████▌   | 23/35 [00:09<00:05,  2.31it/s][32m [repeated 51x across cluster][0m
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:10<00:00,  2.99it/s]
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:11<00:00,  3.08it/s]
+[36m(WorkerDict pid=3000799)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:11<00:00,  3.05it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:11<00:00,  3.08it/s]
+[36m(WorkerDict pid=3000798)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:14<00:00,  2.36it/s][32m [repeated 9x across cluster][0m
+[36m(WorkerDict pid=3000798)[0m Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:13<00:01,  2.12it/s][32m [repeated 26x across cluster][0m
+[36m(WorkerDict pid=3000799)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=3000799)[0m   warnings.warn(
+[36m(WorkerDict pid=3000798)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:15<00:00,  2.42it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:15<00:00,  2.33it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=3000626)[0m   warnings.warn(
+[36m(WorkerDict pid=3000798)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=3000798)[0m   warnings.warn(
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(pid=3000798)[0m [2026-11-19 15:08:24,617] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=3000797)[0m [2026-11-19 15:08:24,632] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=3000798)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(WorkerDict pid=3000626)[0m Model config after override: Qwen2VLConfig {
+[36m(WorkerDict pid=3000626)[0m   "architectures": [
+[36m(WorkerDict pid=3000626)[0m     "Qwen2VLForConditionalGeneration"
+[36m(WorkerDict pid=3000626)[0m   ],
+[36m(WorkerDict pid=3000626)[0m   "attention_dropout": 0.0,
+[36m(WorkerDict pid=3000626)[0m   "eos_token_id": 151645,
+[36m(WorkerDict pid=3000626)[0m   "hidden_act": "silu",
+[36m(WorkerDict pid=3000626)[0m   "hidden_size": 3584,
+[36m(WorkerDict pid=3000626)[0m   "image_token_id": 151655,
+[36m(WorkerDict pid=3000626)[0m   "initializer_range": 0.02,
+[36m(WorkerDict pid=3000626)[0m   "intermediate_size": 18944,
+[36m(WorkerDict pid=3000626)[0m   "max_position_embeddings": 32768,
+[36m(WorkerDict pid=3000626)[0m   "max_window_layers": 28,
+[36m(WorkerDict pid=3000626)[0m   "model_type": "qwen2_vl",
+[36m(WorkerDict pid=3000626)[0m   "num_attention_heads": 28,
+[36m(WorkerDict pid=3000626)[0m   "num_hidden_layers": 28,
+[36m(WorkerDict pid=3000626)[0m   "num_key_value_heads": 4,
+[36m(WorkerDict pid=3000626)[0m   "pad_token_id": 151643,
+[36m(WorkerDict pid=3000626)[0m   "rms_norm_eps": 1e-06,
+[36m(WorkerDict pid=3000626)[0m   "rope_scaling": {
+[36m(WorkerDict pid=3000626)[0m     "mrope_section": [
+[36m(WorkerDict pid=3000626)[0m       16,
+[36m(WorkerDict pid=3000626)[0m       24,
+[36m(WorkerDict pid=3000626)[0m       24
+[36m(WorkerDict pid=3000626)[0m     ],
+[36m(WorkerDict pid=3000626)[0m     "rope_type": "default",
+[36m(WorkerDict pid=3000626)[0m     "type": "default"
+[36m(WorkerDict pid=3000626)[0m   },
+[36m(WorkerDict pid=3000626)[0m   "rope_theta": 1000000.0,
+[36m(WorkerDict pid=3000626)[0m   "sliding_window": 32768,
+[36m(WorkerDict pid=3000626)[0m   "tie_word_embeddings": false,
+[36m(WorkerDict pid=3000626)[0m   "torch_dtype": "float16",
+[36m(WorkerDict pid=3000626)[0m   "transformers_version": "4.51.1",
+[36m(WorkerDict pid=3000626)[0m   "use_cache": true,
+[36m(WorkerDict pid=3000626)[0m   "use_sliding_window": false,
+[36m(WorkerDict pid=3000626)[0m   "video_token_id": 151656,
+[36m(WorkerDict pid=3000626)[0m   "vision_config": {
+[36m(WorkerDict pid=3000626)[0m     "depth": 32,
+[36m(WorkerDict pid=3000626)[0m     "embed_dim": 1280,
+[36m(WorkerDict pid=3000626)[0m     "hidden_act": "quick_gelu",
+[36m(WorkerDict pid=3000626)[0m     "hidden_size": 3584,
+[36m(WorkerDict pid=3000626)[0m     "in_channels": 3,
+[36m(WorkerDict pid=3000626)[0m     "in_chans": 3,
+[36m(WorkerDict pid=3000626)[0m     "mlp_ratio": 4,
+[36m(WorkerDict pid=3000626)[0m     "model_type": "qwen2_vl",
+[36m(WorkerDict pid=3000626)[0m     "num_heads": 16,
+[36m(WorkerDict pid=3000626)[0m     "patch_size": 14,
+[36m(WorkerDict pid=3000626)[0m     "spatial_merge_size": 2,
+[36m(WorkerDict pid=3000626)[0m     "spatial_patch_size": 14,
+[36m(WorkerDict pid=3000626)[0m     "temporal_patch_size": 2,
+[36m(WorkerDict pid=3000626)[0m     "torch_dtype": "float16"
+[36m(WorkerDict pid=3000626)[0m   },
+[36m(WorkerDict pid=3000626)[0m   "vision_end_token_id": 151653,
+[36m(WorkerDict pid=3000626)[0m   "vision_start_token_id": 151652,
+[36m(WorkerDict pid=3000626)[0m   "vision_token_id": 151654,
+[36m(WorkerDict pid=3000626)[0m   "vocab_size": 152064
+[36m(WorkerDict pid=3000626)[0m }
+[36m(WorkerDict pid=3000626)[0m 
+[36m(WorkerDict pid=3000626)[0m Monkey patch FlashAttention2.forward in Qwen2VL
+[36m(WorkerDict pid=3000626)[0m Qwen2VLForConditionalGeneration contains 8.29B parameters
+[36m(WorkerDict pid=3000626)[0m wrap_policy: functools.partial(<function _or_policy at 0x7f8031f3f0a0>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7f8031f3ef80>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>})])
+[36m(WorkerDict pid=3000626)[0m NCCL version 2.21.5+cuda12.4
+[36m(pid=3000799)[0m [2026-11-19 15:08:24,718] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(WorkerDict pid=3000799)[0m Total steps: 1, num_warmup_steps: 0
+[36m(WorkerDict pid=3000799)[0m Actor use_remove_padding=True
+[36m(WorkerDict pid=3000799)[0m Actor use_fused_kernels=False
+[36m(pid=3000799)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}[32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(WorkerDict pid=3000797)[0m Monkey patch FlashAttention2.forward in Qwen2VL[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000797)[0m wrap_policy: functools.partial(<function _or_policy at 0x7f45ae4430a0>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7f45ae442f80>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>})])[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m WARNING 11-19 15:08:47 [config.py:2972] Casting torch.float16 to torch.bfloat16.
+[36m(WorkerDict pid=3000626)[0m Total steps: 1, num_warmup_steps: 0[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m Actor use_remove_padding=True[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m Actor use_fused_kernels=False[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000799)[0m WARNING 11-19 15:09:03 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.
+[36m(WorkerDict pid=3000799)[0m WARNING 11-19 15:09:03 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.
+[36m(WorkerDict pid=3000797)[0m WARNING 11-19 15:08:47 [config.py:2972] Casting torch.float16 to torch.bfloat16.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000799)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(WorkerDict pid=3000797)[0m WARNING 11-19 15:09:03 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000797)[0m WARNING 11-19 15:09:03 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(WorkerDict pid=3000798)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(TaskRunner pid=3000000)[0m 8
+[36m(TaskRunner pid=3000000)[0m enter_ray_trainer
+[36m(TaskRunner pid=3000000)[0m Using LocalLogger is deprecated. The constructor API will change 
+[36m(TaskRunner pid=3000000)[0m Training Progress:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 0step [00:00, ?step/s][A
+[36m(GrowWorker pid=3000113)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(GrowWorker pid=3000113)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(GrowWorker pid=3000113)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(GrowWorker pid=3000113)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(WorkerDict pid=3000797)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=3000797)[0m   warnings.warn(
+[36m(GrowWorker pid=3000113)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3000113)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3000113)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3000113)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3000115)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:09] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(GrowWorker pid=3000115)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:10] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(GrowWorker pid=3000115)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:16] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=3000112)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:10] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:10] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000115)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:17] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(GrowWorker pid=3000115)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.d407bb:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(GrowWorker pid=3000115)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:17] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(GrowWorker pid=3000115)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:23] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(GrowWorker pid=3000115)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:23] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=3000115)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=3000115)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(GrowWorker pid=3000115)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=3000112)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:16] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:18] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.a3ed96:java.lang.IllegalStateException: Failed to open OpenAL device[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:18] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000115)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.d407bb:[15:10:42] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=3000115)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.d407bb:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=3000112)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000112)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.a3ed96:[15:10:24] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000114)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.457e81:[15:10:43] [Worker-Main-8/WARN]: Couldn't look up profile properties for com.mojang.authlib.GameProfile@424b7836[id=31a9aee6-8c2b-389d-b14e-b75d71479611,name=MineRLAgent0,properties={},legacy=false]
+[36m(GrowWorker pid=3000114)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.457e81:com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+[36m(GrowWorker pid=3000114)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.457e81:Caused by: com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+[36m(GrowWorker pid=3000114)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.457e81:Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+[36m(TaskRunner pid=3000000)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=3000000)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=3000000)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=3000000)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(GrowWorker pid=3000113)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.25186d:[15:10:43] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000113)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.25186d:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 1/1 [01:03<00:00, 63.27s/step][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 5/5 [01:03<00:00,  9.53s/step][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 8/8 [01:03<00:00,  5.00s/step][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 10/10 [01:04<00:00,  3.49s/step][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 13/13 [01:04<00:00,  2.15s/step][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 16/16 [01:04<00:00,  1.38s/step][A
+[36m(TaskRunner pid=3000000)[0m Checkpoint tracker file does not exist: %s /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/latest_checkpointed_iteration.txt
+[36m(TaskRunner pid=3000000)[0m Training from scratch
+[36m(TaskRunner pid=3000000)[0m 1111
+[36m(TaskRunner pid=3000000)[0m 2222
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(GrowWorker pid=3000112)[0m INFO: Starting Minecraft process with device: cpu
+[36m(WorkerDict pid=3000797)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(GrowWorker pid=3000115)[0m <openagents.envs.callbacks.init_inventory.InitInventoryCallback object at 0x7f7746fd40a0>
+[36m(GrowWorker pid=3000113)[0m INFO: Starting Minecraft process with device: cpu[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000115)[0m <minestudio.simulator.callbacks.rewards.RewardsCallback object at 0x7f72a746b880>
+[36m(GrowWorker pid=3000115)[0m <openagents.envs.callbacks.commands.CommandsCallback object at 0x7f77e0055d50>
+[36m(GrowWorker pid=3000115)[0m <mcvla.rl.grow_env.GrowWorker._make_env.<locals>.QueryCallback object at 0x7f72a6ccc190>
+[36m(TaskRunner pid=3000000)[0m Resetting_Done:  2
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=3000798)[0m 3 enter time: 1795101046.8392258
+[36m(WorkerDict pid=3000798)[0m Calling vllm generate...
+[36m(TaskRunner pid=3000000)[0m Resetting_Done:  1
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m Resetting_Done:  0
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m Resetting_Done:  3
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(WorkerDict pid=3000798)[0m vllm generate done.
+[36m(WorkerDict pid=3000798)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7f69a98cb700>
+[36m(WorkerDict pid=3000798)[0m 3 exit time: 1795101048.3805366
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(GrowWorker pid=3000113)[0m <openagents.envs.callbacks.init_inventory.InitInventoryCallback object at 0x7f28dbfc80a0>[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m [15:10:50] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=3000000)[0m [15:10:50] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=3000000)[0m [15:10:50] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=3000000)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=3000000)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=3000000)[0m [15:10:50] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=3000000)[0m [15:10:50] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=3000000)[0m [15:10:50] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=3000000)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=3000000)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=3000000)[0m [15:10:50] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=3000000)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=3000000)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=3000000)[0m [15:10:50] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=3000000)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=3000000)[0m            camera_binsize: 1                                                    
+[36m(GrowWorker pid=3000113)[0m <minestudio.simulator.callbacks.rewards.RewardsCallback object at 0x7f243945f7f0>[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3000113)[0m <openagents.envs.callbacks.commands.CommandsCallback object at 0x7f2940089cc0>[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(GrowWorker pid=3000113)[0m <mcvla.rl.grow_env.GrowWorker._make_env.<locals>.QueryCallback object at 0x7f2438cc0190>[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=3000626)[0m 3 enter time: 1795101051.8326366[32m [repeated 14x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m Calling vllm generate...[32m [repeated 14x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 18/18 [01:05<00:00,  1.06s/step][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 20/20 [01:05<00:00,  1.26step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 22/22 [01:05<00:00,  1.64step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 24/24 [01:05<00:00,  2.18step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 26/26 [01:05<00:00,  2.69step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 28/28 [01:06<00:00,  3.46step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 30/30 [01:06<00:00,  3.99step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 32/32 [01:06<00:00,  5.08step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 34/34 [01:06<00:00,  4.88step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 36/36 [01:07<00:00,  5.99step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 38/38 [01:07<00:00,  5.90step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 39/39 [01:07<00:00,  6.25step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 40/40 [01:07<00:00,  5.42step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 42/42 [01:08<00:00,  6.32step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 43/43 [01:08<00:00,  6.14step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 45/45 [01:08<00:00,  6.38step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 46/46 [01:08<00:00,  6.71step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 47/47 [01:08<00:00,  5.57step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 49/49 [01:09<00:00,  5.62step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 51/51 [01:09<00:00,  5.04step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 52/52 [01:10<00:00,  3.51step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 53/53 [01:11<00:00,  1.80step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 54/54 [01:12<00:00,  1.46step/s][A
+[36m(TaskRunner pid=3000000)[0m 
+[36m(TaskRunner pid=3000000)[0m async rollout: 100%|██████████| 55/55 [01:13<00:00,  1.60step/s][Aasync rollout: 100%|██████████| 55/55 [01:13<00:00,  1.34s/step]
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=3000798)[0m vllm generate done.[32m [repeated 26x across cluster][0m
+[36m(WorkerDict pid=3000798)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7f69a98cb700>[32m [repeated 26x across cluster][0m
+[36m(WorkerDict pid=3000798)[0m 3 exit time: 1795101053.4065857[32m [repeated 26x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m finished_ratio: 0.0 pending: 3 reset_futures: 0 total_batch_list_flat_num: 0
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=3000797)[0m 3 enter time: 1795101056.5836868[32m [repeated 37x across cluster][0m
+[36m(WorkerDict pid=3000797)[0m Calling vllm generate...[32m [repeated 37x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3000000)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3000000)[0m All environments are done.
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3000626)[0m vllm generate done.[32m [repeated 28x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7f7dd478a0e0>[32m [repeated 28x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m 3 exit time: 1795101057.6525693[32m [repeated 28x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m rollout_finished, env_nums: 4 max_steps: 80
+[36m(TaskRunner pid=3000000)[0m 4444
+[36m(WorkerDict pid=3000626)[0m 3 enter time: 1795101057.4006355[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000626)[0m Calling vllm generate...[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m list(reward_extra_infos_dict.keys())=[]
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3000626)[0m multi modal: batch_size 16
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m local_global_step_folder: /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3000000)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3000626)[0m [rank-0]: Saving model to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/model_world_size_4_rank_0.pt
+[36m(WorkerDict pid=3000626)[0m [rank-0]: Saving optim to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/optim_world_size_4_rank_0.pt
+[36m(WorkerDict pid=3000626)[0m [rank-0]: Saving extra_state to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/extra_state_world_size_4_rank_0.pt
+[36m(WorkerDict pid=3000799)[0m multi modal: batch_size 16[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3000000)[0m Training Progress: 100%|██████████| 1/1 [01:36<00:00, 96.76s/it]Training Progress: 100%|██████████| 1/1 [01:36<00:00, 96.76s/it]
+[36m(kill_java pid=3000497)[0m pkill: invalid user name: hkc
+[36m(TaskRunner pid=3000000)[0m ['Java4mc killed on [internal-host]']
+[36m(TaskRunner pid=3000000)[0m step:1 - global_seqlen/min:7942.000 - global_seqlen/max:7977.000 - global_seqlen/minmax_diff:35.000 - global_seqlen/balanced_min:7959.000 - global_seqlen/balanced_max:7960.000 - global_seqlen/mean:7959.750 - actor/entropy_loss:0.532 - training/rollout_probs_diff_max:0.131 - training/rollout_probs_diff_mean:0.006 - training/rollout_probs_diff_std:0.010 - actor/pg_loss:0.301 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/pg_clipfrac_lower:0.000 - actor/grad_norm:6.641 - perf/mfu/actor:0.872 - perf/max_memory_allocated_gb:85.835 - perf/max_memory_reserved_gb:100.371 - perf/cpu_memory_used_gb:81.044 - actor/lr:0.000 - training/global_step:1.000 - training/epoch:0.000 - training/length_per_rewards:14.000 - training/grounding_motion_prop:0.000 - training/motion_prop:0.000 - training/grounding_prop:0.000 - training/action_prop:0.000 - training/avg_length:13.750 - training/traj_level_batch_size:4.000 - training/step_level_batch_size:55.000 - training/finished_ratio:1.000 - critic/score/mean:1.000 - critic/score/max:1.000 - critic/score/min:1.000 - critic/rewards/ppl:1.650 - critic/rewards/mean:1.000 - critic/rewards/max:1.000 - critic/rewards/min:1.000 - critic/advantages/mean:-0.132 - critic/advantages/max:1.473 - critic/advantages/min:-1.804 - critic/returns/mean:-0.132 - critic/returns/max:1.473 - critic/returns/min:-1.804 - response_length/mean:27.484 - response_length/max:33.000 - response_length/min:19.000 - response_length/clip_ratio:0.000 - prompt_length/mean:470.000 - prompt_length/max:470.000 - prompt_length/min:470.000 - prompt_length/clip_ratio:0.000 - episode/reward/mean:1.000 - episode/reward/max:1.000 - episode/reward/min:1.000 - episode/length/mean:13.750 - episode/length/max:16.000 - episode/length/min:10.000 - episode/success_rate:1.000 - episode/success_rate/mine_block:1.000 - timing_s/gen:76.507 - timing_s/reward:0.017 - timing_s/old_log_prob:1.091 - timing_s/adv:0.008 - timing_s/update_actor:3.734 - timing_s/save_checkpoint:15.127 - timing_s/step:96.499 - timing_per_token_ms/gen:43.494 - timing_per_token_ms/update_actor:0.117 - timing_per_token_ms/adv:0.000 - perf/total_num_tokens:31839.000 - perf/time_per_step:96.499 - perf/throughput:82.485
+[36m(TaskRunner pid=3000000)[0m 'Final validation metrics: None'
+[36m(WorkerDict pid=3000797)[0m [rank-1]: Saving model to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/model_world_size_4_rank_1.pt[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000797)[0m [rank-1]: Saving optim to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/optim_world_size_4_rank_1.pt[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3000797)[0m [rank-1]: Saving extra_state to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/extra_state_world_size_4_rank_1.pt[32m [repeated 3x across cluster][0m
+[2026-11-19 15:11:57,318] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+2026-11-19 15:12:02,153	INFO worker.py:1832 -- Started a local Ray instance. View the dashboard at [1m[32m127.0.0.1:8265 [39m[22m
+ray init
+Ray version: 2.43.0
+Python version: 3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]
+[36m(pid=3003749)[0m [2026-11-19 15:12:11,708] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(pid=3003749)[0m [2026-11-19 15:12:11,710] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+[36m(TaskRunner pid=3003749)[0m {'actor_rollout_ref': {'actor': {'checkpoint': {'contents': ['model',
+[36m(TaskRunner pid=3003749)[0m                                                              'optimizer',
+[36m(TaskRunner pid=3003749)[0m                                                              'extra']},
+[36m(TaskRunner pid=3003749)[0m                                  'clip_ratio': 0.2,
+[36m(TaskRunner pid=3003749)[0m                                  'clip_ratio_c': 3.0,
+[36m(TaskRunner pid=3003749)[0m                                  'clip_ratio_high': 0.2,
+[36m(TaskRunner pid=3003749)[0m                                  'clip_ratio_low': 0.2,
+[36m(TaskRunner pid=3003749)[0m                                  'entropy_coeff': 0.001,
+[36m(TaskRunner pid=3003749)[0m                                  'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=3003749)[0m                                                  'model_dtype': 'bfloat16',
+[36m(TaskRunner pid=3003749)[0m                                                  'offload_policy': False,
+[36m(TaskRunner pid=3003749)[0m                                                  'optimizer_offload': False,
+[36m(TaskRunner pid=3003749)[0m                                                  'param_offload': False,
+[36m(TaskRunner pid=3003749)[0m                                                  'reshard_after_forward': True,
+[36m(TaskRunner pid=3003749)[0m                                                  'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3003749)[0m                                  'grad_clip': 1.0,
+[36m(TaskRunner pid=3003749)[0m                                  'invalid_action_penalty_coef': 0.1,
+[36m(TaskRunner pid=3003749)[0m                                  'kl_loss_coef': 0.001,
+[36m(TaskRunner pid=3003749)[0m                                  'kl_loss_type': 'low_var_kl',
+[36m(TaskRunner pid=3003749)[0m                                  'loss_agg_mode': 'token-mean',
+[36m(TaskRunner pid=3003749)[0m                                  'optim': {'lr': 1e-06,
+[36m(TaskRunner pid=3003749)[0m                                            'lr_warmup_steps': -1,
+[36m(TaskRunner pid=3003749)[0m                                            'lr_warmup_steps_ratio': 0.0,
+[36m(TaskRunner pid=3003749)[0m                                            'min_lr_ratio': 0.0,
+[36m(TaskRunner pid=3003749)[0m                                            'num_cycles': 0.5,
+[36m(TaskRunner pid=3003749)[0m                                            'total_training_steps': -1,
+[36m(TaskRunner pid=3003749)[0m                                            'warmup_style': 'constant',
+[36m(TaskRunner pid=3003749)[0m                                            'weight_decay': 0.01},
+[36m(TaskRunner pid=3003749)[0m                                  'ppo_epochs': 1,
+[36m(TaskRunner pid=3003749)[0m                                  'ppo_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=3003749)[0m                                  'ppo_micro_batch_size': None,
+[36m(TaskRunner pid=3003749)[0m                                  'ppo_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=3003749)[0m                                  'ppo_mini_batch_size': 32,
+[36m(TaskRunner pid=3003749)[0m                                  'shuffle': False,
+[36m(TaskRunner pid=3003749)[0m                                  'strategy': 'fsdp',
+[36m(TaskRunner pid=3003749)[0m                                  'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3003749)[0m                                  'use_dynamic_bsz': False,
+[36m(TaskRunner pid=3003749)[0m                                  'use_invalid_action_penalty': False,
+[36m(TaskRunner pid=3003749)[0m                                  'use_kl_loss': False,
+[36m(TaskRunner pid=3003749)[0m                                  'use_torch_compile': False},
+[36m(TaskRunner pid=3003749)[0m                        'hybrid_engine': True,
+[36m(TaskRunner pid=3003749)[0m                        'model': {'enable_activation_offload': False,
+[36m(TaskRunner pid=3003749)[0m                                  'enable_gradient_checkpointing': True,
+[36m(TaskRunner pid=3003749)[0m                                  'external_lib': None,
+[36m(TaskRunner pid=3003749)[0m                                  'lora_alpha': 16,
+[36m(TaskRunner pid=3003749)[0m                                  'lora_rank': 0,
+[36m(TaskRunner pid=3003749)[0m                                  'override_config': {},
+[36m(TaskRunner pid=3003749)[0m                                  'path': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=3003749)[0m                                  'target_modules': 'all-linear',
+[36m(TaskRunner pid=3003749)[0m                                  'trust_remote_code': False,
+[36m(TaskRunner pid=3003749)[0m                                  'use_fused_kernels': False,
+[36m(TaskRunner pid=3003749)[0m                                  'use_liger': False,
+[36m(TaskRunner pid=3003749)[0m                                  'use_remove_padding': True,
+[36m(TaskRunner pid=3003749)[0m                                  'use_shm': False},
+[36m(TaskRunner pid=3003749)[0m                        'ref': {'fsdp_config': {'param_offload': True,
+[36m(TaskRunner pid=3003749)[0m                                                'reshard_after_forward': True,
+[36m(TaskRunner pid=3003749)[0m                                                'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3003749)[0m                                'log_prob_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=3003749)[0m                                'log_prob_micro_batch_size': None,
+[36m(TaskRunner pid=3003749)[0m                                'log_prob_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=3003749)[0m                                'log_prob_use_dynamic_bsz': False,
+[36m(TaskRunner pid=3003749)[0m                                'strategy': 'fsdp',
+[36m(TaskRunner pid=3003749)[0m                                'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3003749)[0m                                'use_torch_compile': False},
+[36m(TaskRunner pid=3003749)[0m                        'rollout': {'chat_scheduler': None,
+[36m(TaskRunner pid=3003749)[0m                                    'disable_log_stats': True,
+[36m(TaskRunner pid=3003749)[0m                                    'do_sample': True,
+[36m(TaskRunner pid=3003749)[0m                                    'dtype': 'bfloat16',
+[36m(TaskRunner pid=3003749)[0m                                    'enable_chunked_prefill': False,
+[36m(TaskRunner pid=3003749)[0m                                    'enforce_eager': False,
+[36m(TaskRunner pid=3003749)[0m                                    'engine_kwargs': {'sglang': {'attention_backend': None},
+[36m(TaskRunner pid=3003749)[0m                                                      'vllm': {'swap_space': None}},
+[36m(TaskRunner pid=3003749)[0m                                    'free_cache_engine': False,
+[36m(TaskRunner pid=3003749)[0m                                    'gpu_memory_utilization': 0.4,
+[36m(TaskRunner pid=3003749)[0m                                    'ignore_eos': False,
+[36m(TaskRunner pid=3003749)[0m                                    'layered_summon': False,
+[36m(TaskRunner pid=3003749)[0m                                    'limit_images': 1,
+[36m(TaskRunner pid=3003749)[0m                                    'load_format': 'dummy_dtensor',
+[36m(TaskRunner pid=3003749)[0m                                    'log_prob_max_token_len_per_gpu': 16384,
+[36m(TaskRunner pid=3003749)[0m                                    'log_prob_micro_batch_size': None,
+[36m(TaskRunner pid=3003749)[0m                                    'log_prob_micro_batch_size_per_gpu': 8,
+[36m(TaskRunner pid=3003749)[0m                                    'log_prob_use_dynamic_bsz': False,
+[36m(TaskRunner pid=3003749)[0m                                    'max_model_len': None,
+[36m(TaskRunner pid=3003749)[0m                                    'max_num_batched_tokens': 8192,
+[36m(TaskRunner pid=3003749)[0m                                    'max_num_seqs': 1024,
+[36m(TaskRunner pid=3003749)[0m                                    'mode': 'sync',
+[36m(TaskRunner pid=3003749)[0m                                    'multi_turn': {'enable': False,
+[36m(TaskRunner pid=3003749)[0m                                                   'format': 'chatml',
+[36m(TaskRunner pid=3003749)[0m                                                   'max_turns': None,
+[36m(TaskRunner pid=3003749)[0m                                                   'tool_config_path': None},
+[36m(TaskRunner pid=3003749)[0m                                    'n': 1,
+[36m(TaskRunner pid=3003749)[0m                                    'name': 'vllm',
+[36m(TaskRunner pid=3003749)[0m                                    'prompt_length': 1536,
+[36m(TaskRunner pid=3003749)[0m                                    'response_length': 64,
+[36m(TaskRunner pid=3003749)[0m                                    'temperature': 1.0,
+[36m(TaskRunner pid=3003749)[0m                                    'tensor_model_parallel_size': 1,
+[36m(TaskRunner pid=3003749)[0m                                    'top_k': -1,
+[36m(TaskRunner pid=3003749)[0m                                    'top_p': 0.99,
+[36m(TaskRunner pid=3003749)[0m                                    'use_fire_sampling': False,
+[36m(TaskRunner pid=3003749)[0m                                    'val_kwargs': {'do_sample': True,
+[36m(TaskRunner pid=3003749)[0m                                                   'n': 1,
+[36m(TaskRunner pid=3003749)[0m                                                   'temperature': 1.0,
+[36m(TaskRunner pid=3003749)[0m                                                   'top_k': -1,
+[36m(TaskRunner pid=3003749)[0m                                                   'top_p': 1.0}}},
+[36m(TaskRunner pid=3003749)[0m  'algorithm': {'adv_estimator': 'grow',
+[36m(TaskRunner pid=3003749)[0m                'dynamic_rollouts': True,
+[36m(TaskRunner pid=3003749)[0m                'filter_groups': {'enable': False, 'max_num_gen_batches': 1},
+[36m(TaskRunner pid=3003749)[0m                'gamma': 0.995,
+[36m(TaskRunner pid=3003749)[0m                'gigpo': {'mode': 'mean_norm', 'step_advantage_w': 1.0},
+[36m(TaskRunner pid=3003749)[0m                'kl_ctrl': {'horizon': 10000,
+[36m(TaskRunner pid=3003749)[0m                            'kl_coef': 0.001,
+[36m(TaskRunner pid=3003749)[0m                            'target_kl': 0.1,
+[36m(TaskRunner pid=3003749)[0m                            'type': 'fixed'},
+[36m(TaskRunner pid=3003749)[0m                'kl_penalty': 'kl',
+[36m(TaskRunner pid=3003749)[0m                'lam': 1.0,
+[36m(TaskRunner pid=3003749)[0m                'max_update_rows': 64,
+[36m(TaskRunner pid=3003749)[0m                'norm_adv_by_std_in_grpo': True,
+[36m(TaskRunner pid=3003749)[0m                'pf_ppo': {'reweight_method': 'pow', 'weight_pow': 2.0},
+[36m(TaskRunner pid=3003749)[0m                'phi': {'lam': 0.3, 'max_seg_turns': 5, 'time_cost': 0.002},
+[36m(TaskRunner pid=3003749)[0m                'use_kl_in_reward': False,
+[36m(TaskRunner pid=3003749)[0m                'use_pf_ppo': False},
+[36m(TaskRunner pid=3003749)[0m  'critic': {'checkpoint': {'contents': ['model', 'optimizer', 'extra']},
+[36m(TaskRunner pid=3003749)[0m             'cliprange_value': 0.5,
+[36m(TaskRunner pid=3003749)[0m             'forward_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=3003749)[0m             'forward_micro_batch_size': None,
+[36m(TaskRunner pid=3003749)[0m             'forward_micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=3003749)[0m             'grad_clip': 1.0,
+[36m(TaskRunner pid=3003749)[0m             'loss_agg_mode': 'token-mean',
+[36m(TaskRunner pid=3003749)[0m             'model': {'enable_activation_offload': False,
+[36m(TaskRunner pid=3003749)[0m                       'enable_gradient_checkpointing': True,
+[36m(TaskRunner pid=3003749)[0m                       'external_lib': None,
+[36m(TaskRunner pid=3003749)[0m                       'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=3003749)[0m                                       'offload_policy': False,
+[36m(TaskRunner pid=3003749)[0m                                       'optimizer_offload': False,
+[36m(TaskRunner pid=3003749)[0m                                       'param_offload': False,
+[36m(TaskRunner pid=3003749)[0m                                       'reshard_after_forward': True,
+[36m(TaskRunner pid=3003749)[0m                                       'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3003749)[0m                       'lora_alpha': 16,
+[36m(TaskRunner pid=3003749)[0m                       'lora_rank': 0,
+[36m(TaskRunner pid=3003749)[0m                       'override_config': {},
+[36m(TaskRunner pid=3003749)[0m                       'path': '~/models/deepseek-llm-7b-chat',
+[36m(TaskRunner pid=3003749)[0m                       'target_modules': 'all-linear',
+[36m(TaskRunner pid=3003749)[0m                       'tokenizer_path': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=3003749)[0m                       'trust_remote_code': False,
+[36m(TaskRunner pid=3003749)[0m                       'use_remove_padding': False,
+[36m(TaskRunner pid=3003749)[0m                       'use_shm': False},
+[36m(TaskRunner pid=3003749)[0m             'optim': {'lr': 1e-05,
+[36m(TaskRunner pid=3003749)[0m                       'lr_warmup_steps_ratio': 0.0,
+[36m(TaskRunner pid=3003749)[0m                       'min_lr_ratio': None,
+[36m(TaskRunner pid=3003749)[0m                       'total_training_steps': -1,
+[36m(TaskRunner pid=3003749)[0m                       'warmup_style': 'constant',
+[36m(TaskRunner pid=3003749)[0m                       'weight_decay': 0.01},
+[36m(TaskRunner pid=3003749)[0m             'ppo_epochs': 1,
+[36m(TaskRunner pid=3003749)[0m             'ppo_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=3003749)[0m             'ppo_micro_batch_size': None,
+[36m(TaskRunner pid=3003749)[0m             'ppo_micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=3003749)[0m             'ppo_mini_batch_size': 32,
+[36m(TaskRunner pid=3003749)[0m             'rollout_n': 1,
+[36m(TaskRunner pid=3003749)[0m             'shuffle': False,
+[36m(TaskRunner pid=3003749)[0m             'strategy': 'fsdp',
+[36m(TaskRunner pid=3003749)[0m             'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3003749)[0m             'use_dynamic_bsz': False},
+[36m(TaskRunner pid=3003749)[0m  'custom_reward_function': {'name': 'compute_score', 'path': None},
+[36m(TaskRunner pid=3003749)[0m  'data': {'custom_cls': {'name': None, 'path': None},
+[36m(TaskRunner pid=3003749)[0m           'filter_overlong_prompts': True,
+[36m(TaskRunner pid=3003749)[0m           'filter_overlong_prompts_workers': 1,
+[36m(TaskRunner pid=3003749)[0m           'image_key': 'images',
+[36m(TaskRunner pid=3003749)[0m           'max_prompt_length': 1536,
+[36m(TaskRunner pid=3003749)[0m           'max_response_length': 64,
+[36m(TaskRunner pid=3003749)[0m           'prompt_key': 'prompt',
+[36m(TaskRunner pid=3003749)[0m           'return_full_prompt': False,
+[36m(TaskRunner pid=3003749)[0m           'return_raw_chat': True,
+[36m(TaskRunner pid=3003749)[0m           'return_raw_input_ids': False,
+[36m(TaskRunner pid=3003749)[0m Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 1 examples [00:00, 136.09 examples/s]
+[36m(TaskRunner pid=3003749)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/1 [00:00<?, ? examples/s]Filtering prompts longer than 1536 tokens: 100%|██████████| 1/1 [00:00<00:00, 43.76 examples/s]
+[36m(TaskRunner pid=3003749)[0m Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 1 examples [00:00, 144.59 examples/s]
+[36m(TaskRunner pid=3003749)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/1 [00:00<?, ? examples/s]Filtering prompts longer than 1536 tokens: 100%|██████████| 1/1 [00:00<00:00, 80.88 examples/s]
+[36m(TaskRunner pid=3003749)[0m DeprecationWarning: `ray.state.available_resources_per_node` is a private attribute and access will be removed in a future Ray version.
+[36m(TaskRunner pid=3003749)[0m WARNING:2026-11-19 15:12:20,092:Waiting for register center actor Dzqntj_register_center to be ready. Elapsed time: 0 seconds out of 300 seconds.
+[36m(TaskRunner pid=3003749)[0m           'reward_fn_key': 'data_source',
+[36m(TaskRunner pid=3003749)[0m           'shuffle': True,
+[36m(TaskRunner pid=3003749)[0m           'tokenizer': None,
+[36m(TaskRunner pid=3003749)[0m           'train_batch_size': 1,
+[36m(TaskRunner pid=3003749)[0m           'train_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/data/train.parquet',
+[36m(TaskRunner pid=3003749)[0m           'truncation': 'error',
+[36m(TaskRunner pid=3003749)[0m           'trust_remote_code': False,
+[36m(TaskRunner pid=3003749)[0m           'use_shm': False,
+[36m(TaskRunner pid=3003749)[0m           'val_batch_size': 1,
+[36m(TaskRunner pid=3003749)[0m           'val_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/data/test.parquet',
+[36m(TaskRunner pid=3003749)[0m           'video_key': 'videos'},
+[36m(TaskRunner pid=3003749)[0m  'env': {'add_generation_prompt': True,
+[36m(TaskRunner pid=3003749)[0m          'disable_openha_format_penalty': True,
+[36m(TaskRunner pid=3003749)[0m          'env_name': 'minecraft_grow',
+[36m(TaskRunner pid=3003749)[0m          'format_penalty': 0,
+[36m(TaskRunner pid=3003749)[0m          'history_length': 2,
+[36m(TaskRunner pid=3003749)[0m          'max_infer_batch_size': 16,
+[36m(TaskRunner pid=3003749)[0m          'max_steps': 80,
+[36m(TaskRunner pid=3003749)[0m          'maximum_history_length': 0,
+[36m(TaskRunner pid=3003749)[0m          'reset_max_workers': 32,
+[36m(TaskRunner pid=3003749)[0m          'rollout': {'n': 4},
+[36m(TaskRunner pid=3003749)[0m          'rollout_done_wait': 1000000000,
+[36m(TaskRunner pid=3003749)[0m          'rollout_path': None,
+[36m(TaskRunner pid=3003749)[0m          'seed': 0,
+[36m(TaskRunner pid=3003749)[0m          'sokoban': {'dim_room': [6, 6],
+[36m(TaskRunner pid=3003749)[0m                      'mode': 'tiny_rgb_array',
+[36m(TaskRunner pid=3003749)[0m                      'num_boxes': 1,
+[36m(TaskRunner pid=3003749)[0m                      'search_depth': 30},
+[36m(TaskRunner pid=3003749)[0m          'system_prompt_tag': None,
+[36m(TaskRunner pid=3003749)[0m          'task_path': None,
+[36m(TaskRunner pid=3003749)[0m          'tasks': 'mine_block:oak_log,kill_entity:sheep',
+[36m(TaskRunner pid=3003749)[0m          'val_repeat': 1,
+[36m(TaskRunner pid=3003749)[0m          'val_task_path': None,
+[36m(TaskRunner pid=3003749)[0m          'webshop': {'human_goals': False, 'use_small': True}},
+[36m(TaskRunner pid=3003749)[0m  'ray_init': {'num_cpus': 96},
+[36m(TaskRunner pid=3003749)[0m  'reward_model': {'enable': False,
+[36m(TaskRunner pid=3003749)[0m                   'forward_max_token_len_per_gpu': 32768,
+[36m(TaskRunner pid=3003749)[0m                   'launch_reward_fn_async': False,
+[36m(TaskRunner pid=3003749)[0m                   'max_length': None,
+[36m(TaskRunner pid=3003749)[0m                   'micro_batch_size': None,
+[36m(TaskRunner pid=3003749)[0m                   'micro_batch_size_per_gpu': None,
+[36m(TaskRunner pid=3003749)[0m                   'model': {'external_lib': None,
+[36m(TaskRunner pid=3003749)[0m                             'fsdp_config': {'fsdp_size': -1,
+[36m(TaskRunner pid=3003749)[0m                                             'param_offload': False,
+[36m(TaskRunner pid=3003749)[0m                                             'reshard_after_forward': True,
+[36m(TaskRunner pid=3003749)[0m                                             'wrap_policy': {'min_num_params': 0}},
+[36m(TaskRunner pid=3003749)[0m                             'input_tokenizer': '/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(TaskRunner pid=3003749)[0m                             'path': '~/models/FsfairX-LLaMA3-RM-v0.1',
+[36m(TaskRunner pid=3003749)[0m                             'trust_remote_code': False,
+[36m(TaskRunner pid=3003749)[0m                             'use_fused_kernels': False,
+[36m(TaskRunner pid=3003749)[0m                             'use_remove_padding': False,
+[36m(TaskRunner pid=3003749)[0m                             'use_shm': False},
+[36m(TaskRunner pid=3003749)[0m                   'reward_manager': 'episode',
+[36m(TaskRunner pid=3003749)[0m                   'sandbox_fusion': {'max_concurrent': 64, 'url': None},
+[36m(TaskRunner pid=3003749)[0m                   'strategy': 'fsdp',
+[36m(TaskRunner pid=3003749)[0m                   'ulysses_sequence_parallel_size': 1,
+[36m(TaskRunner pid=3003749)[0m                   'use_dynamic_bsz': False},
+[36m(TaskRunner pid=3003749)[0m  'trainer': {'balance_batch': True,
+[36m(TaskRunner pid=3003749)[0m              'critic_warmup': 0,
+[36m(TaskRunner pid=3003749)[0m              'default_hdfs_dir': None,
+[36m(TaskRunner pid=3003749)[0m              'default_local_dir': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt',
+[36m(TaskRunner pid=3003749)[0m              'del_local_ckpt_after_load': False,
+[36m(TaskRunner pid=3003749)[0m              'device': 'cuda',
+[36m(TaskRunner pid=3003749)[0m              'experiment_name': 'verify_resume',
+[36m(TaskRunner pid=3003749)[0m              'log_val_generations': 0,
+[36m(TaskRunner pid=3003749)[0m              'logger': ['console'],
+[36m(TaskRunner pid=3003749)[0m              'max_actor_ckpt_to_keep': None,
+[36m(TaskRunner pid=3003749)[0m              'max_critic_ckpt_to_keep': None,
+[36m(TaskRunner pid=3003749)[0m              'n_gpus_per_node': 4,
+[36m(TaskRunner pid=3003749)[0m              'nnodes': 1,
+[36m(TaskRunner pid=3003749)[0m              'ppl_mask_frame_ratio': 0.0,
+[36m(TaskRunner pid=3003749)[0m              'ppl_mask_ratio': 0.0,
+[36m(TaskRunner pid=3003749)[0m              'project_name': 'mcvla',
+[36m(TaskRunner pid=3003749)[0m              'ray_wait_register_center_timeout': 300,
+[36m(TaskRunner pid=3003749)[0m              'resume_from_path': None,
+[36m(TaskRunner pid=3003749)[0m              'resume_mode': 'auto',
+[36m(TaskRunner pid=3003749)[0m              'rollout_data_dir': None,
+[36m(TaskRunner pid=3003749)[0m              'save_freq': 1,
+[36m(TaskRunner pid=3003749)[0m              'test_freq': 0,
+[36m(TaskRunner pid=3003749)[0m              'total_epochs': 2,
+[36m(TaskRunner pid=3003749)[0m              'total_training_steps': None,
+[36m(TaskRunner pid=3003749)[0m              'val_before_train': False,
+[36m(TaskRunner pid=3003749)[0m              'validation_data_dir': None}}
+[36m(TaskRunner pid=3003749)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(TaskRunner pid=3003749)[0m Using dataset class: RLHFDataset
+[36m(TaskRunner pid=3003749)[0m dataset len: 1
+[36m(TaskRunner pid=3003749)[0m filter dataset len: 1
+[36m(TaskRunner pid=3003749)[0m Using dataset class: RLHFDataset
+[36m(TaskRunner pid=3003749)[0m dataset len: 1
+[36m(TaskRunner pid=3003749)[0m filter dataset len: 1
+[36m(TaskRunner pid=3003749)[0m WARNING: val_batch_size is deprecated. Validation datasets are sent to inference engines as a whole batch, which will schedule the memory themselves.
+[36m(TaskRunner pid=3003749)[0m [validate_config] All configuration checks passed successfully!
+[36m(TaskRunner pid=3003749)[0m Size of train dataloader: 1, Size of val dataloader: 1
+[36m(TaskRunner pid=3003749)[0m Total training steps: 2
+[36m(TaskRunner pid=3003749)[0m 1
+[36m(TaskRunner pid=3003749)[0m 2
+[36m(TaskRunner pid=3003749)[0m 3
+[36m(TaskRunner pid=3003749)[0m 4
+[36m(TaskRunner pid=3003749)[0m colocated worker base class <class 'verl.single_controller.base.worker.Worker'>
+[36m(pid=3004347)[0m [2026-11-19 15:12:27,718] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=3004347)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(TaskRunner pid=3003749)[0m 5
+[36m(TaskRunner pid=3003749)[0m 6
+[36m(TaskRunner pid=3003749)[0m 6.5
+[36m(TaskRunner pid=3003749)[0m 7
+[36m(WorkerDict pid=3004518)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[36m(WorkerDict pid=3004518)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+[36m(WorkerDict pid=3004518)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[36m(WorkerDict pid=3004518)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 50.71it/s]
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]
+[36m(WorkerDict pid=3004347)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 42.71it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:14,  2.34it/s]
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:00<00:12,  2.68it/s]
+[36m(WorkerDict pid=3004520)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s][32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m Capturing CUDA graph shapes:  31%|███▏      | 11/35 [00:04<00:10,  2.39it/s][32m [repeated 45x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes:  80%|████████  | 28/35 [00:10<00:02,  2.86it/s][32m [repeated 50x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:11<00:01,  2.90it/s]
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:12<00:00,  2.95it/s]
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:12<00:00,  3.05it/s]
+[36m(WorkerDict pid=3004518)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:12<00:00,  3.07it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:12<00:00,  2.73it/s]
+[36m(WorkerDict pid=3004347)[0m Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:13<00:01,  2.21it/s][32m [repeated 27x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=3004518)[0m   warnings.warn(
+[36m(WorkerDict pid=3004347)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:15<00:00,  2.39it/s][32m [repeated 9x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:15<00:00,  2.56it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:15<00:00,  2.28it/s][32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(pid=3004519)[0m [2026-11-19 15:12:38,815] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=3004518)[0m [2026-11-19 15:12:39,389] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=3004519)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(WorkerDict pid=3004347)[0m Model config after override: Qwen2VLConfig {
+[36m(WorkerDict pid=3004347)[0m   "architectures": [
+[36m(WorkerDict pid=3004347)[0m     "Qwen2VLForConditionalGeneration"
+[36m(WorkerDict pid=3004347)[0m   ],
+[36m(WorkerDict pid=3004347)[0m   "attention_dropout": 0.0,
+[36m(WorkerDict pid=3004347)[0m   "eos_token_id": 151645,
+[36m(WorkerDict pid=3004347)[0m   "hidden_act": "silu",
+[36m(WorkerDict pid=3004347)[0m   "hidden_size": 3584,
+[36m(WorkerDict pid=3004347)[0m   "image_token_id": 151655,
+[36m(WorkerDict pid=3004347)[0m   "initializer_range": 0.02,
+[36m(WorkerDict pid=3004347)[0m   "intermediate_size": 18944,
+[36m(WorkerDict pid=3004347)[0m   "max_position_embeddings": 32768,
+[36m(WorkerDict pid=3004347)[0m   "max_window_layers": 28,
+[36m(WorkerDict pid=3004347)[0m   "model_type": "qwen2_vl",
+[36m(WorkerDict pid=3004347)[0m   "num_attention_heads": 28,
+[36m(WorkerDict pid=3004347)[0m   "num_hidden_layers": 28,
+[36m(WorkerDict pid=3004347)[0m   "num_key_value_heads": 4,
+[36m(WorkerDict pid=3004347)[0m   "pad_token_id": 151643,
+[36m(WorkerDict pid=3004347)[0m   "rms_norm_eps": 1e-06,
+[36m(WorkerDict pid=3004347)[0m   "rope_scaling": {
+[36m(WorkerDict pid=3004347)[0m     "mrope_section": [
+[36m(WorkerDict pid=3004347)[0m       16,
+[36m(WorkerDict pid=3004347)[0m       24,
+[36m(WorkerDict pid=3004347)[0m       24
+[36m(WorkerDict pid=3004347)[0m     ],
+[36m(WorkerDict pid=3004347)[0m     "rope_type": "default",
+[36m(WorkerDict pid=3004347)[0m     "type": "default"
+[36m(WorkerDict pid=3004347)[0m   },
+[36m(WorkerDict pid=3004347)[0m   "rope_theta": 1000000.0,
+[36m(WorkerDict pid=3004347)[0m   "sliding_window": 32768,
+[36m(WorkerDict pid=3004347)[0m   "tie_word_embeddings": false,
+[36m(WorkerDict pid=3004347)[0m   "torch_dtype": "float16",
+[36m(WorkerDict pid=3004347)[0m   "transformers_version": "4.51.1",
+[36m(WorkerDict pid=3004347)[0m   "use_cache": true,
+[36m(WorkerDict pid=3004347)[0m   "use_sliding_window": false,
+[36m(WorkerDict pid=3004347)[0m   "video_token_id": 151656,
+[36m(WorkerDict pid=3004347)[0m   "vision_config": {
+[36m(WorkerDict pid=3004347)[0m     "depth": 32,
+[36m(WorkerDict pid=3004347)[0m     "embed_dim": 1280,
+[36m(WorkerDict pid=3004347)[0m     "hidden_act": "quick_gelu",
+[36m(WorkerDict pid=3004347)[0m     "hidden_size": 3584,
+[36m(WorkerDict pid=3004347)[0m     "in_channels": 3,
+[36m(WorkerDict pid=3004347)[0m     "in_chans": 3,
+[36m(WorkerDict pid=3004347)[0m     "mlp_ratio": 4,
+[36m(WorkerDict pid=3004347)[0m     "model_type": "qwen2_vl",
+[36m(WorkerDict pid=3004347)[0m     "num_heads": 16,
+[36m(WorkerDict pid=3004347)[0m     "patch_size": 14,
+[36m(WorkerDict pid=3004347)[0m     "spatial_merge_size": 2,
+[36m(WorkerDict pid=3004347)[0m     "spatial_patch_size": 14,
+[36m(WorkerDict pid=3004347)[0m     "temporal_patch_size": 2,
+[36m(WorkerDict pid=3004347)[0m     "torch_dtype": "float16"
+[36m(WorkerDict pid=3004347)[0m   },
+[36m(WorkerDict pid=3004347)[0m   "vision_end_token_id": 151653,
+[36m(WorkerDict pid=3004347)[0m   "vision_start_token_id": 151652,
+[36m(WorkerDict pid=3004347)[0m   "vision_token_id": 151654,
+[36m(WorkerDict pid=3004347)[0m   "vocab_size": 152064
+[36m(WorkerDict pid=3004347)[0m }
+[36m(WorkerDict pid=3004347)[0m 
+[36m(WorkerDict pid=3004518)[0m Monkey patch FlashAttention2.forward in Qwen2VL
+[36m(WorkerDict pid=3004347)[0m Qwen2VLForConditionalGeneration contains 8.29B parameters
+[36m(WorkerDict pid=3004347)[0m wrap_policy: functools.partial(<function _or_policy at 0x7f432cf3b0a0>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7f432cf3af80>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>})])
+[36m(WorkerDict pid=3004347)[0m NCCL version 2.21.5+cuda12.4
+[36m(WorkerDict pid=3004518)[0m Total steps: 2, num_warmup_steps: 0
+[36m(WorkerDict pid=3004518)[0m Actor use_remove_padding=True
+[36m(WorkerDict pid=3004518)[0m Actor use_fused_kernels=False
+[36m(pid=3004520)[0m [2026-11-19 15:12:39,432] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=3004520)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}[32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(WorkerDict pid=3004347)[0m Monkey patch FlashAttention2.forward in Qwen2VL[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m wrap_policy: functools.partial(<function _or_policy at 0x7fb1b6e2f0a0>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7fb1b6e2ef80>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>})])[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m WARNING 11-19 15:12:53 [config.py:2972] Casting torch.float16 to torch.bfloat16.
+[36m(WorkerDict pid=3004347)[0m WARNING 11-19 15:13:10 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.
+[36m(WorkerDict pid=3004347)[0m WARNING 11-19 15:13:10 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.
+[36m(WorkerDict pid=3004347)[0m Total steps: 2, num_warmup_steps: 0[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m Actor use_remove_padding=True[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m Actor use_fused_kernels=False[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m WARNING 11-19 15:12:53 [config.py:2972] Casting torch.float16 to torch.bfloat16.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(WorkerDict pid=3004520)[0m WARNING 11-19 15:13:10 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m WARNING 11-19 15:13:10 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m 8
+[36m(TaskRunner pid=3003749)[0m enter_ray_trainer
+[36m(TaskRunner pid=3003749)[0m Using LocalLogger is deprecated. The constructor API will change 
+[36m(TaskRunner pid=3003749)[0m Found checkpoint: %s /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1
+[36m(TaskRunner pid=3003749)[0m Load from checkpoint folder: /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1
+[36m(TaskRunner pid=3003749)[0m Setting global step to 1
+[36m(WorkerDict pid=3004347)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m   warnings.warn([32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m Training Progress:  50%|█████     | 1/2 [00:00<?, ?it/s]
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 0step [00:00, ?step/s][A
+[36m(GrowWorker pid=3003842)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(GrowWorker pid=3003842)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(GrowWorker pid=3003842)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(GrowWorker pid=3003842)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(GrowWorker pid=3003840)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:27] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(GrowWorker pid=3003840)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3003840)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3003840)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3003840)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.[32m [repeated 4x across cluster][0m
+[36m(GrowWorker pid=3003840)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:28] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(GrowWorker pid=3003840)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:34] [Worker-Main-6/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=3003842)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:29] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:30] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003840)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:35] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(GrowWorker pid=3003840)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5d295f:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(GrowWorker pid=3003840)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:35] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(GrowWorker pid=3003840)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:41] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(GrowWorker pid=3003840)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:41] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=3003840)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:41] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=3003840)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:41] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(GrowWorker pid=3003840)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:14:41] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=3003842)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:35] [Worker-Main-3/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:37] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e4ed34:java.lang.IllegalStateException: Failed to open OpenAL device[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:37] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003840)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.5d295f:[15:15:01] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=3003840)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5d295f:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=3003842)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498][32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:14:43] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(TaskRunner pid=3003749)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(TaskRunner pid=3003749)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(TaskRunner pid=3003749)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(GrowWorker pid=3003842)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.e4ed34:[15:15:03] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.e4ed34:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 1/1 [01:01<00:00, 61.10s/step][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 3/3 [01:01<00:00, 15.88s/step][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 5/5 [01:01<00:00,  7.81s/step][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 7/7 [01:01<00:00,  4.56s/step][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 8/8 [01:01<00:00,  3.53s/step][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 11/11 [01:02<00:00,  1.82s/step][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 13/13 [01:02<00:00,  1.25s/step][A
+[36m(TaskRunner pid=3003749)[0m Resuming from /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3004520)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}[32m [repeated 2x across cluster][0m
+[36m(WorkerDict pid=3004347)[0m [rank-0]: Loading from /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/model_world_size_4_rank_0.pt and /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/optim_world_size_4_rank_0.pt and /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/extra_state_world_size_4_rank_0.pt
+[36m(TaskRunner pid=3003749)[0m 1111
+[36m(TaskRunner pid=3003749)[0m 2222
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3004347)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(WorkerDict pid=3004520)[0m [rank-3]: Loading from /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/model_world_size_4_rank_3.pt and /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/optim_world_size_4_rank_3.pt and /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_1/actor/extra_state_world_size_4_rank_3.pt[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m INFO: Starting Minecraft process with device: cpu
+[36m(GrowWorker pid=3003840)[0m <openagents.envs.callbacks.init_inventory.InitInventoryCallback object at 0x7fcfeaff80a0>
+[36m(GrowWorker pid=3003839)[0m INFO: Starting Minecraft process with device: cpu[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003840)[0m <minestudio.simulator.callbacks.rewards.RewardsCallback object at 0x7fcb65b87820>
+[36m(GrowWorker pid=3003840)[0m <openagents.envs.callbacks.commands.CommandsCallback object at 0x7fd08808dcf0>
+[36m(GrowWorker pid=3003840)[0m <mcvla.rl.grow_env.GrowWorker._make_env.<locals>.QueryCallback object at 0x7fcb653e8190>
+[36m(GrowWorker pid=3003840)[0m <openagents.envs.callbacks.summon_mobs.SummonMobsCallback object at 0x7fcb653e85e0>
+[36m(TaskRunner pid=3003749)[0m Resetting_Done:  2
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=3004519)[0m 3 enter time: 1795101305.400892
+[36m(WorkerDict pid=3004519)[0m Calling vllm generate...
+[36m(TaskRunner pid=3003749)[0m Resetting_Done:  0
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m Resetting_Done:  1
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(WorkerDict pid=3004519)[0m vllm generate done.
+[36m(WorkerDict pid=3004519)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7f355d2ab6a0>
+[36m(WorkerDict pid=3004519)[0m 3 exit time: 1795101306.945788
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m Resetting_Done:  3
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [15:15:08] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=3003749)[0m [15:15:08] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=3003749)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=3003749)[0m            camera_binsize: 1                                                    
+[36m(GrowWorker pid=3003842)[0m <openagents.envs.callbacks.init_inventory.InitInventoryCallback object at 0x7f54f67d80a0>[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m [15:15:08] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=3003749)[0m [15:15:08] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=3003749)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=3003749)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=3003749)[0m [15:15:08] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[36m(TaskRunner pid=3003749)[0m [15:15:08] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+[36m(TaskRunner pid=3003749)[0m            camera_mu: 20, n_camera_bins: 21,                                    
+[36m(TaskRunner pid=3003749)[0m            camera_binsize: 1                                                    
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(GrowWorker pid=3003842)[0m <minestudio.simulator.callbacks.rewards.RewardsCallback object at 0x7f540646f7c0>[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m <openagents.envs.callbacks.commands.CommandsCallback object at 0x7f592c055c90>[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:0 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 15/15 [01:02<00:00,  1.10step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 17/17 [01:02<00:00,  1.51step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 19/19 [01:03<00:00,  2.05step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 21/21 [01:03<00:00,  2.71step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 23/23 [01:03<00:00,  3.36step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 25/25 [01:03<00:00,  3.90step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 28/28 [01:04<00:00,  5.08step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 30/30 [01:04<00:00,  5.97step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 31/31 [01:04<00:00,  6.32step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 33/33 [01:04<00:00,  6.33step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 35/35 [01:05<00:00,  6.30step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 36/36 [01:05<00:00,  6.66step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 37/37 [01:05<00:00,  6.19step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 39/39 [01:05<00:00,  7.31step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 40/40 [01:05<00:00,  7.54step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 41/41 [01:06<00:00,  5.92step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 43/43 [01:06<00:00,  6.12step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 44/44 [01:06<00:00,  6.46step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 45/45 [01:06<00:00,  6.29step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 46/46 [01:06<00:00,  5.60step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 47/47 [01:07<00:00,  4.44step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 48/48 [01:07<00:00,  3.69step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 49/49 [01:08<00:00,  3.31step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 51/51 [01:08<00:00,  4.16step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 52/52 [01:08<00:00,  3.81step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 53/53 [01:10<00:00,  1.78step/s][A
+[36m(TaskRunner pid=3003749)[0m 
+[36m(TaskRunner pid=3003749)[0m async rollout: 100%|██████████| 54/54 [01:12<00:00,  1.02step/s][Aasync rollout: 100%|██████████| 54/54 [01:12<00:00,  1.34s/step]
+[36m(GrowWorker pid=3003842)[0m <mcvla.rl.grow_env.GrowWorker._make_env.<locals>.QueryCallback object at 0x7f5405cd0190>[32m [repeated 3x across cluster][0m
+[36m(GrowWorker pid=3003842)[0m <openagents.envs.callbacks.summon_mobs.SummonMobsCallback object at 0x7f5405cd05e0>[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=3004519)[0m 3 enter time: 1795101310.3594708[32m [repeated 17x across cluster][0m
+[36m(WorkerDict pid=3004519)[0m Calling vllm generate...[32m [repeated 17x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(WorkerDict pid=3004520)[0m vllm generate done.[32m [repeated 29x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7fae7fcd7640>[32m [repeated 29x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m 3 exit time: 1795101311.905393[32m [repeated 29x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:3 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m finished_ratio: [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m 0.25 pending: 1 reset_futures: 0 total_batch_list_flat_num: 0
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:2 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(WorkerDict pid=3004518)[0m 3 enter time: 1795101315.372193[32m [repeated 33x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m Calling vllm generate...[32m [repeated 33x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m [InferenceBatcher] Processed batch of size 1, timing: {}
+[36m(TaskRunner pid=3003749)[0m INFERENCE... batchsize:4 worker_id:1 Done
+[36m(TaskRunner pid=3003749)[0m All environments are done.
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3004518)[0m vllm generate done.[32m [repeated 24x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m self.inference_engine_config: <vllm.config.ModelConfig object at 0x7fc6cf6a9030>[32m [repeated 24x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m 3 exit time: 1795101316.6430793[32m [repeated 24x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m rollout_finished, env_nums: 4 max_steps: 80
+[36m(TaskRunner pid=3003749)[0m 4444
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3004518)[0m 3 enter time: 1795101316.4104123[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004518)[0m Calling vllm generate...[32m [repeated 3x across cluster][0m
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m list(reward_extra_infos_dict.keys())=[]
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3004347)[0m multi modal: batch_size 16
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m local_global_step_folder: /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_2
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(TaskRunner pid=3003749)[0m execute_remote_single_worker
+[36m(WorkerDict pid=3004347)[0m [rank-0]: Saving model to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_2/actor/model_world_size_4_rank_0.pt
+[36m(WorkerDict pid=3004347)[0m [rank-0]: Saving optim to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_2/actor/optim_world_size_4_rank_0.pt
+[36m(WorkerDict pid=3004347)[0m [rank-0]: Saving extra_state to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_2/actor/extra_state_world_size_4_rank_0.pt
+[36m(TaskRunner pid=3003749)[0m Training Progress: 100%|██████████| 2/2 [01:33<00:00, 93.54s/it]Training Progress: 100%|██████████| 2/2 [01:33<00:00, 93.54s/it]
+[36m(kill_java pid=3004220)[0m pkill: invalid user name: hkc
+[36m(TaskRunner pid=3003749)[0m ['Java4mc killed on [internal-host]']
+[36m(TaskRunner pid=3003749)[0m step:2 - global_seqlen/min:7841.000 - global_seqlen/max:8002.000 - global_seqlen/minmax_diff:161.000 - global_seqlen/balanced_min:7895.000 - global_seqlen/balanced_max:7896.000 - global_seqlen/mean:7895.250 - actor/entropy_loss:0.474 - training/rollout_probs_diff_max:0.056 - training/rollout_probs_diff_mean:0.005 - training/rollout_probs_diff_std:0.008 - actor/pg_loss:-0.019 - actor/pg_clipfrac:0.000 - actor/ppo_kl:0.000 - actor/pg_clipfrac_lower:0.000 - actor/grad_norm:6.125 - perf/mfu/actor:0.902 - perf/max_memory_allocated_gb:85.809 - perf/max_memory_reserved_gb:100.662 - perf/cpu_memory_used_gb:83.429 - actor/lr:0.000 - training/global_step:2.000 - training/epoch:1.000 - training/length_per_rewards:11.250 - training/grounding_motion_prop:0.000 - training/motion_prop:0.000 - training/grounding_prop:0.000 - training/action_prop:0.000 - training/avg_length:13.500 - training/traj_level_batch_size:4.000 - training/step_level_batch_size:54.000 - training/finished_ratio:1.000 - critic/score/mean:0.641 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/ppl:1.588 - critic/rewards/mean:0.641 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.163 - critic/advantages/max:0.822 - critic/advantages/min:-1.334 - critic/returns/mean:-0.163 - critic/returns/max:0.822 - critic/returns/min:-1.334 - response_length/mean:24.453 - response_length/max:34.000 - response_length/min:17.000 - response_length/clip_ratio:0.000 - prompt_length/mean:469.000 - prompt_length/max:469.000 - prompt_length/min:469.000 - prompt_length/clip_ratio:0.000 - episode/reward/mean:0.750 - episode/reward/max:1.000 - episode/reward/min:0.000 - episode/length/mean:13.500 - episode/length/max:20.000 - episode/length/min:4.000 - episode/success_rate:0.750 - episode/success_rate/kill_entity:0.750 - timing_s/gen:74.309 - timing_s/reward:0.016 - timing_s/old_log_prob:1.118 - timing_s/adv:0.005 - timing_s/update_actor:3.549 - timing_s/save_checkpoint:14.327 - timing_s/step:93.332 - timing_per_token_ms/update_actor:0.112 - timing_per_token_ms/gen:47.482 - timing_per_token_ms/adv:0.000 - perf/total_num_tokens:31581.000 - perf/time_per_step:93.332 - perf/throughput:84.593
+[36m(TaskRunner pid=3003749)[0m 'Final validation metrics: None'
+[36m(WorkerDict pid=3004520)[0m multi modal: batch_size 16[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m [rank-3]: Saving model to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_2/actor/model_world_size_4_rank_3.pt[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m [rank-3]: Saving optim to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_2/actor/optim_world_size_4_rank_3.pt[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=3004520)[0m [rank-3]: Saving extra_state to /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/verify_resume/ckpt/global_step_2/actor/extra_state_world_size_4_rank_3.pt[32m [repeated 3x across cluster][0m

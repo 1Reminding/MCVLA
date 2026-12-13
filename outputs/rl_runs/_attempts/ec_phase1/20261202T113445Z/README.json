@@ -1,0 +1,10 @@
+{
+  "archive": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z",
+  "reason": "Attempt1 stopped after9updates/640collected train episodes because death termination was not handled reliably and3socket-error episodes entered update8. All artifacts retained.",
+  "fresh_restart": true,
+  "same_train_sequence": 0,
+  "same_9600_episode_plan": true,
+  "repaired_terminal_protocol": "Strict DoneOnDeath, death counters, task reward remains only success criterion; infrastructure errors abort before reward/update.",
+  "abandoned_attempt_allocated_GPU_hours_approx": 12.56,
+  "disk_free_GiB": 13081.9
+}

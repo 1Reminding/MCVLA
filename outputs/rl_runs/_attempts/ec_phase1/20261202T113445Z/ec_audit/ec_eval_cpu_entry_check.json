@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "full_trials": 9576,
+  "smoke_trials": 40,
+  "paired_seeds": true,
+  "mutated_manifest_rejected": true,
+  "official_family_parameters_preserved": true,
+  "openha_effective_max_output_tokens": 6400,
+  "crossagent_effective_max_output_tokens": 1600,
+  "runtime_ready": false,
+  "gpu_or_environment_modules_imported": false
+}

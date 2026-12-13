@@ -1,0 +1,24 @@
+[2026-12-05 17:10:39,830] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-12-05 17:10:39,834] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_all.py", line 361, in <module>
+    main()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_all.py", line 355, in main
+    prepare()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_all.py", line 182, in prepare
+    tests = run_checks(trials)
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/check_ec_all.py", line 188, in run_checks
+    prompts=prompts_and_actions(),fault_handling=retry_checks(trials))
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/check_ec_all.py", line 25, in prompts_and_actions
+    from agent_system.multi_turn_rollout.rollout_loop import TrajectoryCollector
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/agent_system/multi_turn_rollout/__init__.py", line 1, in <module>
+    from .rollout_loop import TrajectoryCollector
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/agent_system/multi_turn_rollout/rollout_loop.py", line 11, in <module>
+    from agent_system.environments import EnvironmentManagerBase
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/agent_system/environments/__init__.py", line 1, in <module>
+    from agent_system.environments.env_manager import EnvironmentManagerBase, make_envs
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/agent_system/environments/env_manager.py", line 9, in <module>
+    from openagents.agents.utils.system_prompt import mix_action_system_prompt
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/openagents/agents/utils/system_prompt.py", line 2, in <module>
+    with open("openagents/assets/system_prompt/grounding.txt", 'r') as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'openagents/assets/system_prompt/grounding.txt'

@@ -1,0 +1,14 @@
+arm,point,update,episodes,wins,success_rate,tasks
+ec0,initial,0,64,29,0.453125,32
+ec0,before_sft1,25,64,36,0.5625,32
+ec0,after_sft1,25,64,40,0.625,32
+ec0,before_sft2,50,64,37,0.578125,32
+ec0,after_sft2,50,64,39,0.609375,32
+ec1,initial,0,64,33,0.515625,32
+ec1,before_sft1,25,64,38,0.59375,32
+ec1,after_sft1,25,64,39,0.609375,32
+ec1,before_sft2,50,64,45,0.703125,32
+ec1,after_sft2,50,64,37,0.578125,32
+e4,validation1,0,64,31,0.484375,32
+e4,validation2,25,64,35,0.546875,32
+e4,validation3,50,64,36,0.5625,32

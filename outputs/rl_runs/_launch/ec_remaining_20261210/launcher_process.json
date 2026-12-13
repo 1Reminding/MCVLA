@@ -1,0 +1,9 @@
+{
+  "pid": 2434715,
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/run_ec_remaining.py",
+    "--run"
+  ],
+  "detached": true
+}

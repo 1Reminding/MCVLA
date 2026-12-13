@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:cooked_cod",
+ "success": true,
+ "steps": 446,
+ "env_start_sec": 62.8,
+ "loop_sec": 63.7,
+ "model_calls": 112,
+ "model_sec": 26.6
+}

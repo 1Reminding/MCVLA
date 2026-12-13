@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-07T05:42:06.848577+00:00",
+  "completed_trials_audited": 1096,
+  "requests_audited": 95083,
+  "finish_reasons": {
+    "stop": 95083
+  },
+  "output_token_count_min": 17,
+  "output_token_count_max": 41,
+  "hit_1024_limit": 0,
+  "seed_turn_order_or_terminal_mismatches": 0,
+  "whole_episode_restarts": [
+    {
+      "trial_id": "openha606efc6_0047_r0",
+      "first_attempt_calls": 64,
+      "retry_first_seed": 2000000160
+    }
+  ],
+  "logging_annotations": [
+    {
+      "trial_id": "openha606efc6_0047_r0",
+      "turn": 0,
+      "logged_attempt": 0,
+      "actual_attempt": 1,
+      "reason": "Manager reset info omits retry count; first subsequent step restores it. Second initialization and terminal attempt_count=2 independently confirm the retry."
+    }
+  ],
+  "running_evaluation_code_unchanged": true
+}

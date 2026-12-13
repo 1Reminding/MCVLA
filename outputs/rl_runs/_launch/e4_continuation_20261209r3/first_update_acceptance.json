@@ -1,0 +1,37 @@
+{
+  "accepted": true,
+  "utc": "2026-12-09T13:37:01.660388+00:00",
+  "controller_pid": 1193120,
+  "frozen_inputs_unchanged": 1596,
+  "first_update": {
+    "global_step": 151,
+    "collected_round": 150,
+    "local_update": 1,
+    "metrics": {
+      "actor/entropy_loss": 0.47819554805755615,
+      "actor/pg_loss": -0.5653882655315101,
+      "actor/grad_norm": 3.97021484375,
+      "actor/lr": 2e-06,
+      "episode/success_rate": 0.703125
+    },
+    "training_slots": 64,
+    "retained": 64,
+    "excluded": 0,
+    "successes": 45,
+    "cumulative_excluded_groups": 1,
+    "diagnostic": null,
+    "elapsed_wall_seconds": 657.1863256280776,
+    "cumulative_GPU_hours": 184.6557991670199,
+    "target_GPU_hours": 207.1988,
+    "reached": false,
+    "utc": "2026-12-09T13:35:57.400242+00:00",
+    "after_boundary_GPU_hours": 184.65580010538895
+  },
+  "pending": [
+    "e4c compute-boundary checkpoint",
+    "continuous training through250",
+    "e4c development evaluation",
+    "e4L development evaluation",
+    "paired analyses and curves"
+  ]
+}

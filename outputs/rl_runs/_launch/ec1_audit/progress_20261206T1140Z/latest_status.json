@@ -1,0 +1,13 @@
+{
+  "time_PST": "2026-12-06T03:44:51.773774-08:00",
+  "phase": "sft_ec1_s6",
+  "RL_updates": 150,
+  "final_SFT_step": 2386,
+  "final_SFT_total": 3469,
+  "final_SFT_percent": 68.78062842317671,
+  "final_SFT_log_time": "36:38<15:39,  1.15it/s",
+  "formal_gate_exists": false,
+  "controller_alive": true,
+  "stop_files": [],
+  "disk_TiB": 101.5216064453125
+}

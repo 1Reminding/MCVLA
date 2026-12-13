@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-12T03:41:06.545132+00:00",
+  "user_instruction": "先删掉这些别的先不删，然后再看一下还能删什么",
+  "scope": "Exactly 76 payload files from disposable_payload_audit_20261211; no other removals",
+  "approved_logical_bytes": 248755810152
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "source": "V2A/.storage/models/GROW-b7d0a0b886b8",
+    "repo": "sys555/GROW",
+    "revision": "b7d0a0b886b8fa3fee52efc3c202f230c6f4cc5c",
+    "logical_bytes": 16598895401,
+    "files": 17,
+    "local_alias": "assets/models/GROW-b7d0a0b886b8",
+    "local_metadata_sha256": {
+      "config.json": "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e",
+      "generation_config.json": "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff",
+      "preprocessor_config.json": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e",
+      "tokenizer_config.json": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63",
+      "model.safetensors.index.json": "8e5041cbce8dcfc0b284eb465527e8cb2f9f57219c8e24e820b3dbcb851f61b8"
+    }
+  },
+  {
+    "source": "V2A/.storage/models/minecraft-openha-qwen2vl-7b-2509",
+    "repo": "CraftJarvis/minecraft-openha-qwen2vl-7b-2509",
+    "revision": "e27c299fdc9b8e20a489633873c45dd8467c6063",
+    "logical_bytes": 16598899801,
+    "files": 18,
+    "local_alias": "assets/models/minecraft-openha-qwen2vl-7b-2509",
+    "local_metadata_sha256": {
+      "config.json": "a76189f782e5dcafc62c9e72125e8476c63162688c0fa0c00b076a95c71241f9",
+      "generation_config.json": "89ab915ca779ebc94fdcdfd41d1857a94269bc6cbba1659ca1a0bcd4b3aa8c2d",
+      "preprocessor_config.json": "517da9a2ae3828109f7c14d79947a40972b4a9cde4f5c4bf543abc8257c424b3",
+      "tokenizer_config.json": "2f8e98f39e86fa5e4f3c253bfada74886c0474ff43862ae7687a84071822aaef",
+      "model.safetensors.index.json": "9cd6fcc418eaad2a4fa689d5af523903894058b95a1d79382b4086de21cff734"
+    }
+  },
+  {
+    "source": "V2A/.storage/models/JarvisVLA-Qwen2-VL-7B",
+    "repo": "CraftJarvis/JarvisVLA-Qwen2-VL-7B",
+    "revision": "27e83fb89ddf9fe2a3340b9db0a85ba9c3b9c971",
+    "logical_bytes": 16598895925,
+    "files": 17,
+    "local_alias": "assets/models/JarvisVLA-Qwen2-VL-7B",
+    "local_metadata_sha256": {
+      "config.json": "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e",
+      "generation_config.json": "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff",
+      "preprocessor_config.json": "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e",
+      "tokenizer_config.json": "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63",
+      "model.safetensors.index.json": "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "tasks": 1,
+  "episodes": 2,
+  "frame_directories": 2,
+  "hinted_episodes": 0,
+  "unique_seeds_per_task": 2,
+  "success_rate": 1.0,
+  "by_family": {
+    "mine": {
+      "episodes": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    }
+  },
+  "state_alignment": "turn_ends/pos/seen/approach/aim include terminal state; length=actions+1",
+  "success_rate_in_expected_range": false,
+  "disk_free_GiB": 17342.9
+}

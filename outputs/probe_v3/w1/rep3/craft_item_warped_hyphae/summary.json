@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:warped_hyphae",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 52.6,
+ "loop_sec": 73.9,
+ "model_calls": 150,
+ "model_sec": 29.3
+}

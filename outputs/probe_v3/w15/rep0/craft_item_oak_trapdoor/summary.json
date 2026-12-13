@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:oak_trapdoor",
+ "success": true,
+ "steps": 89,
+ "env_start_sec": 63.1,
+ "loop_sec": 14.3,
+ "model_calls": 23,
+ "model_sec": 7.2
+}

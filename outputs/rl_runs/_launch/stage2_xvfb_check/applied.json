@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-27T04:57:09.320779+00:00",
+  "path": "scripts/bin/xvfb-run",
+  "sha256": "a627cef6211bd12cd1e0dc1e5fa1d8c0515208a1e7e50264adcb8679e6efa94a",
+  "failed_before": 7,
+  "failed_after": 0
+}

@@ -1,0 +1,16 @@
+{
+  "name": "train_ec1s1",
+  "command": [
+    "bash",
+    "scripts/rl/launch_clean.sh",
+    "ec1s1",
+    "base",
+    "25",
+    "2e-6"
+  ],
+  "returncode": 0,
+  "wall_seconds": 14126.08841962996,
+  "allocated_GPU_hours": 31.391307599177686,
+  "completed_utc": "2026-12-05T12:55:09.453652+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/train_ec1s1.log"
+}

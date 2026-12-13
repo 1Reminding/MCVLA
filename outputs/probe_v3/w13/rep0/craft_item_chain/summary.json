@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:chain",
+ "success": true,
+ "steps": 108,
+ "env_start_sec": 70.2,
+ "loop_sec": 15.3,
+ "model_calls": 27,
+ "model_sec": 7.8
+}

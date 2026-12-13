@@ -1,0 +1,6 @@
+2026-12-09 21:23:57,157	INFO worker.py:1841 -- Started a local Ray instance.
+[36m(Parent pid=1192328)[0m [2026-12-09 21:24:06,775] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(Parent pid=1192328)[0m [2026-12-09 21:24:06,778] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+[36m(Child pid=1192576)[0m [2026-12-09 21:24:17,540] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(Child pid=1192576)[0m [2026-12-09 21:24:17,542] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+CANONICAL_PARENT_CHILD_INSTALL_PASSED {'actor_hook': True, 'trainer_hook': True, 'pid': 1192576, 'dataloader_cursor_exact': True, 'passed': True, 'parent_preinstalled': True, 'child_nested_class': True, 'environment_interactions': 0}

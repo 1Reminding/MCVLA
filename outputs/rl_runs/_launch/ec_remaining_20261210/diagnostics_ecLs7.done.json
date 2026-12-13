@@ -1,0 +1,20 @@
+{
+  "name": "diagnostics_ecLs7",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/ec_training_diagnostics.py",
+    "--experiment",
+    "ecLs7",
+    "--offset",
+    "150",
+    "--expected-steps",
+    "25",
+    "--out-dir",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/diagnostics"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.040815360844135,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-10T21:08:51.238926+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/diagnostics_ecLs7.log"
+}

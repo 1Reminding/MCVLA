@@ -1,0 +1,38 @@
+[
+  {
+    "path": "assets/models/CrossAgent-qwen2vl-7b",
+    "bytes": 65,
+    "mtime_ns": 1794915276130055000,
+    "mode": "0o777",
+    "symlink": "/mnt/liyang/xingqinghua/V2A/.storage/models/CrossAgent-qwen2vl-7b",
+    "resolved": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/CrossAgent-qwen2vl-7b",
+    "target_exists": true
+  },
+  {
+    "path": "assets/models/GROW-b7d0a0b886b8",
+    "bytes": 61,
+    "mtime_ns": 1794915276131827000,
+    "mode": "0o777",
+    "symlink": "/mnt/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8",
+    "resolved": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8",
+    "target_exists": true
+  },
+  {
+    "path": "assets/models/JarvisVLA-Qwen2-VL-7B",
+    "bytes": 65,
+    "mtime_ns": 1794915276133613000,
+    "mode": "0o777",
+    "symlink": "/mnt/liyang/xingqinghua/V2A/.storage/models/JarvisVLA-Qwen2-VL-7B",
+    "resolved": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/JarvisVLA-Qwen2-VL-7B",
+    "target_exists": true
+  },
+  {
+    "path": "assets/models/minecraft-openha-qwen2vl-7b-2509",
+    "bytes": 76,
+    "mtime_ns": 1794915276127761000,
+    "mode": "0o777",
+    "symlink": "/mnt/liyang/xingqinghua/V2A/.storage/models/minecraft-openha-qwen2vl-7b-2509",
+    "resolved": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/minecraft-openha-qwen2vl-7b-2509",
+    "target_exists": true
+  }
+]

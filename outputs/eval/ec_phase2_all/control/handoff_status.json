@@ -1,0 +1,45 @@
+{
+  "utc": "2026-12-07T04:24:55.495887+00:00",
+  "client_time": "2026-12-06T20:24:55.497986-08:00",
+  "phase": "All_GROW_running",
+  "workers": [
+    {
+      "rank": 0,
+      "completed": 8
+    },
+    {
+      "rank": 1,
+      "completed": 8
+    },
+    {
+      "rank": 2,
+      "completed": 8
+    },
+    {
+      "rank": 3,
+      "completed": 8
+    },
+    {
+      "rank": 4,
+      "completed": 8
+    },
+    {
+      "rank": 5,
+      "completed": 8
+    },
+    {
+      "rank": 6,
+      "completed": 8
+    },
+    {
+      "rank": 7,
+      "completed": 8
+    }
+  ],
+  "completed_episodes": 64,
+  "total_model_episodes": 2394,
+  "current_retry_episodes": 0,
+  "current_invalid": 0,
+  "first_scheduled_batch_accepted": true,
+  "disk_free_TiB": 109.03185653686523
+}

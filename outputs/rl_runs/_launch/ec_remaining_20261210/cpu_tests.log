@@ -1,0 +1,15 @@
+test_adam_reset_matches_fresh_optimizer_and_preserves_scheduler (__main__.RemainingTests) ... ok
+test_entropy_stops_before_sixth_update (__main__.RemainingTests) ... ok
+test_eor_five_reset_boundaries_in_actual_actor_hook (__main__.RemainingTests) ... ok
+test_extended_health_stages_and_inherited_streak (__main__.RemainingTests) ... ok
+test_first_actual_continuation_batch_and_bad_schedule (__main__.RemainingTests) ... ok
+test_real_scheduler_all_250_rounds (__main__.RemainingTests) ... ok
+test_real_trainer_hook_checks_start_round_and_update_count (__main__.RemainingTests) ... [2026-12-11 01:42:55,747] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-12-11 01:42:55,750] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+ok
+test_scale_and_launcher (__main__.RemainingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 11.914s
+
+OK

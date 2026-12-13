@@ -1,0 +1,19 @@
+{
+ "stats": {
+  "episodes": 4048,
+  "episodes_plain": 4048,
+  "success_plain": 2667,
+  "capped_tasks": 4
+ },
+ "samples": 119303,
+ "tasks": 454,
+ "by_family": {
+  "craft": 93376,
+  "smelt": 4766,
+  "mine": 16095,
+  "kill": 5066
+ },
+ "by_source": {
+  "plain": 119303
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:iron_pickaxe",
+ "success": true,
+ "steps": 51,
+ "env_start_sec": 48.8,
+ "loop_sec": 4.7,
+ "model_calls": 13,
+ "model_sec": 2.3
+}

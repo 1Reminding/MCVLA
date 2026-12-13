@@ -1,0 +1,13 @@
+{
+  "name": "diagnostics_all",
+  "command": [
+    "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-uitars-sft64/bin/python",
+    "scripts/rl/ec_training_diagnostics.py",
+    "--require-complete"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.114300485001877,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-05T01:09:53.138974+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics_all.log"
+}

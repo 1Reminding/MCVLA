@@ -1,0 +1,5 @@
+{
+  "pid": 1451743,
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/pipeline.log",
+  "entrypoint": "scripts/rl/run_memprobe_pipeline.py"
+}

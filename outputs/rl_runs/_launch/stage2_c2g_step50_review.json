@@ -1,0 +1,122 @@
+{
+  "observed_utc": "2026-11-27T13:47:42.301528+00:00",
+  "health": {
+    "state": "started",
+    "checkpoint_step": 50,
+    "latest_training_rollout": {
+      "episodes": 64,
+      "success_rate": 0.625,
+      "hinted_episodes": 8,
+      "complete_groups": 8,
+      "all_failed_groups": 0,
+      "all_successful_groups": 2
+    },
+    "validation_change_from_initial_pp": 1.5,
+    "latest_validation_short_failures": [
+      {
+        "task": "mine_block:gold_ore",
+        "env_id": 53,
+        "seed": 10000072,
+        "steps": 60,
+        "turns": 15
+      }
+    ],
+    "early_failed_episode_counts": {
+      "val": 2
+    },
+    "environment_step_error_count": 2,
+    "warnings": [
+      "latest_validation_has_early_failed_episodes"
+    ],
+    "metrics": {
+      "step": 56.0,
+      "val/success_rate": 0.609,
+      "episode/success_rate": 0.625,
+      "actor/entropy_loss": 0.625,
+      "actor/grad_norm": 2.466,
+      "timing_s/step": 527.639,
+      "mc/hint_rows": 687.0,
+      "mc/rows": 5632.0,
+      "mc/delta_mean": 0.096,
+      "mc/delta_std": 0.467,
+      "mc/w_max": 3.056
+    },
+    "validations": [
+      {
+        "step": 0,
+        "success_rate": 0.594
+      },
+      {
+        "step": 25,
+        "success_rate": 0.438
+      },
+      {
+        "step": 50,
+        "success_rate": 0.609
+      }
+    ],
+    "recent_entropies": [
+      0.587,
+      0.596,
+      0.625
+    ],
+    "episodes": {
+      "val": 192,
+      "train": 3584,
+      "train_hinted": 364
+    },
+    "cumulative_success_rates": {
+      "train": 0.5778459821428571,
+      "val": 0.546875
+    },
+    "latest_episode_round": 55,
+    "last_metric_observed_utc": "2026-11-27T13:47:41.961610+00:00",
+    "train_log_age_seconds": 0,
+    "traceback_last_observed_utc": "2026-11-27T13:47:41.860369+00:00",
+    "alerts": []
+  },
+  "validation_episode_totals": [
+    {
+      "call": 1,
+      "episodes": 64,
+      "successes": 38.0,
+      "success_rate": 0.59375,
+      "early_failed": []
+    },
+    {
+      "call": 2,
+      "episodes": 64,
+      "successes": 28.0,
+      "success_rate": 0.4375,
+      "early_failed": [
+        {
+          "task": "mine_block:gold_ore",
+          "env_id": 53,
+          "seed": 10000072,
+          "steps": 28
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "episodes": 64,
+      "successes": 39.0,
+      "success_rate": 0.609375,
+      "early_failed": [
+        {
+          "task": "mine_block:gold_ore",
+          "env_id": 53,
+          "seed": 10000072,
+          "steps": 60
+        }
+      ]
+    }
+  ],
+  "historical_weight_exceedances": [
+    {
+      "step": 50,
+      "w_max": 5.195
+    }
+  ],
+  "last10_training_success_rate": 0.628125
+}

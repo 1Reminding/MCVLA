@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:lime_bed",
+ "success": true,
+ "steps": 77,
+ "env_start_sec": 56.2,
+ "loop_sec": 11.3,
+ "model_calls": 20,
+ "model_sec": 5.4
+}

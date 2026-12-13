@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:stick",
+ "success": true,
+ "steps": 122,
+ "env_start_sec": 49.5,
+ "loop_sec": 12.9,
+ "model_calls": 31,
+ "model_sec": 6.0
+}

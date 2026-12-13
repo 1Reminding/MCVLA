@@ -1,0 +1,7 @@
+2026-11-19 16:13:58 grow running (ckpt step 30); waiting
+2026-11-19 19:51:28 grow complete (step 60)
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_gigpo/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-19 19:51:58 launch gigpo on 0,1,2,3 (try 1, ckpt step 0)
+pilot_gigpo: pid 3236519 gpus 0,1,2,3 adv gigpo lam 0.3
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_gigpo/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-19 19:53:58 gigpo running (ckpt step 0); waiting

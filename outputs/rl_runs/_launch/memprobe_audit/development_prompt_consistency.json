@@ -1,0 +1,474 @@
+{
+  "random_samples_per_mode": 20,
+  "checks": [
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t098.jpg",
+      "turn": 98,
+      "prompt_tokens": 469,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t107.jpg",
+      "turn": 107,
+      "prompt_tokens": 469,
+      "full_tokens": 502,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t010.jpg",
+      "turn": 10,
+      "prompt_tokens": 469,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t066.jpg",
+      "turn": 66,
+      "prompt_tokens": 469,
+      "full_tokens": 499,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t130.jpg",
+      "turn": 130,
+      "prompt_tokens": 469,
+      "full_tokens": 507,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t124.jpg",
+      "turn": 124,
+      "prompt_tokens": 469,
+      "full_tokens": 497,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t103.jpg",
+      "turn": 103,
+      "prompt_tokens": 469,
+      "full_tokens": 500,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t077.jpg",
+      "turn": 77,
+      "prompt_tokens": 469,
+      "full_tokens": 500,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t122.jpg",
+      "turn": 122,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t091.jpg",
+      "turn": 91,
+      "prompt_tokens": 469,
+      "full_tokens": 506,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t149.jpg",
+      "turn": 149,
+      "prompt_tokens": 469,
+      "full_tokens": 501,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t055.jpg",
+      "turn": 55,
+      "prompt_tokens": 469,
+      "full_tokens": 500,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t129.jpg",
+      "turn": 129,
+      "prompt_tokens": 469,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t035.jpg",
+      "turn": 35,
+      "prompt_tokens": 469,
+      "full_tokens": 500,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t072.jpg",
+      "turn": 72,
+      "prompt_tokens": 469,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t024.jpg",
+      "turn": 24,
+      "prompt_tokens": 469,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t064.jpg",
+      "turn": 64,
+      "prompt_tokens": 469,
+      "full_tokens": 501,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t136.jpg",
+      "turn": 136,
+      "prompt_tokens": 469,
+      "full_tokens": 506,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t037.jpg",
+      "turn": 37,
+      "prompt_tokens": 469,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t079.jpg",
+      "turn": 79,
+      "prompt_tokens": 469,
+      "full_tokens": 499,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 469,
+      "full_tokens": 502,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t001.jpg",
+      "turn": 1,
+      "prompt_tokens": 469,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t002.jpg",
+      "turn": 2,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t007.jpg",
+      "turn": 7,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 469,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 469,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 469,
+      "full_tokens": 496,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 469,
+      "full_tokens": 499,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t040.jpg",
+      "turn": 40,
+      "prompt_tokens": 469,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t098.jpg",
+      "turn": 98,
+      "prompt_tokens": 937,
+      "full_tokens": 966,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t107.jpg",
+      "turn": 107,
+      "prompt_tokens": 951,
+      "full_tokens": 984,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t010.jpg",
+      "turn": 10,
+      "prompt_tokens": 880,
+      "full_tokens": 903,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t066.jpg",
+      "turn": 66,
+      "prompt_tokens": 935,
+      "full_tokens": 965,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t130.jpg",
+      "turn": 130,
+      "prompt_tokens": 926,
+      "full_tokens": 964,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t124.jpg",
+      "turn": 124,
+      "prompt_tokens": 945,
+      "full_tokens": 973,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t103.jpg",
+      "turn": 103,
+      "prompt_tokens": 944,
+      "full_tokens": 975,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t077.jpg",
+      "turn": 77,
+      "prompt_tokens": 933,
+      "full_tokens": 964,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t122.jpg",
+      "turn": 122,
+      "prompt_tokens": 943,
+      "full_tokens": 964,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t091.jpg",
+      "turn": 91,
+      "prompt_tokens": 931,
+      "full_tokens": 968,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t149.jpg",
+      "turn": 149,
+      "prompt_tokens": 957,
+      "full_tokens": 989,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t055.jpg",
+      "turn": 55,
+      "prompt_tokens": 936,
+      "full_tokens": 967,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t129.jpg",
+      "turn": 129,
+      "prompt_tokens": 927,
+      "full_tokens": 956,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t035.jpg",
+      "turn": 35,
+      "prompt_tokens": 883,
+      "full_tokens": 914,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t072.jpg",
+      "turn": 72,
+      "prompt_tokens": 927,
+      "full_tokens": 956,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t024.jpg",
+      "turn": 24,
+      "prompt_tokens": 896,
+      "full_tokens": 925,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t064.jpg",
+      "turn": 64,
+      "prompt_tokens": 930,
+      "full_tokens": 962,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t136.jpg",
+      "turn": 136,
+      "prompt_tokens": 947,
+      "full_tokens": 984,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t037.jpg",
+      "turn": 37,
+      "prompt_tokens": 892,
+      "full_tokens": 921,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t079.jpg",
+      "turn": 79,
+      "prompt_tokens": 936,
+      "full_tokens": 966,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 697,
+      "full_tokens": 730,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t001.jpg",
+      "turn": 1,
+      "prompt_tokens": 729,
+      "full_tokens": 758,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t002.jpg",
+      "turn": 2,
+      "prompt_tokens": 757,
+      "full_tokens": 778,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t007.jpg",
+      "turn": 7,
+      "prompt_tokens": 868,
+      "full_tokens": 889,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 888,
+      "full_tokens": 914,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 874,
+      "full_tokens": 900,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 880,
+      "full_tokens": 907,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 878,
+      "full_tokens": 908,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames/kill_entity__dolphin_s71000001/t040.jpg",
+      "turn": 40,
+      "prompt_tokens": 903,
+      "full_tokens": 924,
+      "equal": true
+    }
+  ],
+  "token_ids_equal": true,
+  "pixels_equal": true,
+  "reset_clears_history": true,
+  "disabled_chat_unchanged": true,
+  "disk_free_GiB": 17326.2
+}

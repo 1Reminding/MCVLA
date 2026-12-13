@@ -1,0 +1,16 @@
+[
+  {
+    "slot": "A",
+    "pid": 1435834,
+    "gpus": "0,1,2,3",
+    "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_A.log",
+    "proc_start_ticks": "47380702"
+  },
+  {
+    "slot": "B",
+    "pid": 1435835,
+    "gpus": "4,5,6,7",
+    "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_B.log",
+    "proc_start_ticks": "47380702"
+  }
+]

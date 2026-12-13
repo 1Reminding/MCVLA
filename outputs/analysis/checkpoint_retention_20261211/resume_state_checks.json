@@ -1,0 +1,18 @@
+[
+  {
+    "path": "outputs/rl_runs/e4/ckpt/global_step_150",
+    "rank_count": 8,
+    "required_training_state_files_missing": [],
+    "tracker_path": "outputs/rl_runs/e4/ckpt/latest_checkpointed_iteration.txt",
+    "tracker_value": "150",
+    "validation": "existence/size only; .pt payloads not deserialized; no bitwise-replay guarantee"
+  },
+  {
+    "path": "outputs/rl_runs/e4L/ckpt/global_step_250",
+    "rank_count": 8,
+    "required_training_state_files_missing": [],
+    "tracker_path": "outputs/rl_runs/e4L/ckpt/latest_checkpointed_iteration.txt",
+    "tracker_value": "250",
+    "validation": "existence/size only; .pt payloads not deserialized; no bitwise-replay guarantee"
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "source_checkpoint": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+  "source_global_step": 150,
+  "first_update": 151,
+  "first_round": 150,
+  "last_update": 250,
+  "last_round": 249,
+  "new_updates": 100,
+  "new_training_slots": 6400,
+  "cumulative_training_slots": 16000,
+  "train_sequence": 0,
+  "base_GPU_hours": 182.26698381745334,
+  "target_GPU_hours": 207.1988,
+  "additional_GPU_hours_to_target": 24.93181618254667,
+  "nominal_wall_seconds_to_target": 11219.317282146001,
+  "compute_rule": "8 x wall time from continuation launch, including model restore, diagnostics, checkpoints and continuation overhead; first complete update boundary reaching target; CPU preflight and official dev evaluation excluded",
+  "e4c_selection": "compute only; no scores; record actual iteration; training continues without restart",
+  "elapsed_time_stop_limit": null,
+  "evaluation_names": [
+    "e4c",
+    "e4L"
+  ],
+  "diagnostic_updates": [
+    175,
+    200,
+    225,
+    250
+  ],
+  "new_diagnostic_slots": 256,
+  "repeated_initial_validation": false,
+  "validation_schedule": [
+    {
+      "task": "craft_item:acacia_planks",
+      "seed": 10000019
+    },
+    {
+      "task": "craft_item:acacia_planks",
+      "seed": 10000020
+    },
+    {
+      "task": "craft_item:andesite_wall",
+      "seed": 10000021
+    },
+    {
+      "task": "craft_item:andesite_wall",
+      "seed": 10000022
+    },
+    {
+      "task": "craft_item:beehive",
+      "seed": 10000023
+    },
+    {
+      "task": "craft_item:beehive",
+      "seed": 10000024
+    },
+    {
+      "task": "craft_item:blackstone_stairs",
+      "seed": 10000025
+    },
+    {
+      "task": "craft_item:blackstone_stairs",
+      "seed": 10000026
+    },
+    {
+      "task": "craft_item:blast_furnace",
+      "seed": 10000027
+    },
+    {
+      "task": "craft_item:blast_furnace",
+      "seed": 10000028
+    },
+    {
+      "task": "craft_item:blue_wool",
+      "seed": 10000029
+    },
+    {
+      "task": "craft_item:blue_wool",
+      "seed": 10000030
+    },
+    {
+      "task": "craft_item:dark_oak_boat",
+      "seed": 10000031
+    },
+    {
+      "task": "craft_item:dark_oak_boat",
+      "seed": 10000032
+    },
+    {
+      "task": "craft_item:dark_oak_fence_gate",
+      "seed": 10000033
+    },
+    {
+      "task": "craft_item:dark_oak_fence_gate",
+      "seed": 10000034
+    },
+    {
+      "task": "craft_item:gold_ingot",
+      "seed": 10000035
+    },
+    {
+      "task": "craft_item:gold_ingot",
+      "seed": 10000036
+    },
+    {
+      "task": "craft_item:gray_bed",
+      "seed": 10000037
+    },
+    {
+      "task": "craft_item:gray_bed",
+      "seed": 10000038
+    },
+    {
+      "task": "craft_item:green_concrete_powder",
+      "seed": 10000039
+    },
+    {
+      "task": "craft_item:green_concrete_powder",
+      "seed": 10000040
+    },
+    {
+      "task": "craft_item:jungle_stairs",
+      "seed": 10000041
+    },
+    {
+      "task": "craft_item:jungle_stairs",
+      "seed": 10000042
+    },
+    {
+      "task": "craft_item:light_blue_concrete_powder",
+      "seed": 10000043
+    },
+    {
+      "task": "craft_item:light_blue_concrete_powder",
+      "seed": 10000044
+    },
+    {
+      "task": "craft_item:magenta_wool",
+      "seed": 10000045
+    },
+    {
+      "task": "craft_item:magenta_wool",
+      "seed": 10000046
+    },
+    {
+      "task": "craft_item:oak_door",
+      "seed": 10000047
+    },
+    {
+      "task": "craft_item:oak_door",
+      "seed": 10000048
+    },
+    {
+      "task": "craft_item:oak_fence_gate",
+      "seed": 10000049
+    },
+    {
+      "task": "craft_item:oak_fence_gate",
+      "seed": 10000050
+    },
+    {
+      "task": "craft_item:orange_terracotta",
+      "seed": 10000051
+    },
+    {
+      "task": "craft_item:orange_terracotta",
+      "seed": 10000052
+    },
+    {
+      "task": "craft_item:polished_blackstone",
+      "seed": 10000053
+    },
+    {
+      "task": "craft_item:polished_blackstone",
+      "seed": 10000054
+    },
+    {
+      "task": "craft_item:prismarine",
+      "seed": 10000055
+    },
+    {
+      "task": "craft_item:prismarine",
+      "seed": 10000056
+    },
+    {
+      "task": "craft_item:red_banner",
+      "seed": 10000057
+    },
+    {
+      "task": "craft_item:red_banner",
+      "seed": 10000058
+    },
+    {
+      "task": "craft_item:snow",
+      "seed": 10000059
+    },
+    {
+      "task": "craft_item:snow",
+      "seed": 10000060
+    },
+    {
+      "task": "craft_item:spruce_fence_gate",
+      "seed": 10000061
+    },
+    {
+      "task": "craft_item:spruce_fence_gate",
+      "seed": 10000062
+    },
+    {
+      "task": "craft_item:yellow_banner",
+      "seed": 10000063
+    },
+    {
+      "task": "craft_item:yellow_banner",
+      "seed": 10000064
+    },
+    {
+      "task": "kill_entity:sheep",
+      "seed": 10000065
+    },
+    {
+      "task": "kill_entity:sheep",
+      "seed": 10000066
+    },
+    {
+      "task": "kill_entity:witch",
+      "seed": 10000067
+    },
+    {
+      "task": "kill_entity:witch",
+      "seed": 10000068
+    },
+    {
+      "task": "mine_block:campfire",
+      "seed": 10000069
+    },
+    {
+      "task": "mine_block:campfire",
+      "seed": 10000070
+    },
+    {
+      "task": "mine_block:gold_ore",
+      "seed": 10000071
+    },
+    {
+      "task": "mine_block:gold_ore",
+      "seed": 10000072
+    },
+    {
+      "task": "mine_block:grindstone",
+      "seed": 10000073
+    },
+    {
+      "task": "mine_block:grindstone",
+      "seed": 10000074
+    },
+    {
+      "task": "mine_block:orange_bed",
+      "seed": 10000075
+    },
+    {
+      "task": "mine_block:orange_bed",
+      "seed": 10000076
+    },
+    {
+      "task": "mine_block:orange_terracotta",
+      "seed": 10000077
+    },
+    {
+      "task": "mine_block:orange_terracotta",
+      "seed": 10000078
+    },
+    {
+      "task": "mine_block:spruce_leaves",
+      "seed": 10000079
+    },
+    {
+      "task": "mine_block:spruce_leaves",
+      "seed": 10000080
+    },
+    {
+      "task": "mine_block:stone_slab",
+      "seed": 10000081
+    },
+    {
+      "task": "mine_block:stone_slab",
+      "seed": 10000082
+    }
+  ],
+  "inherited_exclusion_groups": 1,
+  "exclusion_limits": {
+    "per_update": 2,
+    "cumulative": 36
+  },
+  "rng_policy": "restore_saved_state_document_unpersisted_streams",
+  "user_authorization": "2026-12-09: restore all saved states and record missing RNG streams; no actor_rollout_ref.rollout.seed; continuous updates151..250 and both development evaluations",
+  "rng_limitations": [
+    "Original checkpoint has no driver-process RNG state",
+    "Original checkpoint has no separate vLLM sharding-manager generation RNG state"
+  ],
+  "rng_note": "vLLM 和主进程的随机数状态没有保存，无法逐位续接；rollout 采样本来就没固定种子，续训在统计上等价。",
+  "rng_note_interpretation": "统计等价指保持原随机采样配置与训练配方的续训假设，不声称逐位复现或已证明续训前后指标分布相同。",
+  "rollout_sampling_seed_override": false,
+  "optimizer_reset": false,
+  "training_command": [
+    "bash",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209/train_e4L.sh",
+    "e4L",
+    "grow",
+    "trainer.resume_mode=resume_path",
+    "trainer.resume_from_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+    "trainer.del_local_ckpt_after_load=False",
+    "trainer.total_training_steps=250"
+  ],
+  "training_environment": {
+    "PYTHONHASHSEED": "0",
+    "GROW_MODEL_OVERRIDE": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+    "MCVLA_PAIRED_INIT": "1",
+    "MCVLA_HISTORY": "",
+    "MCVLA_HINT": "",
+    "MCVLA_SCHED": "",
+    "MCVLA_SCHED_HINT": "",
+    "MCVLA_PROMPT_SWAP": "",
+    "MCVLA_DELTA_W": "",
+    "MCVLA_DUMP_DIR": "",
+    "MCVLA_DUMP_DIR_OVERRIDE": "",
+    "MCVLA_DUMP_TRAIN_ONLY": "",
+    "MCVLA_TRAJ_NORM": "1",
+    "MCVLA_EC_HEALTH_STAGE": "",
+    "MCVLA_EC_HEALTH_DIR": "",
+    "MCVLA_EC_HEALTH_PREVIOUS_EPISODES": "",
+    "MCVLA_STRICT_EPISODE_BUDGET": "1",
+    "MCVLA_INFRA_POLICY": "exclude_group",
+    "MCVLA_INFRA_GROUP_LOG": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209/e4_infra_groups.jsonl",
+    "MCVLA_FAULT_INJECTION_FILE": "",
+    "MCVLA_START_ROUND": "150",
+    "MCVLA_SEGMENT_BASE_ROUND": "0",
+    "MAX_STEPS": "600",
+    "GEN_BATCHES": "1",
+    "MCVLA_VAL_SEED_BASE": "10000019",
+    "MAX_STEPS_OVERRIDE": "600",
+    "VAL_TASK_PATH_OVERRIDE": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/clean_val_tasks.json",
+    "VAL_BEFORE_OVERRIDE": "True",
+    "SAVE_FREQ_OVERRIDE": "25",
+    "EVAL_EXP": "",
+    "EVAL_STEP": "",
+    "MCVLA_TRAIN_SEQ": "0",
+    "MCVLA_MAX_ATTEMPTS": "1",
+    "MCVLA_E4_CONTINUATION_AUDIT": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209",
+    "TASK_PATH": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json",
+    "VAL_TASK_PATH": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/clean_val_tasks.json",
+    "VAL_REPEAT": "2",
+    "N_TASKS": "8",
+    "GROUP_N": "8",
+    "N_GPUS": "8",
+    "PPO_MINI": "256",
+    "MAX_UPDATE_ROWS": "4096",
+    "LR": "2e-6",
+    "VAL_BEFORE": "False",
+    "EPOCHS": "250",
+    "SAVE_FREQ": "25",
+    "TEST_FREQ": "25",
+    "ENFORCE_EAGER": "False",
+    "MCVLA_PLASMA_DIR": "/tmp/mcvla_plasma/e4L",
+    "MCVLA_OBJ_STORE_GB": "64"
+  },
+  "development_per_model": {
+    "raw_slots": 2392,
+    "scored_slots": 2200,
+    "unseen_tasks": 137,
+    "trained_tasks": 138,
+    "episodes_per_task": 8,
+    "chunks": 38
+  },
+  "scope": "Updated phase2 step3 only: e4c/e4L continuation and both dev suites; ecL is not started"
+}

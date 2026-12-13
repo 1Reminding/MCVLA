@@ -1,0 +1,13 @@
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_grow2/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 09:15:05 launch grow2 on 4,5,6,7 (try 1, ckpt step 0)
+r3_grow2: pid 4144788 gpus 4,5,6,7 adv grow lam 0.3
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_grow2/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 09:17:05 grow2 running (ckpt step 0); waiting
+2026-11-21 18:40:04 grow2 complete (step 60)
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_msvmc/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 18:40:34 launch msvmc on 4,5,6,7 (try 1, ckpt step 0)
+r3_msvmc: pid 441255 gpus 4,5,6,7 adv msv lam 0.3
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/r3_msvmc/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-21 18:42:34 msvmc running (ckpt step 0); waiting
+2026-11-22 02:30:18 msvmc complete (step 60)
+2026-11-22 02:30:48 queue on 4,5,6,7 done

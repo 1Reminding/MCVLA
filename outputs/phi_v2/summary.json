@@ -1,0 +1,336 @@
+{
+ "n_traj": 399,
+ "t_break": {
+  "lime_bed": 6.0,
+  "stripped_oak_log": 9.0,
+  "clay": 18.0,
+  "bee_nest": 4.5,
+  "crying_obsidian": 315.5,
+  "netherrack": 2.5,
+  "oak_slab": 16.0,
+  "oxeye_daisy": 4.0,
+  "ladder": 19.5,
+  "grass": 1.0,
+  "stone": 9.5,
+  "kelp": 3.0,
+  "sunflower": 1.0,
+  "spruce_stairs": 9.0,
+  "cyan_bed": 5.0,
+  "spruce_log": 14.5,
+  "redstone_torch": 3.0,
+  "chiseled_sandstone": 3.0,
+  "potted_dead_bush": 6.5,
+  "diamond_ore": 14.0,
+  "iron_ore": 20.0,
+  "oak_log": 9.0,
+  "sand": 6.0
+ },
+ "default": {
+  "success": {
+   "n_traj": 246,
+   "seg_frac": {
+    "progress": 0.307,
+    "neutral": 0.596,
+    "regress": 0.098
+   },
+   "mean_step_frac_nonprogress": 0.614,
+   "mean_peak": 0.832,
+   "mean_final": 0.997,
+   "frac_peak_ge_0.5": 0.886,
+   "frac_lost_ge_0.2": 0.0,
+   "median_after_peak": 16.0
+  },
+  "failure": {
+   "n_traj": 153,
+   "seg_frac": {
+    "progress": 0.094,
+    "neutral": 0.823,
+    "regress": 0.083
+   },
+   "mean_step_frac_nonprogress": 0.918,
+   "mean_peak": 0.48,
+   "mean_final": 0.217,
+   "frac_peak_ge_0.5": 0.444,
+   "frac_lost_ge_0.2": 0.425,
+   "median_after_peak": null
+  }
+ },
+ "by_family": {
+  "mine/success": {
+   "n_traj": 78,
+   "seg_frac": {
+    "progress": 0.417,
+    "neutral": 0.455,
+    "regress": 0.128
+   },
+   "mean_step_frac_nonprogress": 0.441,
+   "mean_peak": 0.855,
+   "mean_final": 0.992,
+   "frac_peak_ge_0.5": 0.923,
+   "frac_lost_ge_0.2": 0.0,
+   "median_after_peak": 1.0
+  },
+  "mine/failure": {
+   "n_traj": 30,
+   "seg_frac": {
+    "progress": 0.077,
+    "neutral": 0.809,
+    "regress": 0.113
+   },
+   "mean_step_frac_nonprogress": 0.932,
+   "mean_peak": 0.321,
+   "mean_final": 0.103,
+   "frac_peak_ge_0.5": 0.067,
+   "frac_lost_ge_0.2": 0.433,
+   "median_after_peak": null
+  },
+  "kill/success": {
+   "n_traj": 43,
+   "seg_frac": {
+    "progress": 0.209,
+    "neutral": 0.788,
+    "regress": 0.003
+   },
+   "mean_step_frac_nonprogress": 0.726,
+   "mean_peak": 0.502,
+   "mean_final": 1.0,
+   "frac_peak_ge_0.5": 0.512,
+   "frac_lost_ge_0.2": 0.0,
+   "median_after_peak": 26.0
+  },
+  "kill/failure": {
+   "n_traj": 33,
+   "seg_frac": {
+    "progress": 0.037,
+    "neutral": 0.959,
+    "regress": 0.004
+   },
+   "mean_step_frac_nonprogress": 0.964,
+   "mean_peak": 0.412,
+   "mean_final": 0.407,
+   "frac_peak_ge_0.5": 0.364,
+   "frac_lost_ge_0.2": 0.0,
+   "median_after_peak": null
+  },
+  "craft/success": {
+   "n_traj": 107,
+   "seg_frac": {
+    "progress": 0.278,
+    "neutral": 0.609,
+    "regress": 0.112
+   },
+   "mean_step_frac_nonprogress": 0.69,
+   "mean_peak": 0.937,
+   "mean_final": 1.0,
+   "frac_peak_ge_0.5": 0.991,
+   "frac_lost_ge_0.2": 0.0,
+   "median_after_peak": 27.0
+  },
+  "craft/failure": {
+   "n_traj": 51,
+   "seg_frac": {
+    "progress": 0.14,
+    "neutral": 0.731,
+    "regress": 0.129
+   },
+   "mean_step_frac_nonprogress": 0.88,
+   "mean_peak": 0.55,
+   "mean_final": 0.254,
+   "frac_peak_ge_0.5": 0.608,
+   "frac_lost_ge_0.2": 0.451,
+   "median_after_peak": null
+  },
+  "smelt/success": {
+   "n_traj": 18,
+   "seg_frac": {
+    "progress": 0.342,
+    "neutral": 0.557,
+    "regress": 0.101
+   },
+   "mean_step_frac_nonprogress": 0.65,
+   "mean_peak": 0.889,
+   "mean_final": 1.0,
+   "frac_peak_ge_0.5": 1.0,
+   "frac_lost_ge_0.2": 0.0,
+   "median_after_peak": 38.0
+  },
+  "smelt/failure": {
+   "n_traj": 39,
+   "seg_frac": {
+    "progress": 0.082,
+    "neutral": 0.863,
+    "regress": 0.054
+   },
+   "mean_step_frac_nonprogress": 0.92,
+   "mean_peak": 0.568,
+   "mean_final": 0.094,
+   "frac_peak_ge_0.5": 0.59,
+   "frac_lost_ge_0.2": 0.744,
+   "median_after_peak": null
+  }
+ },
+ "sensitivity": {
+  "default": {
+   "succ_nonprogress_steps": 0.614,
+   "succ_regress_segs": 0.098,
+   "fail_progress_segs": 0.094,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "uniform_weights": {
+   "succ_nonprogress_steps": 0.618,
+   "succ_regress_segs": 0.103,
+   "fail_progress_segs": 0.096,
+   "fail_mean_peak": 0.565,
+   "fail_frac_peak_ge_0.5": 0.536
+  },
+  "random_weights_range": {
+   "succ_nonprogress_steps": [
+    0.599,
+    0.637
+   ],
+   "succ_regress_segs": [
+    0.089,
+    0.098
+   ],
+   "fail_progress_segs": [
+    0.085,
+    0.101
+   ],
+   "fail_mean_peak": [
+    0.401,
+    0.553
+   ],
+   "fail_frac_peak_ge_0.5": [
+    0.301,
+    0.641
+   ]
+  },
+  "eps=0.01": {
+   "succ_nonprogress_steps": 0.595,
+   "succ_regress_segs": 0.101,
+   "fail_progress_segs": 0.102,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "eps=0.05": {
+   "succ_nonprogress_steps": 0.634,
+   "succ_regress_segs": 0.091,
+   "fail_progress_segs": 0.086,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "max_len=12": {
+   "succ_nonprogress_steps": 0.707,
+   "succ_regress_segs": 0.077,
+   "fail_progress_segs": 0.067,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "max_len=40": {
+   "succ_nonprogress_steps": 0.467,
+   "succ_regress_segs": 0.116,
+   "fail_progress_segs": 0.136,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  }
+ },
+ "failure_modes": {
+  "mine/success": {
+   "attack_bursts_interrupted": 1.154,
+   "wasted_attack_steps": 5.885,
+   "wrong_block_breaks": 0.577,
+   "frac_target_unseen": 0.044
+  },
+  "mine/failure": {
+   "attack_bursts_interrupted": 0.133,
+   "wasted_attack_steps": 0.533,
+   "wrong_block_breaks": 3.3,
+   "frac_target_unseen": 0.561
+  },
+  "kill/success": {
+   "hits": 2.744,
+   "need_hits": 2.628,
+   "mean_cooldown_mult": 0.88,
+   "eff_damage_frac": 1.323,
+   "health_lost": 1.03,
+   "hits_ge_need_but_alive": 0.0,
+   "eff_dmg_ge_hp_but_alive": 0.0
+  },
+  "kill/failure": {
+   "hits": 1.121,
+   "need_hits": 2.576,
+   "mean_cooldown_mult": 0.697,
+   "eff_damage_frac": 0.475,
+   "health_lost": 3.362,
+   "hits_ge_need_but_alive": 0.242,
+   "eff_dmg_ge_hp_but_alive": 0.091
+  },
+  "craft/success": {
+   "frac_no_gui": 0.105,
+   "frac_wrong_station": 0.021,
+   "frac_recipe_book": 0.631,
+   "max_grid": 0.986,
+   "steps_grid_complete_before_done": 27.439,
+   "grid_regressions": 1.692
+  },
+  "craft/failure": {
+   "frac_no_gui": 0.17,
+   "frac_wrong_station": 0.096,
+   "frac_recipe_book": 0.549,
+   "max_grid": 0.473,
+   "steps_grid_complete_before_done": 17.098,
+   "grid_regressions": 5.667
+  },
+  "smelt/success": {
+   "frac_no_gui": 0.047,
+   "frac_wrong_station": 0.0,
+   "frac_recipe_book": 0.0,
+   "steps_result_ready_before_done": 108.833
+  },
+  "smelt/failure": {
+   "frac_no_gui": 0.143,
+   "frac_wrong_station": 0.531,
+   "frac_recipe_book": 0.47,
+   "steps_result_ready_before_done": 18.385
+  }
+ },
+ "success_rate_by_family": {
+  "mine": "78/108",
+  "kill": "43/76",
+  "craft": "107/158",
+  "smelt": "18/57"
+ },
+ "predictive_auc": {
+  "all": {
+   "50": 0.604,
+   "100": 0.653,
+   "200": 0.702,
+   "300": 0.785
+  },
+  "mine": {
+   "50": 0.653,
+   "100": 0.701,
+   "200": 0.779,
+   "300": 0.808
+  },
+  "kill": {
+   "50": 0.624,
+   "100": 0.623,
+   "200": 0.606,
+   "300": 0.701
+  },
+  "craft": {
+   "50": 0.594,
+   "100": 0.665,
+   "200": 0.688,
+   "300": 0.736
+  },
+  "smelt": {
+   "50": 0.524,
+   "100": 0.597,
+   "200": 0.818,
+   "300": 0.944
+  }
+ }
+}

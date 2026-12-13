@@ -1,0 +1,12 @@
+{
+  "accepted_live_startup": true,
+  "attempt": 2,
+  "driver_pid": 3004258,
+  "pipeline_pid": 3003610,
+  "strict_error_and_death_protocol": true,
+  "paired_init": true,
+  "official_GROW_start": true,
+  "frozen_sources_unchanged": true,
+  "traceback_in_startup_log": false,
+  "disk_free_TiB": 12.52
+}

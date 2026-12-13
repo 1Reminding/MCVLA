@@ -1,0 +1,14 @@
+{
+  "name": "eval_e4b",
+  "command": [
+    "bash",
+    "scripts/rl/eval_clean.sh",
+    "e4b",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/hf/step_150"
+  ],
+  "returncode": 0,
+  "wall_seconds": 12888.613805249799,
+  "allocated_GPU_hours": 28.64136401166622,
+  "completed_utc": "2026-12-08T21:44:28.120517+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/eval_e4b.log"
+}

@@ -1,0 +1,73 @@
+{
+  "checks": "paired denominators, wins, failure partitions, SFT counts and repeat exposures verified",
+  "artifacts": {
+    "docs/ec_results_review_20261204.md": {
+      "bytes": 19528,
+      "sha256": "69d01d9403b305670e9d2717585de1a9547e7443809d20f294ab8d0211272f41"
+    },
+    "outputs/analysis/ec_review_20261204/ec_review_plot.py": {
+      "bytes": 6706,
+      "sha256": "6fed42b27b6ccc58680973c203991c91778c1d8472dc3852b007c866dbc29133"
+    },
+    "outputs/analysis/ec_review_20261204/ec_review_analysis.py": {
+      "bytes": 18179,
+      "sha256": "ad3a96dc37dc8d51fb94f76cbb90ed18b390e4c2aa89215ecd3e6fbb1b3962f6"
+    },
+    "outputs/analysis/ec_review_20261204/ec_review_report.py": {
+      "bytes": 20349,
+      "sha256": "f9ff56b7d19839f81446e50a9897ece0fb5307cccf04ca81e448f92341f5a6e6"
+    },
+    "outputs/analysis/ec_review_20261204/ec_review_extra.py": {
+      "bytes": 7952,
+      "sha256": "9058c372b5b2e59f7252f12c6eb3b83e537d3c1d1ce6dddbc738680c21831827"
+    },
+    "outputs/analysis/ec_review_20261204/task_effects.json": {
+      "bytes": 74881,
+      "sha256": "3ba87612f1327874c71ad07ddebb187c5733e71ce3b0294521668c9040275f66"
+    },
+    "outputs/analysis/ec_review_20261204/extra_analysis.json": {
+      "bytes": 33267,
+      "sha256": "9eceb14934525d5b8663cafefcb6db09a738081ae147f5a00358dbeb3116c59e"
+    },
+    "outputs/analysis/ec_review_20261204/historical_clean_recomputed.json": {
+      "bytes": 33582,
+      "sha256": "6d5d3384b099f9fc2b8459431215fc8ca959f39ed41b818396662459c082f05c"
+    },
+    "outputs/analysis/ec_review_20261204/latest_status_at_report.json": {
+      "bytes": 242,
+      "sha256": "04807ffd45f5c45d0db383b4325e3f83e1646c2f262edf75caf28f531fa8949c"
+    },
+    "outputs/analysis/ec_review_20261204/analysis.json": {
+      "bytes": 111098,
+      "sha256": "719646877b7c1323f47149950247f4c1ba52c65c90155d12a94cb1a4cc7e15f0"
+    },
+    "outputs/analysis/ec_review_20261204/paired_groups.json": {
+      "bytes": 400203,
+      "sha256": "1ef6158a9cff03bbe9954be950e157f4f0653d76441b1abc6b0b11b975b38c86"
+    },
+    "outputs/analysis/ec_review_20261204/manifest.json": {
+      "bytes": 5914,
+      "sha256": "16e48a7bcdd2557c20d4b16ca4cf64fba0bff3cb684d306d7d35397538621b3c"
+    },
+    "outputs/analysis/ec_review_20261204/metrics.json": {
+      "bytes": 228741,
+      "sha256": "be3c5a1e0cd22ca26d5c75499c8ac6843a11b9f4c4a97553419dd1ada4efb052"
+    },
+    "outputs/analysis/ec_review_20261204/ec_failure_bottlenecks.png": {
+      "bytes": 103546,
+      "sha256": "5450e68a5b68d71c0a15111b043a4338ac73f2887300f30c501997b571fb13d4"
+    },
+    "outputs/analysis/ec_review_20261204/ec_interim_overview.png": {
+      "bytes": 397513,
+      "sha256": "a7bfa60136dd3d4e6b22d9506c46464222a6bc89360f85eebdd7875476850cbb"
+    },
+    "outputs/analysis/ec_review_20261204/ec_failure_bottlenecks.pdf": {
+      "bytes": 21943,
+      "sha256": "cfaa16dbec42ddc10249da25dabca28d0701f55e69b0bf8e5c4deb38fd12d8a8"
+    },
+    "outputs/analysis/ec_review_20261204/ec_interim_overview.pdf": {
+      "bytes": 34729,
+      "sha256": "3b82c45457497597e1f282b72f0a4e27e51a1f0113f27e092764adc13d2595ba"
+    }
+  }
+}

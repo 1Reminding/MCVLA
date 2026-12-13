@@ -1,0 +1,8 @@
+{
+  "model_id": "GROW",
+  "worker": 2,
+  "episodes": 299,
+  "utc": "2026-12-07T06:57:46.213396+00:00",
+  "results_sha256": "aacbdebc905c7d1bcb7f17aca93f192338f29be3c505b4e5fc487dc697650af4",
+  "plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88"
+}

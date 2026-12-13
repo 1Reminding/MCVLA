@@ -1,0 +1,479 @@
+[2026-12-01 08:18:23,262] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+{
+  "data": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl",
+  "data_sha256": "39249e97c52a520dc5e372a895237a2cb5c2376467940a699d6bb4aecb0cdc64",
+  "random_samples_per_mode": 20,
+  "checks": [
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/kill_entity__pillager_s80000054/t044.jpg",
+      "turn": 44,
+      "prompt_tokens": 470,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__black_carpet_s80000002/t067.jpg",
+      "turn": 67,
+      "prompt_tokens": 470,
+      "full_tokens": 488,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__leather_s80000019/t016.jpg",
+      "turn": 16,
+      "prompt_tokens": 469,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_pressure_plate_s80000006/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 472,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__jungle_pressure_plate_s80000018/t004.jpg",
+      "turn": 4,
+      "prompt_tokens": 471,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__smooth_sandstone_stairs_s80000044/t021.jpg",
+      "turn": 21,
+      "prompt_tokens": 472,
+      "full_tokens": 497,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__dark_oak_stairs_s80000056/t012.jpg",
+      "turn": 12,
+      "prompt_tokens": 471,
+      "full_tokens": 496,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__andesite_wall_s80000003/t059.jpg",
+      "turn": 59,
+      "prompt_tokens": 472,
+      "full_tokens": 496,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__spruce_fence_gate_s80000048/t005.jpg",
+      "turn": 5,
+      "prompt_tokens": 472,
+      "full_tokens": 494,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__warped_pressure_plate_s80000044/t046.jpg",
+      "turn": 46,
+      "prompt_tokens": 471,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__smooth_red_sandstone_stairs_s80000033/t009.jpg",
+      "turn": 9,
+      "prompt_tokens": 473,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__purple_glazed_terracotta_s80000034/t105.jpg",
+      "turn": 105,
+      "prompt_tokens": 473,
+      "full_tokens": 503,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__pumpkin_pie_s80000037/t012.jpg",
+      "turn": 12,
+      "prompt_tokens": 470,
+      "full_tokens": 490,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__bell_s80000053/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 469,
+      "full_tokens": 505,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__purpur_block_s80000036/t016.jpg",
+      "turn": 16,
+      "prompt_tokens": 471,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__blue_concrete_powder_s80000005/t051.jpg",
+      "turn": 51,
+      "prompt_tokens": 471,
+      "full_tokens": 494,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__cracked_polished_blackstone_bricks_s80000012/t020.jpg",
+      "turn": 20,
+      "prompt_tokens": 473,
+      "full_tokens": 497,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__flint_and_steel_s80000020/t026.jpg",
+      "turn": 26,
+      "prompt_tokens": 472,
+      "full_tokens": 496,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__red_tulip_s80000059/t091.jpg",
+      "turn": 91,
+      "prompt_tokens": 471,
+      "full_tokens": 503,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__daylight_detector_s80000015/t035.jpg",
+      "turn": 35,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/kill_entity__wolf_s80000054/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 469,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__spruce_pressure_plate_s80000064/t001.jpg",
+      "turn": 1,
+      "prompt_tokens": 472,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__prismarine_s80000039/t002.jpg",
+      "turn": 2,
+      "prompt_tokens": 470,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__acacia_pressure_plate_s80000050/t007.jpg",
+      "turn": 7,
+      "prompt_tokens": 472,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__cyan_stained_glass_s80000009/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__stone_brick_stairs_s80000064/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__leather_s80000020/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 469,
+      "full_tokens": 487,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__polished_blackstone_stairs_s80000035/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 472,
+      "full_tokens": 497,
+      "equal": true
+    },
+    {
+      "mode": "A",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__grindstone_s80000021/t040.jpg",
+      "turn": 40,
+      "prompt_tokens": 470,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/kill_entity__pillager_s80000054/t044.jpg",
+      "turn": 44,
+      "prompt_tokens": 836,
+      "full_tokens": 858,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__black_carpet_s80000002/t067.jpg",
+      "turn": 67,
+      "prompt_tokens": 841,
+      "full_tokens": 859,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__leather_s80000019/t016.jpg",
+      "turn": 16,
+      "prompt_tokens": 855,
+      "full_tokens": 877,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__acacia_pressure_plate_s80000006/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 700,
+      "full_tokens": 720,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__jungle_pressure_plate_s80000018/t004.jpg",
+      "turn": 4,
+      "prompt_tokens": 804,
+      "full_tokens": 826,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__smooth_sandstone_stairs_s80000044/t021.jpg",
+      "turn": 21,
+      "prompt_tokens": 849,
+      "full_tokens": 874,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__dark_oak_stairs_s80000056/t012.jpg",
+      "turn": 12,
+      "prompt_tokens": 899,
+      "full_tokens": 924,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__andesite_wall_s80000003/t059.jpg",
+      "turn": 59,
+      "prompt_tokens": 876,
+      "full_tokens": 900,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__spruce_fence_gate_s80000048/t005.jpg",
+      "turn": 5,
+      "prompt_tokens": 796,
+      "full_tokens": 818,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__warped_pressure_plate_s80000044/t046.jpg",
+      "turn": 46,
+      "prompt_tokens": 855,
+      "full_tokens": 879,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__smooth_red_sandstone_stairs_s80000033/t009.jpg",
+      "turn": 9,
+      "prompt_tokens": 857,
+      "full_tokens": 879,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__purple_glazed_terracotta_s80000034/t105.jpg",
+      "turn": 105,
+      "prompt_tokens": 886,
+      "full_tokens": 916,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__pumpkin_pie_s80000037/t012.jpg",
+      "turn": 12,
+      "prompt_tokens": 902,
+      "full_tokens": 922,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__bell_s80000053/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 697,
+      "full_tokens": 733,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__purpur_block_s80000036/t016.jpg",
+      "turn": 16,
+      "prompt_tokens": 864,
+      "full_tokens": 884,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__blue_concrete_powder_s80000005/t051.jpg",
+      "turn": 51,
+      "prompt_tokens": 863,
+      "full_tokens": 886,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__cracked_polished_blackstone_bricks_s80000012/t020.jpg",
+      "turn": 20,
+      "prompt_tokens": 884,
+      "full_tokens": 908,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__flint_and_steel_s80000020/t026.jpg",
+      "turn": 26,
+      "prompt_tokens": 850,
+      "full_tokens": 874,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__red_tulip_s80000059/t091.jpg",
+      "turn": 91,
+      "prompt_tokens": 941,
+      "full_tokens": 973,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__daylight_detector_s80000015/t035.jpg",
+      "turn": 35,
+      "prompt_tokens": 852,
+      "full_tokens": 873,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/kill_entity__wolf_s80000054/t000.jpg",
+      "turn": 0,
+      "prompt_tokens": 697,
+      "full_tokens": 726,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__spruce_pressure_plate_s80000064/t001.jpg",
+      "turn": 1,
+      "prompt_tokens": 720,
+      "full_tokens": 741,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__prismarine_s80000039/t002.jpg",
+      "turn": 2,
+      "prompt_tokens": 742,
+      "full_tokens": 764,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__acacia_pressure_plate_s80000050/t007.jpg",
+      "turn": 7,
+      "prompt_tokens": 884,
+      "full_tokens": 907,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__cyan_stained_glass_s80000009/t008.jpg",
+      "turn": 8,
+      "prompt_tokens": 850,
+      "full_tokens": 871,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/mine_block__stone_brick_stairs_s80000064/t031.jpg",
+      "turn": 31,
+      "prompt_tokens": 875,
+      "full_tokens": 896,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__leather_s80000020/t032.jpg",
+      "turn": 32,
+      "prompt_tokens": 855,
+      "full_tokens": 873,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__polished_blackstone_stairs_s80000035/t033.jpg",
+      "turn": 33,
+      "prompt_tokens": 861,
+      "full_tokens": 886,
+      "equal": true
+    },
+    {
+      "mode": "B",
+      "sample": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames/craft_item__grindstone_s80000021/t040.jpg",
+      "turn": 40,
+      "prompt_tokens": 850,
+      "full_tokens": 869,
+      "equal": true
+    }
+  ],
+  "token_ids_equal": true,
+  "pixels_equal": true,
+  "reset_clears_history": true,
+  "disabled_chat_unchanged": true,
+  "original_sft_A_tensors_equal": true,
+  "disk_free_GiB": 11263.1
+}

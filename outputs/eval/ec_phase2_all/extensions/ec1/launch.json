@@ -1,0 +1,15 @@
+{
+  "pid": 3365141,
+  "proc_start_ticks": "107081329",
+  "command": [
+    ".venv-rl/bin/python",
+    "-u",
+    "scripts/eval/run_ec_all_extension.py",
+    "--run",
+    "--model",
+    "ec1"
+  ],
+  "user_authorized": true,
+  "source_notes": "docs/claude_notes_20261207.md",
+  "stage": 1
+}

@@ -1,0 +1,51 @@
+INFO 12-02 22:32:43 [__init__.py:239] Automatically detected platform cuda.
+WARNING 12-02 22:32:48 [config.py:2972] Casting torch.float16 to torch.bfloat16.
+INFO 12-02 22:33:05 [config.py:717] This model supports multiple tasks: {'classify', 'embed', 'score', 'generate', 'reward'}. Defaulting to 'generate'.
+WARNING 12-02 22:33:05 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.
+WARNING 12-02 22:33:05 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 12-02 22:33:05 [llm_engine.py:240] Initializing a V0 LLM engine (v0.8.5) with config: model='/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8', speculative_config=None, tokenizer='/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=False, chunked_prefill_enabled=False, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}, use_cached_outputs=False, 
+INFO 12-02 22:33:07 [cuda.py:228] Using XFormers backend.
+INFO 12-02 22:33:09 [parallel_state.py:1004] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0
+INFO 12-02 22:33:09 [model_runner.py:1108] Starting to load model /mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8...
+INFO 12-02 22:33:09 [config.py:3614] cudagraph sizes specified by model runner [] is overridden by config []
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:00<00:02,  1.25it/s]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:01<00:01,  1.18it/s]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:02<00:00,  1.62it/s]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:02<00:00,  1.47it/s]
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:02<00:00,  1.43it/s]
+
+INFO 12-02 22:33:12 [loader.py:458] Loading weights took 2.86 seconds
+INFO 12-02 22:33:12 [model_runner.py:1140] Model loading took 15.5314 GiB and 3.099274 seconds
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+INFO 12-02 22:33:15 [worker.py:287] Memory profiling takes 3.48 seconds
+INFO 12-02 22:33:15 [worker.py:287] the current vLLM instance can use total_gpu_memory (139.80GiB) x gpu_memory_utilization (0.45) = 62.91GiB
+INFO 12-02 22:33:15 [worker.py:287] model weights take 15.53GiB; non_torch_memory takes 0.16GiB; PyTorch activation peak memory takes 0.85GiB; the rest of the memory reserved for KV Cache is 46.36GiB.
+INFO 12-02 22:33:16 [executor_base.py:112] # cuda blocks: 54255, # CPU blocks: 4681
+INFO 12-02 22:33:16 [executor_base.py:117] Maximum concurrency for 2048 tokens per request: 423.87x
+INFO 12-02 22:33:18 [llm_engine.py:437] init engine (profile, create kv cache, warmup model) took 6.27 seconds
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[22:33:20] tokenizer_type: qwen2_vl                        action_mapping.py:362
+[22:33:20] bases: [10, 3, 3, 3, 2, 2, 2, 2, 2, 2, 21, 21], action_mapping.py:363
+           camera_mu: 20, n_camera_bins: 21,                                    
+           camera_binsize: 1                                                    
+{"mode": "grow", "repeat": 1, "steps": 200, "done": false}
+{"mode": "grow", "repeat": 1, "steps": 400, "done": false}
+{"mode": "grow", "repeat": 1, "steps": 600, "done": true}
+{"task": "kill_entity:witch", "assigned_seed": 700027, "max_steps": 600, "mode": "grow", "paired_init": true, "repeat": 0, "started_utc": "2026-12-02T14:33:20.552428+00:00", "python_hash_seed": "0", "death_behavior": "MineStudio default respawn", "policy_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8", "policy_sampling": {"temperature": 1.0, "top_p": 0.99, "max_tokens": 64, "seed_base": 900000}, "run_tag": "ec_witch_diag_3061431_grow_0", "source_hashes": {"scripts/audit/reproduce_ec_witch.py": "1149c4830036b3a63ab0662eb40d2120533b55b9edd61ba4024418093143d8d9", "src/mcvla/rl/grow_env.py": "e499ef3a319a7aa949e3790fd9eccd9e2f92dbc0d5b620501b52332d0653518c", "src/mcvla/rl/paired_init.py": "dd02ff48df73c44e31ad2e903686ead71de9b41f6d02e630ab1cd01b8a626f37"}, "status": "completed", "steps": 600, "turns": 150, "won": false, "terminal_reason": "time_limit", "ended_utc": "2026-12-02T14:35:36.163879+00:00", "elapsed_sec": 135.6097150419373, "java_logs": ["java/logs/mc_2026-12-02_22-33-48_2718.log"], "disk_free_GiB": 26540.5}
+{"mode": "grow", "repeat": 2, "steps": 200, "done": false}
+{"mode": "grow", "repeat": 2, "steps": 224, "done": true}
+{"task": "kill_entity:witch", "assigned_seed": 700027, "max_steps": 600, "mode": "grow", "paired_init": true, "repeat": 1, "started_utc": "2026-12-02T14:35:36.170708+00:00", "python_hash_seed": "0", "death_behavior": "MineStudio default respawn", "policy_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8", "policy_sampling": {"temperature": 1.0, "top_p": 0.99, "max_tokens": 64, "seed_base": 901000}, "run_tag": "ec_witch_diag_3061431_grow_1", "source_hashes": {"scripts/audit/reproduce_ec_witch.py": "3a42a8693e33d67bad652e01d4a64f7403d8f3f627fa3b6a80f2fdc9cc8db9f3", "src/mcvla/rl/grow_env.py": "e499ef3a319a7aa949e3790fd9eccd9e2f92dbc0d5b620501b52332d0653518c", "src/mcvla/rl/paired_init.py": "dd02ff48df73c44e31ad2e903686ead71de9b41f6d02e630ab1cd01b8a626f37"}, "status": "completed", "steps": 224, "turns": 56, "won": true, "terminal_reason": "success", "ended_utc": "2026-12-02T14:36:57.604258+00:00", "elapsed_sec": 81.43235616607126, "java_logs": ["java/logs/mc_2026-12-02_22-35-59_2305.log"], "disk_free_GiB": 26495.2}
+{"task": "kill_entity:witch", "assigned_seed": 700027, "max_steps": 600, "mode": "grow", "paired_init": true, "repeat": 2, "started_utc": "2026-12-02T14:36:57.613032+00:00", "python_hash_seed": "0", "death_behavior": "MineStudio default respawn", "policy_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8", "policy_sampling": {"temperature": 1.0, "top_p": 0.99, "max_tokens": 64, "seed_base": 902000}, "run_tag": "ec_witch_diag_3061431_grow_2", "source_hashes": {"scripts/audit/reproduce_ec_witch.py": "3a42a8693e33d67bad652e01d4a64f7403d8f3f627fa3b6a80f2fdc9cc8db9f3", "src/mcvla/rl/grow_env.py": "e499ef3a319a7aa949e3790fd9eccd9e2f92dbc0d5b620501b52332d0653518c", "src/mcvla/rl/paired_init.py": "dd02ff48df73c44e31ad2e903686ead71de9b41f6d02e630ab1cd01b8a626f37"}, "status": "interrupted", "steps": 0, "turns": 0, "won": false, "error": "Stopped to release diagnostic resources", "ended_utc": "2026-12-02T14:37:03.353506+00:00", "elapsed_sec": 5.737443131045438, "java_logs": [], "disk_free_GiB": 26492.6}
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/audit/reproduce_ec_witch.py", line 323, in <module>
+[rank0]:     planned.append((mode, repeat))
+[rank0]:   File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/audit/reproduce_ec_witch.py", line 318, in main
+[rank0]:     if previous.get('status') in ('completed', 'infra_error'):
+[rank0]:   File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/audit/reproduce_ec_witch.py", line 276, in run_episode
+[rank0]:     raise KeyboardInterrupt
+[rank0]: KeyboardInterrupt
+[rank0]:[W1202 22:37:04.019041503 ProcessGroupNCCL.cpp:1496] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())

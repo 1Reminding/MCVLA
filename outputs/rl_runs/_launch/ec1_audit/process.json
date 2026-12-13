@@ -1,0 +1,8 @@
+{
+  "pid": 1411786,
+  "proc_start_ticks": "87225374",
+  "started_utc": "2026-12-05T08:59:40.842302+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/pipeline.log",
+  "command": "run_ec1_pipeline.py --run",
+  "authorized_by": "User: start ec1 under phase2 section0, frozen phase1 settings"
+}

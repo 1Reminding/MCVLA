@@ -1,0 +1,26 @@
+[
+  {
+    "root": "MCVLA/outputs/rl_runs/e4b_frames",
+    "category": "frame_archive",
+    "files": 771622,
+    "dirs": 9601,
+    "logical_bytes": 21903891855,
+    "tar_min_member_overhead_bytes": 591519857,
+    "latest_mtime_ns": 1796748175978484174,
+    "skipped_count": 0,
+    "error_count": 0,
+    "largest_types_bytes": [
+      [
+        "jpg",
+        20898172510
+      ],
+      [
+        "json",
+        1005719345
+      ]
+    ],
+    "large": [],
+    "elapsed_seconds": 502.66,
+    "observed": "2026-12-13T18:37:56.851776+00:00"
+  }
+]

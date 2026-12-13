@@ -1,0 +1,98 @@
+"""CPU acceptance checks and paired outcome/cost summaries for EC phase 1."""
+from __future__ import annotations
+import argparse
+from collections import defaultdict
+import importlib.util
+import json
+import math
+import os
+from pathlib import Path
+import random
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[2]
+AUDIT = ROOT / 'outputs/rl_runs/_launch/ec_audit'
+sys.path[:0] = [str(ROOT/'src'), str(ROOT/'scripts/rl')]
+
+
+def save(name, data):
+    AUDIT.mkdir(parents=True, exist_ok=True)
+    (AUDIT/name).write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
+    print(json.dumps(data,indent=2,ensure_ascii=False))
+
+
+def preflight():
+    from run_ec_pipeline import prepare, expected_rows
+    from mcvla.rl.grow_env import GrowMultiProcessEnv, TRAIN_SEQ
+    assert TRAIN_SEQ == 0
+    prepare()
+    tasks=json.loads((ROOT/'configs/ec_train_pool_tasks.json').read_text())
+    expected=expected_rows(0,150)
+    observed={}
+    for offset in range(0,150,25):
+        env=object.__new__(GrowMultiProcessEnv)
+        env.env_num=8;env.group_n=8;env.is_train=True;env.sched=None
+        env.env_round={};env.env_seed={};env.max_steps=600
+        env.tasks=list(tasks);random.Random(TRAIN_SEQ).shuffle(env.tasks)
+        # Exercise the REAL task/seed code while replacing only process dispatch.
+        env._call=lambda env_id,name,kw,**unused:kw
+        for step in range(25):
+            env._round=offset+step
+            for eid in range(64):
+                kw=env.reset_single(eid)
+                observed[(offset+step,eid)]=(kw['task_name'],kw['seed'])
+    assert observed==expected
+    for path in ('scripts/rl/launch_clean.sh','scripts/rl/train_grow.sh','scripts/rl/eval_clean.sh','scripts/sft/run_rft.sh'):
+        subprocess.run(['bash','-n',str(ROOT/path)],check=True)
+    save('schedule_acceptance.json',dict(passed=True,task_seed_slots_checked=len(observed),segments=6,mismatches=0,unique_tasks=len({v[0] for v in observed.values()}),implementation='GrowMultiProcessEnv.reset_single/_task_for with process dispatch mocked; no environment launched'))
+
+
+def passk(dataset, weights):
+    by_task=defaultdict(list)
+    for task,fam,won in dataset.values():
+        by_task[(task,fam)].append(won)
+    family=defaultdict(list)
+    for (task,fam),wins in by_task.items():
+        assert len(wins)==8,(task,len(wins))
+        family[fam].append((sum(wins)/8,float(any(wins))))
+    out={}
+    for fam,values in family.items():
+        out[fam]={'tasks':len(values),'pass1':sum(v[0] for v in values)/len(values),'pass8':sum(v[1] for v in values)/len(values)}
+    total=sum(weights[f] for f in out)
+    return {'families':out,'weighted_pass1':sum(weights[f]*v['pass1'] for f,v in out.items())/total,'weighted_pass8':sum(weights[f]*v['pass8'] for f,v in out.items())/total}
+
+
+def results():
+    from analyze_clean import model
+    meta=json.loads((ROOT/'configs/atlas_meta.json').read_text())
+    test=set(json.loads((ROOT/'configs/clean_test_tasks.json').read_text()))
+    trained=set(json.loads((ROOT/'configs/clean_eval_trained_tasks.json').read_text()))
+    scores={name:{split:passk(ds,meta['pool_sizes']) for split,ds in model(name,meta['category'],test,trained).items()} for name in ('e4','ec0')}
+    costs={name:{'RL':0.,'SFT':0.,'evaluation':0.} for name in ('e4','ec0')}
+    for p in AUDIT.glob('*.done.json'):
+        x=json.loads(p.read_text());name=x['name'];value=x['allocated_GPU_hours']
+        if name=='train_e4':costs['e4']['RL']+=value
+        elif name.startswith('train_ec0s'):costs['ec0']['RL']+=value
+        elif name.startswith('sft_ec'):costs['ec0']['SFT']+=value
+        elif name=='eval_e4':costs['e4']['evaluation']+=value
+        elif name=='eval_ec0':costs['ec0']['evaluation']+=value
+    delta=json.loads((AUDIT/'analyze_ec0_vs_e4.json').read_text())['ec0']
+    unseen=delta['unseen_vs_e4'];seen=delta['trained_vs_e4']
+    gain=100*(unseen['weighted'][1]-unseen['weighted'][0]);seen_gain=100*(seen['weighted'][1]-seen['weighted'][0])
+    lower=100*unseen['weighted_ci95'][0]
+    if gain>=3 and lower>0 and seen_gain>0:
+        recommendation='Passes first-stage practical gate; paired second training seed is required before confirmation.'
+    elif gain<=1:
+        recommendation='Does not pass the EC practical gate; stop this recipe and return results for paper/engineering decision.'
+    else:
+        recommendation='Inconclusive/borderline; return full intervals and paired-seed repeat recommendation. No automatic extra run.'
+    report={'scores':scores,'allocated_GPU_hours':costs,'EC_SFT_over_RL_ratio':costs['ec0']['SFT']/costs['ec0']['RL'] if costs['ec0']['RL'] else None,'unseen_gain_pp':gain,'trained_gain_pp':seen_gain,'unseen_ci95_pp':[100*v for v in unseen['weighted_ci95']],'recommendation':recommendation,'limitations':['EC also resets the RL optimizer between segments; the contrast estimates the whole recipe.','Timing includes stage setup and allocated eight-GPU wall time, not measured hardware utilization.','Pass@8 is observed8-trial coverage at the specified initial conditions.']}
+    save('phase1_summary.json',report)
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('command',choices=['preflight','results'])
+    a=p.parse_args()
+    (preflight if a.command=='preflight' else results)()

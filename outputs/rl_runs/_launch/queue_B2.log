@@ -1,0 +1,6 @@
+dpkg: warning: version '23.10-3.2.2.8_T' has bad syntax: invalid character in revision number
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_phiseg10/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-20 11:34:56 launch phiseg10 on 4,5,6,7 (try 1, ckpt step 0)
+pilot_phiseg10: pid 3624103 gpus 4,5,6,7 adv phi_seg lam 1.0
+scripts/rl/run_queue_v2.sh: line 12: outputs/rl_runs/pilot_phiseg10/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-20 11:36:56 phiseg10 running (ckpt step 0); waiting

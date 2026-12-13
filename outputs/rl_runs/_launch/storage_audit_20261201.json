@@ -1,0 +1,409 @@
+{
+  "observed_utc": "2026-12-01T07:33:50.600214+00:00",
+  "scope": "MCVLA directory, without following symlinks. V2A legacy directory scan was partial; no V2A total claimed.",
+  "measurement": "allocated bytes from du -x -B1 and st_blocks * 512; live experiment files may change during scan",
+  "files_deleted": false,
+  "project_bytes": 1342409831936,
+  "shared_disk_free_bytes": 5929617588224,
+  "directories_bytes": {
+    "outputs": 1336483435008,
+    "outputs/rl_runs": 1221627152896,
+    "outputs/sft": 83368152576,
+    "outputs/probe_v3": 28103478272,
+    "outputs/probe_v2": 3035740672,
+    "third_party": 3452992000,
+    ".venv-rl": 1026567168,
+    "runtime": 766554112
+  },
+  "current_memprobe": {
+    "frames_bytes": 10867663360,
+    "sft_A_bytes": 16599117312,
+    "sft_B_bytes": 16599117312,
+    "note": "Main new artifacts only; small sample files, logs and metadata additional. Preserve all for running pipeline."
+  },
+  "external_models_V2A_bytes": 168047691264,
+  "rebuildable_install_cache": {
+    "/mnt/liyang/xingqinghua/V2A/.storage/.cache/openha_wheels": 3885096960,
+    "/mnt/liyang/xingqinghua/V2A/.storage/.cache/pip": 12077568
+  },
+  "conditional_mid_checkpoint_cleanup": {
+    "bytes": 895825474560,
+    "paths": [
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_1",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_100",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_125",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_25",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_50",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_75",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_1",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_100",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_125",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_25",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_50",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_75",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_1",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_100",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_125",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_25",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_50",
+      "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_75"
+    ],
+    "conditions": "Preserve each experiment ckpt/global_step_150 and hf/step_150, logs and results. Removing mid checkpoints forfeits resume and evaluation from those intermediate steps. Not intrinsically useless; deletion not performed."
+  },
+  "alternative_mid_optimizer_only_cleanup": {
+    "bytes": 596988002304,
+    "note": "Alternative to deleting entire intermediate checkpoints, not additive; retains intermediate model weights but forfeits exact optimizer resume."
+  },
+  "optional_old_rl5_checkpoints": {
+    "bytes": 66370163712,
+    "note": "Only if no resume or intermediate model reevaluation is needed. Preserve hf/step_50 and hf/step_150. Step 100 is a unique intermediate model; not classified as useless."
+  },
+  "protected": [
+    "outputs/rl_runs/c0g/hf/step_150",
+    "outputs/rl_runs/memprobe_frames",
+    "outputs/sft/memprobe_a",
+    "outputs/sft/memprobe_b",
+    "outputs/sft/memprobe_data.jsonl",
+    "outputs/rl_runs/rft1_frames",
+    "all experiment logs and evaluation results",
+    "V2A/.storage/.conda/envs/v2a-openha",
+    "V2A/.storage/.conda/envs/v2a-jarvis",
+    "V2A/.storage/.cache/render",
+    "assets/models symlink targets"
+  ],
+  "checkpoint_inventory": [
+    {
+      "experiment": "c0g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_1",
+      "step": 1,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c0g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_100",
+      "step": 100,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c0g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_125",
+      "step": 125,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c0g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_150",
+      "step": 150,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c0g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_25",
+      "step": 25,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c0g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_50",
+      "step": 50,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c0g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/ckpt/global_step_75",
+      "step": 75,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_1",
+      "step": 1,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_100",
+      "step": 100,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_125",
+      "step": 125,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_150",
+      "step": 150,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_25",
+      "step": 25,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_50",
+      "step": 50,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2g",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2g/ckpt/global_step_75",
+      "step": 75,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2gb",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_1",
+      "step": 1,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2gb",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_100",
+      "step": 100,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2gb",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_125",
+      "step": 125,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2gb",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_150",
+      "step": 150,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2gb",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_25",
+      "step": 25,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2gb",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_50",
+      "step": 50,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "c2gb",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/c2gb/ckpt/global_step_75",
+      "step": 75,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    },
+    {
+      "experiment": "rl5_v1",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/rl5_v1/ckpt/global_step_100",
+      "step": 100,
+      "bytes": 16602081792,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416
+      },
+      "files": 27
+    },
+    {
+      "experiment": "rl5_v1",
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/rl5_v1/ckpt/global_step_150",
+      "step": 150,
+      "bytes": 49768081920,
+      "parts": {
+        "other": 16165376,
+        "model": 16585916416,
+        "optimizer": 33166000128
+      },
+      "files": 35
+    }
+  ],
+  "frame_inventory": [
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_frames",
+      "bytes": 10867663360,
+      "logical_bytes": 9558392035,
+      "files": 334786,
+      "latest_mtime": 1796083420.0806887,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/atlas_frames",
+      "bytes": 321916928,
+      "logical_bytes": 280134618,
+      "files": 10349,
+      "latest_mtime": 1795342845.9866288,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/hinton_frames",
+      "bytes": 132435968,
+      "logical_bytes": 112549666,
+      "files": 4775,
+      "latest_mtime": 1795350833.0641673,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/memprobe_smoke_frames",
+      "bytes": 737280,
+      "logical_bytes": 672338,
+      "files": 19,
+      "latest_mtime": 1796062663.666603,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/hintoff_frames",
+      "bytes": 140095488,
+      "logical_bytes": 121021881,
+      "files": 5121,
+      "latest_mtime": 1795350612.6561832,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/rft1_frames",
+      "bytes": 8882767872,
+      "logical_bytes": 7741227448,
+      "files": 279004,
+      "latest_mtime": 1795379201.3603122,
+      "vanished": 0
+    },
+    {
+      "path": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/rftpx_frames",
+      "bytes": 2524987392,
+      "logical_bytes": 2172373682,
+      "files": 88333,
+      "latest_mtime": 1795723913.4096725,
+      "vanished": 0
+    }
+  ]
+}

@@ -1,0 +1,1574 @@
+{
+  "snapshot_utc": "2026-12-11T15:28:37.661677+00:00",
+  "client_time": "2026-12-11T07:28:37.661677-08:00",
+  "phase": "eval_ecL",
+  "training_complete": true,
+  "global_updates": 250,
+  "new_updates": 100,
+  "new_training_slots": 6400,
+  "new_retained_slots": 6392,
+  "new_diagnostic_slots": 512,
+  "final_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+  "development": {
+    "raw_completed": 1752,
+    "raw_target": 2392,
+    "unseen_tasks": 137,
+    "unseen_completed": 1096,
+    "unseen_target": 1096,
+    "trained_completed": 464,
+    "trained_target": 1104,
+    "invalid": 0,
+    "retries": 0,
+    "scored_completed": 1560,
+    "scored_target": 2200,
+    "non_scoring_completed": 192
+  },
+  "pairing": {
+    "models": [
+      "e4",
+      "ec0",
+      "e4L",
+      "ecL"
+    ],
+    "episodes_each": 1096,
+    "tasks": 137,
+    "repeats": 8,
+    "config_mismatches": 0,
+    "invalid_unseen": 0,
+    "expected_chunk_schedules_verified": true,
+    "valid_terminal_verified": true
+  },
+  "models": {
+    "e4": {
+      "tasks": 137,
+      "episodes": 1096,
+      "ASR": 0.6874198158795682,
+      "task_SD": 0.34105022472724505,
+      "weighting": "benchmark family shares; equal tasks within each family",
+      "Steps_success_pooled": 171.0898379970545,
+      "FT_task_equal": 0.8394160583941606,
+      "all8_success_task_equal": 0.3284671532846715,
+      "all8_eligible_tasks": 137,
+      "success_by_budget": {
+        "100": 0.2785848301308828,
+        "200": 0.49493890977443605,
+        "300": 0.5855094230674729,
+        "400": 0.6228721927367441,
+        "600": 0.6874198158795682
+      },
+      "AUC_grid10": 0.5031331958709411,
+      "AUC_exact": 0.49681795588849553,
+      "pass_at_k": {
+        "1": {
+          "tasks": 137,
+          "value": 0.6874198158795691
+        },
+        "2": {
+          "tasks": 137,
+          "value": 0.8000581665414715
+        },
+        "3": {
+          "tasks": 137,
+          "value": 0.842047064439812
+        },
+        "4": {
+          "tasks": 137,
+          "value": 0.8609488263141519
+        },
+        "5": {
+          "tasks": 137,
+          "value": 0.8712028597988912
+        },
+        "6": {
+          "tasks": 137,
+          "value": 0.8772849256661736
+        },
+        "7": {
+          "tasks": 137,
+          "value": 0.8811366242403399
+        },
+        "8": {
+          "tasks": 137,
+          "value": 0.8837458843186399
+        }
+      }
+    },
+    "ec0": {
+      "tasks": 137,
+      "episodes": 1096,
+      "ASR": 0.7623288101790426,
+      "task_SD": 0.30210760873575887,
+      "weighting": "benchmark family shares; equal tasks within each family",
+      "Steps_success_pooled": 175.38364779874215,
+      "FT_task_equal": 0.9051094890510949,
+      "all8_success_task_equal": 0.35036496350364965,
+      "all8_eligible_tasks": 137,
+      "success_by_budget": {
+        "100": 0.3506390977443608,
+        "200": 0.5756982734614313,
+        "300": 0.6519867991056074,
+        "400": 0.6985265144069325,
+        "600": 0.7623288101790426
+      },
+      "AUC_grid10": 0.568619312783593,
+      "AUC_exact": 0.5618078758135808,
+      "pass_at_k": {
+        "1": {
+          "tasks": 137,
+          "value": 0.7623288101790435
+        },
+        "2": {
+          "tasks": 137,
+          "value": 0.8650883394293398
+        },
+        "3": {
+          "tasks": 137,
+          "value": 0.8916607549452538
+        },
+        "4": {
+          "tasks": 137,
+          "value": 0.9005519997472671
+        },
+        "5": {
+          "tasks": 137,
+          "value": 0.904397924374428
+        },
+        "6": {
+          "tasks": 137,
+          "value": 0.9064045530492898
+        },
+        "7": {
+          "tasks": 137,
+          "value": 0.9077751670843776
+        },
+        "8": {
+          "tasks": 137,
+          "value": 0.9089264828738512
+        }
+      }
+    },
+    "e4L": {
+      "tasks": 137,
+      "episodes": 1096,
+      "ASR": 0.6973662813078452,
+      "task_SD": 0.34840523252863104,
+      "weighting": "benchmark family shares; equal tasks within each family",
+      "Steps_success_pooled": 162.84094256259203,
+      "FT_task_equal": 0.8467153284671532,
+      "all8_success_task_equal": 0.29927007299270075,
+      "all8_eligible_tasks": 137,
+      "success_by_budget": {
+        "100": 0.2783157546644388,
+        "200": 0.5266520467836256,
+        "300": 0.6007543163464214,
+        "400": 0.6517237333529905,
+        "600": 0.6973662813078452
+      },
+      "AUC_grid10": 0.5206895580113138,
+      "AUC_exact": 0.5143472494724006,
+      "pass_at_k": {
+        "1": {
+          "tasks": 137,
+          "value": 0.6973662813078461
+        },
+        "2": {
+          "tasks": 137,
+          "value": 0.7998352469642842
+        },
+        "3": {
+          "tasks": 137,
+          "value": 0.834184514449055
+        },
+        "4": {
+          "tasks": 137,
+          "value": 0.8518174778683406
+        },
+        "5": {
+          "tasks": 137,
+          "value": 0.8628777095633582
+        },
+        "6": {
+          "tasks": 137,
+          "value": 0.8703552561375437
+        },
+        "7": {
+          "tasks": 137,
+          "value": 0.8754943527118457
+        },
+        "8": {
+          "tasks": 137,
+          "value": 0.8788418759316592
+        }
+      }
+    },
+    "ecL": {
+      "tasks": 137,
+      "episodes": 1096,
+      "ASR": 0.7825268440709618,
+      "task_SD": 0.3023447789629937,
+      "weighting": "benchmark family shares; equal tasks within each family",
+      "Steps_success_pooled": 171.73496932515337,
+      "FT_task_equal": 0.9124087591240876,
+      "all8_success_task_equal": 0.3722627737226277,
+      "all8_eligible_tasks": 137,
+      "success_by_budget": {
+        "100": 0.3585166040100252,
+        "200": 0.5778726329713172,
+        "300": 0.6736206734155652,
+        "400": 0.7324721730797582,
+        "600": 0.7825268440709618
+      },
+      "AUC_grid10": 0.5867300974727123,
+      "AUC_exact": 0.57931129182911,
+      "pass_at_k": {
+        "1": {
+          "tasks": 137,
+          "value": 0.7825268440709628
+        },
+        "2": {
+          "tasks": 137,
+          "value": 0.8725453778002435
+        },
+        "3": {
+          "tasks": 137,
+          "value": 0.894669831382846
+        },
+        "4": {
+          "tasks": 137,
+          "value": 0.9029093918269061
+        },
+        "5": {
+          "tasks": 137,
+          "value": 0.9069170475207627
+        },
+        "6": {
+          "tasks": 137,
+          "value": 0.9092554302422723
+        },
+        "7": {
+          "tasks": 137,
+          "value": 0.910845342522974
+        },
+        "8": {
+          "tasks": 137,
+          "value": 0.9119966583124477
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "ec0": {
+      "weighted_ci95": [
+        -0.006843424687126312,
+        0.047879468380919624
+      ],
+      "task_win_tie_loss": {
+        "win": 38,
+        "tie": 66,
+        "loss": 33
+      },
+      "paired_success_episodes": 698,
+      "paired_steps_base": 169.5730659025788,
+      "paired_steps_method": 159.8567335243553,
+      "paired_steps_difference": -9.716332378223496,
+      "ASR": {
+        "delta_pp": 2.0198033891919343,
+        "ci95_pp": [
+          -0.6843424687126313,
+          4.787946838091963
+        ]
+      },
+      "AUC_exact": {
+        "delta_pp": 1.750341601552902,
+        "ci95_pp": [
+          -0.5764509579111861,
+          4.183990349819264
+        ]
+      },
+      "budget": {
+        "100": {
+          "delta_pp": 0.787750626566416,
+          "ci95_pp": [
+            -2.8688561681982736,
+            4.377338311055417
+          ]
+        },
+        "200": {
+          "delta_pp": 0.21743595098858243,
+          "ci95_pp": [
+            -3.019236459203564,
+            3.49460282651072
+          ]
+        },
+        "300": {
+          "delta_pp": 2.16338743099579,
+          "ci95_pp": [
+            -1.278144836150834,
+            5.897256442781789
+          ]
+        },
+        "400": {
+          "delta_pp": 3.3945658672825854,
+          "ci95_pp": [
+            0.21920722967549594,
+            6.896500032761644
+          ]
+        },
+        "600": {
+          "delta_pp": 2.0198033891919343,
+          "ci95_pp": [
+            -0.6843424687126313,
+            4.787946838091963
+          ]
+        }
+      }
+    },
+    "e4L": {
+      "weighted_ci95": [
+        0.052819570883909116,
+        0.11893257807508968
+      ],
+      "task_win_tie_loss": {
+        "win": 62,
+        "tie": 56,
+        "loss": 19
+      },
+      "paired_success_episodes": 607,
+      "paired_steps_base": 163.64415156507414,
+      "paired_steps_method": 140.5831960461285,
+      "paired_steps_difference": -23.060955518945633,
+      "ASR": {
+        "delta_pp": 8.516056276311696,
+        "ci95_pp": [
+          5.281957088390912,
+          11.893257807508968
+        ]
+      },
+      "AUC_exact": {
+        "delta_pp": 6.496404235670876,
+        "ci95_pp": [
+          3.910499453716671,
+          9.08332116788601
+        ]
+      },
+      "budget": {
+        "100": {
+          "delta_pp": 8.02008493455862,
+          "ci95_pp": [
+            4.117002140768589,
+            11.95058958159287
+          ]
+        },
+        "200": {
+          "delta_pp": 5.122058618769145,
+          "ci95_pp": [
+            1.6613512949039269,
+            8.55610510651629
+          ]
+        },
+        "300": {
+          "delta_pp": 7.286635706914344,
+          "ci95_pp": [
+            3.594722432101496,
+            11.204011483979553
+          ]
+        },
+        "400": {
+          "delta_pp": 8.07484397267679,
+          "ci95_pp": [
+            4.562528410487002,
+            11.637135014824644
+          ]
+        },
+        "600": {
+          "delta_pp": 8.516056276311696,
+          "ci95_pp": [
+            5.281957088390912,
+            11.893257807508968
+          ]
+        }
+      }
+    }
+  },
+  "families": {
+    "e4": {
+      "craft3x3": {
+        "tasks": 45,
+        "episodes": 360,
+        "ASR": 0.7527777777777779,
+        "task_SD": 0.2998713716015132,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 175.33948339483396,
+        "FT_task_equal": 0.9333333333333333,
+        "all8_success_task_equal": 0.4222222222222222,
+        "all8_eligible_tasks": 45,
+        "success_by_budget": {
+          "100": 0.2694444444444444,
+          "200": 0.5250000000000001,
+          "300": 0.6416666666666665,
+          "400": 0.6833333333333332,
+          "600": 0.7527777777777779
+        },
+        "AUC_grid10": 0.5398148148148147,
+        "AUC_exact": 0.5327916666666667,
+        "pass_at_k": {
+          "1": {
+            "tasks": 45,
+            "value": 0.7527777777777775
+          },
+          "2": {
+            "tasks": 45,
+            "value": 0.8626984126984126
+          },
+          "3": {
+            "tasks": 45,
+            "value": 0.8988095238095236
+          },
+          "4": {
+            "tasks": 45,
+            "value": 0.9136507936507935
+          },
+          "5": {
+            "tasks": 45,
+            "value": 0.9218253968253967
+          },
+          "6": {
+            "tasks": 45,
+            "value": 0.9269841269841269
+          },
+          "7": {
+            "tasks": 45,
+            "value": 0.9305555555555555
+          },
+          "8": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          }
+        }
+      },
+      "craft2x2": {
+        "tasks": 25,
+        "episodes": 200,
+        "ASR": 0.7100000000000001,
+        "task_SD": 0.3096772513440404,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 180.19718309859155,
+        "FT_task_equal": 0.92,
+        "all8_success_task_equal": 0.36,
+        "all8_eligible_tasks": 25,
+        "success_by_budget": {
+          "100": 0.205,
+          "200": 0.4900000000000001,
+          "300": 0.6000000000000001,
+          "400": 0.6450000000000001,
+          "600": 0.7100000000000001
+        },
+        "AUC_grid10": 0.5031666666666669,
+        "AUC_exact": 0.4967666666666667,
+        "pass_at_k": {
+          "1": {
+            "tasks": 25,
+            "value": 0.71
+          },
+          "2": {
+            "tasks": 25,
+            "value": 0.8357142857142856
+          },
+          "3": {
+            "tasks": 25,
+            "value": 0.8835714285714285
+          },
+          "4": {
+            "tasks": 25,
+            "value": 0.9045714285714286
+          },
+          "5": {
+            "tasks": 25,
+            "value": 0.9142857142857143
+          },
+          "6": {
+            "tasks": 25,
+            "value": 0.9185714285714286
+          },
+          "7": {
+            "tasks": 25,
+            "value": 0.92
+          },
+          "8": {
+            "tasks": 25,
+            "value": 0.92
+          }
+        }
+      },
+      "mine": {
+        "tasks": 30,
+        "episodes": 240,
+        "ASR": 0.6791666666666668,
+        "task_SD": 0.36038655943614517,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 100.47239263803681,
+        "FT_task_equal": 0.8333333333333334,
+        "all8_success_task_equal": 0.4,
+        "all8_eligible_tasks": 30,
+        "success_by_budget": {
+          "100": 0.49166666666666664,
+          "200": 0.6,
+          "300": 0.6208333333333333,
+          "400": 0.6375,
+          "600": 0.6791666666666668
+        },
+        "AUC_grid10": 0.5715972222222221,
+        "AUC_exact": 0.5654374999999999,
+        "pass_at_k": {
+          "1": {
+            "tasks": 30,
+            "value": 0.6791666666666669
+          },
+          "2": {
+            "tasks": 30,
+            "value": 0.7797619047619048
+          },
+          "3": {
+            "tasks": 30,
+            "value": 0.8130952380952381
+          },
+          "4": {
+            "tasks": 30,
+            "value": 0.8247619047619047
+          },
+          "5": {
+            "tasks": 30,
+            "value": 0.8297619047619047
+          },
+          "6": {
+            "tasks": 30,
+            "value": 0.8321428571428571
+          },
+          "7": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "8": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          }
+        }
+      },
+      "kill": {
+        "tasks": 20,
+        "episodes": 160,
+        "ASR": 0.4625000000000001,
+        "task_SD": 0.4090767042988393,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 177.33783783783784,
+        "FT_task_equal": 0.65,
+        "all8_success_task_equal": 0.25,
+        "all8_eligible_tasks": 20,
+        "success_by_budget": {
+          "100": 0.15625,
+          "200": 0.30624999999999997,
+          "300": 0.39999999999999997,
+          "400": 0.4250000000000001,
+          "600": 0.4625000000000001
+        },
+        "AUC_grid10": 0.3297916666666667,
+        "AUC_exact": 0.3258020833333333,
+        "pass_at_k": {
+          "1": {
+            "tasks": 20,
+            "value": 0.46249999999999997
+          },
+          "2": {
+            "tasks": 20,
+            "value": 0.5553571428571428
+          },
+          "3": {
+            "tasks": 20,
+            "value": 0.6
+          },
+          "4": {
+            "tasks": 20,
+            "value": 0.6242857142857142
+          },
+          "5": {
+            "tasks": 20,
+            "value": 0.6383928571428571
+          },
+          "6": {
+            "tasks": 20,
+            "value": 0.6464285714285714
+          },
+          "7": {
+            "tasks": 20,
+            "value": 0.6499999999999999
+          },
+          "8": {
+            "tasks": 20,
+            "value": 0.6499999999999999
+          }
+        }
+      },
+      "smelt": {
+        "tasks": 17,
+        "episodes": 136,
+        "ASR": 0.21323529411764708,
+        "task_SD": 0.1807089077565369,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 467.7586206896552,
+        "FT_task_equal": 0.7058823529411765,
+        "all8_success_task_equal": 0.0,
+        "all8_eligible_tasks": 17,
+        "success_by_budget": {
+          "100": 0.0,
+          "200": 0.0,
+          "300": 0.007352941176470588,
+          "400": 0.0661764705882353,
+          "600": 0.21323529411764708
+        },
+        "AUC_grid10": 0.0491421568627451,
+        "AUC_exact": 0.046997549019607836,
+        "pass_at_k": {
+          "1": {
+            "tasks": 17,
+            "value": 0.21323529411764708
+          },
+          "2": {
+            "tasks": 17,
+            "value": 0.3676470588235294
+          },
+          "3": {
+            "tasks": 17,
+            "value": 0.476890756302521
+          },
+          "4": {
+            "tasks": 17,
+            "value": 0.5529411764705883
+          },
+          "5": {
+            "tasks": 17,
+            "value": 0.60609243697479
+          },
+          "6": {
+            "tasks": 17,
+            "value": 0.6449579831932774
+          },
+          "7": {
+            "tasks": 17,
+            "value": 0.6764705882352942
+          },
+          "8": {
+            "tasks": 17,
+            "value": 0.7058823529411765
+          }
+        }
+      }
+    },
+    "ec0": {
+      "craft3x3": {
+        "tasks": 45,
+        "episodes": 360,
+        "ASR": 0.8111111111111114,
+        "task_SD": 0.2603712923433442,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 158.07191780821918,
+        "FT_task_equal": 0.9333333333333333,
+        "all8_success_task_equal": 0.4,
+        "all8_eligible_tasks": 45,
+        "success_by_budget": {
+          "100": 0.35000000000000003,
+          "200": 0.622222222222222,
+          "300": 0.708333333333333,
+          "400": 0.7555555555555556,
+          "600": 0.8111111111111114
+        },
+        "AUC_grid10": 0.6048611111111112,
+        "AUC_exact": 0.5974212962962963,
+        "pass_at_k": {
+          "1": {
+            "tasks": 45,
+            "value": 0.8111111111111111
+          },
+          "2": {
+            "tasks": 45,
+            "value": 0.9087301587301587
+          },
+          "3": {
+            "tasks": 45,
+            "value": 0.9269841269841269
+          },
+          "4": {
+            "tasks": 45,
+            "value": 0.9314285714285713
+          },
+          "5": {
+            "tasks": 45,
+            "value": 0.9329365079365078
+          },
+          "6": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          },
+          "7": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          },
+          "8": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          }
+        }
+      },
+      "craft2x2": {
+        "tasks": 25,
+        "episodes": 200,
+        "ASR": 0.8050000000000003,
+        "task_SD": 0.27856776554368234,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 155.70807453416148,
+        "FT_task_equal": 0.92,
+        "all8_success_task_equal": 0.48,
+        "all8_eligible_tasks": 25,
+        "success_by_budget": {
+          "100": 0.3550000000000001,
+          "200": 0.6300000000000001,
+          "300": 0.7200000000000002,
+          "400": 0.7400000000000002,
+          "600": 0.8050000000000003
+        },
+        "AUC_grid10": 0.6028333333333334,
+        "AUC_exact": 0.5960916666666666,
+        "pass_at_k": {
+          "1": {
+            "tasks": 25,
+            "value": 0.805
+          },
+          "2": {
+            "tasks": 25,
+            "value": 0.8957142857142858
+          },
+          "3": {
+            "tasks": 25,
+            "value": 0.9157142857142857
+          },
+          "4": {
+            "tasks": 25,
+            "value": 0.9194285714285715
+          },
+          "5": {
+            "tasks": 25,
+            "value": 0.92
+          },
+          "6": {
+            "tasks": 25,
+            "value": 0.92
+          },
+          "7": {
+            "tasks": 25,
+            "value": 0.92
+          },
+          "8": {
+            "tasks": 25,
+            "value": 0.92
+          }
+        }
+      },
+      "mine": {
+        "tasks": 30,
+        "episodes": 240,
+        "ASR": 0.6833333333333335,
+        "task_SD": 0.3590109871423003,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 102.20121951219512,
+        "FT_task_equal": 0.8333333333333334,
+        "all8_success_task_equal": 0.36666666666666664,
+        "all8_eligible_tasks": 30,
+        "success_by_budget": {
+          "100": 0.48749999999999993,
+          "200": 0.5958333333333332,
+          "300": 0.6208333333333333,
+          "400": 0.6458333333333335,
+          "600": 0.6833333333333335
+        },
+        "AUC_grid10": 0.5730555555555555,
+        "AUC_exact": 0.5669375,
+        "pass_at_k": {
+          "1": {
+            "tasks": 30,
+            "value": 0.6833333333333336
+          },
+          "2": {
+            "tasks": 30,
+            "value": 0.7833333333333333
+          },
+          "3": {
+            "tasks": 30,
+            "value": 0.8154761904761905
+          },
+          "4": {
+            "tasks": 30,
+            "value": 0.8276190476190476
+          },
+          "5": {
+            "tasks": 30,
+            "value": 0.8321428571428571
+          },
+          "6": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "7": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "8": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          }
+        }
+      },
+      "kill": {
+        "tasks": 20,
+        "episodes": 160,
+        "ASR": 0.51875,
+        "task_SD": 0.38380292794610105,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 167.40963855421685,
+        "FT_task_equal": 0.85,
+        "all8_success_task_equal": 0.3,
+        "all8_eligible_tasks": 20,
+        "success_by_budget": {
+          "100": 0.16250000000000003,
+          "200": 0.3625000000000001,
+          "300": 0.4687500000000001,
+          "400": 0.49375,
+          "600": 0.51875
+        },
+        "AUC_grid10": 0.3785416666666667,
+        "AUC_exact": 0.37401041666666673,
+        "pass_at_k": {
+          "1": {
+            "tasks": 20,
+            "value": 0.5187499999999999
+          },
+          "2": {
+            "tasks": 20,
+            "value": 0.6357142857142857
+          },
+          "3": {
+            "tasks": 20,
+            "value": 0.7053571428571429
+          },
+          "4": {
+            "tasks": 20,
+            "value": 0.7507142857142856
+          },
+          "5": {
+            "tasks": 20,
+            "value": 0.7830357142857143
+          },
+          "6": {
+            "tasks": 20,
+            "value": 0.8089285714285713
+          },
+          "7": {
+            "tasks": 20,
+            "value": 0.8312499999999999
+          },
+          "8": {
+            "tasks": 20,
+            "value": 0.85
+          }
+        }
+      },
+      "smelt": {
+        "tasks": 17,
+        "episodes": 136,
+        "ASR": 0.6985294117647058,
+        "task_SD": 0.15493608460077557,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 395.2421052631579,
+        "FT_task_equal": 1.0,
+        "all8_success_task_equal": 0.058823529411764705,
+        "all8_eligible_tasks": 17,
+        "success_by_budget": {
+          "100": 0.0,
+          "200": 0.0,
+          "300": 0.08088235294117647,
+          "400": 0.3823529411764705,
+          "600": 0.6985294117647058
+        },
+        "AUC_grid10": 0.24497549019607848,
+        "AUC_exact": 0.23838235294117643,
+        "pass_at_k": {
+          "1": {
+            "tasks": 17,
+            "value": 0.6985294117647058
+          },
+          "2": {
+            "tasks": 17,
+            "value": 0.911764705882353
+          },
+          "3": {
+            "tasks": 17,
+            "value": 0.9779411764705884
+          },
+          "4": {
+            "tasks": 17,
+            "value": 0.996638655462185
+          },
+          "5": {
+            "tasks": 17,
+            "value": 1.0
+          },
+          "6": {
+            "tasks": 17,
+            "value": 1.0
+          },
+          "7": {
+            "tasks": 17,
+            "value": 1.0
+          },
+          "8": {
+            "tasks": 17,
+            "value": 1.0
+          }
+        }
+      }
+    },
+    "e4L": {
+      "craft3x3": {
+        "tasks": 45,
+        "episodes": 360,
+        "ASR": 0.7777777777777781,
+        "task_SD": 0.3060601893519848,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 163.025,
+        "FT_task_equal": 0.9111111111111111,
+        "all8_success_task_equal": 0.4222222222222222,
+        "all8_eligible_tasks": 45,
+        "success_by_budget": {
+          "100": 0.27222222222222214,
+          "200": 0.5833333333333334,
+          "300": 0.6694444444444443,
+          "400": 0.7333333333333334,
+          "600": 0.7777777777777781
+        },
+        "AUC_grid10": 0.5735185185185186,
+        "AUC_exact": 0.5664490740740742,
+        "pass_at_k": {
+          "1": {
+            "tasks": 45,
+            "value": 0.7777777777777778
+          },
+          "2": {
+            "tasks": 45,
+            "value": 0.8682539682539682
+          },
+          "3": {
+            "tasks": 45,
+            "value": 0.891269841269841
+          },
+          "4": {
+            "tasks": 45,
+            "value": 0.900952380952381
+          },
+          "5": {
+            "tasks": 45,
+            "value": 0.9063492063492062
+          },
+          "6": {
+            "tasks": 45,
+            "value": 0.9095238095238094
+          },
+          "7": {
+            "tasks": 45,
+            "value": 0.911111111111111
+          },
+          "8": {
+            "tasks": 45,
+            "value": 0.911111111111111
+          }
+        }
+      },
+      "craft2x2": {
+        "tasks": 25,
+        "episodes": 200,
+        "ASR": 0.7200000000000001,
+        "task_SD": 0.31080540535840107,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 174.18055555555554,
+        "FT_task_equal": 0.92,
+        "all8_success_task_equal": 0.28,
+        "all8_eligible_tasks": 25,
+        "success_by_budget": {
+          "100": 0.215,
+          "200": 0.5300000000000001,
+          "300": 0.6100000000000001,
+          "400": 0.6700000000000002,
+          "600": 0.7200000000000001
+        },
+        "AUC_grid10": 0.5172500000000002,
+        "AUC_exact": 0.5109833333333333,
+        "pass_at_k": {
+          "1": {
+            "tasks": 25,
+            "value": 0.72
+          },
+          "2": {
+            "tasks": 25,
+            "value": 0.84
+          },
+          "3": {
+            "tasks": 25,
+            "value": 0.8785714285714284
+          },
+          "4": {
+            "tasks": 25,
+            "value": 0.898857142857143
+          },
+          "5": {
+            "tasks": 25,
+            "value": 0.9107142857142857
+          },
+          "6": {
+            "tasks": 25,
+            "value": 0.9171428571428571
+          },
+          "7": {
+            "tasks": 25,
+            "value": 0.92
+          },
+          "8": {
+            "tasks": 25,
+            "value": 0.92
+          }
+        }
+      },
+      "mine": {
+        "tasks": 30,
+        "episodes": 240,
+        "ASR": 0.675,
+        "task_SD": 0.3559026084010437,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 94.48148148148148,
+        "FT_task_equal": 0.8333333333333334,
+        "all8_success_task_equal": 0.36666666666666664,
+        "all8_eligible_tasks": 30,
+        "success_by_budget": {
+          "100": 0.4875,
+          "200": 0.5833333333333334,
+          "300": 0.6333333333333333,
+          "400": 0.6541666666666667,
+          "600": 0.675
+        },
+        "AUC_grid10": 0.5751388888888886,
+        "AUC_exact": 0.5687083333333331,
+        "pass_at_k": {
+          "1": {
+            "tasks": 30,
+            "value": 0.6750000000000002
+          },
+          "2": {
+            "tasks": 30,
+            "value": 0.780952380952381
+          },
+          "3": {
+            "tasks": 30,
+            "value": 0.8160714285714286
+          },
+          "4": {
+            "tasks": 30,
+            "value": 0.8280952380952381
+          },
+          "5": {
+            "tasks": 30,
+            "value": 0.8321428571428572
+          },
+          "6": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "7": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "8": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          }
+        }
+      },
+      "kill": {
+        "tasks": 20,
+        "episodes": 160,
+        "ASR": 0.44375,
+        "task_SD": 0.3981892609049119,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 195.08450704225353,
+        "FT_task_equal": 0.7,
+        "all8_success_task_equal": 0.2,
+        "all8_eligible_tasks": 20,
+        "success_by_budget": {
+          "100": 0.10625000000000001,
+          "200": 0.275,
+          "300": 0.36250000000000004,
+          "400": 0.4,
+          "600": 0.44375
+        },
+        "AUC_grid10": 0.3036458333333335,
+        "AUC_exact": 0.29946875,
+        "pass_at_k": {
+          "1": {
+            "tasks": 20,
+            "value": 0.44374999999999987
+          },
+          "2": {
+            "tasks": 20,
+            "value": 0.544642857142857
+          },
+          "3": {
+            "tasks": 20,
+            "value": 0.5973214285714286
+          },
+          "4": {
+            "tasks": 20,
+            "value": 0.6314285714285715
+          },
+          "5": {
+            "tasks": 20,
+            "value": 0.6553571428571429
+          },
+          "6": {
+            "tasks": 20,
+            "value": 0.6732142857142857
+          },
+          "7": {
+            "tasks": 20,
+            "value": 0.6874999999999999
+          },
+          "8": {
+            "tasks": 20,
+            "value": 0.7
+          }
+        }
+      },
+      "smelt": {
+        "tasks": 17,
+        "episodes": 136,
+        "ASR": 0.16176470588235295,
+        "task_SD": 0.15318137247058572,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 485.59090909090907,
+        "FT_task_equal": 0.7647058823529411,
+        "all8_success_task_equal": 0.0,
+        "all8_eligible_tasks": 17,
+        "success_by_budget": {
+          "100": 0.0,
+          "200": 0.0,
+          "300": 0.0,
+          "400": 0.014705882352941176,
+          "600": 0.16176470588235295
+        },
+        "AUC_grid10": 0.03235294117647059,
+        "AUC_exact": 0.030845588235294118,
+        "pass_at_k": {
+          "1": {
+            "tasks": 17,
+            "value": 0.16176470588235295
+          },
+          "2": {
+            "tasks": 17,
+            "value": 0.28991596638655465
+          },
+          "3": {
+            "tasks": 17,
+            "value": 0.39600840336134446
+          },
+          "4": {
+            "tasks": 17,
+            "value": 0.4873949579831933
+          },
+          "5": {
+            "tasks": 17,
+            "value": 0.5682773109243696
+          },
+          "6": {
+            "tasks": 17,
+            "value": 0.6407563025210083
+          },
+          "7": {
+            "tasks": 17,
+            "value": 0.7058823529411765
+          },
+          "8": {
+            "tasks": 17,
+            "value": 0.7647058823529412
+          }
+        }
+      }
+    },
+    "ecL": {
+      "craft3x3": {
+        "tasks": 45,
+        "episodes": 360,
+        "ASR": 0.8333333333333337,
+        "task_SD": 0.2527625148017183,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 161.00666666666666,
+        "FT_task_equal": 0.9333333333333333,
+        "all8_success_task_equal": 0.4444444444444444,
+        "all8_eligible_tasks": 45,
+        "success_by_budget": {
+          "100": 0.3499999999999999,
+          "200": 0.6111111111111109,
+          "300": 0.7194444444444442,
+          "400": 0.7749999999999999,
+          "600": 0.8333333333333337
+        },
+        "AUC_grid10": 0.6176851851851854,
+        "AUC_exact": 0.609712962962963,
+        "pass_at_k": {
+          "1": {
+            "tasks": 45,
+            "value": 0.8333333333333334
+          },
+          "2": {
+            "tasks": 45,
+            "value": 0.919047619047619
+          },
+          "3": {
+            "tasks": 45,
+            "value": 0.9317460317460317
+          },
+          "4": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          },
+          "5": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          },
+          "6": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          },
+          "7": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          },
+          "8": {
+            "tasks": 45,
+            "value": 0.9333333333333332
+          }
+        }
+      },
+      "craft2x2": {
+        "tasks": 25,
+        "episodes": 200,
+        "ASR": 0.8450000000000003,
+        "task_SD": 0.287836759292485,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 143.84615384615384,
+        "FT_task_equal": 0.92,
+        "all8_success_task_equal": 0.6,
+        "all8_eligible_tasks": 25,
+        "success_by_budget": {
+          "100": 0.39500000000000013,
+          "200": 0.6750000000000003,
+          "300": 0.7800000000000002,
+          "400": 0.8200000000000003,
+          "600": 0.8450000000000003
+        },
+        "AUC_grid10": 0.6502500000000004,
+        "AUC_exact": 0.6424166666666666,
+        "pass_at_k": {
+          "1": {
+            "tasks": 25,
+            "value": 0.8450000000000001
+          },
+          "2": {
+            "tasks": 25,
+            "value": 0.8999999999999999
+          },
+          "3": {
+            "tasks": 25,
+            "value": 0.912142857142857
+          },
+          "4": {
+            "tasks": 25,
+            "value": 0.9171428571428571
+          },
+          "5": {
+            "tasks": 25,
+            "value": 0.9192857142857143
+          },
+          "6": {
+            "tasks": 25,
+            "value": 0.92
+          },
+          "7": {
+            "tasks": 25,
+            "value": 0.92
+          },
+          "8": {
+            "tasks": 25,
+            "value": 0.92
+          }
+        }
+      },
+      "mine": {
+        "tasks": 30,
+        "episodes": 240,
+        "ASR": 0.6750000000000002,
+        "task_SD": 0.3485087277721081,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 101.91975308641975,
+        "FT_task_equal": 0.8333333333333334,
+        "all8_success_task_equal": 0.3333333333333333,
+        "all8_eligible_tasks": 30,
+        "success_by_budget": {
+          "100": 0.47500000000000003,
+          "200": 0.5791666666666668,
+          "300": 0.625,
+          "400": 0.65,
+          "600": 0.6750000000000002
+        },
+        "AUC_grid10": 0.5669444444444446,
+        "AUC_exact": 0.5603402777777777,
+        "pass_at_k": {
+          "1": {
+            "tasks": 30,
+            "value": 0.6750000000000003
+          },
+          "2": {
+            "tasks": 30,
+            "value": 0.786904761904762
+          },
+          "3": {
+            "tasks": 30,
+            "value": 0.8208333333333333
+          },
+          "4": {
+            "tasks": 30,
+            "value": 0.8309523809523809
+          },
+          "5": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "6": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "7": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          },
+          "8": {
+            "tasks": 30,
+            "value": 0.8333333333333334
+          }
+        }
+      },
+      "kill": {
+        "tasks": 20,
+        "episodes": 160,
+        "ASR": 0.5375,
+        "task_SD": 0.38547859862773187,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 170.36046511627907,
+        "FT_task_equal": 0.9,
+        "all8_success_task_equal": 0.25,
+        "all8_eligible_tasks": 20,
+        "success_by_budget": {
+          "100": 0.18125000000000002,
+          "200": 0.36875,
+          "300": 0.4625,
+          "400": 0.5125,
+          "600": 0.5375
+        },
+        "AUC_grid10": 0.38968750000000024,
+        "AUC_exact": 0.38488541666666676,
+        "pass_at_k": {
+          "1": {
+            "tasks": 20,
+            "value": 0.5374999999999999
+          },
+          "2": {
+            "tasks": 20,
+            "value": 0.6517857142857143
+          },
+          "3": {
+            "tasks": 20,
+            "value": 0.7223214285714286
+          },
+          "4": {
+            "tasks": 20,
+            "value": 0.7778571428571427
+          },
+          "5": {
+            "tasks": 20,
+            "value": 0.8214285714285714
+          },
+          "6": {
+            "tasks": 20,
+            "value": 0.8553571428571429
+          },
+          "7": {
+            "tasks": 20,
+            "value": 0.88125
+          },
+          "8": {
+            "tasks": 20,
+            "value": 0.9
+          }
+        }
+      },
+      "smelt": {
+        "tasks": 17,
+        "episodes": 136,
+        "ASR": 0.7205882352941176,
+        "task_SD": 0.1894720400988989,
+        "weighting": "benchmark family shares; equal tasks within each family",
+        "Steps_success_pooled": 369.2857142857143,
+        "FT_task_equal": 1.0,
+        "all8_success_task_equal": 0.058823529411764705,
+        "all8_eligible_tasks": 17,
+        "success_by_budget": {
+          "100": 0.0,
+          "200": 0.0,
+          "300": 0.1323529411764706,
+          "400": 0.48529411764705876,
+          "600": 0.7205882352941176
+        },
+        "AUC_grid10": 0.2835784313725489,
+        "AUC_exact": 0.2770833333333333,
+        "pass_at_k": {
+          "1": {
+            "tasks": 17,
+            "value": 0.7205882352941176
+          },
+          "2": {
+            "tasks": 17,
+            "value": 0.9096638655462185
+          },
+          "3": {
+            "tasks": 17,
+            "value": 0.9663865546218489
+          },
+          "4": {
+            "tasks": 17,
+            "value": 0.989075630252101
+          },
+          "5": {
+            "tasks": 17,
+            "value": 0.9978991596638657
+          },
+          "6": {
+            "tasks": 17,
+            "value": 1.0
+          },
+          "7": {
+            "tasks": 17,
+            "value": 1.0
+          },
+          "8": {
+            "tasks": 17,
+            "value": 1.0
+          }
+        }
+      }
+    }
+  },
+  "gain_contrast": {
+    "definition": "(ecL-ec0)-(e4L-e4)",
+    "metrics": {
+      "ASR": {
+        "delta_pp": 1.0251568463642768,
+        "ci95_pp": [
+          -2.6698356645289696,
+          4.8098670133257935
+        ]
+      },
+      "AUC_exact": {
+        "delta_pp": -0.002587756837628084,
+        "ci95_pp": [
+          -2.8035717787114853,
+          2.8701669579808042
+        ]
+      }
+    }
+  },
+  "bootstrap": "95% paired task-cluster bootstrap, stratified by benchmark family, 10000 resamples, seed 0; conditional on fixed training runs",
+  "costs": {
+    "ecL_GPU_hours": 353.3466533498472,
+    "ecL_new_GPU_hours": 146.1478533498472,
+    "e4L_GPU_hours": 296.299723,
+    "ecL_relative_extra_pct": 19.253116328376475,
+    "includes": "RL/SFT/diagnostic startup and saving; development/All evaluation excluded"
+  },
+  "diagnostic64": [
+    {
+      "update": 150,
+      "before": 45,
+      "after": 47,
+      "total": 64
+    },
+    {
+      "update": 175,
+      "before": 46,
+      "after": 50,
+      "total": 64
+    },
+    {
+      "update": 200,
+      "before": 46,
+      "after": 49,
+      "total": 64
+    },
+    {
+      "update": 225,
+      "before": 50,
+      "after": 48,
+      "total": 64
+    },
+    {
+      "update": 250,
+      "before": 48,
+      "after": 48,
+      "total": 64
+    }
+  ],
+  "final_entropy": 0.3191409707069397,
+  "last5_entropy": 0.3518233060836792,
+  "eor": {
+    "started": false,
+    "plan": {
+      "stage": null,
+      "updates": 150,
+      "offset": 0,
+      "initial_validation": true,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+      "reference_episodes": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/episodes.jsonl"
+      ],
+      "reset_after_updates": [
+        25,
+        50,
+        75,
+        100,
+        125
+      ],
+      "train_pool": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json"
+    },
+    "position": "after ecL complete development and All"
+  },
+  "queue_stopped": false,
+  "all_started": false,
+  "interpretation": [
+    "Unseen development is complete; trained development and All are pending.",
+    "The ecL versus ec0 ASR interval crosses zero. No significant extra gain is established.",
+    "The ecL versus e4L ASR interval excludes zero; comparison has equal RL updates, different compute costs.",
+    "Extension-gain contrast interval crosses zero; cannot conclude EC keeps improving while RL has stopped."
+  ]
+}

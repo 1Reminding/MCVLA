@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:iron_ingot",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 51.0,
+ "loop_sec": 68.4,
+ "model_calls": 150,
+ "model_sec": 29.0
+}

@@ -1,0 +1,35 @@
+{
+  "collection_tasks": 506,
+  "collection_episodes_per_task": 8,
+  "collection_total": 4048,
+  "collection_seed_base": 80000001,
+  "collection_chunks": 64,
+  "sft_base": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/hf/step_150",
+  "sft_seed": 0,
+  "optional_second_seed": 1,
+  "learning_rate": 3e-06,
+  "epochs": 1,
+  "effective_batch": 64,
+  "max_len_A": 1536,
+  "max_len_B": 2560,
+  "history_actions": 8,
+  "history_offsets": [
+    32,
+    8,
+    2
+  ],
+  "history_image_size": [
+    320,
+    180
+  ],
+  "current_image_size": [
+    640,
+    360
+  ],
+  "eval_raw_per_model": 2392,
+  "eval_unseen": 1096,
+  "eval_trained": 1104,
+  "c0gb_steps": 150,
+  "c0gb_train_seq": 1,
+  "c2v": false
+}

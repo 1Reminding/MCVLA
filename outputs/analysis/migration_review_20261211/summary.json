@@ -1,0 +1,29 @@
+{
+  "observed_utc": "2026-12-12T02:50:39.607780+00:00",
+  "root": "/mnt/chenhanting/liyang/xingqinghua/MCVLA",
+  "logical_root": "/mnt/liyang/xingqinghua/MCVLA",
+  "git_head": "520434ec8b3dc465fdbe8f00dd1320b1bdd2eb0b",
+  "queue_phase": "train_eor",
+  "core_bytes": 116193208086,
+  "history_bytes": 116192849399,
+  "model_count": 50,
+  "model_bytes": 829953537809,
+  "training_state_count": 84,
+  "training_state_bytes": 4147342305720,
+  "state_bytes_by_disposition": {
+    "candidate_only_after_backup_and_no_resume_needed": 3500358883110,
+    "retain_local_resume_insurance": 99535923261,
+    "preserve_dependency_mapping_not_duplicate_bytes": 0,
+    "protect_active_queue": 547447499349
+  },
+  "workspace_candidate_files": 16935,
+  "workspace_candidate_bytes": 17088746525,
+  "limits": [
+    "No upload or deletion authorization",
+    "No full weight hashing or GPU load",
+    "No frame-tree traversal",
+    "No upload bandwidth or account quota measured",
+    "Workspace listing is not a secret-cleared upload allowlist"
+  ],
+  "post_inventory_artifacts": "Review document and independent audit receipts are listed in review_artifacts_sha256.json; this file listing is not a final upload allowlist."
+}

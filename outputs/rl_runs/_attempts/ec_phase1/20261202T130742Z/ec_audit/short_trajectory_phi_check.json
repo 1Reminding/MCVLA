@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "trajectory_lengths_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    151
+  ],
+  "diagnostic_only": true,
+  "fix": "Clip event alignment lag to available observations; preserve longer-trajectory values"
+}

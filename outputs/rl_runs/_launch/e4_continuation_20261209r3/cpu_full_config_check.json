@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "exact_settings": {
+    "algorithm.adv_estimator": "grow",
+    "algorithm.max_update_rows": 4096,
+    "data.train_batch_size": 8,
+    "data.val_batch_size": 64,
+    "actor_rollout_ref.actor.optim.lr": 2e-06,
+    "actor_rollout_ref.actor.optim.warmup_style": "constant",
+    "actor_rollout_ref.actor.ppo_mini_batch_size": 256,
+    "actor_rollout_ref.actor.ppo_epochs": 1,
+    "actor_rollout_ref.actor.entropy_coeff": 0.001,
+    "actor_rollout_ref.rollout.enforce_eager": false,
+    "env.env_name": "minecraft_grow",
+    "env.max_steps": 600,
+    "env.rollout.n": 8,
+    "env.task_path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json",
+    "trainer.total_training_steps": 250,
+    "trainer.total_epochs": 250,
+    "trainer.resume_mode": "resume_path",
+    "trainer.resume_from_path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+    "trainer.val_before_train": false,
+    "trainer.test_freq": 25,
+    "trainer.save_freq": 25,
+    "trainer.max_actor_ckpt_to_keep": null
+  },
+  "rollout_seed_added": false,
+  "ray_initialized": false,
+  "environment_interactions": 0
+}

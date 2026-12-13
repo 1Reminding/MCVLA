@@ -1,0 +1,15 @@
+{
+  "name": "merge_ecLs8",
+  "command": [
+    "bash",
+    "scripts/rl/merge_ckpt.sh",
+    "ecLs8",
+    "25",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s7"
+  ],
+  "returncode": 0,
+  "wall_seconds": 60.123769708909094,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-11T01:57:22.001253+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/merge_ecLs8.log"
+}

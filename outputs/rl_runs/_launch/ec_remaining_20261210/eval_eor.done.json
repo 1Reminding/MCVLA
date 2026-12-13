@@ -1,0 +1,14 @@
+{
+  "name": "eval_eor",
+  "command": [
+    "bash",
+    "scripts/rl/eval_clean.sh",
+    "eor",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eor/hf/step_150"
+  ],
+  "returncode": 0,
+  "wall_seconds": 12498.536046427209,
+  "allocated_GPU_hours": 27.77452454761602,
+  "completed_utc": "2026-12-12T20:56:55.348603+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/eval_eor.log"
+}

@@ -1,0 +1,213 @@
+{
+  "observed_utc": "2026-12-13T18:36:01.922283+00:00",
+  "groups": {
+    "now/code_docs": {
+      "files": 261,
+      "bytes": 5571263
+    },
+    "now/results": {
+      "files": 20986,
+      "bytes": 13169940954
+    },
+    "eor/results": {
+      "files": 447,
+      "bytes": 539934946
+    },
+    "now/historical_metadata": {
+      "files": 482,
+      "bytes": 403011256
+    },
+    "now/ckpt_trackers": {
+      "files": 31,
+      "bytes": 71
+    },
+    "now/FSDP_model_unique": {
+      "files": 873,
+      "bytes": 514662575414
+    },
+    "now/FSDP_model_exported": {
+      "files": 478,
+      "bytes": 282234309219
+    },
+    "now/HF_research": {
+      "files": 763,
+      "bytes": 647362842427
+    },
+    "now/FSDP_resume": {
+      "files": 107,
+      "bytes": 149303877492
+    },
+    "now/FSDP_ecL": {
+      "files": 280,
+      "bytes": 398143636144
+    },
+    "now/HF_ecL": {
+      "files": 168,
+      "bytes": 132793956104
+    },
+    "eor/FSDP_resume": {
+      "files": 245,
+      "bytes": 348375680961
+    },
+    "eor/ckpt_trackers": {
+      "files": 1,
+      "bytes": 3
+    },
+    "eor/HF_research": {
+      "files": 16,
+      "bytes": 16598894109
+    },
+    "now/SFT_inputs": {
+      "files": 43,
+      "bytes": 3829427041
+    },
+    "now/hydra_logs": {
+      "files": 3360,
+      "bytes": 18677081
+    },
+    "eor/hydra_logs": {
+      "files": 144,
+      "bytes": 805770
+    },
+    "now/CrossAgent": {
+      "files": 18,
+      "bytes": 16598902487
+    }
+  },
+  "checkpoint_roots": {
+    "now/historical_metadata": 25,
+    "now/FSDP_model_unique": 31,
+    "now/FSDP_model_exported": 17,
+    "now/HF_research": 39,
+    "now/FSDP_resume": 3,
+    "now/FSDP_ecL": 8,
+    "now/HF_ecL": 8,
+    "eor/FSDP_resume": 7,
+    "eor/HF_research": 1
+  },
+  "errors": [],
+  "links": 11,
+  "public_base_bytes": 49796691127,
+  "large_results": [
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker0/requests.jsonl",
+      111809573
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker1/requests.jsonl",
+      115136066
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker2/requests.jsonl",
+      115983168
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker3/requests.jsonl",
+      101863897
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker4/requests.jsonl",
+      113414764
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker5/requests.jsonl",
+      116118458
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker6/requests.jsonl",
+      120220637
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/GROW/worker7/requests.jsonl",
+      117074704
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/e4/worker1/requests.jsonl",
+      107495861
+    ],
+    [
+      "MCVLA/outputs/eval/ec_phase2_all/e4/worker4/requests.jsonl",
+      101508823
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/c0g.try1.log",
+      188005661
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/c2g.try1.log",
+      192012119
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/c2gb.try1.log",
+      188680326
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/e4.try1.log",
+      186191465
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/train_e4L.log",
+      138414691
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/e4b.try1.log",
+      184126420
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_eor.log",
+      203135953
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/restart_20261126T183606Z/eval_r2_grow_s0_rftpx_c0.log",
+      185551388
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/restart_20261126T183606Z/eval_r2_grow_s0_rftpx_c1.log",
+      183480595
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/restart_20261126T183606Z/failed_runs/eval_r2_grow_s0_rftpx_c0/train.log",
+      185551321
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/restart_20261126T183606Z/failed_runs/eval_r2_grow_s0_rftpx_c1/train.log",
+      183480528
+    ],
+    [
+      "MCVLA/outputs/rl_runs/_launch/rl5_v1.try1.log",
+      203400103
+    ],
+    [
+      "MCVLA/outputs/rl_runs/c0g/train.log",
+      188005615
+    ],
+    [
+      "MCVLA/outputs/rl_runs/c2g/train.log",
+      192012073
+    ],
+    [
+      "MCVLA/outputs/rl_runs/c2gb/train.log",
+      188680279
+    ],
+    [
+      "MCVLA/outputs/rl_runs/e4/train.log",
+      186191420
+    ],
+    [
+      "MCVLA/outputs/rl_runs/e4L/train.log",
+      138414583
+    ],
+    [
+      "MCVLA/outputs/rl_runs/e4b/train.log",
+      184126374
+    ],
+    [
+      "MCVLA/outputs/rl_runs/eor/train.log",
+      203135907
+    ],
+    [
+      "MCVLA/outputs/rl_runs/rl5_v1/train.log",
+      203400053
+    ]
+  ]
+}

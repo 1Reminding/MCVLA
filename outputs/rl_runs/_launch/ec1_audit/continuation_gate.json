@@ -1,0 +1,13 @@
+{
+  "unseen_gain_pp": 9.365468409586041,
+  "threshold_pp": 3.0,
+  "continue": true,
+  "interpretation": "Continuation gate only; matched ec1-e4b repetition still required",
+  "unseen_ci95_pp": [
+    6.4647291226432095,
+    12.356292590135464
+  ],
+  "trained_gain_pp": 9.524644945697558,
+  "paired_valid_raw_config_checks": 2392,
+  "full_analysis": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/analyze_ec1_vs_e4.log"
+}

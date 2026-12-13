@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:salmon",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 57.8,
+ "loop_sec": 109.7,
+ "model_calls": 150,
+ "model_sec": 39.4
+}

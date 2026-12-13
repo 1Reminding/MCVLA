@@ -1,0 +1,50 @@
+2026-11-19 09:44:24,968	INFO worker.py:1841 -- Started a local Ray instance.
+[36m(GrowWorker pid=2711900)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(GrowWorker pid=2711900)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(GrowWorker pid=2711900)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(GrowWorker pid=2711900)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(GrowWorker pid=2711900)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.[32m [repeated 6x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(GrowWorker pid=2711900)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.[32m [repeated 6x across cluster][0m
+[36m(GrowWorker pid=2711900)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.[32m [repeated 6x across cluster][0m
+[36m(GrowWorker pid=2711900)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.[32m [repeated 6x across cluster][0m
+[36m(GrowWorker pid=2711913)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.297c5a:[09:44:54] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so
+[36m(GrowWorker pid=2711913)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.297c5a:[09:44:55] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null
+[36m(GrowWorker pid=2711913)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.297c5a:[09:45:06] [Worker-Main-8/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=2711907)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:44:56] [Render thread/WARN]: ERROR : Couldn't load Narrator library : Unable to load library 'fliteWrapper': Can't obtain InputStream for linux-x86-64/libfliteWrapper.so[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:44:57] [Realms Notification Availability checker #1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: null[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711905)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3934a6:[09:45:08] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+[36m(GrowWorker pid=2711905)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.3934a6:java.lang.IllegalStateException: Failed to open OpenAL device
+[36m(GrowWorker pid=2711905)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3934a6:[09:45:08] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty
+[36m(GrowWorker pid=2711905)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3934a6:[09:45:14] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(GrowWorker pid=2711905)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3934a6:[09:45:14] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=2711905)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3934a6:[09:45:14] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=2711905)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3934a6:[09:45:14] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[36m(GrowWorker pid=2711905)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.3934a6:[09:45:14] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[36m(GrowWorker pid=2711907)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:07] [Worker-Main-12/ERROR]: Using missing texture, unable to load minecraft:optifine/ctm/default/empty.png : java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:09] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.314dc7:java.lang.IllegalStateException: Failed to open OpenAL device[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:09] [Render thread/WARN]: [OptiFine] Missing CTM sprite: minecraft:optifine/ctm/default/empty[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711902)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.839a1a:[09:45:27] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=2711902)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.839a1a:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png
+[36m(GrowWorker pid=2711907)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:15] [Render thread/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498][32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:15] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:15] [Render thread/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:15] [Render thread/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498][32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:15] [Render thread/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0][32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711900)[0m INFO: Starting Minecraft process with device: cpu
+[36m(GrowWorker pid=2711902)[0m <openagents.envs.callbacks.init_inventory.InitInventoryCallback object at 0x7fea340518a0>
+[36m(GrowWorker pid=2711911)[0m INFO: Starting Minecraft process with device: cpu[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711902)[0m <minestudio.simulator.callbacks.rewards.RewardsCallback object at 0x7fea34051750>
+[36m(GrowWorker pid=2711902)[0m <openagents.envs.callbacks.commands.CommandsCallback object at 0x7fea3406db40>
+[36m(GrowWorker pid=2711902)[0m <mcvla.rl.grow_env.GrowWorker._make_env.<locals>.QueryCallback object at 0x7fe43cb2e5f0>
+[36m(GrowWorker pid=2711913)[0m <openagents.envs.callbacks.summon_mobs.SummonMobsCallback object at 0x7f943dc835e0>
+mine_block:oak_log: reset md5 ['b5fba7b2', 'd266d77f'] same=False mean|diff|=0.13  after noop turns: [10.16, 10.09, 7.73]
+kill_entity:sheep: reset md5 ['4d120fb0', '3b5f3ae0'] same=False mean|diff|=0.00  after noop turns: [17.02, 17.04, 16.04]
+craft_item:crafting_table: reset md5 ['1a6e9296', '2a6f3040'] same=False mean|diff|=0.21  after noop turns: [0.24, 0.23, 0.25]
+[36m(GrowWorker pid=2711907)[0m WARNING:minestudio.simulator.minerl.env.malmo.instance.314dc7:[09:45:29] [Render thread/WARN]: Failed to load texture: minecraft:optifine/ctm/default/empty.png[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.314dc7:java.io.FileNotFoundException: minecraft:optifine/ctm/default/empty.png[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711911)[0m <openagents.envs.callbacks.init_inventory.InitInventoryCallback object at 0x7f88a01697e0>[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711911)[0m <minestudio.simulator.callbacks.rewards.RewardsCallback object at 0x7f88a0169690>[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711911)[0m <openagents.envs.callbacks.commands.CommandsCallback object at 0x7f88a018a080>[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711905)[0m <mcvla.rl.grow_env.GrowWorker._make_env.<locals>.QueryCallback object at 0x7f37a424a5f0>[32m [repeated 5x across cluster][0m
+[36m(GrowWorker pid=2711907)[0m <openagents.envs.callbacks.summon_mobs.SummonMobsCallback object at 0x7f239f677580>

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "steps_per_arm": {
+    "e4": 150,
+    "ec0": 150
+  },
+  "identical_duplicate_lines": 0,
+  "json": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics/training_diagnostics.json",
+  "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics/training_steps.csv",
+  "plots": {
+    "status": "created",
+    "files": [
+      "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics/entropy.png",
+      "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics/train_success.png"
+    ]
+  }
+}

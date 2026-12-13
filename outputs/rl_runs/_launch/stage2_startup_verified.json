@@ -1,0 +1,59 @@
+{
+  "verified_utc": "2026-11-27T05:07:49.653588+00:00",
+  "pids": {
+    "stage2.pid": 1838402,
+    "stage2_monitor.pid": 1842190
+  },
+  "c2g": {
+    "state": "started",
+    "checkpoint_step": 1,
+    "latest_training_rollout": {
+      "episodes": 64,
+      "success_rate": 0.5625,
+      "hinted_episodes": 12,
+      "complete_groups": 8,
+      "all_failed_groups": 1,
+      "all_successful_groups": 0
+    },
+    "metrics": {
+      "step": 1.0,
+      "val/success_rate": 0.594,
+      "episode/success_rate": 0.562,
+      "actor/entropy_loss": 0.589,
+      "actor/grad_norm": 1.998,
+      "timing_s/step": 528.97,
+      "mc/hint_rows": 1632.0,
+      "mc/rows": 6144.0,
+      "mc/delta_mean": 0.104,
+      "mc/delta_std": 0.458,
+      "mc/w_max": 3.819
+    },
+    "validations": [
+      {
+        "step": 0,
+        "success_rate": 0.594
+      }
+    ],
+    "recent_entropies": [
+      0.589
+    ],
+    "episodes": {
+      "val": 64,
+      "train": 64,
+      "train_hinted": 12
+    },
+    "cumulative_success_rates": {
+      "train": 0.5625,
+      "val": 0.59375
+    },
+    "latest_episode_round": 0,
+    "last_metric_observed_utc": "2026-11-27T05:07:49.632166+00:00",
+    "train_log_age_seconds": 0,
+    "traceback_last_observed_utc": "2026-11-27T05:07:49.599664+00:00",
+    "alerts": []
+  },
+  "code_sha256": {
+    "scripts/bin/xvfb-run": "a627cef6211bd12cd1e0dc1e5fa1d8c0515208a1e7e50264adcb8679e6efa94a",
+    "scripts/rl/monitor_stage2.py": "fd4486c36fc2dd4e3a202c9d0a8f44ddc48c9ddd795c72d0e8ff20fb4db25a79"
+  }
+}

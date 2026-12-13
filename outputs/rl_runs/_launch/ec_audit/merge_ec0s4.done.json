@@ -1,0 +1,15 @@
+{
+  "name": "merge_ec0s4",
+  "command": [
+    "bash",
+    "scripts/rl/merge_ckpt.sh",
+    "ec0s4",
+    "25",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3"
+  ],
+  "returncode": 0,
+  "wall_seconds": 60.24127817992121,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-04T07:03:42.282319+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/merge_ec0s4.log"
+}

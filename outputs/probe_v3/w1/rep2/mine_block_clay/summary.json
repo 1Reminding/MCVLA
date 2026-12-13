@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:clay",
+ "success": true,
+ "steps": 27,
+ "env_start_sec": 52.6,
+ "loop_sec": 4.0,
+ "model_calls": 7,
+ "model_sec": 1.5
+}

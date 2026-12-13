@@ -1,0 +1,218 @@
+[
+ {
+  "task": "craft_item:stone_pressure_plate",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.8,
+  "loop_sec": 84.7,
+  "model_calls": 150,
+  "model_sec": 38.0
+ },
+ {
+  "task": "craft_item:stone_pressure_plate",
+  "success": true,
+  "steps": 473,
+  "env_start_sec": 53.1,
+  "loop_sec": 57.4,
+  "model_calls": 119,
+  "model_sec": 24.1
+ },
+ {
+  "task": "craft_item:stone_pressure_plate",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 64.0,
+  "loop_sec": 84.5,
+  "model_calls": 150,
+  "model_sec": 37.4
+ },
+ {
+  "task": "craft_item:stone_pressure_plate",
+  "success": true,
+  "steps": 530,
+  "env_start_sec": 58.2,
+  "loop_sec": 64.8,
+  "model_calls": 133,
+  "model_sec": 25.9
+ },
+ {
+  "task": "craft_item:pink_glazed_terracotta",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.2,
+  "loop_sec": 75.2,
+  "model_calls": 150,
+  "model_sec": 30.6
+ },
+ {
+  "task": "craft_item:pink_glazed_terracotta",
+  "success": true,
+  "steps": 379,
+  "env_start_sec": 62.1,
+  "loop_sec": 48.0,
+  "model_calls": 95,
+  "model_sec": 17.6
+ },
+ {
+  "task": "craft_item:pink_glazed_terracotta",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 60.9,
+  "loop_sec": 78.4,
+  "model_calls": 150,
+  "model_sec": 29.7
+ },
+ {
+  "task": "craft_item:pink_glazed_terracotta",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 62.7,
+  "loop_sec": 83.9,
+  "model_calls": 150,
+  "model_sec": 33.1
+ },
+ {
+  "task": "craft_item:polished_granite_slab",
+  "success": true,
+  "steps": 278,
+  "env_start_sec": 62.4,
+  "loop_sec": 36.4,
+  "model_calls": 70,
+  "model_sec": 15.1
+ },
+ {
+  "task": "craft_item:polished_granite_slab",
+  "success": true,
+  "steps": 69,
+  "env_start_sec": 60.7,
+  "loop_sec": 8.7,
+  "model_calls": 18,
+  "model_sec": 3.6
+ },
+ {
+  "task": "craft_item:polished_granite_slab",
+  "success": true,
+  "steps": 78,
+  "env_start_sec": 60.0,
+  "loop_sec": 11.4,
+  "model_calls": 20,
+  "model_sec": 5.5
+ },
+ {
+  "task": "craft_item:polished_granite_slab",
+  "success": true,
+  "steps": 121,
+  "env_start_sec": 61.3,
+  "loop_sec": 14.6,
+  "model_calls": 31,
+  "model_sec": 6.1
+ },
+ {
+  "task": "craft_item:smooth_quartz",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.4,
+  "loop_sec": 81.6,
+  "model_calls": 150,
+  "model_sec": 36.9
+ },
+ {
+  "task": "craft_item:smooth_quartz",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.4,
+  "loop_sec": 79.8,
+  "model_calls": 150,
+  "model_sec": 34.4
+ },
+ {
+  "task": "craft_item:smooth_quartz",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.7,
+  "loop_sec": 81.1,
+  "model_calls": 150,
+  "model_sec": 33.9
+ },
+ {
+  "task": "craft_item:smooth_quartz",
+  "success": true,
+  "steps": 397,
+  "env_start_sec": 58.6,
+  "loop_sec": 49.2,
+  "model_calls": 100,
+  "model_sec": 17.9
+ },
+ {
+  "task": "craft_item:brown_stained_glass",
+  "success": true,
+  "steps": 129,
+  "env_start_sec": 62.4,
+  "loop_sec": 14.9,
+  "model_calls": 33,
+  "model_sec": 6.3
+ },
+ {
+  "task": "craft_item:brown_stained_glass",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 60.5,
+  "loop_sec": 77.1,
+  "model_calls": 150,
+  "model_sec": 30.7
+ },
+ {
+  "task": "craft_item:brown_stained_glass",
+  "success": true,
+  "steps": 379,
+  "env_start_sec": 55.2,
+  "loop_sec": 43.4,
+  "model_calls": 95,
+  "model_sec": 18.1
+ },
+ {
+  "task": "craft_item:brown_stained_glass",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 59.5,
+  "loop_sec": 71.8,
+  "model_calls": 150,
+  "model_sec": 29.9
+ },
+ {
+  "task": "mine_block:spruce_stairs",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 51.8,
+  "loop_sec": 84.7,
+  "model_calls": 150,
+  "model_sec": 35.8
+ },
+ {
+  "task": "mine_block:spruce_stairs",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 53.4,
+  "loop_sec": 81.5,
+  "model_calls": 150,
+  "model_sec": 34.7
+ },
+ {
+  "task": "mine_block:spruce_stairs",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 48.5,
+  "loop_sec": 91.0,
+  "model_calls": 150,
+  "model_sec": 35.6
+ },
+ {
+  "task": "mine_block:spruce_stairs",
+  "success": true,
+  "steps": 156,
+  "env_start_sec": 47.1,
+  "loop_sec": 20.6,
+  "model_calls": 39,
+  "model_sec": 9.4
+ }
+]

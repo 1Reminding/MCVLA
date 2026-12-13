@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:mossy_stone_bricks_stairs",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 63.6,
+ "loop_sec": 99.1,
+ "model_calls": 150,
+ "model_sec": 43.3
+}

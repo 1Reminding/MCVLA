@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:pink_glazed_terracotta",
+ "success": true,
+ "steps": 379,
+ "env_start_sec": 62.1,
+ "loop_sec": 48.0,
+ "model_calls": 95,
+ "model_sec": 17.6
+}

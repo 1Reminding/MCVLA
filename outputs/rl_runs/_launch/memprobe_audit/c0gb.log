@@ -1,0 +1,2 @@
+2026-12-01 17:12:10 stage2 start
+2026-12-01 17:12:10 [c0gb] train arm=base base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=configs/clean_sched_prior_grow.json train_seq=1

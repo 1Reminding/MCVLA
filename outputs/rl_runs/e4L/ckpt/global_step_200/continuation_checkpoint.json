@@ -1,0 +1,8 @@
+{
+  "global_step": 200,
+  "next_round": 200,
+  "source_step": 150,
+  "optimizer_reset": false,
+  "inherited_exclusion_ledger": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/e4_infra_groups.jsonl",
+  "utc": "2026-12-09T20:33:58.129510+00:00"
+}

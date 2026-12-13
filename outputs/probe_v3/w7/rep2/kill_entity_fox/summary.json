@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:fox",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 66.7,
+ "loop_sec": 90.9,
+ "model_calls": 150,
+ "model_sec": 42.2
+}

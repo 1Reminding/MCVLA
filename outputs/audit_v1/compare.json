@@ -1,0 +1,56 @@
+[
+ {
+  "judge": "judge_qwen.jsonl",
+  "n": 114,
+  "unanswered": 0,
+  "agree_3class": 0.447,
+  "kappa_3class": 0.15,
+  "agree_progress_vs_not": 0.588,
+  "kappa_progress_vs_not": 0.209,
+  "confusion(ours->judge)": {
+   "NO_CHANGE->NO_CHANGE": 22,
+   "NO_CHANGE->PROGRESS": 15,
+   "NO_CHANGE->REGRESS": 3,
+   "PROGRESS->NO_CHANGE": 11,
+   "PROGRESS->PROGRESS": 29,
+   "REGRESS->NO_CHANGE": 13,
+   "REGRESS->PROGRESS": 21
+  },
+  "by_family_agree": {
+   "mine": "11/30",
+   "kill": "16/24",
+   "craft": "12/30",
+   "smelt": "12/30"
+  }
+ },
+ {
+  "judge": "judge_self.jsonl",
+  "n": 20,
+  "unanswered": 94,
+  "agree_3class": 0.75,
+  "kappa_3class": 0.615,
+  "agree_progress_vs_not": 0.85,
+  "kappa_progress_vs_not": 0.667,
+  "confusion(ours->judge)": {
+   "NO_CHANGE->NO_CHANGE": 7,
+   "NO_CHANGE->REGRESS": 1,
+   "PROGRESS->NO_CHANGE": 2,
+   "PROGRESS->PROGRESS": 5,
+   "PROGRESS->REGRESS": 1,
+   "REGRESS->NO_CHANGE": 1,
+   "REGRESS->REGRESS": 3
+  },
+  "by_family_agree": {
+   "mine": "1/2",
+   "kill": "7/9",
+   "craft": "6/7",
+   "smelt": "1/2"
+  }
+ },
+ {
+  "inter_judge": "judge_qwen.jsonl vs judge_self.jsonl",
+  "n": 20,
+  "agree_3class": 0.45,
+  "kappa_3class": 0.154
+ }
+]

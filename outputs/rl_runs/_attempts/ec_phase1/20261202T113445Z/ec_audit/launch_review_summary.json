@@ -1,0 +1,52 @@
+{
+  "event": "EC_phase1_launch_review",
+  "utc": "2026-12-02T10:01:46.107800+00:00",
+  "pipeline_pid": 2935835,
+  "engineering_runs": {
+    "RL_episodes": 48,
+    "RL_checkpoints": 2,
+    "SFT_runs": 2,
+    "SFT_data_rows": [
+      64,
+      128
+    ],
+    "formal_reuse": false
+  },
+  "checks": {
+    "numeric_trajectory_aggregation": true,
+    "all9600task_seed_slots": true,
+    "full119303token_lengths_max514": true,
+    "real20sample_prompt_match": true,
+    "SFT_weight_update_then_RL_reload": true,
+    "fixed_callback_rng_160pairs": true,
+    "strict_frame_action_alignment": true
+  },
+  "scale": {
+    "train_episodes_per_arm": 9600,
+    "diagnostic_val_per_arm": 448,
+    "final_raw_eval_per_arm": 2392,
+    "scored_final_eval_per_arm": 2200,
+    "EC_segments": 6,
+    "SFT_task_cap": 600
+  },
+  "research_interpretation": [
+    "First comparison estimates EC recipe including optimizer reset; isolated consolidation mechanism not proven.",
+    "SFT total cost measured; historical volume estimate819633 rows, not10percent guarantee.",
+    "c0g historical reference differs in initialization protocol.",
+    "No guarantee of8pp improvement or inference that history has zero information."
+  ],
+  "baseline_preparation": {
+    "locked_All_config_records": 798,
+    "unique_names": 788,
+    "episodes_per_model": 2394,
+    "four_baseline_plan_total": 9576,
+    "runtime_ready": false,
+    "pending": [
+      "Original Jarvis isolation/assets",
+      "Actual sampling-seed binding",
+      "Shared new initialization protocol in all adapters",
+      "5tasks x2episode x4model GPU smoke"
+    ]
+  },
+  "disk_free_GiB": 17462.1
+}

@@ -1,0 +1,71 @@
+{
+  "status": "reviewed_plan_not_uploaded_not_deletion_authorization",
+  "core_models": [
+    "outputs/sft/e4bF",
+    "outputs/sft/ec0_s6",
+    "outputs/sft/ec1_s6",
+    "outputs/rl_runs/e4/hf/step_150",
+    "outputs/rl_runs/e4L/hf/step_172",
+    "outputs/rl_runs/e4L/hf/step_250",
+    "outputs/rl_runs/e4b/hf/step_150"
+  ],
+  "recommended_history_models": [
+    "outputs/sft/memprobe_a",
+    "outputs/sft/memprobe_b",
+    "outputs/sft/rftc",
+    "outputs/sft/v1c",
+    "outputs/rl_runs/c0g/hf/step_150",
+    "outputs/rl_runs/c2g/hf/step_150",
+    "outputs/rl_runs/c2gb/hf/step_150"
+  ],
+  "first_batch_support": [
+    "outputs/rl_runs/c0g/hf/step_150",
+    "outputs/sft/memprobe_a"
+  ],
+  "required_frames_for_main_SFT_reproduction": [
+    "outputs/rl_runs/ec0_frames",
+    "outputs/rl_runs/ec1_frames",
+    "outputs/rl_runs/e4b_frames"
+  ],
+  "history_frames": [
+    "outputs/rl_runs/memprobe_frames",
+    "outputs/rl_runs/rft1_frames",
+    "outputs/rl_runs/rftpx_frames"
+  ],
+  "defer_and_protect_patterns": [
+    "outputs/rl_runs/ecLs*",
+    "outputs/rl_runs/ecLv*",
+    "outputs/rl_runs/ecL_frames",
+    "outputs/rl_runs/eor/**",
+    "outputs/sft/ecL*",
+    "outputs/rl_runs/_launch/ec_remaining_20261210/**"
+  ],
+  "also_protect_inputs": [
+    "outputs/rl_runs/ec0_frames",
+    "outputs/sft/ec0_s6",
+    "assets/models/GROW-b7d0a0b886b8"
+  ],
+  "preserve_sft_small_metadata_even_if_weights_excluded": true,
+  "exclude_secrets_entire_directories": [
+    "API",
+    ".aws",
+    ".codex",
+    ".claude"
+  ],
+  "separate_review": [
+    ".git",
+    "chat_backups",
+    "outputs/chat_backups",
+    "results_20261124.tgz"
+  ],
+  "restore_requires": [
+    "two pinned HF downloads",
+    "tar extraction",
+    "SHA256 verification",
+    "external environment restore",
+    "symlinks and executable modes",
+    "pinned base downloads",
+    "load and small task checks"
+  ],
+  "no_payload_hash_or_GPU_validation_performed": true
+}

@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-12-12T03:23:16.100390+00:00",
+  "policy_source": "User confirmed keeping previously recommended checkpoints to avoid retraining",
+  "uploaded": false,
+  "deleted": false,
+  "files": [
+    {
+      "path": "docs/checkpoint_retention_20261211.md",
+      "bytes": 9890,
+      "sha256": "942b882a9a4e54c796f54a229609b845176eca4b4c68c01712a25266365bcb78"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/checkpoint_retention.tsv",
+      "bytes": 15206,
+      "sha256": "a1a56795f4f788a19800bea29c658a3deaeeb29d604f01354544b69912dc59d0"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/crossagent_local_asset.json",
+      "bytes": 313,
+      "sha256": "80bf6256837c38dde767b265b1d5d062ea676d5bc435c55148eec95ad8a0d625"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/first_batch_checkpoint_files.tsv",
+      "bytes": 31265,
+      "sha256": "e738ed3b381c8f55d415852e716fe3b94dd34ff14a52bc28259ba79e66a44d67"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/first_batch_checkpoint_roots.txt",
+      "bytes": 505,
+      "sha256": "75970f34ef340bacc02df8400f9abeecab85072f40b9cf996fd2a313ceb36a90"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/first_batch_resume_companion_paths.txt",
+      "bytes": 158,
+      "sha256": "3c0c1836dc249b4fee435161f2517690a34980a27e571d9a938e554ac206230d"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/models.json",
+      "bytes": 189785,
+      "sha256": "3f1b3dfc5b769dd5c3e215c2b7f160518d5a7674e0cb89c103c6e97f9ac326f2"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/protected_checkpoint_roots.txt",
+      "bytes": 1854,
+      "sha256": "c81e9a5ec219c2544c1d8cdc4ff48d8f01fc8374b169dfb89e134137a84bb986"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/recheck_results.json",
+      "bytes": 8721,
+      "sha256": "8bbe361b55a67aaad344ab26f32cc4129a1eeef29ff4acee77234d8eadf48971"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/resume_state_checks.json",
+      "bytes": 691,
+      "sha256": "bcf98a511fe78af1cdbd55ed2a4947cdeb7742aef15c370cc836ccd653b35564"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/retention_policy.json",
+      "bytes": 2962,
+      "sha256": "7fd328163b5490d22205f9eff6ef64f61346e3a89971c312542cefe286fa964a"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/sft_dependencies.json",
+      "bytes": 12357,
+      "sha256": "5d3d0b0d8cbcc000718d28291955864be42a472d3ded35432c32d6b4aa6d8716"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/summary.json",
+      "bytes": 2228,
+      "sha256": "8a939a75a7ca36daeb15aee41e2a2825dd44b43a0cbb0741c91e268b21dd46a3"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/training_states.json",
+      "bytes": 618078,
+      "sha256": "b5df75eb2d011e1bdceab8b67322da0e66848793d7872996d64c76bcc3def0dd"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/unknown_weight_locations.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/analysis/checkpoint_retention_20261211/validation.json",
+      "bytes": 155,
+      "sha256": "fe4198f5a70228d4524b3e400622ab66e2d644644bbfd1e1463b6c4a7bc51885"
+    }
+  ]
+}

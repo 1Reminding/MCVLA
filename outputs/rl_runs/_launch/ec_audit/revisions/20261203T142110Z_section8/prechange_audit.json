@@ -1,0 +1,10 @@
+{
+  "changed": [
+    {
+      "path": "docs/codex_runbook_ec.md",
+      "before": "4f40699397a4975efe9fc24a0a38371fcad04fb79a1bd317f4f42dadbaf90d18",
+      "after": "ad6939548466e884e6edce421ce91340f5f6e4110f0994705e15b9f9fdac2111"
+    }
+  ],
+  "note": "Preserved before section8 implementation; e4 completed150; no EC training yet"
+}

@@ -1,0 +1,36 @@
+{
+  "stage": 1,
+  "updates": [
+    {
+      "step": 1,
+      "entropy": 0.5856662392616272,
+      "train_success_rate": 0.390625
+    },
+    {
+      "step": 2,
+      "entropy": 0.5262565612792969,
+      "train_success_rate": 0.609375
+    },
+    {
+      "step": 3,
+      "entropy": 0.5738352537155151,
+      "train_success_rate": 0.5625
+    },
+    {
+      "step": 4,
+      "entropy": 0.5990893840789795,
+      "train_success_rate": 0.59375
+    },
+    {
+      "step": 5,
+      "entropy": 0.58700031042099,
+      "train_success_rate": 0.6875
+    }
+  ],
+  "complete": true,
+  "entropy_mean": 0.5743695497512817,
+  "train_success_mean": 0.56875,
+  "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+  "utc": "2026-12-05T09:52:07.838020+00:00",
+  "disk_free_GiB": 116320.2734375
+}

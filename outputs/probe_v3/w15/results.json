@@ -1,0 +1,182 @@
+[
+ {
+  "task": "craft_item:leather",
+  "success": true,
+  "steps": 89,
+  "env_start_sec": 68.9,
+  "loop_sec": 14.8,
+  "model_calls": 23,
+  "model_sec": 8.9
+ },
+ {
+  "task": "craft_item:leather",
+  "success": true,
+  "steps": 181,
+  "env_start_sec": 58.1,
+  "loop_sec": 24.6,
+  "model_calls": 46,
+  "model_sec": 10.4
+ },
+ {
+  "task": "craft_item:leather",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.2,
+  "loop_sec": 85.0,
+  "model_calls": 150,
+  "model_sec": 41.1
+ },
+ {
+  "task": "craft_item:leather",
+  "success": true,
+  "steps": 142,
+  "env_start_sec": 57.2,
+  "loop_sec": 20.1,
+  "model_calls": 36,
+  "model_sec": 9.3
+ },
+ {
+  "task": "mine_block:stone",
+  "success": true,
+  "steps": 39,
+  "env_start_sec": 57.9,
+  "loop_sec": 5.5,
+  "model_calls": 10,
+  "model_sec": 2.8
+ },
+ {
+  "task": "mine_block:stone",
+  "success": true,
+  "steps": 75,
+  "env_start_sec": 58.5,
+  "loop_sec": 12.4,
+  "model_calls": 19,
+  "model_sec": 6.3
+ },
+ {
+  "task": "mine_block:stone",
+  "success": true,
+  "steps": 61,
+  "env_start_sec": 55.8,
+  "loop_sec": 9.9,
+  "model_calls": 16,
+  "model_sec": 4.7
+ },
+ {
+  "task": "mine_block:stone",
+  "success": true,
+  "steps": 54,
+  "env_start_sec": 59.8,
+  "loop_sec": 8.4,
+  "model_calls": 14,
+  "model_sec": 3.3
+ },
+ {
+  "task": "craft_item:diamond_axe",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 63.9,
+  "loop_sec": 80.2,
+  "model_calls": 150,
+  "model_sec": 31.0
+ },
+ {
+  "task": "craft_item:diamond_axe",
+  "success": true,
+  "steps": 35,
+  "env_start_sec": 61.6,
+  "loop_sec": 4.2,
+  "model_calls": 9,
+  "model_sec": 1.7
+ },
+ {
+  "task": "craft_item:diamond_axe",
+  "success": true,
+  "steps": 124,
+  "env_start_sec": 60.1,
+  "loop_sec": 15.5,
+  "model_calls": 31,
+  "model_sec": 6.6
+ },
+ {
+  "task": "craft_item:diamond_axe",
+  "success": true,
+  "steps": 220,
+  "env_start_sec": 62.0,
+  "loop_sec": 25.8,
+  "model_calls": 55,
+  "model_sec": 10.5
+ },
+ {
+  "task": "craft_item:oak_trapdoor",
+  "success": true,
+  "steps": 89,
+  "env_start_sec": 63.1,
+  "loop_sec": 14.3,
+  "model_calls": 23,
+  "model_sec": 7.2
+ },
+ {
+  "task": "craft_item:oak_trapdoor",
+  "success": true,
+  "steps": 90,
+  "env_start_sec": 58.8,
+  "loop_sec": 11.2,
+  "model_calls": 23,
+  "model_sec": 4.4
+ },
+ {
+  "task": "craft_item:oak_trapdoor",
+  "success": true,
+  "steps": 60,
+  "env_start_sec": 61.7,
+  "loop_sec": 7.1,
+  "model_calls": 15,
+  "model_sec": 2.9
+ },
+ {
+  "task": "craft_item:oak_trapdoor",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 57.3,
+  "loop_sec": 75.0,
+  "model_calls": 150,
+  "model_sec": 29.8
+ },
+ {
+  "task": "mine_block:grass",
+  "success": true,
+  "steps": 5,
+  "env_start_sec": 60.4,
+  "loop_sec": 0.9,
+  "model_calls": 2,
+  "model_sec": 0.5
+ },
+ {
+  "task": "mine_block:grass",
+  "success": true,
+  "steps": 13,
+  "env_start_sec": 62.5,
+  "loop_sec": 2.3,
+  "model_calls": 4,
+  "model_sec": 1.1
+ },
+ {
+  "task": "mine_block:grass",
+  "success": true,
+  "steps": 199,
+  "env_start_sec": 61.3,
+  "loop_sec": 29.6,
+  "model_calls": 50,
+  "model_sec": 15.4
+ },
+ {
+  "task": "mine_block:grass",
+  "success": true,
+  "steps": 565,
+  "env_start_sec": 64.6,
+  "loop_sec": 90.4,
+  "model_calls": 142,
+  "model_sec": 43.8
+ }
+]

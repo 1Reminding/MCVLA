@@ -1,0 +1,143 @@
+{
+  "unseen": {
+    "models": {
+      "GROW": {
+        "weighted_pass1": 0.6248634044260979,
+        "weighted_pass8": 0.9060905531803365,
+        "weighted_failures_in_observed_success_capable_tasks": 0.749665993860193
+      },
+      "c0g": {
+        "weighted_pass1": 0.6868405388471177,
+        "weighted_pass8": 0.8924662145559978,
+        "weighted_failures_in_observed_success_capable_tasks": 0.6566165203882984
+      },
+      "ma": {
+        "weighted_pass1": 0.7033165634674923,
+        "weighted_pass8": 0.9030203777417399,
+        "weighted_failures_in_observed_success_capable_tasks": 0.6731208745870317
+      },
+      "mb": {
+        "weighted_pass1": 0.7027222365554409,
+        "weighted_pass8": 0.8999502023031435,
+        "weighted_failures_in_observed_success_capable_tasks": 0.663446749135963
+      }
+    },
+    "coverage_changes": {
+      "GROW->c0g": {
+        "weighted_pass8_delta_pp": -1.362433862433865,
+        "ci95_pp": [
+          -4.015443019312989,
+          0.5159958720330237
+        ]
+      },
+      "c0g->ma": {
+        "weighted_pass8_delta_pp": 1.0554163185742094,
+        "ci95_pp": [
+          -0.5159958720330237,
+          3.4242468917391515
+        ]
+      },
+      "ma->mb": {
+        "weighted_pass8_delta_pp": -0.3070175438596445,
+        "ci95_pp": [
+          -1.5350877192982455,
+          0.7739938080495357
+        ]
+      }
+    }
+  },
+  "trained": {
+    "models": {
+      "GROW": {
+        "weighted_pass1": 0.588186090225564,
+        "weighted_pass8": 0.9057797270955167,
+        "weighted_failures_in_observed_success_capable_tasks": 0.7712066769282004
+      },
+      "c0g": {
+        "weighted_pass1": 0.6480425020885547,
+        "weighted_pass8": 0.8902659426343638,
+        "weighted_failures_in_observed_success_capable_tasks": 0.6882178728488231
+      },
+      "ma": {
+        "weighted_pass1": 0.684250730994152,
+        "weighted_pass8": 0.9179281537176274,
+        "weighted_failures_in_observed_success_capable_tasks": 0.740072727513258
+      },
+      "mb": {
+        "weighted_pass1": 0.6704140559732665,
+        "weighted_pass8": 0.905484544695071,
+        "weighted_failures_in_observed_success_capable_tasks": 0.7132297143798626
+      }
+    },
+    "coverage_changes": {
+      "GROW->c0g": {
+        "weighted_pass8_delta_pp": -1.5513784461152924,
+        "ci95_pp": [
+          -4.229184071289334,
+          0.24366471734892786
+        ]
+      },
+      "c0g->ma": {
+        "weighted_pass8_delta_pp": 2.766221108326361,
+        "ci95_pp": [
+          0.049523113338903184,
+          6.08312447786132
+        ]
+      },
+      "ma->mb": {
+        "weighted_pass8_delta_pp": -1.2443609022556368,
+        "ci95_pp": [
+          -3.985519353940406,
+          0.7943469785575048
+        ]
+      }
+    }
+  },
+  "all": {
+    "models": {
+      "GROW": {
+        "weighted_pass1": 0.6066038359788359,
+        "weighted_pass8": 0.9059781397939294,
+        "weighted_failures_in_observed_success_capable_tasks": 0.7609995500591294
+      },
+      "c0g": {
+        "weighted_pass1": 0.6674980854915065,
+        "weighted_pass8": 0.8914090782511835,
+        "weighted_failures_in_observed_success_capable_tasks": 0.6734126421216663
+      },
+      "ma": {
+        "weighted_pass1": 0.6938343253968253,
+        "weighted_pass8": 0.910552074631022,
+        "weighted_failures_in_observed_success_capable_tasks": 0.707844697205483
+      },
+      "mb": {
+        "weighted_pass1": 0.686641604010025,
+        "weighted_pass8": 0.9027951824004455,
+        "weighted_failures_in_observed_success_capable_tasks": 0.6897966710211771
+      }
+    },
+    "coverage_changes": {
+      "GROW->c0g": {
+        "weighted_pass8_delta_pp": -1.4569061542745843,
+        "ci95_pp": [
+          -3.2993334029518246,
+          -0.03491541353383712
+        ]
+      },
+      "c0g->ma": {
+        "weighted_pass8_delta_pp": 1.9142996379838406,
+        "ci95_pp": [
+          0.24885129490392652,
+          3.9384189640768583
+        ]
+      },
+      "ma->mb": {
+        "weighted_pass8_delta_pp": -0.7756892230576407,
+        "ci95_pp": [
+          -2.262531328320802,
+          0.4323308270676692
+        ]
+      }
+    }
+  }
+}

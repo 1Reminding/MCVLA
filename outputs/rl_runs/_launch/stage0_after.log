@@ -1,0 +1,115 @@
+2026-11-24 14:56:17 r50 eval finished
+
+=== v1 vs GROW: 1240 paired episodes (baseline 1240, new 1240)
+family    tasks   eps   GROW     v1    diff  95% CI (task cluster)
+craft3x3     45   360  0.681  0.697   +1.7 [  -3.1,   +6.7]
+craft2x2     25   200  0.635  0.735  +10.0 [  +2.5,  +18.5]
+mine         30   240  0.642  0.650   +0.8 [  -4.2,   +5.8]
+kill         20   160  0.388  0.444   +5.6 [  -1.9,  +13.8]
+smelt        35   280  0.293  0.486  +19.3 [ +11.1,  +27.1]
+all         155  1240  0.540  0.614   +7.3 [  +4.1,  +10.6]
+benchmark estimate (weighted by the 811-task pool): GROW 0.628 -> v1 0.672 (+4.4 points)
+
+=== r5 vs GROW: 1240 paired episodes (baseline 1240, new 1240)
+family    tasks   eps   GROW     r5    diff  95% CI (task cluster)
+craft3x3     45   360  0.681  0.803  +12.2 [  +6.4,  +18.6]
+craft2x2     25   200  0.635  0.755  +12.0 [  +4.0,  +19.5]
+mine         30   240  0.642  0.688   +4.6 [  -1.7,  +11.7]
+kill         20   160  0.388  0.469   +8.1 [  +0.6,  +15.6]
+smelt        35   280  0.293  0.400  +10.7 [  +3.2,  +18.2]
+all         155  1240  0.540  0.639   +9.8 [  +6.6,  +13.1]
+benchmark estimate (weighted by the 811-task pool): GROW 0.628 -> r5 0.732 (+10.4 points)
+
+=== r50 vs GROW: 1240 paired episodes (baseline 1240, new 1240)
+family    tasks   eps   GROW    r50    diff  95% CI (task cluster)
+craft3x3     45   360  0.681  0.733   +5.3 [  -0.6,  +11.4]
+craft2x2     25   200  0.635  0.760  +12.5 [  +6.0,  +19.5]
+mine         30   240  0.642  0.713   +7.1 [  +1.7,  +13.8]
+kill         20   160  0.388  0.494  +10.6 [  +5.0,  +16.9]
+smelt        35   280  0.293  0.439  +14.6 [  +6.4,  +23.2]
+all         155  1240  0.540  0.636   +9.6 [  +6.5,  +12.9]
+benchmark estimate (weighted by the 811-task pool): GROW 0.628 -> r50 0.708 (+8.0 points)
+2026-11-24 14:56:17 code staged into repo
+2026-11-24 15:17:12 smoke done
+2026-11-24 14:56:17 arm=full sched=1 hint=1 swap=1 deltaw=1 tasks=/mnt/liyang/xingqinghua/MCVLA/configs/smoke_tasks.json
+scripts/rl/launch_clean.sh: line 28: outputs/rl_runs/smk/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-11-24 14:56:17 launch smk try 1 from step 0 (base /mnt/liyang/xingqinghua/MCVLA/outputs/sft/rft1_v1)
+2026-11-24 15:17:12 smk complete (step 2)
+2026-11-24 15:17:12 smk launcher exit (step 2)
+== sched
+[36m(TaskRunner pid=3152067)[0m [sched] {'tasks': 8, 'hintable': 8, 'mean_p': 0.09999999999999999, 'mean_pmix': 0.9589875, 'hint_chosen_frac': 1.0} replayed 0 episodes before round 0
+[36m(TaskRunner pid=3152067)[0m [sched] round 0: ['craft_item:acacia_boat', 'craft_item:chiseled_polished_blackstone', 'craft_item:activator_rail', 'craft_item:chest', 'craft_item:bowl', 'craft_item:chiseled_nether_bricks', 'craft_item:chiseled_quartz_block', 'craft_item:cauldron'] hinted=['craft_item:acacia_boat', 'craft_item:chiseled_polished_blackstone', 'craft_item:activator_rail', 'craft_item:chest', 'craft_item:bowl', 'craft_item:chiseled_nether_bricks', 'craft_item:chiseled_quartz_block', 'craft_item:cauldron']
+[36m(TaskRunner pid=3152067)[0m [sched] round 1: ['craft_item:activator_rail', 'craft_item:chiseled_quartz_block', 'craft_item:bowl', 'craft_item:chiseled_polished_blackstone', 'craft_item:chest', 'craft_item:chiseled_nether_bricks', 'craft_item:cauldron', 'craft_item:acacia_boat'] hinted=['craft_item:activator_rail', 'craft_item:chiseled_quartz_block', 'craft_item:bowl', 'craft_item:chiseled_polished_blackstone', 'craft_item:chest', 'craft_item:chiseled_nether_bricks', 'craft_item:cauldron', 'craft_item:acacia_boat']
+== hinted by env parity
+{(0, False): 64, (1, True): 64}
+== mc metrics
+mc/delta_mean:0.034
+mc/delta_mean:0.035
+mc/delta_pos_frac:0.534
+mc/delta_pos_frac:0.543
+mc/delta_std:0.284
+mc/delta_std:0.288
+mc/hint_rows:1660.000
+mc/hint_rows:1661.000
+mc/rows:3328.000
+mc/w_gt2_frac:0.001
+mc/w_gt2_frac:0.002
+mc/w_max:2.164
+mc/w_max:2.349
+== steps
+step:1 
+step:2 
+== errors
+596:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.ad2c48:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+598:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.c25ea7:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+600:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.834983:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+602:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.5248e4:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+604:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.214f09:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+606:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.1d7970:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+609:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.729db5:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+611:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.684012:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+615:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.b44c58:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+619:[36m(TaskRunner pid=3152067)[0m ERROR:minestudio.simulator.minerl.env.malmo.instance.38a664:[15:00:46] [Render thread/ERROR]: Error starting SoundSystem. Turning off sounds & music
+{
+ "stats": {
+  "episodes": 2604,
+  "episodes_plain": 1606,
+  "success_plain": 990,
+  "episodes_hint": 998,
+  "success_hint": 618,
+  "excluded_test_task": 548
+ },
+ "samples": 74107,
+ "tasks": 564,
+ "by_family": {
+  "craft": 59239,
+  "mine": 9272,
+  "smelt": 2992,
+  "kill": 2604
+ },
+ "by_source": {
+  "plain": 44096,
+  "hint": 30011
+ }
+}
+{
+ "stats": {
+  "episodes": 1606,
+  "episodes_plain": 1606,
+  "success_plain": 990,
+  "excluded_hinted": 998,
+  "excluded_test_task": 548
+ },
+ "samples": 44096,
+ "tasks": 530,
+ "by_family": {
+  "craft": 31158,
+  "kill": 2604,
+  "smelt": 1062,
+  "mine": 9272
+ },
+ "by_source": {
+  "plain": 44096
+ }
+}
+2026-11-24 15:18:01 stage0_after done

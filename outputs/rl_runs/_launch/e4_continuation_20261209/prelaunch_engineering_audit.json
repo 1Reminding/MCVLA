@@ -1,0 +1,10 @@
+{
+  "GPU_training_attempts": 0,
+  "new_environment_interactions": 0,
+  "changes": [
+    "Ray2.43 setup hook must be registered in ray.init rather than Actor.options",
+    "CPU integration test working directory aligned with frozen OpenHA launcher",
+    "Child runtime_env env_vars inheritance tested explicitly"
+  ],
+  "preserved_initial_receipt": "launch_acceptance.cpu_precheck_v1.json"
+}

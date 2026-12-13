@@ -1,0 +1,14 @@
+{
+  "name": "eval_ec0",
+  "command": [
+    "bash",
+    "scripts/rl/eval_clean.sh",
+    "ec0",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6"
+  ],
+  "returncode": 0,
+  "wall_seconds": 12888.548346800031,
+  "allocated_GPU_hours": 28.641218548444513,
+  "completed_utc": "2026-12-05T01:08:19.119653+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/eval_ec0.log"
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "cpu_only": true,
+  "minecraft_launched": false,
+  "gpu_used": false,
+  "group_exclusion": {
+    "raw_episodes": 64,
+    "excluded_members": 8,
+    "valid_success_count": 56,
+    "empty_reset_audited": true,
+    "segment_dedup": true,
+    "thresholds_exact": true
+  },
+  "core_semantics": {
+    "death_respawns_continue": true,
+    "budget_retained": true,
+    "healthy_transitions_equal": true,
+    "numeric_and_info_fault_cases": 4,
+    "partial_action_steps_preserved": true
+  },
+  "procworker": {
+    "transport_and_remote_faults": 3,
+    "no_step_replay": true,
+    "programming_errors_still_fatal": true
+  },
+  "real_process_transport": {
+    "real_process_failures": 3,
+    "old_processes_dead": true,
+    "new_pids_verified": true,
+    "late_responses_isolated": true,
+    "steps_never_replayed": true
+  },
+  "manager_recovery": {
+    "reset_failure_placeholder": true,
+    "same_seed_retry_once": true,
+    "both_attempts_audited": true,
+    "partial_state_wins_over_cache": true
+  }
+}

@@ -1,0 +1,17 @@
+2026-11-22 08:44:13 start eval_r2_grow_s0_atlas_c0 (64 episodes, try 1)
+2026-11-22 08:57:35 eval_r2_grow_s0_atlas_c0 exited with 64/64 val episodes
+2026-11-22 08:57:35 start eval_r2_grow_s0_atlas_c2 (64 episodes, try 1)
+2026-11-22 09:11:05 eval_r2_grow_s0_atlas_c2 exited with 64/64 val episodes
+2026-11-22 09:11:05 start eval_r2_grow_s0_atlas_c4 (64 episodes, try 1)
+2026-11-22 09:23:22 eval_r2_grow_s0_atlas_c4 exited with 64/64 val episodes
+2026-11-22 09:23:22 start eval_r2_grow_s0_atlas_c6 (64 episodes, try 1)
+2026-11-22 09:35:06 eval_r2_grow_s0_atlas_c6 exited with 64/64 val episodes
+2026-11-22 09:35:06 start eval_r2_grow_s0_atlas_c8 (64 episodes, try 1)
+2026-11-22 09:48:08 eval_r2_grow_s0_atlas_c8 exited with 64/64 val episodes
+2026-11-22 09:48:08 start eval_r2_grow_s0_atlas_c10 (64 episodes, try 1)
+2026-11-22 10:00:27 eval_r2_grow_s0_atlas_c10 exited with 64/64 val episodes
+2026-11-22 10:00:27 start eval_r2_grow_s0_atlas_c12 (64 episodes, try 1)
+2026-11-22 10:11:55 eval_r2_grow_s0_atlas_c12 exited with 64/64 val episodes
+2026-11-22 10:11:55 start eval_r2_grow_s0_atlas_c14 (64 episodes, try 1)
+2026-11-22 10:21:54 eval_r2_grow_s0_atlas_c14 exited with 64/64 val episodes
+2026-11-22 10:21:54 probe queue done

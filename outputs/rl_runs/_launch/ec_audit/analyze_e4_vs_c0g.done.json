@@ -1,0 +1,20 @@
+{
+  "name": "analyze_e4_vs_c0g",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/analyze_clean.py",
+    "--name",
+    "e4",
+    "--ref",
+    "c0g",
+    "--invalid-models",
+    "ec0",
+    "--out",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analyze_e4_vs_c0g.json"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.053334716008976,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-05T01:08:51.244374+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/analyze_e4_vs_c0g.log"
+}

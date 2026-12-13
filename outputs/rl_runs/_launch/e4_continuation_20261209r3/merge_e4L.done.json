@@ -1,0 +1,15 @@
+{
+  "name": "merge_e4L",
+  "command": [
+    "bash",
+    "scripts/rl/merge_ckpt.sh",
+    "e4L",
+    "250",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8"
+  ],
+  "returncode": 0,
+  "wall_seconds": 60.11232846509665,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-10T07:15:40.088286+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/merge_e4L.log"
+}

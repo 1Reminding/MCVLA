@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:stone",
+ "success": true,
+ "steps": 54,
+ "env_start_sec": 59.8,
+ "loop_sec": 8.4,
+ "model_calls": 14,
+ "model_sec": 3.3
+}

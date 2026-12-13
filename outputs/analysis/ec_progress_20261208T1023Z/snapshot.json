@@ -1,0 +1,7 @@
+{
+  "checked_at": "2026-12-08T02:22:39.478868-08:00",
+  "requested_cutoff_update": 104,
+  "checkpoint": 100,
+  "previous_snapshot": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/analysis/ec1_all_e4b_progress_20261208T022001Z",
+  "source": "Complete training metric lines and complete JSONL records only"
+}

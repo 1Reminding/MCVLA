@@ -1,0 +1,14 @@
+{
+  "name": "eval_ebf",
+  "command": [
+    "bash",
+    "scripts/rl/eval_clean.sh",
+    "ebf",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF"
+  ],
+  "returncode": 0,
+  "wall_seconds": 13218.270148765994,
+  "allocated_GPU_hours": 29.373933663924433,
+  "completed_utc": "2026-12-09T05:40:52.771255+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/eval_ebf.log"
+}

@@ -1,0 +1,15 @@
+{
+  "pid": 4020340,
+  "proc_start_ticks": "71915165",
+  "started_utc": "2026-12-03T14:27:58.745673+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/pipeline_resume_20261203T142758Z.log",
+  "command": [
+    "bash",
+    "-c",
+    "source scripts/env.sh\nexport PATH=\"$PWD/.venv-rl/bin:$PATH\"\nunset MCVLA_FAULT_INJECTION_FILE\nexec python scripts/rl/run_ec_pipeline.py --run"
+  ],
+  "protocol": "section7 plus section8",
+  "continuation": "Skip completed train_e4; diagnostics/merge then EC from officialGROW; no repeated e4 interactions",
+  "e4_completed_updates": 150,
+  "review": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/revisions/20261203T142110Z_section8/acceptance.json"
+}

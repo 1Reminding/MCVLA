@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:villager",
+ "success": true,
+ "steps": 579,
+ "env_start_sec": 53.9,
+ "loop_sec": 102.5,
+ "model_calls": 145,
+ "model_sec": 40.1
+}

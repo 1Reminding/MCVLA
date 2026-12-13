@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-13T17:21:45.349628+00:00",
+  "suite": "hard",
+  "model": "ec0",
+  "completed": 2394,
+  "scheduled": 2394,
+  "children": {
+    "1977072": 0,
+    "1977073": 0,
+    "1977074": 0,
+    "1977075": 0,
+    "1977076": 0,
+    "1977077": 0,
+    "1977078": 0,
+    "1977079": 0
+  },
+  "engines": 8,
+  "phase": "model_complete",
+  "accepted_first_batch": true,
+  "wall_seconds": 8947.214230033103,
+  "invalid": 1,
+  "retries": 1,
+  "reserved_GPU_hours": 19.88269828896245
+}

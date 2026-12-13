@@ -1,0 +1,13 @@
+2026-11-21 06:39:16 start eval_r2_grow_s0_b10000019 (try 1)
+2026-11-21 06:50:05 eval_r2_grow_s0_b10000019 exited with 68/68 val episodes
+2026-11-21 06:50:05 start eval_r2_grow_s60_b10000019 (try 1)
+2026-11-21 07:01:13 eval_r2_grow_s60_b10000019 exited with 68/68 val episodes
+2026-11-21 07:01:13 start eval_r2_phiseg03_s60_b10000019 (try 1)
+2026-11-21 07:12:26 eval_r2_phiseg03_s60_b10000019 exited with 68/68 val episodes
+2026-11-21 07:12:26 start eval_r2_grow_s0_b20000033 (try 1)
+2026-11-21 07:22:54 eval_r2_grow_s0_b20000033 exited with 68/68 val episodes
+2026-11-21 07:22:54 start eval_r2_grow_s60_b20000033 (try 1)
+2026-11-21 07:32:39 eval_r2_grow_s60_b20000033 exited with 68/68 val episodes
+2026-11-21 07:32:39 start eval_r2_phiseg03_s60_b20000033 (try 1)
+2026-11-21 07:43:04 eval_r2_phiseg03_s60_b20000033 exited with 68/68 val episodes
+2026-11-21 07:43:04 eval queue done

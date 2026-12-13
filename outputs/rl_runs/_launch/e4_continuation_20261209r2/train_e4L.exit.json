@@ -1,0 +1,18 @@
+{
+  "command": [
+    "bash",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r2/train_e4L.sh",
+    "e4L",
+    "grow",
+    "trainer.resume_mode=resume_path",
+    "trainer.resume_from_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150",
+    "trainer.del_local_ckpt_after_load=False",
+    "trainer.total_training_steps=250"
+  ],
+  "returncode": 1,
+  "wall_seconds": 210.359048623126,
+  "allocated_GPU_hours": 0.4674645524958356,
+  "cumulative_GPU_hours": 183.1953851100686,
+  "completed_utc": "2026-12-09T13:21:11.269365+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r2/train_e4L.log"
+}

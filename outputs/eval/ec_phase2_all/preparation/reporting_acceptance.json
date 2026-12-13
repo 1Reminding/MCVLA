@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "CPU_only": true,
+  "checks": [
+    "record_mean_and_SD",
+    "successful_only_steps",
+    "exact_AUC",
+    "paired_steps",
+    "paired_task_bootstrap",
+    "shared_invalid_mask",
+    "unequal_retained_episode_counts_preserve_record_weights",
+    "missing_trials_rejected"
+  ],
+  "files": {
+    "scripts/eval/analyze_ec_all.py": "6082c8e65ef8ae4d5e2033501ae5f4fc4884dd5d8b28de12bb8756adcde45527",
+    "scripts/eval/run_ec_all.py": "66c21626db0a3fe7d7e317e50ed3714c88f770a3c964cd2c7f94372019d562f1"
+  },
+  "prior_launcher_sha256": "bf3c6414cb2abe50d732842bb45f980acc838bd96adece138677fee049152fc8",
+  "launcher_revision": "Only detects worker failure.json during existing poll loop; syntax checked. Numerical reporting source unchanged, so existing reporting checks remain applicable. Original receipt preserved in startup archive."
+}

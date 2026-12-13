@@ -1,0 +1,6155 @@
+{
+  "snapshot_updates": 125,
+  "created_utc": "2026-12-04T12:35:30.300772+00:00",
+  "scope": "Descriptive ongoing training snapshot; final unseen evaluation pending.",
+  "excluded_slots_by_arm": {
+    "e4": 8,
+    "ec0": 8
+  },
+  "overall": {
+    "episodes": 7992,
+    "tasks": 506,
+    "e4_wins": 5128,
+    "ec_wins": 5434,
+    "e4_rate": 0.6416416416416416,
+    "ec_rate": 0.67992992992993,
+    "delta_pp": 3.8288288288288284,
+    "task_macro_delta_pp": 3.4852602108036894,
+    "gain_slots": 1372,
+    "loss_slots": 1066
+  },
+  "segments": [
+    {
+      "stage": 1,
+      "episodes": 1592,
+      "tasks": 180,
+      "e4_wins": 935,
+      "ec_wins": 925,
+      "e4_rate": 0.5873115577889447,
+      "ec_rate": 0.5810301507537688,
+      "delta_pp": -0.628140703517588,
+      "task_macro_delta_pp": -0.9375,
+      "gain_slots": 261,
+      "loss_slots": 271,
+      "family": {
+        "mine": {
+          "episodes": 352,
+          "tasks": 38,
+          "e4_wins": 218,
+          "ec_wins": 211,
+          "e4_rate": 0.6193181818181818,
+          "ec_rate": 0.5994318181818182,
+          "delta_pp": -1.9886363636363635,
+          "task_macro_delta_pp": -1.3157894736842104,
+          "gain_slots": 48,
+          "loss_slots": 55
+        },
+        "craft2x2": {
+          "episodes": 384,
+          "tasks": 44,
+          "e4_wins": 219,
+          "ec_wins": 235,
+          "e4_rate": 0.5703125,
+          "ec_rate": 0.6119791666666666,
+          "delta_pp": 4.166666666666666,
+          "task_macro_delta_pp": 3.125,
+          "gain_slots": 72,
+          "loss_slots": 56
+        },
+        "craft3x3": {
+          "episodes": 632,
+          "tasks": 75,
+          "e4_wins": 374,
+          "ec_wins": 361,
+          "e4_rate": 0.5917721518987342,
+          "ec_rate": 0.5712025316455697,
+          "delta_pp": -2.0569620253164556,
+          "task_macro_delta_pp": -2.3333333333333335,
+          "gain_slots": 105,
+          "loss_slots": 118
+        },
+        "kill": {
+          "episodes": 168,
+          "tasks": 17,
+          "e4_wins": 92,
+          "ec_wins": 91,
+          "e4_rate": 0.5476190476190477,
+          "ec_rate": 0.5416666666666666,
+          "delta_pp": -0.5952380952380952,
+          "task_macro_delta_pp": -0.7352941176470588,
+          "gain_slots": 27,
+          "loss_slots": 28
+        },
+        "smelt": {
+          "episodes": 56,
+          "tasks": 6,
+          "e4_wins": 32,
+          "ec_wins": 27,
+          "e4_rate": 0.5714285714285714,
+          "ec_rate": 0.48214285714285715,
+          "delta_pp": -8.928571428571429,
+          "task_macro_delta_pp": -11.458333333333332,
+          "gain_slots": 9,
+          "loss_slots": 14
+        }
+      },
+      "lengths": {
+        "e4": {
+          "mean_turns": 88.81595477386935,
+          "success_mean_turns": 45.8235294117647,
+          "success_median_turns": 33.0,
+          "failure_mean_turns": 150.0,
+          "failure_at_limit": 657,
+          "failures": 657,
+          "win_within40_rate": 0.3391959798994975,
+          "win_within80_rate": 0.48555276381909546,
+          "death_episodes": 39
+        },
+        "ec0": {
+          "mean_turns": 90.82914572864321,
+          "success_mean_turns": 48.16216216216216,
+          "success_median_turns": 34.0,
+          "failure_mean_turns": 150.0,
+          "failure_at_limit": 667,
+          "failures": 667,
+          "win_within40_rate": 0.33103015075376885,
+          "win_within80_rate": 0.46545226130653267,
+          "death_episodes": 36
+        }
+      },
+      "groups": {
+        "e4": {
+          "groups": 199,
+          "win_count_histogram": {
+            "0": 21,
+            "1": 7,
+            "2": 16,
+            "3": 17,
+            "4": 21,
+            "5": 24,
+            "6": 36,
+            "7": 31,
+            "8": 26
+          },
+          "coverage": 0.8944723618090452,
+          "full_success": 0.1306532663316583,
+          "mixed": 0.7638190954773869,
+          "success_rate_on_covered_groups": 0.6566011235955056
+        },
+        "ec0": {
+          "groups": 199,
+          "win_count_histogram": {
+            "0": 18,
+            "1": 11,
+            "2": 14,
+            "3": 25,
+            "4": 19,
+            "5": 29,
+            "6": 25,
+            "7": 24,
+            "8": 34
+          },
+          "coverage": 0.9095477386934674,
+          "full_success": 0.1708542713567839,
+          "mixed": 0.7386934673366834,
+          "success_rate_on_covered_groups": 0.6388121546961326
+        }
+      },
+      "metrics": {
+        "e4": {
+          "entropy_token_mean": 0.5788,
+          "grad_norm": 4.355519999999999,
+          "pg_loss": -0.50876,
+          "traj_positive_credit_fraction": 0.75928,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5655.8,
+          "real_actor_rows": 4084.08,
+          "step_seconds": 528.8992400000001
+        },
+        "ec0": {
+          "entropy_token_mean": 0.57656,
+          "grad_norm": 3.9896000000000003,
+          "pg_loss": -0.42856,
+          "traj_positive_credit_fraction": 0.7381200000000001,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5784.0,
+          "real_actor_rows": 4096.0,
+          "step_seconds": 520.12032
+        }
+      },
+      "prior_exposure": {
+        "consolidated": {
+          "episodes": 0,
+          "tasks": 0,
+          "e4_wins": 0,
+          "ec_wins": 0,
+          "e4_rate": null,
+          "ec_rate": null,
+          "delta_pp": null,
+          "task_macro_delta_pp": null,
+          "gain_slots": 0,
+          "loss_slots": 0
+        },
+        "seen_no_success": {
+          "episodes": 0,
+          "tasks": 0,
+          "e4_wins": 0,
+          "ec_wins": 0,
+          "e4_rate": null,
+          "ec_rate": null,
+          "delta_pp": null,
+          "task_macro_delta_pp": null,
+          "gain_slots": 0,
+          "loss_slots": 0
+        },
+        "not_yet_sampled": {
+          "episodes": 1592,
+          "tasks": 180,
+          "e4_wins": 935,
+          "ec_wins": 925,
+          "e4_rate": 0.5873115577889447,
+          "ec_rate": 0.5810301507537688,
+          "delta_pp": -0.628140703517588,
+          "task_macro_delta_pp": -0.9375,
+          "gain_slots": 261,
+          "loss_slots": 271
+        }
+      },
+      "common_success_length": {
+        "slots": 664,
+        "e4_mean_turns": 42.493975903614455,
+        "ec_mean_turns": 44.0,
+        "mean_delta": 1.5060240963855422
+      }
+    },
+    {
+      "stage": 2,
+      "episodes": 1600,
+      "tasks": 191,
+      "e4_wins": 1040,
+      "ec_wins": 1091,
+      "e4_rate": 0.65,
+      "ec_rate": 0.681875,
+      "delta_pp": 3.1875,
+      "task_macro_delta_pp": 3.0759162303664924,
+      "gain_slots": 250,
+      "loss_slots": 199,
+      "family": {
+        "mine": {
+          "episodes": 336,
+          "tasks": 41,
+          "e4_wins": 206,
+          "ec_wins": 216,
+          "e4_rate": 0.6130952380952381,
+          "ec_rate": 0.6428571428571429,
+          "delta_pp": 2.976190476190476,
+          "task_macro_delta_pp": 2.8963414634146343,
+          "gain_slots": 37,
+          "loss_slots": 27
+        },
+        "craft2x2": {
+          "episodes": 360,
+          "tasks": 42,
+          "e4_wins": 255,
+          "ec_wins": 265,
+          "e4_rate": 0.7083333333333334,
+          "ec_rate": 0.7361111111111112,
+          "delta_pp": 2.7777777777777777,
+          "task_macro_delta_pp": 2.976190476190476,
+          "gain_slots": 56,
+          "loss_slots": 46
+        },
+        "craft3x3": {
+          "episodes": 808,
+          "tasks": 96,
+          "e4_wins": 535,
+          "ec_wins": 555,
+          "e4_rate": 0.6621287128712872,
+          "ec_rate": 0.6868811881188119,
+          "delta_pp": 2.4752475247524752,
+          "task_macro_delta_pp": 2.1484375,
+          "gain_slots": 134,
+          "loss_slots": 114
+        },
+        "kill": {
+          "episodes": 48,
+          "tasks": 6,
+          "e4_wins": 19,
+          "ec_wins": 25,
+          "e4_rate": 0.3958333333333333,
+          "ec_rate": 0.5208333333333334,
+          "delta_pp": 12.5,
+          "task_macro_delta_pp": 12.5,
+          "gain_slots": 11,
+          "loss_slots": 5
+        },
+        "smelt": {
+          "episodes": 48,
+          "tasks": 6,
+          "e4_wins": 25,
+          "ec_wins": 30,
+          "e4_rate": 0.5208333333333334,
+          "ec_rate": 0.625,
+          "delta_pp": 10.416666666666668,
+          "task_macro_delta_pp": 10.416666666666668,
+          "gain_slots": 12,
+          "loss_slots": 7
+        }
+      },
+      "lengths": {
+        "e4": {
+          "mean_turns": 82.089375,
+          "success_mean_turns": 45.521153846153844,
+          "success_median_turns": 32.0,
+          "failure_mean_turns": 150.00178571428572,
+          "failure_at_limit": 560,
+          "failures": 560,
+          "win_within40_rate": 0.386875,
+          "win_within80_rate": 0.534375,
+          "death_episodes": 7
+        },
+        "ec0": {
+          "mean_turns": 80.278125,
+          "success_mean_turns": 47.749770852428966,
+          "success_median_turns": 36.0,
+          "failure_mean_turns": 150.0,
+          "failure_at_limit": 509,
+          "failures": 509,
+          "win_within40_rate": 0.385625,
+          "win_within80_rate": 0.554375,
+          "death_episodes": 9
+        }
+      },
+      "groups": {
+        "e4": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 16,
+            "1": 9,
+            "2": 12,
+            "3": 15,
+            "4": 13,
+            "5": 23,
+            "6": 32,
+            "7": 37,
+            "8": 43
+          },
+          "coverage": 0.92,
+          "full_success": 0.215,
+          "mixed": 0.705,
+          "success_rate_on_covered_groups": 0.7065217391304348
+        },
+        "ec0": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 14,
+            "1": 6,
+            "2": 6,
+            "3": 13,
+            "4": 19,
+            "5": 18,
+            "6": 40,
+            "7": 44,
+            "8": 40
+          },
+          "coverage": 0.93,
+          "full_success": 0.2,
+          "mixed": 0.73,
+          "success_rate_on_covered_groups": 0.7331989247311828
+        }
+      },
+      "metrics": {
+        "e4": {
+          "entropy_token_mean": 0.55308,
+          "grad_norm": 3.55784,
+          "pg_loss": -0.48092,
+          "traj_positive_credit_fraction": 0.7514,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5253.72,
+          "real_actor_rows": 4030.12,
+          "step_seconds": 519.1352
+        },
+        "ec0": {
+          "entropy_token_mean": 0.56068,
+          "grad_norm": 3.0677999999999996,
+          "pg_loss": -0.43808,
+          "traj_positive_credit_fraction": 0.74264,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5137.8,
+          "real_actor_rows": 4030.8,
+          "step_seconds": 494.30215999999996
+        }
+      },
+      "prior_exposure": {
+        "consolidated": {
+          "episodes": 328,
+          "tasks": 41,
+          "e4_wins": 240,
+          "ec_wins": 255,
+          "e4_rate": 0.7317073170731707,
+          "ec_rate": 0.7774390243902439,
+          "delta_pp": 4.573170731707317,
+          "task_macro_delta_pp": 4.573170731707317,
+          "gain_slots": 54,
+          "loss_slots": 39
+        },
+        "seen_no_success": {
+          "episodes": 0,
+          "tasks": 0,
+          "e4_wins": 0,
+          "ec_wins": 0,
+          "e4_rate": null,
+          "ec_rate": null,
+          "delta_pp": null,
+          "task_macro_delta_pp": null,
+          "gain_slots": 0,
+          "loss_slots": 0
+        },
+        "not_yet_sampled": {
+          "episodes": 1272,
+          "tasks": 150,
+          "e4_wins": 800,
+          "ec_wins": 836,
+          "e4_rate": 0.6289308176100629,
+          "ec_rate": 0.6572327044025157,
+          "delta_pp": 2.8301886792452833,
+          "task_macro_delta_pp": 2.666666666666667,
+          "gain_slots": 196,
+          "loss_slots": 160
+        }
+      },
+      "common_success_length": {
+        "slots": 841,
+        "e4_mean_turns": 44.02853745541022,
+        "ec_mean_turns": 44.59809750297265,
+        "mean_delta": 0.5695600475624257
+      }
+    },
+    {
+      "stage": 3,
+      "episodes": 1600,
+      "tasks": 185,
+      "e4_wins": 1019,
+      "ec_wins": 1116,
+      "e4_rate": 0.636875,
+      "ec_rate": 0.6975,
+      "delta_pp": 6.0625,
+      "task_macro_delta_pp": 5.810810810810811,
+      "gain_slots": 321,
+      "loss_slots": 224,
+      "family": {
+        "mine": {
+          "episodes": 280,
+          "tasks": 32,
+          "e4_wins": 166,
+          "ec_wins": 173,
+          "e4_rate": 0.5928571428571429,
+          "ec_rate": 0.6178571428571429,
+          "delta_pp": 2.5,
+          "task_macro_delta_pp": 2.9296875,
+          "gain_slots": 42,
+          "loss_slots": 35
+        },
+        "craft2x2": {
+          "episodes": 368,
+          "tasks": 44,
+          "e4_wins": 254,
+          "ec_wins": 269,
+          "e4_rate": 0.6902173913043478,
+          "ec_rate": 0.7309782608695652,
+          "delta_pp": 4.076086956521739,
+          "task_macro_delta_pp": 4.261363636363636,
+          "gain_slots": 65,
+          "loss_slots": 50
+        },
+        "craft3x3": {
+          "episodes": 792,
+          "tasks": 91,
+          "e4_wins": 528,
+          "ec_wins": 582,
+          "e4_rate": 0.6666666666666666,
+          "ec_rate": 0.7348484848484849,
+          "delta_pp": 6.8181818181818175,
+          "task_macro_delta_pp": 5.975274725274725,
+          "gain_slots": 173,
+          "loss_slots": 119
+        },
+        "kill": {
+          "episodes": 80,
+          "tasks": 10,
+          "e4_wins": 40,
+          "ec_wins": 46,
+          "e4_rate": 0.5,
+          "ec_rate": 0.575,
+          "delta_pp": 7.5,
+          "task_macro_delta_pp": 7.5,
+          "gain_slots": 16,
+          "loss_slots": 10
+        },
+        "smelt": {
+          "episodes": 80,
+          "tasks": 8,
+          "e4_wins": 31,
+          "ec_wins": 46,
+          "e4_rate": 0.3875,
+          "ec_rate": 0.575,
+          "delta_pp": 18.75,
+          "task_macro_delta_pp": 21.875,
+          "gain_slots": 25,
+          "loss_slots": 10
+        }
+      },
+      "lengths": {
+        "e4": {
+          "mean_turns": 84.44,
+          "success_mean_turns": 47.05789990186457,
+          "success_median_turns": 33.0,
+          "failure_mean_turns": 150.00344234079174,
+          "failure_at_limit": 581,
+          "failures": 581,
+          "win_within40_rate": 0.36875,
+          "win_within80_rate": 0.515625,
+          "death_episodes": 4
+        },
+        "ec0": {
+          "mean_turns": 79.8075,
+          "success_mean_turns": 49.365591397849464,
+          "success_median_turns": 37.0,
+          "failure_mean_turns": 150.0,
+          "failure_at_limit": 484,
+          "failures": 484,
+          "win_within40_rate": 0.378125,
+          "win_within80_rate": 0.55625,
+          "death_episodes": 9
+        }
+      },
+      "groups": {
+        "e4": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 12,
+            "1": 6,
+            "2": 11,
+            "3": 23,
+            "4": 24,
+            "5": 23,
+            "6": 31,
+            "7": 35,
+            "8": 35
+          },
+          "coverage": 0.94,
+          "full_success": 0.175,
+          "mixed": 0.765,
+          "success_rate_on_covered_groups": 0.6775265957446809
+        },
+        "ec0": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 9,
+            "1": 5,
+            "2": 8,
+            "3": 18,
+            "4": 17,
+            "5": 24,
+            "6": 30,
+            "7": 39,
+            "8": 50
+          },
+          "coverage": 0.955,
+          "full_success": 0.25,
+          "mixed": 0.705,
+          "success_rate_on_covered_groups": 0.7303664921465969
+        }
+      },
+      "metrics": {
+        "e4": {
+          "entropy_token_mean": 0.5322399999999999,
+          "grad_norm": 4.3196,
+          "pg_loss": -0.4946400000000001,
+          "traj_positive_credit_fraction": 0.74772,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5404.16,
+          "real_actor_rows": 4096.0,
+          "step_seconds": 531.3419600000001
+        },
+        "ec0": {
+          "entropy_token_mean": 0.5326,
+          "grad_norm": 3.1942000000000004,
+          "pg_loss": -0.44284000000000007,
+          "traj_positive_credit_fraction": 0.7408800000000001,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5107.68,
+          "real_actor_rows": 4067.88,
+          "step_seconds": 494.72568
+        }
+      },
+      "prior_exposure": {
+        "consolidated": {
+          "episodes": 568,
+          "tasks": 71,
+          "e4_wins": 375,
+          "ec_wins": 404,
+          "e4_rate": 0.6602112676056338,
+          "ec_rate": 0.7112676056338029,
+          "delta_pp": 5.105633802816902,
+          "task_macro_delta_pp": 5.105633802816902,
+          "gain_slots": 125,
+          "loss_slots": 96
+        },
+        "seen_no_success": {
+          "episodes": 0,
+          "tasks": 0,
+          "e4_wins": 0,
+          "ec_wins": 0,
+          "e4_rate": null,
+          "ec_rate": null,
+          "delta_pp": null,
+          "task_macro_delta_pp": null,
+          "gain_slots": 0,
+          "loss_slots": 0
+        },
+        "not_yet_sampled": {
+          "episodes": 1032,
+          "tasks": 114,
+          "e4_wins": 644,
+          "ec_wins": 712,
+          "e4_rate": 0.624031007751938,
+          "ec_rate": 0.689922480620155,
+          "delta_pp": 6.5891472868217065,
+          "task_macro_delta_pp": 6.25,
+          "gain_slots": 196,
+          "loss_slots": 128
+        }
+      },
+      "common_success_length": {
+        "slots": 795,
+        "e4_mean_turns": 44.46037735849057,
+        "ec_mean_turns": 47.15974842767296,
+        "mean_delta": 2.69937106918239
+      }
+    },
+    {
+      "stage": 4,
+      "episodes": 1600,
+      "tasks": 187,
+      "e4_wins": 1072,
+      "ec_wins": 1111,
+      "e4_rate": 0.67,
+      "ec_rate": 0.694375,
+      "delta_pp": 2.4375,
+      "task_macro_delta_pp": 2.740641711229946,
+      "gain_slots": 249,
+      "loss_slots": 210,
+      "family": {
+        "mine": {
+          "episodes": 360,
+          "tasks": 43,
+          "e4_wins": 197,
+          "ec_wins": 194,
+          "e4_rate": 0.5472222222222223,
+          "ec_rate": 0.5388888888888889,
+          "delta_pp": -0.8333333333333334,
+          "task_macro_delta_pp": -0.5813953488372093,
+          "gain_slots": 41,
+          "loss_slots": 44
+        },
+        "craft2x2": {
+          "episodes": 312,
+          "tasks": 34,
+          "e4_wins": 226,
+          "ec_wins": 241,
+          "e4_rate": 0.7243589743589743,
+          "ec_rate": 0.7724358974358975,
+          "delta_pp": 4.807692307692308,
+          "task_macro_delta_pp": 5.514705882352941,
+          "gain_slots": 54,
+          "loss_slots": 39
+        },
+        "craft3x3": {
+          "episodes": 792,
+          "tasks": 93,
+          "e4_wins": 570,
+          "ec_wins": 582,
+          "e4_rate": 0.7196969696969697,
+          "ec_rate": 0.7348484848484849,
+          "delta_pp": 1.5151515151515151,
+          "task_macro_delta_pp": 1.747311827956989,
+          "gain_slots": 128,
+          "loss_slots": 116
+        },
+        "kill": {
+          "episodes": 104,
+          "tasks": 13,
+          "e4_wins": 65,
+          "ec_wins": 71,
+          "e4_rate": 0.625,
+          "ec_rate": 0.6826923076923077,
+          "delta_pp": 5.769230769230769,
+          "task_macro_delta_pp": 5.769230769230769,
+          "gain_slots": 14,
+          "loss_slots": 8
+        },
+        "smelt": {
+          "episodes": 32,
+          "tasks": 4,
+          "e4_wins": 14,
+          "ec_wins": 23,
+          "e4_rate": 0.4375,
+          "ec_rate": 0.71875,
+          "delta_pp": 28.125,
+          "task_macro_delta_pp": 28.125,
+          "gain_slots": 12,
+          "loss_slots": 3
+        }
+      },
+      "lengths": {
+        "e4": {
+          "mean_turns": 79.784375,
+          "success_mean_turns": 45.19776119402985,
+          "success_median_turns": 32.0,
+          "failure_mean_turns": 150.0056818181818,
+          "failure_at_limit": 528,
+          "failures": 528,
+          "win_within40_rate": 0.395625,
+          "win_within80_rate": 0.56,
+          "death_episodes": 44
+        },
+        "ec0": {
+          "mean_turns": 76.478125,
+          "success_mean_turns": 44.11791179117912,
+          "success_median_turns": 32.0,
+          "failure_mean_turns": 150.0,
+          "failure_at_limit": 489,
+          "failures": 489,
+          "win_within40_rate": 0.41875,
+          "win_within80_rate": 0.59,
+          "death_episodes": 38
+        }
+      },
+      "groups": {
+        "e4": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 16,
+            "1": 7,
+            "2": 11,
+            "3": 12,
+            "4": 16,
+            "5": 22,
+            "6": 26,
+            "7": 43,
+            "8": 47
+          },
+          "coverage": 0.92,
+          "full_success": 0.235,
+          "mixed": 0.685,
+          "success_rate_on_covered_groups": 0.7282608695652174
+        },
+        "ec0": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 18,
+            "1": 6,
+            "2": 4,
+            "3": 5,
+            "4": 22,
+            "5": 22,
+            "6": 27,
+            "7": 46,
+            "8": 50
+          },
+          "coverage": 0.91,
+          "full_success": 0.25,
+          "mixed": 0.66,
+          "success_rate_on_covered_groups": 0.7630494505494505
+        }
+      },
+      "metrics": {
+        "e4": {
+          "entropy_token_mean": 0.50384,
+          "grad_norm": 3.5249200000000003,
+          "pg_loss": -0.44780000000000003,
+          "traj_positive_credit_fraction": 0.74308,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5106.2,
+          "real_actor_rows": 4013.28,
+          "step_seconds": 528.57184
+        },
+        "ec0": {
+          "entropy_token_mean": 0.51544,
+          "grad_norm": 3.5555600000000003,
+          "pg_loss": -0.45512,
+          "traj_positive_credit_fraction": 0.7490000000000001,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 4894.6,
+          "real_actor_rows": 3995.36,
+          "step_seconds": 494.7104000000001
+        }
+      },
+      "prior_exposure": {
+        "consolidated": {
+          "episodes": 1000,
+          "tasks": 120,
+          "e4_wins": 709,
+          "ec_wins": 745,
+          "e4_rate": 0.709,
+          "ec_rate": 0.745,
+          "delta_pp": 3.5999999999999996,
+          "task_macro_delta_pp": 3.5937499999999996,
+          "gain_slots": 175,
+          "loss_slots": 139
+        },
+        "seen_no_success": {
+          "episodes": 40,
+          "tasks": 5,
+          "e4_wins": 8,
+          "ec_wins": 8,
+          "e4_rate": 0.2,
+          "ec_rate": 0.2,
+          "delta_pp": 0.0,
+          "task_macro_delta_pp": 0.0,
+          "gain_slots": 5,
+          "loss_slots": 5
+        },
+        "not_yet_sampled": {
+          "episodes": 560,
+          "tasks": 62,
+          "e4_wins": 355,
+          "ec_wins": 358,
+          "e4_rate": 0.6339285714285714,
+          "ec_rate": 0.6392857142857142,
+          "delta_pp": 0.5357142857142857,
+          "task_macro_delta_pp": 1.310483870967742,
+          "gain_slots": 69,
+          "loss_slots": 66
+        }
+      },
+      "common_success_length": {
+        "slots": 862,
+        "e4_mean_turns": 43.80626450116009,
+        "ec_mean_turns": 41.05568445475638,
+        "mean_delta": -2.7505800464037122
+      }
+    },
+    {
+      "stage": 5,
+      "episodes": 1600,
+      "tasks": 183,
+      "e4_wins": 1062,
+      "ec_wins": 1191,
+      "e4_rate": 0.66375,
+      "ec_rate": 0.744375,
+      "delta_pp": 8.0625,
+      "task_macro_delta_pp": 8.060109289617486,
+      "gain_slots": 291,
+      "loss_slots": 162,
+      "family": {
+        "mine": {
+          "episodes": 352,
+          "tasks": 38,
+          "e4_wins": 227,
+          "ec_wins": 239,
+          "e4_rate": 0.6448863636363636,
+          "ec_rate": 0.6789772727272727,
+          "delta_pp": 3.4090909090909087,
+          "task_macro_delta_pp": 3.453947368421053,
+          "gain_slots": 69,
+          "loss_slots": 57
+        },
+        "craft2x2": {
+          "episodes": 408,
+          "tasks": 48,
+          "e4_wins": 266,
+          "ec_wins": 321,
+          "e4_rate": 0.6519607843137255,
+          "ec_rate": 0.7867647058823529,
+          "delta_pp": 13.480392156862745,
+          "task_macro_delta_pp": 13.411458333333334,
+          "gain_slots": 89,
+          "loss_slots": 34
+        },
+        "craft3x3": {
+          "episodes": 640,
+          "tasks": 75,
+          "e4_wins": 457,
+          "ec_wins": 491,
+          "e4_rate": 0.7140625,
+          "ec_rate": 0.7671875,
+          "delta_pp": 5.3125,
+          "task_macro_delta_pp": 5.166666666666667,
+          "gain_slots": 87,
+          "loss_slots": 53
+        },
+        "kill": {
+          "episodes": 136,
+          "tasks": 14,
+          "e4_wins": 94,
+          "ec_wins": 98,
+          "e4_rate": 0.6911764705882353,
+          "ec_rate": 0.7205882352941176,
+          "delta_pp": 2.941176470588235,
+          "task_macro_delta_pp": 0.8928571428571428,
+          "gain_slots": 17,
+          "loss_slots": 13
+        },
+        "smelt": {
+          "episodes": 64,
+          "tasks": 8,
+          "e4_wins": 18,
+          "ec_wins": 42,
+          "e4_rate": 0.28125,
+          "ec_rate": 0.65625,
+          "delta_pp": 37.5,
+          "task_macro_delta_pp": 37.5,
+          "gain_slots": 29,
+          "loss_slots": 5
+        }
+      },
+      "lengths": {
+        "e4": {
+          "mean_turns": 81.940625,
+          "success_mean_turns": 47.46139359698682,
+          "success_median_turns": 35.0,
+          "failure_mean_turns": 150.0018587360595,
+          "failure_at_limit": 538,
+          "failures": 538,
+          "win_within40_rate": 0.386875,
+          "win_within80_rate": 0.546875,
+          "death_episodes": 26
+        },
+        "ec0": {
+          "mean_turns": 71.790625,
+          "success_mean_turns": 44.9328295549958,
+          "success_median_turns": 33.0,
+          "failure_mean_turns": 150.0,
+          "failure_at_limit": 409,
+          "failures": 409,
+          "win_within40_rate": 0.43375,
+          "win_within80_rate": 0.6275,
+          "death_episodes": 24
+        }
+      },
+      "groups": {
+        "e4": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 11,
+            "1": 8,
+            "2": 17,
+            "3": 15,
+            "4": 15,
+            "5": 22,
+            "6": 25,
+            "7": 41,
+            "8": 46
+          },
+          "coverage": 0.945,
+          "full_success": 0.23,
+          "mixed": 0.715,
+          "success_rate_on_covered_groups": 0.7023809523809523
+        },
+        "ec0": {
+          "groups": 200,
+          "win_count_histogram": {
+            "0": 13,
+            "1": 4,
+            "2": 5,
+            "3": 12,
+            "4": 7,
+            "5": 18,
+            "6": 31,
+            "7": 43,
+            "8": 67
+          },
+          "coverage": 0.935,
+          "full_success": 0.335,
+          "mixed": 0.6,
+          "success_rate_on_covered_groups": 0.7961229946524064
+        }
+      },
+      "metrics": {
+        "e4": {
+          "entropy_token_mean": 0.50072,
+          "grad_norm": 3.49736,
+          "pg_loss": -0.42028,
+          "traj_positive_credit_fraction": 0.73492,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 5244.2,
+          "real_actor_rows": 4061.28,
+          "step_seconds": 527.8980399999999
+        },
+        "ec0": {
+          "entropy_token_mean": 0.5073200000000001,
+          "grad_norm": 4.59368,
+          "pg_loss": -0.40012000000000003,
+          "traj_positive_credit_fraction": 0.7269999999999999,
+          "row_positive_credit_fraction": 0.5,
+          "real_rollout_rows": 4594.6,
+          "real_actor_rows": 3979.92,
+          "step_seconds": 479.806
+        }
+      },
+      "prior_exposure": {
+        "consolidated": {
+          "episodes": 1496,
+          "tasks": 170,
+          "e4_wins": 1056,
+          "ec_wins": 1182,
+          "e4_rate": 0.7058823529411765,
+          "ec_rate": 0.7901069518716578,
+          "delta_pp": 8.422459893048128,
+          "task_macro_delta_pp": 8.455882352941178,
+          "gain_slots": 285,
+          "loss_slots": 159
+        },
+        "seen_no_success": {
+          "episodes": 104,
+          "tasks": 13,
+          "e4_wins": 6,
+          "ec_wins": 9,
+          "e4_rate": 0.057692307692307696,
+          "ec_rate": 0.08653846153846154,
+          "delta_pp": 2.8846153846153846,
+          "task_macro_delta_pp": 2.8846153846153846,
+          "gain_slots": 6,
+          "loss_slots": 3
+        },
+        "not_yet_sampled": {
+          "episodes": 0,
+          "tasks": 0,
+          "e4_wins": 0,
+          "ec_wins": 0,
+          "e4_rate": null,
+          "ec_rate": null,
+          "delta_pp": null,
+          "task_macro_delta_pp": null,
+          "gain_slots": 0,
+          "loss_slots": 0
+        }
+      },
+      "common_success_length": {
+        "slots": 900,
+        "e4_mean_turns": 45.83111111111111,
+        "ec_mean_turns": 41.42666666666667,
+        "mean_delta": -4.404444444444445
+      }
+    }
+  ],
+  "sft": [
+    {
+      "stage": 1,
+      "rows": 43197,
+      "tasks": 164,
+      "selected_success_episodes": 910,
+      "cap600_tasks": 8,
+      "candidate_rows": 44550,
+      "by_family": {
+        "mine": {
+          "rows": 8387,
+          "tasks": 36,
+          "episodes": 210
+        },
+        "craft2x2": {
+          "rows": 12559,
+          "tasks": 40,
+          "episodes": 234
+        },
+        "craft3x3": {
+          "rows": 16589,
+          "tasks": 69,
+          "episodes": 361
+        },
+        "kill": {
+          "rows": 3675,
+          "tasks": 14,
+          "episodes": 84
+        },
+        "smelt": {
+          "rows": 1987,
+          "tasks": 5,
+          "episodes": 21
+        }
+      },
+      "row_source_segments": {
+        "1": 43197
+      },
+      "rows_already_used_earlier": 0,
+      "rows_shared_with_previous": 0,
+      "new_rows": 43197,
+      "new_tasks": 164,
+      "median_rows_per_task": 227.0,
+      "loss": 0.5457657831686514,
+      "train_wall_seconds": 581.5222
+    },
+    {
+      "stage": 2,
+      "rows": 90589,
+      "tasks": 300,
+      "selected_success_episodes": 1953,
+      "cap600_tasks": 36,
+      "candidate_rows": 96645,
+      "by_family": {
+        "mine": {
+          "rows": 15669,
+          "tasks": 60,
+          "episodes": 421
+        },
+        "craft2x2": {
+          "rows": 24165,
+          "tasks": 69,
+          "episodes": 487
+        },
+        "craft3x3": {
+          "rows": 41906,
+          "tasks": 143,
+          "episodes": 897
+        },
+        "kill": {
+          "rows": 4545,
+          "tasks": 18,
+          "episodes": 103
+        },
+        "smelt": {
+          "rows": 4304,
+          "tasks": 10,
+          "episodes": 45
+        }
+      },
+      "row_source_segments": {
+        "1": 39603,
+        "2": 50986
+      },
+      "rows_already_used_earlier": 39490,
+      "rows_shared_with_previous": 39490,
+      "new_rows": 51099,
+      "new_tasks": 136,
+      "median_rows_per_task": 264.0,
+      "loss": 0.5252885259082376,
+      "train_wall_seconds": 1256.4098
+    },
+    {
+      "stage": 3,
+      "rows": 138634,
+      "tasks": 407,
+      "selected_success_episodes": 2988,
+      "cap600_tasks": 76,
+      "candidate_rows": 151737,
+      "by_family": {
+        "mine": {
+          "rows": 21825,
+          "tasks": 75,
+          "episodes": 585
+        },
+        "craft2x2": {
+          "rows": 35566,
+          "tasks": 91,
+          "episodes": 742
+        },
+        "craft3x3": {
+          "rows": 67780,
+          "tasks": 205,
+          "episodes": 1437
+        },
+        "kill": {
+          "rows": 6167,
+          "tasks": 21,
+          "episodes": 149
+        },
+        "smelt": {
+          "rows": 7296,
+          "tasks": 15,
+          "episodes": 75
+        }
+      },
+      "row_source_segments": {
+        "1": 38458,
+        "2": 46980,
+        "3": 53196
+      },
+      "rows_already_used_earlier": 85263,
+      "rows_shared_with_previous": 84869,
+      "new_rows": 53371,
+      "new_tasks": 107,
+      "median_rows_per_task": 321.0,
+      "loss": 0.49999552871601954,
+      "train_wall_seconds": 1944.6623
+    },
+    {
+      "stage": 4,
+      "rows": 175819,
+      "tasks": 458,
+      "selected_success_episodes": 3931,
+      "cap600_tasks": 115,
+      "candidate_rows": 200752,
+      "by_family": {
+        "mine": {
+          "rows": 26382,
+          "tasks": 82,
+          "episodes": 741
+        },
+        "craft2x2": {
+          "rows": 43421,
+          "tasks": 102,
+          "episodes": 948
+        },
+        "craft3x3": {
+          "rows": 89522,
+          "tasks": 234,
+          "episodes": 1947
+        },
+        "kill": {
+          "rows": 7590,
+          "tasks": 22,
+          "episodes": 201
+        },
+        "smelt": {
+          "rows": 8904,
+          "tasks": 18,
+          "episodes": 94
+        }
+      },
+      "row_source_segments": {
+        "1": 32538,
+        "2": 45010,
+        "3": 50902,
+        "4": 47369
+      },
+      "rows_already_used_earlier": 128149,
+      "rows_shared_with_previous": 127343,
+      "new_rows": 47670,
+      "new_tasks": 51,
+      "median_rows_per_task": 391.5,
+      "loss": 0.47368357040077547,
+      "train_wall_seconds": 2528.0887
+    },
+    {
+      "stage": 5,
+      "rows": 195764,
+      "tasks": 460,
+      "selected_success_episodes": 4588,
+      "cap600_tasks": 167,
+      "candidate_rows": 254267,
+      "by_family": {
+        "mine": {
+          "rows": 30561,
+          "tasks": 83,
+          "episodes": 890
+        },
+        "craft2x2": {
+          "rows": 48215,
+          "tasks": 103,
+          "episodes": 1116
+        },
+        "craft3x3": {
+          "rows": 98588,
+          "tasks": 234,
+          "episodes": 2227
+        },
+        "kill": {
+          "rows": 8475,
+          "tasks": 22,
+          "episodes": 249
+        },
+        "smelt": {
+          "rows": 9925,
+          "tasks": 18,
+          "episodes": 106
+        }
+      },
+      "row_source_segments": {
+        "1": 15029,
+        "2": 36167,
+        "3": 48709,
+        "4": 44436,
+        "5": 51423
+      },
+      "rows_already_used_earlier": 144088,
+      "rows_shared_with_previous": 143426,
+      "new_rows": 51676,
+      "new_tasks": 2,
+      "median_rows_per_task": 452.0
+    }
+  ],
+  "validation": [
+    {
+      "stage": 1,
+      "rl_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 29.0,
+        "after_wins": 36.0,
+        "delta_pp": 10.9375,
+        "task_cluster_ci95_pp": [
+          0.0,
+          21.875
+        ],
+        "gain_slots": 12,
+        "loss_slots": 5,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 6.0,
+            "after": 8.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 6.0,
+            "after": 7.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 14.0,
+            "after": 17.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:oak_door": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 0.0,
+            "after": 1.0
+          }
+        }
+      },
+      "ec_vs_e4_pre_sft": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 35.0,
+        "after_wins": 36.0,
+        "delta_pp": 1.5625,
+        "task_cluster_ci95_pp": [
+          -10.9375,
+          12.5
+        ],
+        "gain_slots": 9,
+        "loss_slots": 8,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 8.0,
+            "after": 8.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 9.0,
+            "after": 7.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 15.0,
+            "after": 17.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:oak_door": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 1.0,
+            "after": 1.0
+          }
+        }
+      },
+      "sft_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 36.0,
+        "after_wins": 40.0,
+        "delta_pp": 6.25,
+        "task_cluster_ci95_pp": [
+          -4.6875,
+          17.1875
+        ],
+        "gain_slots": 9,
+        "loss_slots": 5,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 8.0,
+            "after": 9.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 7.0,
+            "after": 8.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 17.0,
+            "after": 20.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 1.0,
+            "after": 2.0
+          }
+        }
+      },
+      "sft_exposure": {
+        "has_rows": {
+          "tasks": 12,
+          "before": 17.0,
+          "after": 19.0
+        },
+        "no_rows": {
+          "tasks": 20,
+          "before": 19.0,
+          "after": 21.0
+        }
+      },
+      "sft_then_next_rl": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 36.0,
+        "after_wins": 37.0,
+        "delta_pp": 1.5625,
+        "task_cluster_ci95_pp": [
+          -12.5,
+          15.625
+        ],
+        "gain_slots": 11,
+        "loss_slots": 10,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 8.0,
+            "after": 10.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 7.0,
+            "after": 5.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 17.0,
+            "after": 19.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 1.0,
+            "after": 2.0
+          }
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "rl_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 40.0,
+        "after_wins": 37.0,
+        "delta_pp": -4.6875,
+        "task_cluster_ci95_pp": [
+          -18.75,
+          7.8125
+        ],
+        "gain_slots": 11,
+        "loss_slots": 14,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 9.0,
+            "after": 10.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 8.0,
+            "after": 5.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 20.0,
+            "after": 19.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 2.0
+          }
+        }
+      },
+      "ec_vs_e4_pre_sft": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 36.0,
+        "after_wins": 37.0,
+        "delta_pp": 1.5625,
+        "task_cluster_ci95_pp": [
+          -9.375,
+          14.0625
+        ],
+        "gain_slots": 9,
+        "loss_slots": 8,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 8.0,
+            "after": 10.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 5.0,
+            "after": 5.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 20.0,
+            "after": 19.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 1.0,
+            "after": 2.0
+          }
+        }
+      },
+      "sft_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 37.0,
+        "after_wins": 39.0,
+        "delta_pp": 3.125,
+        "task_cluster_ci95_pp": [
+          -9.375,
+          15.625
+        ],
+        "gain_slots": 11,
+        "loss_slots": 9,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 10.0,
+            "after": 9.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 5.0,
+            "after": 9.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 19.0,
+            "after": 17.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:oak_door": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 2.0
+          }
+        }
+      },
+      "sft_exposure": {
+        "has_rows": {
+          "tasks": 20,
+          "before": 26.0,
+          "after": 28.0
+        },
+        "no_rows": {
+          "tasks": 12,
+          "before": 11.0,
+          "after": 11.0
+        }
+      },
+      "sft_then_next_rl": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 37.0,
+        "after_wins": 39.0,
+        "delta_pp": 3.125,
+        "task_cluster_ci95_pp": [
+          -9.375,
+          15.625
+        ],
+        "gain_slots": 10,
+        "loss_slots": 8,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 10.0,
+            "after": 7.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 5.0,
+            "after": 8.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 19.0,
+            "after": 20.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stage": 3,
+      "rl_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 39.0,
+        "after_wins": 39.0,
+        "delta_pp": 0.0,
+        "task_cluster_ci95_pp": [
+          -14.0625,
+          14.0625
+        ],
+        "gain_slots": 13,
+        "loss_slots": 13,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 9.0,
+            "after": 7.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 9.0,
+            "after": 8.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 17.0,
+            "after": 20.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 0.0
+          }
+        }
+      },
+      "ec_vs_e4_pre_sft": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 41.0,
+        "after_wins": 39.0,
+        "delta_pp": -3.125,
+        "task_cluster_ci95_pp": [
+          -18.75,
+          12.5
+        ],
+        "gain_slots": 8,
+        "loss_slots": 10,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 9.0,
+            "after": 7.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 9.0,
+            "after": 8.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 20.0,
+            "after": 20.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 0.0
+          }
+        }
+      },
+      "sft_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 39.0,
+        "after_wins": 45.0,
+        "delta_pp": 9.375,
+        "task_cluster_ci95_pp": [
+          -3.125,
+          21.875
+        ],
+        "gain_slots": 11,
+        "loss_slots": 5,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 7.0,
+            "after": 10.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 8.0,
+            "after": 10.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 20.0,
+            "after": 21.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:oak_door": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 0.0,
+            "after": 2.0
+          }
+        }
+      },
+      "sft_exposure": {
+        "has_rows": {
+          "tasks": 25,
+          "before": 36.0,
+          "after": 40.0
+        },
+        "no_rows": {
+          "tasks": 7,
+          "before": 3.0,
+          "after": 5.0
+        }
+      },
+      "sft_then_next_rl": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 39.0,
+        "after_wins": 46.0,
+        "delta_pp": 10.9375,
+        "task_cluster_ci95_pp": [
+          -1.5625,
+          25.0
+        ],
+        "gain_slots": 13,
+        "loss_slots": 6,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 7.0,
+            "after": 10.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 8.0,
+            "after": 9.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 20.0,
+            "after": 23.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:oak_door": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 0.0,
+            "after": 2.0
+          }
+        }
+      }
+    },
+    {
+      "stage": 4,
+      "rl_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 45.0,
+        "after_wins": 46.0,
+        "delta_pp": 1.5625,
+        "task_cluster_ci95_pp": [
+          -12.5,
+          15.625
+        ],
+        "gain_slots": 8,
+        "loss_slots": 7,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 10.0,
+            "after": 10.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 10.0,
+            "after": 9.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 21.0,
+            "after": 23.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:oak_door": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 2.0
+          }
+        }
+      },
+      "ec_vs_e4_pre_sft": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 41.0,
+        "after_wins": 46.0,
+        "delta_pp": 7.8125,
+        "task_cluster_ci95_pp": [
+          -7.8125,
+          23.4375
+        ],
+        "gain_slots": 12,
+        "loss_slots": 7,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 7.0,
+            "after": 10.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 7.0,
+            "after": 9.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 25.0,
+            "after": 23.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 2.0,
+            "after": 4.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:oak_door": {
+            "before": 2.0,
+            "after": 0.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 1.0,
+            "after": 2.0
+          }
+        }
+      },
+      "sft_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 46.0,
+        "after_wins": 45.0,
+        "delta_pp": -1.5625,
+        "task_cluster_ci95_pp": [
+          -12.5,
+          10.9375
+        ],
+        "gain_slots": 6,
+        "loss_slots": 7,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 10.0,
+            "after": 9.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 9.0,
+            "after": 10.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 23.0,
+            "after": 23.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:beehive": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:oak_door": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 1.0
+          }
+        }
+      },
+      "sft_exposure": {
+        "has_rows": {
+          "tasks": 28,
+          "before": 46.0,
+          "after": 45.0
+        },
+        "no_rows": {
+          "tasks": 4,
+          "before": 0.0,
+          "after": 0.0
+        }
+      },
+      "sft_then_next_rl": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 46.0,
+        "after_wins": 43.0,
+        "delta_pp": -4.6875,
+        "task_cluster_ci95_pp": [
+          -17.1875,
+          7.8125
+        ],
+        "gain_slots": 8,
+        "loss_slots": 11,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 10.0,
+            "after": 8.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 9.0,
+            "after": 6.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 23.0,
+            "after": 26.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 4.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:beehive": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 1.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 2.0
+          }
+        }
+      }
+    },
+    {
+      "stage": 5,
+      "rl_pre_post": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 45.0,
+        "after_wins": 43.0,
+        "delta_pp": -3.125,
+        "task_cluster_ci95_pp": [
+          -14.0625,
+          7.8125
+        ],
+        "gain_slots": 7,
+        "loss_slots": 9,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 9.0,
+            "after": 8.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 10.0,
+            "after": 6.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 23.0,
+            "after": 26.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 1.0,
+            "after": 2.0
+          }
+        }
+      },
+      "ec_vs_e4_pre_sft": {
+        "valid": 64,
+        "tasks": 32,
+        "before_wins": 43.0,
+        "after_wins": 43.0,
+        "delta_pp": 0.0,
+        "task_cluster_ci95_pp": [
+          -9.375,
+          10.9375
+        ],
+        "gain_slots": 6,
+        "loss_slots": 6,
+        "by_family": {
+          "mine": {
+            "slots": 14,
+            "before": 10.0,
+            "after": 8.0
+          },
+          "craft2x2": {
+            "slots": 12,
+            "before": 8.0,
+            "after": 6.0
+          },
+          "craft3x3": {
+            "slots": 34,
+            "before": 22.0,
+            "after": 26.0
+          },
+          "kill": {
+            "slots": 4,
+            "before": 3.0,
+            "after": 3.0
+          },
+          "smelt": {
+            "slots": 0,
+            "before": 0,
+            "after": 0
+          }
+        },
+        "by_task": {
+          "craft_item:acacia_planks": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:andesite_wall": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:beehive": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:blackstone_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:blast_furnace": {
+            "before": 0.0,
+            "after": 1.0
+          },
+          "craft_item:blue_wool": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_boat": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:dark_oak_fence_gate": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:gold_ingot": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:gray_bed": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:green_concrete_powder": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:jungle_stairs": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:light_blue_concrete_powder": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:magenta_wool": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "craft_item:oak_door": {
+            "before": 1.0,
+            "after": 2.0
+          },
+          "craft_item:oak_fence_gate": {
+            "before": 0.0,
+            "after": 2.0
+          },
+          "craft_item:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:polished_blackstone": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:prismarine": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "craft_item:red_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:snow": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "craft_item:spruce_fence_gate": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "craft_item:yellow_banner": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:sheep": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "kill_entity:witch": {
+            "before": 1.0,
+            "after": 1.0
+          },
+          "mine_block:campfire": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:gold_ore": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:grindstone": {
+            "before": 0.0,
+            "after": 0.0
+          },
+          "mine_block:orange_bed": {
+            "before": 2.0,
+            "after": 1.0
+          },
+          "mine_block:orange_terracotta": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:spruce_leaves": {
+            "before": 2.0,
+            "after": 2.0
+          },
+          "mine_block:stone_slab": {
+            "before": 2.0,
+            "after": 2.0
+          }
+        }
+      }
+    }
+  ],
+  "global_length": {
+    "e4": {
+      "mean_turns": 83.40865865865865,
+      "success_mean_turns": 46.215873634945396,
+      "success_median_turns": 33.0,
+      "failure_mean_turns": 150.00244413407822,
+      "failure_at_limit": 2864,
+      "failures": 2864,
+      "win_within40_rate": 0.3755005005005005,
+      "win_within80_rate": 0.5285285285285285,
+      "death_episodes": 120
+    },
+    "ec0": {
+      "mean_turns": 79.82570070070071,
+      "success_mean_turns": 46.791866028708135,
+      "success_median_turns": 34.0,
+      "failure_mean_turns": 150.0,
+      "failure_at_limit": 2558,
+      "failures": 2558,
+      "win_within40_rate": 0.3895145145145145,
+      "win_within80_rate": 0.5588088088088088,
+      "death_episodes": 116
+    }
+  },
+  "global_groups": {
+    "e4": {
+      "groups": 999,
+      "win_count_histogram": {
+        "0": 76,
+        "1": 37,
+        "2": 67,
+        "3": 82,
+        "4": 89,
+        "5": 114,
+        "6": 150,
+        "7": 187,
+        "8": 197
+      },
+      "coverage": 0.923923923923924,
+      "full_success": 0.1971971971971972,
+      "mixed": 0.7267267267267268,
+      "success_rate_on_covered_groups": 0.6944745395449621
+    },
+    "ec0": {
+      "groups": 999,
+      "win_count_histogram": {
+        "0": 72,
+        "1": 32,
+        "2": 37,
+        "3": 73,
+        "4": 84,
+        "5": 111,
+        "6": 153,
+        "7": 196,
+        "8": 241
+      },
+      "coverage": 0.9279279279279279,
+      "full_success": 0.24124124124124124,
+      "mixed": 0.6866866866866866,
+      "success_rate_on_covered_groups": 0.732740021574973
+    }
+  },
+  "sft_unique_rows_across_prepared_sets": 247013,
+  "sft_row_reuse_histogram": {
+    "1": 64134,
+    "2": 51257,
+    "3": 64113,
+    "4": 52529,
+    "5": 14980
+  },
+  "validation_task_counts": {
+    "craft2x2": 12,
+    "craft3x3": 34,
+    "kill": 4,
+    "mine": 14
+  },
+  "validation_initial": {
+    "valid": 64,
+    "tasks": 32,
+    "before_wins": 31.0,
+    "after_wins": 29.0,
+    "delta_pp": -3.125,
+    "task_cluster_ci95_pp": [
+      -14.0625,
+      7.8125
+    ],
+    "gain_slots": 6,
+    "loss_slots": 8,
+    "by_family": {
+      "mine": {
+        "slots": 14,
+        "before": 8.0,
+        "after": 6.0
+      },
+      "craft2x2": {
+        "slots": 12,
+        "before": 4.0,
+        "after": 6.0
+      },
+      "craft3x3": {
+        "slots": 34,
+        "before": 15.0,
+        "after": 14.0
+      },
+      "kill": {
+        "slots": 4,
+        "before": 4.0,
+        "after": 3.0
+      },
+      "smelt": {
+        "slots": 0,
+        "before": 0,
+        "after": 0
+      }
+    },
+    "by_task": {
+      "craft_item:acacia_planks": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "craft_item:andesite_wall": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:beehive": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:blackstone_stairs": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:blast_furnace": {
+        "before": 0.0,
+        "after": 1.0
+      },
+      "craft_item:blue_wool": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:dark_oak_boat": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:dark_oak_fence_gate": {
+        "before": 0.0,
+        "after": 1.0
+      },
+      "craft_item:gold_ingot": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "craft_item:gray_bed": {
+        "before": 0.0,
+        "after": 1.0
+      },
+      "craft_item:green_concrete_powder": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:jungle_stairs": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "craft_item:light_blue_concrete_powder": {
+        "before": 0.0,
+        "after": 1.0
+      },
+      "craft_item:magenta_wool": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:oak_door": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "craft_item:oak_fence_gate": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "craft_item:orange_terracotta": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:polished_blackstone": {
+        "before": 0.0,
+        "after": 1.0
+      },
+      "craft_item:prismarine": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "craft_item:red_banner": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:snow": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:spruce_fence_gate": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:yellow_banner": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "kill_entity:sheep": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "kill_entity:witch": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "mine_block:campfire": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "mine_block:gold_ore": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "mine_block:grindstone": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "mine_block:orange_bed": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "mine_block:orange_terracotta": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "mine_block:spruce_leaves": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "mine_block:stone_slab": {
+        "before": 0.0,
+        "after": 0.0
+      }
+    }
+  },
+  "validation_125_vs_initial": {
+    "valid": 64,
+    "tasks": 32,
+    "before_wins": 29.0,
+    "after_wins": 43.0,
+    "delta_pp": 21.875,
+    "task_cluster_ci95_pp": [
+      9.375,
+      34.375
+    ],
+    "gain_slots": 20,
+    "loss_slots": 6,
+    "by_family": {
+      "mine": {
+        "slots": 14,
+        "before": 6.0,
+        "after": 8.0
+      },
+      "craft2x2": {
+        "slots": 12,
+        "before": 6.0,
+        "after": 6.0
+      },
+      "craft3x3": {
+        "slots": 34,
+        "before": 14.0,
+        "after": 26.0
+      },
+      "kill": {
+        "slots": 4,
+        "before": 3.0,
+        "after": 3.0
+      },
+      "smelt": {
+        "slots": 0,
+        "before": 0,
+        "after": 0
+      }
+    },
+    "by_task": {
+      "craft_item:acacia_planks": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "craft_item:andesite_wall": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:beehive": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:blackstone_stairs": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:blast_furnace": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:blue_wool": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:dark_oak_boat": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:dark_oak_fence_gate": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:gold_ingot": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "craft_item:gray_bed": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:green_concrete_powder": {
+        "before": 0.0,
+        "after": 1.0
+      },
+      "craft_item:jungle_stairs": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:light_blue_concrete_powder": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "craft_item:magenta_wool": {
+        "before": 0.0,
+        "after": 1.0
+      },
+      "craft_item:oak_door": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:oak_fence_gate": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:orange_terracotta": {
+        "before": 0.0,
+        "after": 2.0
+      },
+      "craft_item:polished_blackstone": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:prismarine": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "craft_item:red_banner": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:snow": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "craft_item:spruce_fence_gate": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "craft_item:yellow_banner": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "kill_entity:sheep": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "kill_entity:witch": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "mine_block:campfire": {
+        "before": 1.0,
+        "after": 1.0
+      },
+      "mine_block:gold_ore": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "mine_block:grindstone": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "mine_block:orange_bed": {
+        "before": 2.0,
+        "after": 1.0
+      },
+      "mine_block:orange_terracotta": {
+        "before": 1.0,
+        "after": 2.0
+      },
+      "mine_block:spruce_leaves": {
+        "before": 2.0,
+        "after": 2.0
+      },
+      "mine_block:stone_slab": {
+        "before": 0.0,
+        "after": 2.0
+      }
+    }
+  },
+  "task_coverage": {
+    "e4": {
+      "sampled": 506,
+      "any_success": 459,
+      "episode_count_histogram": {
+        "8": 179,
+        "16": 193,
+        "24": 102,
+        "32": 32
+      }
+    },
+    "ec0": {
+      "sampled": 506,
+      "any_success": 460,
+      "episode_count_histogram": {
+        "8": 179,
+        "16": 193,
+        "24": 102,
+        "32": 32
+      }
+    }
+  },
+  "unresolved_tasks": [
+    {
+      "task": "craft_item:acacia_boat",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:activator_rail",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:blue_stained_glass",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 4.0,
+      "ec_wins": 0.0,
+      "delta_pp": -50.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:bowl",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:cauldron",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:chest",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:chiseled_nether_bricks",
+      "family": "craft2x2",
+      "episodes": 16,
+      "e4_wins": 1.0,
+      "ec_wins": 0.0,
+      "delta_pp": -6.25,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:chiseled_polished_blackstone",
+      "family": "craft2x2",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:chiseled_quartz_block",
+      "family": "craft2x2",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:chiseled_red_sandstone",
+      "family": "craft2x2",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:chiseled_stone_bricks",
+      "family": "craft2x2",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:dark_oak_boat",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:detector_rail",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:fire_charge",
+      "family": "craft2x2",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:lectern",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:mossy_stone_bricks",
+      "family": "craft2x2",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:oak_boat",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:piston",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:powered_rail",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:purpur_stairs",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:snow",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:spruce_boat",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:tripwire_hook",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "kill_entity:cat",
+      "family": "kill",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "kill_entity:ravager",
+      "family": "kill",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "kill_entity:vex",
+      "family": "kill",
+      "episodes": 16,
+      "e4_wins": 1.0,
+      "ec_wins": 0.0,
+      "delta_pp": -6.25,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "kill_entity:wither",
+      "family": "kill",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:cobblestone",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:cobweb",
+      "family": "mine",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:cracked_stone_bricks_stairs",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:cut_sandstone",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:flower_pot",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 1.0,
+      "ec_wins": 0.0,
+      "delta_pp": -12.5,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:glass",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:gold_ore",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:green_bed",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:grindstone",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:light_blue_terracotta",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:lilac",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:mossy_stone_bricks_stairs",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:sand_slab",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:stone_brick_slab",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:stone_pressure_plate",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 2.0,
+      "ec_wins": 0.0,
+      "delta_pp": -25.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:white_bed",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:white_terracotta",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:yellow_glazed_terracotta",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:yellow_terracotta",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 0.0,
+      "delta_pp": 0.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    }
+  ],
+  "only_ec_ever_succeeds": [
+    {
+      "task": "craft_item:leather_horse_armor",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 2.0,
+      "delta_pp": 25.0,
+      "first_success_round_ec": 93,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 88,
+      "sft5_rows": 88
+    },
+    {
+      "task": "craft_item:popped_chorus_fruit",
+      "family": "smelt",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 5.0,
+      "delta_pp": 31.25,
+      "first_success_round_ec": 96,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 505,
+      "sft5_rows": 505
+    },
+    {
+      "task": "craft_item:rail",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 1.0,
+      "delta_pp": 6.25,
+      "first_success_round_ec": 21,
+      "sft1_rows": 113,
+      "sft2_rows": 113,
+      "sft3_rows": 113,
+      "sft4_rows": 113,
+      "sft5_rows": 113
+    },
+    {
+      "task": "craft_item:smooth_red_sandstone",
+      "family": "smelt",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 3.0,
+      "delta_pp": 37.5,
+      "first_success_round_ec": 50,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 287,
+      "sft4_rows": 287,
+      "sft5_rows": 287
+    },
+    {
+      "task": "kill_entity:turtle",
+      "family": "kill",
+      "episodes": 16,
+      "e4_wins": 0.0,
+      "ec_wins": 1.0,
+      "delta_pp": 6.25,
+      "first_success_round_ec": 41,
+      "sft1_rows": 0,
+      "sft2_rows": 77,
+      "sft3_rows": 77,
+      "sft4_rows": 77,
+      "sft5_rows": 77
+    },
+    {
+      "task": "mine_block:crying_obsidian",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 0.0,
+      "ec_wins": 2.0,
+      "delta_pp": 25.0,
+      "first_success_round_ec": 84,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 141,
+      "sft5_rows": 141
+    }
+  ],
+  "only_e4_ever_succeeds": [
+    {
+      "task": "craft_item:blue_stained_glass",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 4.0,
+      "ec_wins": 0.0,
+      "delta_pp": -50.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:chiseled_nether_bricks",
+      "family": "craft2x2",
+      "episodes": 16,
+      "e4_wins": 1.0,
+      "ec_wins": 0.0,
+      "delta_pp": -6.25,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "kill_entity:vex",
+      "family": "kill",
+      "episodes": 16,
+      "e4_wins": 1.0,
+      "ec_wins": 0.0,
+      "delta_pp": -6.25,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:flower_pot",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 1.0,
+      "ec_wins": 0.0,
+      "delta_pp": -12.5,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "mine_block:stone_pressure_plate",
+      "family": "mine",
+      "episodes": 8,
+      "e4_wins": 2.0,
+      "ec_wins": 0.0,
+      "delta_pp": -25.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    }
+  ],
+  "family_totals": {
+    "mine": {
+      "episodes": 1680,
+      "tasks": 102,
+      "e4_wins": 1014,
+      "ec_wins": 1033,
+      "e4_rate": 0.6035714285714285,
+      "ec_rate": 0.6148809523809524,
+      "delta_pp": 1.130952380952381,
+      "task_macro_delta_pp": 0.1838235294117649,
+      "gain_slots": 237,
+      "loss_slots": 218,
+      "train_pool_tasks": 102,
+      "benchmark_weight": 0.19172932330827067,
+      "sft5_rows": 30561
+    },
+    "craft2x2": {
+      "episodes": 1832,
+      "tasks": 110,
+      "e4_wins": 1220,
+      "ec_wins": 1331,
+      "e4_rate": 0.665938864628821,
+      "ec_rate": 0.726528384279476,
+      "delta_pp": 6.058951965065503,
+      "task_macro_delta_pp": 5.511363636363637,
+      "gain_slots": 336,
+      "loss_slots": 225,
+      "train_pool_tasks": 110,
+      "benchmark_weight": 0.22807017543859648,
+      "sft5_rows": 48215
+    },
+    "craft3x3": {
+      "episodes": 3664,
+      "tasks": 250,
+      "e4_wins": 2464,
+      "ec_wins": 2571,
+      "e4_rate": 0.6724890829694323,
+      "ec_rate": 0.7016921397379913,
+      "delta_pp": 2.9203056768558953,
+      "task_macro_delta_pp": 3.0625,
+      "gain_slots": 627,
+      "loss_slots": 520,
+      "train_pool_tasks": 250,
+      "benchmark_weight": 0.474937343358396,
+      "sft5_rows": 98588
+    },
+    "kill": {
+      "episodes": 536,
+      "tasks": 26,
+      "e4_wins": 310,
+      "ec_wins": 331,
+      "e4_rate": 0.5783582089552238,
+      "ec_rate": 0.6175373134328358,
+      "delta_pp": 3.9179104477611943,
+      "task_macro_delta_pp": 2.604166666666667,
+      "gain_slots": 85,
+      "loss_slots": 64,
+      "train_pool_tasks": 26,
+      "benchmark_weight": 0.06140350877192982,
+      "sft5_rows": 8475
+    },
+    "smelt": {
+      "episodes": 280,
+      "tasks": 18,
+      "e4_wins": 120,
+      "ec_wins": 168,
+      "e4_rate": 0.42857142857142855,
+      "ec_rate": 0.6,
+      "delta_pp": 17.142857142857142,
+      "task_macro_delta_pp": 16.95601851851852,
+      "gain_slots": 87,
+      "loss_slots": 39,
+      "train_pool_tasks": 18,
+      "benchmark_weight": 0.043859649122807015,
+      "sft5_rows": 9925
+    }
+  },
+  "largest_training_gains": [
+    {
+      "task": "mine_block:dark_oak_slab",
+      "family": "mine",
+      "episodes": 32,
+      "e4_wins": 12.0,
+      "ec_wins": 26.0,
+      "delta_pp": 43.75,
+      "first_success_round_ec": 23,
+      "sft1_rows": 433,
+      "sft2_rows": 600,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:spruce_sign",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 3.0,
+      "ec_wins": 12.0,
+      "delta_pp": 56.25,
+      "first_success_round_ec": 49,
+      "sft1_rows": 0,
+      "sft2_rows": 287,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:blast_furnace",
+      "family": "craft3x3",
+      "episodes": 24,
+      "e4_wins": 8.0,
+      "ec_wins": 16.0,
+      "delta_pp": 33.33333333333333,
+      "first_success_round_ec": 27,
+      "sft1_rows": 0,
+      "sft2_rows": 358,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:crimson_fence",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 7.0,
+      "ec_wins": 15.0,
+      "delta_pp": 50.0,
+      "first_success_round_ec": 61,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:stone_pressure_plate",
+      "family": "craft2x2",
+      "episodes": 32,
+      "e4_wins": 10.0,
+      "ec_wins": 18.0,
+      "delta_pp": 25.0,
+      "first_success_round_ec": 5,
+      "sft1_rows": 28,
+      "sft2_rows": 383,
+      "sft3_rows": 383,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:cooked_chicken",
+      "family": "smelt",
+      "episodes": 24,
+      "e4_wins": 13.0,
+      "ec_wins": 20.0,
+      "delta_pp": 29.166666666666668,
+      "first_success_round_ec": 26,
+      "sft1_rows": 0,
+      "sft2_rows": 600,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:green_glazed_terracotta",
+      "family": "smelt",
+      "episodes": 16,
+      "e4_wins": 4.0,
+      "ec_wins": 11.0,
+      "delta_pp": 43.75,
+      "first_success_round_ec": 28,
+      "sft1_rows": 0,
+      "sft2_rows": 382,
+      "sft3_rows": 382,
+      "sft4_rows": 382,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:oak_slab",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 8.0,
+      "ec_wins": 15.0,
+      "delta_pp": 43.75,
+      "first_success_round_ec": 31,
+      "sft1_rows": 0,
+      "sft2_rows": 302,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:polished_blackstone",
+      "family": "craft2x2",
+      "episodes": 32,
+      "e4_wins": 20.0,
+      "ec_wins": 27.0,
+      "delta_pp": 21.875,
+      "first_success_round_ec": 11,
+      "sft1_rows": 569,
+      "sft2_rows": 569,
+      "sft3_rows": 569,
+      "sft4_rows": 569,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:spruce_fence_gate",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 6.0,
+      "ec_wins": 13.0,
+      "delta_pp": 43.75,
+      "first_success_round_ec": 48,
+      "sft1_rows": 0,
+      "sft2_rows": 386,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "mine_block:white_wool",
+      "family": "mine",
+      "episodes": 24,
+      "e4_wins": 4.0,
+      "ec_wins": 11.0,
+      "delta_pp": 29.166666666666668,
+      "first_success_round_ec": 19,
+      "sft1_rows": 216,
+      "sft2_rows": 342,
+      "sft3_rows": 342,
+      "sft4_rows": 342,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:acacia_fence_gate",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 7.0,
+      "ec_wins": 13.0,
+      "delta_pp": 37.5,
+      "first_success_round_ec": 66,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 305,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:cartography_table",
+      "family": "craft3x3",
+      "episodes": 24,
+      "e4_wins": 18.0,
+      "ec_wins": 24.0,
+      "delta_pp": 25.0,
+      "first_success_round_ec": 14,
+      "sft1_rows": 302,
+      "sft2_rows": 302,
+      "sft3_rows": 302,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:cracked_polished_blackstone_bricks",
+      "family": "smelt",
+      "episodes": 16,
+      "e4_wins": 2.0,
+      "ec_wins": 8.0,
+      "delta_pp": 37.5,
+      "first_success_round_ec": 36,
+      "sft1_rows": 0,
+      "sft2_rows": 345,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:gray_concrete_powder",
+      "family": "craft3x3",
+      "episodes": 24,
+      "e4_wins": 9.0,
+      "ec_wins": 15.0,
+      "delta_pp": 25.0,
+      "first_success_round_ec": 8,
+      "sft1_rows": 207,
+      "sft2_rows": 207,
+      "sft3_rows": 207,
+      "sft4_rows": 369,
+      "sft5_rows": 600
+    }
+  ],
+  "largest_training_losses": [
+    {
+      "task": "craft_item:lime_stained_glass",
+      "family": "craft3x3",
+      "episodes": 24,
+      "e4_wins": 19.0,
+      "ec_wins": 11.0,
+      "delta_pp": -33.33333333333333,
+      "first_success_round_ec": 3,
+      "sft1_rows": 141,
+      "sft2_rows": 141,
+      "sft3_rows": 141,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:lime_terracotta",
+      "family": "craft3x3",
+      "episodes": 24,
+      "e4_wins": 22.0,
+      "ec_wins": 14.0,
+      "delta_pp": -33.33333333333333,
+      "first_success_round_ec": 17,
+      "sft1_rows": 255,
+      "sft2_rows": 255,
+      "sft3_rows": 255,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "mine_block:jungle_door",
+      "family": "mine",
+      "episodes": 32,
+      "e4_wins": 13.0,
+      "ec_wins": 5.0,
+      "delta_pp": -25.0,
+      "first_success_round_ec": 20,
+      "sft1_rows": 57,
+      "sft2_rows": 57,
+      "sft3_rows": 57,
+      "sft4_rows": 57,
+      "sft5_rows": 436
+    },
+    {
+      "task": "mine_block:lily_of_the_valley",
+      "family": "mine",
+      "episodes": 16,
+      "e4_wins": 8.0,
+      "ec_wins": 1.0,
+      "delta_pp": -43.75,
+      "first_success_round_ec": 59,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 123,
+      "sft4_rows": 123,
+      "sft5_rows": 123
+    },
+    {
+      "task": "craft_item:andesite",
+      "family": "craft2x2",
+      "episodes": 16,
+      "e4_wins": 10.0,
+      "ec_wins": 4.0,
+      "delta_pp": -37.5,
+      "first_success_round_ec": 37,
+      "sft1_rows": 0,
+      "sft2_rows": 165,
+      "sft3_rows": 321,
+      "sft4_rows": 321,
+      "sft5_rows": 321
+    },
+    {
+      "task": "craft_item:blue_carpet",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 9.0,
+      "ec_wins": 3.0,
+      "delta_pp": -37.5,
+      "first_success_round_ec": 98,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 118,
+      "sft5_rows": 118
+    },
+    {
+      "task": "mine_block:cyan_bed",
+      "family": "mine",
+      "episodes": 16,
+      "e4_wins": 15.0,
+      "ec_wins": 9.0,
+      "delta_pp": -37.5,
+      "first_success_round_ec": 78,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 447,
+      "sft5_rows": 447
+    },
+    {
+      "task": "mine_block:spruce_door",
+      "family": "mine",
+      "episodes": 32,
+      "e4_wins": 24.0,
+      "ec_wins": 18.0,
+      "delta_pp": -18.75,
+      "first_success_round_ec": 14,
+      "sft1_rows": 600,
+      "sft2_rows": 600,
+      "sft3_rows": 600,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:cyan_wool",
+      "family": "craft2x2",
+      "episodes": 16,
+      "e4_wins": 11.0,
+      "ec_wins": 6.0,
+      "delta_pp": -31.25,
+      "first_success_round_ec": 0,
+      "sft1_rows": 91,
+      "sft2_rows": 91,
+      "sft3_rows": 91,
+      "sft4_rows": 322,
+      "sft5_rows": 322
+    },
+    {
+      "task": "craft_item:iron_boots",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 14.0,
+      "ec_wins": 9.0,
+      "delta_pp": -31.25,
+      "first_success_round_ec": 29,
+      "sft1_rows": 0,
+      "sft2_rows": 51,
+      "sft3_rows": 51,
+      "sft4_rows": 51,
+      "sft5_rows": 227
+    },
+    {
+      "task": "craft_item:birch_fence_gate",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 5.0,
+      "ec_wins": 1.0,
+      "delta_pp": -50.0,
+      "first_success_round_ec": 45,
+      "sft1_rows": 0,
+      "sft2_rows": 36,
+      "sft3_rows": 36,
+      "sft4_rows": 36,
+      "sft5_rows": 36
+    },
+    {
+      "task": "craft_item:blue_stained_glass",
+      "family": "craft3x3",
+      "episodes": 8,
+      "e4_wins": 4.0,
+      "ec_wins": 0.0,
+      "delta_pp": -50.0,
+      "first_success_round_ec": null,
+      "sft1_rows": 0,
+      "sft2_rows": 0,
+      "sft3_rows": 0,
+      "sft4_rows": 0,
+      "sft5_rows": 0
+    },
+    {
+      "task": "craft_item:crimson_slab",
+      "family": "craft3x3",
+      "episodes": 24,
+      "e4_wins": 16.0,
+      "ec_wins": 12.0,
+      "delta_pp": -16.666666666666664,
+      "first_success_round_ec": 1,
+      "sft1_rows": 49,
+      "sft2_rows": 49,
+      "sft3_rows": 357,
+      "sft4_rows": 600,
+      "sft5_rows": 600
+    },
+    {
+      "task": "craft_item:golden_chestplate",
+      "family": "craft3x3",
+      "episodes": 16,
+      "e4_wins": 15.0,
+      "ec_wins": 11.0,
+      "delta_pp": -25.0,
+      "first_success_round_ec": 46,
+      "sft1_rows": 0,
+      "sft2_rows": 196,
+      "sft3_rows": 196,
+      "sft4_rows": 382,
+      "sft5_rows": 382
+    },
+    {
+      "task": "craft_item:green_carpet",
+      "family": "craft3x3",
+      "episodes": 24,
+      "e4_wins": 17.0,
+      "ec_wins": 13.0,
+      "delta_pp": -16.666666666666664,
+      "first_success_round_ec": 18,
+      "sft1_rows": 189,
+      "sft2_rows": 464,
+      "sft3_rows": 464,
+      "sft4_rows": 464,
+      "sft5_rows": 600
+    }
+  ],
+  "cost": {
+    "e4_rl_full": {
+      "wall_hours": 22.783372977181667,
+      "allocated_gpu_hours": 182.26698381745334
+    },
+    "ec_rl_125": {
+      "wall_hours": 18.47469915171222,
+      "allocated_gpu_hours": 147.79759321369775
+    },
+    "ec_completed_sft_1to4": {
+      "wall_hours": 1.986881657714451,
+      "allocated_gpu_hours": 15.89505326171561
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model_id": "ec1",
+  "worker": 2,
+  "completed": 299,
+  "scheduled": 299,
+  "utc": "2026-12-07T18:43:49.751901+00:00",
+  "disk_free_GiB": 162220.19140625
+}

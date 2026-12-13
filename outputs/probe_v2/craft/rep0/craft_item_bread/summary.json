@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:bread",
+ "success": true,
+ "steps": 53,
+ "env_start_sec": 51.0,
+ "loop_sec": 5.6,
+ "model_calls": 14,
+ "model_sec": 2.6
+}

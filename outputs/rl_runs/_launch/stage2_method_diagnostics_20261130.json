@@ -1,0 +1,410 @@
+{
+  "observed_utc": "2026-11-30T11:33:53.510626+00:00",
+  "scope": "Descriptive training diagnostics, not causal component ablations. Groups use (round, env_id//8), not (round, task), because base can repeat a task in one round. Outcome-homogeneous groups do not imply zero actual gradient.",
+  "arms": {
+    "c0g": {
+      "training_episodes": 9600,
+      "groups": 1200,
+      "unique_tasks": 507,
+      "all_failed_groups": 100,
+      "all_successful_groups": 235,
+      "outcome_homogeneous_fraction": 0.2791666666666667,
+      "mixed_outcome_fraction": 0.7208333333333333,
+      "hinted_episodes": 0,
+      "hinted_trajectory_fraction": 0.0,
+      "within_hinted_groups": {
+        "groups": 0,
+        "hinted_episodes": 0,
+        "plain_episodes": 0,
+        "hinted_wins": 0,
+        "plain_wins": 0,
+        "hinted_success": null,
+        "plain_success": null
+      },
+      "families": {
+        "craft2x2": {
+          "groups": 264,
+          "group_fraction": 0.22,
+          "unique_tasks": 110,
+          "outcome_homogeneous_groups": 63,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "craft3x3": {
+          "groups": 571,
+          "group_fraction": 0.47583333333333333,
+          "unique_tasks": 250,
+          "outcome_homogeneous_groups": 152,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "kill": {
+          "groups": 75,
+          "group_fraction": 0.0625,
+          "unique_tasks": 26,
+          "outcome_homogeneous_groups": 17,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "mine": {
+          "groups": 247,
+          "group_fraction": 0.20583333333333334,
+          "unique_tasks": 103,
+          "outcome_homogeneous_groups": 96,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "smelt": {
+          "groups": 43,
+          "group_fraction": 0.035833333333333335,
+          "unique_tasks": 18,
+          "outcome_homogeneous_groups": 7,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        }
+      },
+      "metrics": {
+        "updates": 150,
+        "sum_logged_step_seconds": 79548.082,
+        "mean_step_seconds": 530.3205466666667,
+        "updates_with_hint_rows": 0
+      }
+    },
+    "c2g": {
+      "training_episodes": 9600,
+      "groups": 1200,
+      "unique_tasks": 449,
+      "all_failed_groups": 55,
+      "all_successful_groups": 183,
+      "outcome_homogeneous_fraction": 0.19833333333333333,
+      "mixed_outcome_fraction": 0.8016666666666666,
+      "hinted_episodes": 972,
+      "hinted_trajectory_fraction": 0.10125,
+      "within_hinted_groups": {
+        "groups": 243,
+        "hinted_episodes": 972,
+        "plain_episodes": 972,
+        "hinted_wins": 435,
+        "plain_wins": 398,
+        "hinted_success": 0.44753086419753085,
+        "plain_success": 0.4094650205761317
+      },
+      "families": {
+        "craft2x2": {
+          "groups": 244,
+          "group_fraction": 0.20333333333333334,
+          "unique_tasks": 97,
+          "outcome_homogeneous_groups": 47,
+          "hinted_comparison": {
+            "groups": 60,
+            "hinted_episodes": 240,
+            "plain_episodes": 240,
+            "hinted_wins": 93,
+            "plain_wins": 93,
+            "hinted_success": 0.3875,
+            "plain_success": 0.3875
+          }
+        },
+        "craft3x3": {
+          "groups": 649,
+          "group_fraction": 0.5408333333333334,
+          "unique_tasks": 231,
+          "outcome_homogeneous_groups": 117,
+          "hinted_comparison": {
+            "groups": 147,
+            "hinted_episodes": 588,
+            "plain_episodes": 588,
+            "hinted_wins": 263,
+            "plain_wins": 253,
+            "hinted_success": 0.44727891156462585,
+            "plain_success": 0.4302721088435374
+          }
+        },
+        "kill": {
+          "groups": 53,
+          "group_fraction": 0.04416666666666667,
+          "unique_tasks": 21,
+          "outcome_homogeneous_groups": 8,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "mine": {
+          "groups": 200,
+          "group_fraction": 0.16666666666666666,
+          "unique_tasks": 85,
+          "outcome_homogeneous_groups": 61,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "smelt": {
+          "groups": 54,
+          "group_fraction": 0.045,
+          "unique_tasks": 15,
+          "outcome_homogeneous_groups": 5,
+          "hinted_comparison": {
+            "groups": 36,
+            "hinted_episodes": 144,
+            "plain_episodes": 144,
+            "hinted_wins": 79,
+            "plain_wins": 52,
+            "hinted_success": 0.5486111111111112,
+            "plain_success": 0.3611111111111111
+          }
+        }
+      },
+      "metrics": {
+        "updates": 150,
+        "sum_logged_step_seconds": 80990.328,
+        "mean_step_seconds": 539.93552,
+        "updates_with_hint_rows": 130,
+        "hint_rows_fraction_before_subsampling": 0.1311367349970291,
+        "delta_mean_average_over_active_updates": 0.0774,
+        "delta_std_average_over_active_updates": 0.4218923076923077,
+        "w_max_average_over_active_updates": 3.1911615384615386,
+        "w_gt2_fraction_hint_rows_approx": 0.012349327433628318
+      }
+    },
+    "c2gb": {
+      "training_episodes": 9600,
+      "groups": 1200,
+      "unique_tasks": 456,
+      "all_failed_groups": 63,
+      "all_successful_groups": 176,
+      "outcome_homogeneous_fraction": 0.19916666666666666,
+      "mixed_outcome_fraction": 0.8008333333333333,
+      "hinted_episodes": 788,
+      "hinted_trajectory_fraction": 0.08208333333333333,
+      "within_hinted_groups": {
+        "groups": 197,
+        "hinted_episodes": 788,
+        "plain_episodes": 788,
+        "hinted_wins": 316,
+        "plain_wins": 291,
+        "hinted_success": 0.4010152284263959,
+        "plain_success": 0.36928934010152287
+      },
+      "families": {
+        "craft2x2": {
+          "groups": 273,
+          "group_fraction": 0.2275,
+          "unique_tasks": 100,
+          "outcome_homogeneous_groups": 36,
+          "hinted_comparison": {
+            "groups": 45,
+            "hinted_episodes": 180,
+            "plain_episodes": 180,
+            "hinted_wins": 55,
+            "plain_wins": 54,
+            "hinted_success": 0.3055555555555556,
+            "plain_success": 0.3
+          }
+        },
+        "craft3x3": {
+          "groups": 607,
+          "group_fraction": 0.5058333333333334,
+          "unique_tasks": 230,
+          "outcome_homogeneous_groups": 139,
+          "hinted_comparison": {
+            "groups": 118,
+            "hinted_episodes": 472,
+            "plain_episodes": 472,
+            "hinted_wins": 187,
+            "plain_wins": 194,
+            "hinted_success": 0.3961864406779661,
+            "plain_success": 0.4110169491525424
+          }
+        },
+        "kill": {
+          "groups": 55,
+          "group_fraction": 0.04583333333333333,
+          "unique_tasks": 20,
+          "outcome_homogeneous_groups": 11,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "mine": {
+          "groups": 209,
+          "group_fraction": 0.17416666666666666,
+          "unique_tasks": 89,
+          "outcome_homogeneous_groups": 52,
+          "hinted_comparison": {
+            "groups": 0,
+            "hinted_episodes": 0,
+            "plain_episodes": 0,
+            "hinted_wins": 0,
+            "plain_wins": 0,
+            "hinted_success": null,
+            "plain_success": null
+          }
+        },
+        "smelt": {
+          "groups": 56,
+          "group_fraction": 0.04666666666666667,
+          "unique_tasks": 17,
+          "outcome_homogeneous_groups": 1,
+          "hinted_comparison": {
+            "groups": 34,
+            "hinted_episodes": 136,
+            "plain_episodes": 136,
+            "hinted_wins": 74,
+            "plain_wins": 43,
+            "hinted_success": 0.5441176470588235,
+            "plain_success": 0.3161764705882353
+          }
+        }
+      },
+      "metrics": {
+        "updates": 150,
+        "sum_logged_step_seconds": 80883.076,
+        "mean_step_seconds": 539.2205066666667,
+        "updates_with_hint_rows": 114,
+        "hint_rows_fraction_before_subsampling": 0.11118054530696576,
+        "delta_mean_average_over_active_updates": 0.082,
+        "delta_std_average_over_active_updates": 0.44040350877192985,
+        "w_max_average_over_active_updates": 3.3161491228070177,
+        "w_gt2_fraction_hint_rows_approx": 0.01301683086176501
+      }
+    }
+  },
+  "first_pair_decomposition": {
+    "unseen": {
+      "family_contributions": {
+        "craft3x3": {
+          "pool_weight": 0.474937343358396,
+          "difference_pp": 0.8333333333333304,
+          "weighted_contribution_pp": 0.39578111946532857,
+          "net_extra_wins": 3
+        },
+        "craft2x2": {
+          "pool_weight": 0.22807017543859648,
+          "difference_pp": -0.5000000000000004,
+          "weighted_contribution_pp": -0.11403508771929835,
+          "net_extra_wins": -1
+        },
+        "mine": {
+          "pool_weight": 0.19172932330827067,
+          "difference_pp": 1.6666666666666718,
+          "weighted_contribution_pp": 0.3195488721804521,
+          "net_extra_wins": 4
+        },
+        "kill": {
+          "pool_weight": 0.06140350877192982,
+          "difference_pp": -0.6249999999999978,
+          "weighted_contribution_pp": -0.03837719298245601,
+          "net_extra_wins": -1
+        },
+        "smelt": {
+          "pool_weight": 0.043859649122807015,
+          "difference_pp": 17.64705882352941,
+          "weighted_contribution_pp": 0.7739938080495355,
+          "net_extra_wins": 24
+        }
+      },
+      "net_extra_wins": 29,
+      "weighted_difference_pp": 1.3369115189935554,
+      "without_smelt_weighted_difference_pp": 0.5887396242900825,
+      "without_smelt_raw_difference_pp": 0.5208333333333334
+    },
+    "trained": {
+      "family_contributions": {
+        "craft3x3": {
+          "pool_weight": 0.474937343358396,
+          "difference_pp": -1.1111111111111183,
+          "weighted_contribution_pp": -0.52770815928711,
+          "net_extra_wins": -4
+        },
+        "craft2x2": {
+          "pool_weight": 0.22807017543859648,
+          "difference_pp": 4.499999999999993,
+          "weighted_contribution_pp": 1.0263157894736827,
+          "net_extra_wins": 9
+        },
+        "mine": {
+          "pool_weight": 0.19172932330827067,
+          "difference_pp": -0.8333333333333415,
+          "weighted_contribution_pp": -0.15977443609022712,
+          "net_extra_wins": -2
+        },
+        "kill": {
+          "pool_weight": 0.06140350877192982,
+          "difference_pp": 4.375000000000007,
+          "weighted_contribution_pp": 0.2686403508771934,
+          "net_extra_wins": 7
+        },
+        "smelt": {
+          "pool_weight": 0.043859649122807015,
+          "difference_pp": 15.277777777777779,
+          "weighted_contribution_pp": 0.6700779727095517,
+          "net_extra_wins": 22
+        }
+      },
+      "net_extra_wins": 32,
+      "weighted_difference_pp": 1.2775515176830954,
+      "without_smelt_weighted_difference_pp": 0.6353393039172791,
+      "without_smelt_raw_difference_pp": 1.0416666666666667
+    }
+  },
+  "mechanism_interpretation": {
+    "estimator": "grow in both full and base; configured gamma=0.995",
+    "outcome_group_caveat": "grow_advantage normalizes discounted per-step returns over all rows in a uid group; even all-success groups can have nonzero advantages, so all-success plus all-failure frequency is not a zero-gradient measurement.",
+    "delta_scope": "Delta weights directly modify hinted rows only, before random update-row subsampling.",
+    "component_identification": "full vs base changes scheduler, hints, prompt swap and delta weights together. full vs existing hint arm would hold the first three constant and remove delta weighting. No new run launched.",
+    "pool_weights_note": "Existing official analysis unchanged: atlas_meta.pool_sizes contains five families totaling 798; script labels refer to an 811-task pool. No weights modified or evaluation recomputed."
+  }
+}

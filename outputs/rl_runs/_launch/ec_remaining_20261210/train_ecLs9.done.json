@@ -1,0 +1,15 @@
+{
+  "name": "train_ecLs9",
+  "command": [
+    "bash",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_remaining.sh",
+    "ecLs9",
+    "grow",
+    "trainer.resume_mode=disable"
+  ],
+  "returncode": 0,
+  "wall_seconds": 12379.701578080188,
+  "allocated_GPU_hours": 27.510447951289308,
+  "completed_utc": "2026-12-11T06:36:57.067639+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/train_ecLs9.log"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "continuation_report",
+  "command": [
+    "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-uitars-sft64/bin/python",
+    "scripts/analysis/e4_continuation_report.py",
+    "--audit",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.10591989895329,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-10T10:57:07.717646+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r3/continuation_report.log"
+}

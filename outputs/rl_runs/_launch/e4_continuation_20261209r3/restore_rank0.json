@@ -1,0 +1,17 @@
+{
+  "rank": 0,
+  "global_step": 150,
+  "optimizer_states": 61,
+  "optimizer_internal_steps": [
+    2376
+  ],
+  "all_optimizer_tensors_equal": true,
+  "scheduler_equal": true,
+  "saved_training_rng_equal": true,
+  "model_loaded_by_frozen_strict_FSDP_loader": true,
+  "rng_limitations": [
+    "Original checkpoint has no driver-process RNG state",
+    "Original checkpoint has no separate vLLM sharding-manager generation RNG state"
+  ],
+  "utc": "2026-12-09T13:28:23.094793+00:00"
+}

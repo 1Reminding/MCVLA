@@ -1,0 +1,6 @@
+{
+  "pid": 1433081,
+  "task": "mine_block:acacia_door",
+  "episodes": 2,
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/memprobe_audit/smoke.log"
+}

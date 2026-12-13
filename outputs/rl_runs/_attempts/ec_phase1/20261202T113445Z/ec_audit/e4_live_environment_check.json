@@ -1,0 +1,21 @@
+{
+  "accepted": true,
+  "pid": 2936488,
+  "selected_environment": {
+    "MCVLA_PAIRED_INIT": "1",
+    "PYTHONHASHSEED": "0",
+    "MCVLA_TRAJ_NORM": "1",
+    "MCVLA_TRAIN_SEQ": "0",
+    "MCVLA_START_ROUND": "0",
+    "MCVLA_SEGMENT_BASE_ROUND": "0",
+    "MCVLA_STRICT_EPISODE_BUDGET": "1",
+    "GEN_BATCHES": "1",
+    "MAX_STEPS": "600",
+    "N_TASKS": "8",
+    "GROUP_N": "8",
+    "N_GPUS": "8",
+    "GROW_MODEL_OVERRIDE": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+    "TASK_PATH": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json",
+    "MCVLA_DUMP_DIR": ""
+  }
+}

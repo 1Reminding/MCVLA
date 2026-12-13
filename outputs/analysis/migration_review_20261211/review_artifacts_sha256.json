@@ -1,0 +1,100 @@
+{
+  "observed_utc": "2026-12-12T03:01:09.463904+00:00",
+  "files": [
+    {
+      "path": "docs/hf_backup_review_20261211.md",
+      "bytes": 24745,
+      "sha256": "f570451da4d2175b80a54fb12e162c2f42982d9e275aa00593b0956eb84ba504"
+    },
+    {
+      "path": "tools/migration_inventory.py",
+      "bytes": 10208,
+      "sha256": "f551d8b503f2d4b1e378535340f8590939aebe5c3d9b66997db82a1e37d926ac"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/active_queue_verification.json",
+      "bytes": 279,
+      "sha256": "0d3c25aded201f945baf942b74941bc463343fcf16e33a3b9b87071db2ca2f30"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/backup_policy.json",
+      "bytes": 1926,
+      "sha256": "18c1f2c100a77b4779e0d13336bb208d35841b98b8edb4e9a1af19422be64850"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/base_models_lock.json",
+      "bytes": 5723,
+      "sha256": "cfbb94d95a208f9d21fbacc4860f1ad99b4b5c61a11dc1c8c73fa1a7024837d9"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/checkpoint_decisions.tsv",
+      "bytes": 13456,
+      "sha256": "4439fff40a596839d480657e71cd015514bdf204e6b807f08da7384ce0813f07"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/environment_packages.json",
+      "bytes": 60855,
+      "sha256": "243d018ea32a25ba9a24aea3ea86782fa3c08f32d24edf3a97bb759216585628"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/excluded_paths.json",
+      "bytes": 13170,
+      "sha256": "f8728a9600a02c0d35e67d7218778eec3d2e004e95c25a353548957e49ca11b0"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/external_dependencies.json",
+      "bytes": 1526,
+      "sha256": "e69117a40214c06ad28e8c2d95eb9d0f479ff5c9466e43438b4ed1be6e754ca7"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/hf_metadata_checks.json",
+      "bytes": 1169,
+      "sha256": "81f3ff02f4c5e5e0bffad302e921b5d390b6399cbadf0b559edc003c6de6edb4"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/historical_small_frames_inventory.json",
+      "bytes": 1749,
+      "sha256": "28b052c4c65a764635ab962d336ab520056a122873398b8703a3c9e2dfbd7662"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/model_metadata_to_preserve.json",
+      "bytes": 47282,
+      "sha256": "f03d669b154d38860a7df80ee65ad89afa090a57ae6e12374c8e51d4020e5510"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/models.json",
+      "bytes": 184160,
+      "sha256": "2a97a5d98760b5d6bfdd525c885d7b70cfa3a54cf0e4b45a87227a18d2653471"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/secret_pattern_scan.json",
+      "bytes": 277,
+      "sha256": "3b6374e9ff093fb7038784d66fabdcf878b6ef9b4137d852e9557060e31e5584"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/sft_frame_references_sample.json",
+      "bytes": 6140,
+      "sha256": "098a089d5cf2f25e3c3616d6426c155030cfa3b416fc1a2d748654ed8598b457"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/summary.json",
+      "bytes": 1206,
+      "sha256": "174d0252191dcf6e3912476daa1c090a6290f9209162d3a273da35275ee4fc31"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/symlinks.json",
+      "bytes": 1392,
+      "sha256": "9d36bfc02345e5b1f6d0261cf69f5431dc1ea6540da88ed4ee92d48377772b65"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/training_states.json",
+      "bytes": 615397,
+      "sha256": "15c86bd252dc0b6f60a9348931280ab460ea5a09457e38affcee617516c9bcee"
+    },
+    {
+      "path": "outputs/analysis/migration_review_20261211/workspace_candidates.json",
+      "bytes": 3859952,
+      "sha256": "b40e6b5b2dba1b4eac736323e93a2b4231e29f2997b78f8cddd26a6d6f7bba51"
+    }
+  ]
+}

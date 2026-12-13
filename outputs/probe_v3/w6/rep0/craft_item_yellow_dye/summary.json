@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:yellow_dye",
+ "success": true,
+ "steps": 120,
+ "env_start_sec": 52.9,
+ "loop_sec": 16.1,
+ "model_calls": 30,
+ "model_sec": 8.0
+}

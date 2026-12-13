@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-12-12T02:51:50.616569+00:00",
+  "queue_phase": "train_eor",
+  "eor_global_step": 52,
+  "frozen_files_checked": 1628,
+  "frozen_mismatches": [],
+  "controller_pid": 2434715,
+  "controller_alive": true,
+  "ecL_complete": true,
+  "queue_complete": false
+}

@@ -1,0 +1,224 @@
+{
+ "families": {
+  "craft3x3": {
+   "pool": 379,
+   "n_tasks": 45,
+   "n_episodes": 360,
+   "mean_p": 0.6805555555555556,
+   "frac_p0": 0.044444444444444446,
+   "frac_p1": 0.28888888888888886,
+   "frac_mixed": 0.6666666666666666,
+   "p_all_success": 0.23469316341489688,
+   "p_all_fail": 0.05078956423018775,
+   "turns_success_median": 28.0,
+   "turns_fail_median": 150.0,
+   "headroom_share": 0.4075219282047063,
+   "failure_stages": {
+    "1 station open, nothing placed": 0.28695652173913044,
+    "4 grid full / result, not taken": 0.11304347826086956,
+    "2 grid started": 0.34782608695652173,
+    "3 grid >=50%": 0.23478260869565218,
+    "3 grid >=50% (+wrong station)": 0.017391304347826087
+   },
+   "recipe_book_use": {
+    "success": 0.9918367346938776,
+    "failure": 0.8782608695652174
+   },
+   "early_auc": {
+    "10": {
+     "n_tasks": 30,
+     "n_episodes": 238,
+     "milestone_lift": 0.583533173461231,
+     "recipe_book": 0.6383257030739045
+    },
+    "20": {
+     "n_tasks": 30,
+     "n_episodes": 197,
+     "milestone_lift": 0.6174500103071532,
+     "recipe_book": 0.6782622139764997
+    },
+    "40": {
+     "n_tasks": 24,
+     "n_episodes": 130,
+     "milestone_lift": 0.6116148002940456,
+     "recipe_book": 0.650698358245528
+    }
+   }
+  },
+  "craft2x2": {
+   "pool": 182,
+   "n_tasks": 25,
+   "n_episodes": 200,
+   "mean_p": 0.635,
+   "frac_p0": 0.08,
+   "frac_p1": 0.12,
+   "frac_mixed": 0.8,
+   "p_all_success": 0.15719082143112015,
+   "p_all_fail": 0.05531553957167259,
+   "turns_success_median": 36.0,
+   "turns_fail_median": 150.0,
+   "headroom_share": 0.2236045751664543,
+   "failure_stages": {
+    "1 station open, nothing placed": 0.589041095890411,
+    "4 grid full / result, not taken": 0.2328767123287671,
+    "3 grid >=50%": 0.0958904109589041,
+    "2 grid started": 0.0684931506849315,
+    "w wrong station only": 0.0136986301369863
+   },
+   "recipe_book_use": {
+    "success": 0.8188976377952756,
+    "failure": 0.8356164383561644
+   },
+   "early_auc": {
+    "10": {
+     "n_tasks": 20,
+     "n_episodes": 159,
+     "milestone_lift": 0.6425868593051256,
+     "recipe_book": 0.4808221534227726
+    },
+    "20": {
+     "n_tasks": 20,
+     "n_episodes": 149,
+     "milestone_lift": 0.6290045766590389,
+     "recipe_book": 0.6320556826849733
+    },
+    "40": {
+     "n_tasks": 19,
+     "n_episodes": 108,
+     "milestone_lift": 0.6504120879120879,
+     "recipe_book": 0.6713598901098901
+    }
+   }
+  },
+  "mine": {
+   "pool": 153,
+   "n_tasks": 30,
+   "n_episodes": 240,
+   "mean_p": 0.6416666666666667,
+   "frac_p0": 0.16666666666666666,
+   "frac_p1": 0.36666666666666664,
+   "frac_mixed": 0.4666666666666667,
+   "p_all_success": 0.27144291721405633,
+   "p_all_fail": 0.1244036949931583,
+   "turns_success_median": 14.0,
+   "turns_fail_median": 150.0,
+   "headroom_share": 0.18454193637664992,
+   "failure_stages": {
+    "3 aimed/attacked, <50% break": 0.1744186046511628,
+    "0 never saw target": 0.627906976744186,
+    "2 in reach, never aimed": 0.10465116279069768,
+    "4 >=50% break, not collected": 0.06976744186046512,
+    "1 saw, not in reach": 0.023255813953488372
+   },
+   "early_auc": {
+    "10": {
+     "n_tasks": 13,
+     "n_episodes": 92,
+     "milestone_lift": 0.5573294629898403,
+     "recipe_book": 0.5
+    },
+    "20": {
+     "n_tasks": 12,
+     "n_episodes": 75,
+     "milestone_lift": 0.5641025641025641,
+     "recipe_book": 0.5
+    },
+    "40": {
+     "n_tasks": 9,
+     "n_episodes": 58,
+     "milestone_lift": 0.5661057692307693,
+     "recipe_book": 0.5
+    }
+   }
+  },
+  "kill": {
+   "pool": 49,
+   "n_tasks": 20,
+   "n_episodes": 160,
+   "mean_p": 0.3875,
+   "frac_p0": 0.2,
+   "frac_p1": 0.05,
+   "frac_mixed": 0.75,
+   "p_all_success": 0.0679858488270512,
+   "p_all_fail": 0.19317681546304652,
+   "turns_success_median": 40.0,
+   "turns_fail_median": 150.0,
+   "headroom_share": 0.10102261496587703,
+   "failure_stages": {
+    "1 light damage": 0.2857142857142857,
+    "0 no detected damage": 0.3877551020408163,
+    "2 medium damage": 0.23469387755102042,
+    "3 heavy damage, not killed": 0.09183673469387756
+   },
+   "early_auc": {
+    "10": {
+     "n_tasks": 14,
+     "n_episodes": 109,
+     "milestone_lift": 0.6497609289617486,
+     "recipe_book": 0.5
+    },
+    "20": {
+     "n_tasks": 13,
+     "n_episodes": 92,
+     "milestone_lift": 0.6703216374269005,
+     "recipe_book": 0.5
+    },
+    "40": {
+     "n_tasks": 9,
+     "n_episodes": 58,
+     "milestone_lift": 0.6535714285714286,
+     "recipe_book": 0.5
+    }
+   }
+  },
+  "smelt": {
+   "pool": 35,
+   "n_tasks": 35,
+   "n_episodes": 280,
+   "mean_p": 0.29285714285714287,
+   "frac_p0": 0.2,
+   "frac_p1": 0.0,
+   "frac_mixed": 0.8,
+   "p_all_success": 0.016601004629842438,
+   "p_all_fail": 0.20566103497620558,
+   "turns_success_median": 92.0,
+   "turns_fail_median": 150.0,
+   "headroom_share": 0.08330894528631257,
+   "failure_stages": {
+    "3 fuel in": 0.03535353535353535,
+    "4 loaded (+wrong station)": 0.24242424242424243,
+    "4 loaded": 0.06565656565656566,
+    "6 result ready, not taken (+wrong station)": 0.09595959595959595,
+    "3 fuel in (+wrong station)": 0.16666666666666666,
+    "6 result ready, not taken": 0.0707070707070707,
+    "5 burning (+wrong station)": 0.045454545454545456,
+    "w wrong station only": 0.16666666666666666,
+    "1 furnace open, nothing in": 0.015151515151515152,
+    "2 input in (+wrong station)": 0.045454545454545456,
+    "5 burning": 0.030303030303030304,
+    "2 input in": 0.020202020202020204
+   },
+   "early_auc": {
+    "10": {
+     "n_tasks": 28,
+     "n_episodes": 224,
+     "milestone_lift": 0.6347904500171763,
+     "recipe_book": 0.5
+    },
+    "20": {
+     "n_tasks": 28,
+     "n_episodes": 224,
+     "milestone_lift": 0.6770869117141876,
+     "recipe_book": 0.5
+    },
+    "40": {
+     "n_tasks": 28,
+     "n_episodes": 224,
+     "milestone_lift": 0.7103658536585366,
+     "recipe_book": 0.5
+    }
+   }
+  }
+ },
+ "zero_gradient_frac_uniform": 0.28573281338862866
+}

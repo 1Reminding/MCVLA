@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:bowl",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 60.0,
+ "loop_sec": 79.1,
+ "model_calls": 150,
+ "model_sec": 33.9
+}

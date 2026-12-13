@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-30T18:12:39.275265+00:00",
+  "free_GiB": 17345.0,
+  "stopped": [
+    {
+      "pid": 1838402,
+      "signal": "SIGKILL"
+    },
+    {
+      "pid": 2201741,
+      "signal": "SIGTERM"
+    }
+  ],
+  "files": {
+    "src/mcvla/rl/grow_env.py": "fe84421436d8ee4cf2ef64c78f3d4a44f1a21ce7978bdcd63c73b5ea0f0d312c",
+    "src/mcvla/rl/grow_manager.py": "bfbe182093e0869b0bd28c9d0a830566f1a53ab22a5718c989ad83dbf40462d0",
+    "src/mcvla/rl/grow_io.py": "3e938d9d0608b2389cda2b0f9b45e2db10b7c92bbb8c9795433cd83536a4b0e3",
+    "scripts/sft/build_rft_data.py": "5eb6e5f12f2ffe6bc078f2c06ab63e850f04807fe59b316f3c8b924e7d8dd2b0",
+    "scripts/sft/train_rft.py": "23b76b3deca9c4aa567e7798aa5eec065c899da003760dd69318fca586c5de7b",
+    "scripts/rl/train_grow.sh": "c2630cb503108c52784cdf0c20e2621692814f55d156c6e2397a93c3be059fcb",
+    "scripts/rl/run_probe_queue.sh": "ca17bcd89cdd104f1f76a689e75d3bf5578e1a7b361d8eb4384f1aa0fd3494ab",
+    "scripts/rl/stage2_queue.sh": "8769e4885c07c77d3db858b94cc54cd4801ae3ce889ecacbd784f9ae755b2c2d",
+    "scripts/rl/patch_mtrl.py": "cc5cde62d9f7a9e0e470548050d805b0ee90be3797a10a9c1981e7cdf82b1a54",
+    "configs/mem_probe_tasks.json": "7e79f43fc77ee428c3852cb100a16564abdf09f0ebcf9fbc2d98037330914d90",
+    "configs/mem_probe_meta.json": "e8244c6dd0f0d1039f37ae79f9ecdf0185133c3806515650ef6563cb1d864be0"
+  }
+}

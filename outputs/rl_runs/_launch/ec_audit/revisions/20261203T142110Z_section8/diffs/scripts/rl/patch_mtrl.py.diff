@@ -1,0 +1,26 @@
+--- before/scripts/rl/patch_mtrl.py
++++ after/scripts/rl/patch_mtrl.py
+@@ -35,6 +35,23 @@
+     if changed:
+         p.write_text(s, encoding="utf-8")
+     print(f"{rel}: {changed} edit(s) applied")
++
++
++# Section8 monitoring is opt-in and runs before the next rollout can start.
++# It only observes already-computed metrics/validation; policy math is unchanged.
++patch("verl/trainer/ppo/ray_trainer.py", [(
++    "            logger.log(data=val_metrics, step=self.global_steps)\n",
++    "            logger.log(data=val_metrics, step=self.global_steps)\n"
++    "            if __import__('os').environ.get('MCVLA_EC_HEALTH_STAGE'):  # MCVLA EC8\n"
++    "                from mcvla.rl.ec_health import after_initial_validation\n"
++    "                after_initial_validation()\n",
++), (
++    "                logger.log(data=metrics, step=self.global_steps)\n",
++    "                logger.log(data=metrics, step=self.global_steps)\n"
++    "                if __import__('os').environ.get('MCVLA_EC_HEALTH_STAGE'):  # MCVLA EC8\n"
++    "                    from mcvla.rl.ec_health import after_update\n"
++    "                    after_update(metrics, self.global_steps)\n",
++)])
+ 
+ 
+ patch("agent_system/environments/env_manager.py", [(

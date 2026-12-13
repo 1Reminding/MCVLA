@@ -1,0 +1,17 @@
+{
+ "data": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF_data.jsonl",
+ "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/hf/step_150",
+ "out": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF",
+ "lr": 3e-06,
+ "epochs": 1.0,
+ "per_device_bs": 4,
+ "grad_accum": 2,
+ "max_len": 1536,
+ "history": false,
+ "seed": 0,
+ "max_steps": -1,
+ "save_steps": 0,
+ "local_rank": 0,
+ "preflight_only": false,
+ "preflight_report": null
+}

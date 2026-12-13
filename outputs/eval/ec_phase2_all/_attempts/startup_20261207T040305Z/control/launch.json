@@ -1,0 +1,22 @@
+{
+  "pid": 2709200,
+  "proc_start_ticks": "102725793",
+  "started_utc": "2026-12-07T04:03:05.030978+00:00",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "-u",
+    "scripts/eval/run_ec_all.py",
+    "--run"
+  ],
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_phase2_all/control/launcher.log",
+  "authorized_by": "User: continue the approved phase2 sequence when ec1 results and progress pass the original gate",
+  "models": [
+    "GROW",
+    "e4",
+    "ec0"
+  ],
+  "records_per_model": 798,
+  "repeats": 3,
+  "total_scheduled_episodes": 7182,
+  "interact_tasks": 0
+}

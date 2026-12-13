@@ -1,0 +1,13 @@
+{
+  "attempt": 2,
+  "archived_utc": "2026-12-02T14:31:43.813182+00:00",
+  "archive": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z",
+  "completed_updates": 7,
+  "logged_training_episodes": 448,
+  "diagnostic_validation_episodes": 64,
+  "failed_uncommitted_round": 7,
+  "failed_round_in_optimizer": false,
+  "semantics": "DoneOnDeath + abort on environment fault; not reused",
+  "next": "Fresh step0 official GROW after section7 fault injection acceptance",
+  "disk_free_GiB": 26630.55859375
+}

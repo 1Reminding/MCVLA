@@ -1,0 +1,10 @@
+{
+  "actor_hook": true,
+  "trainer_hook": true,
+  "pid": 1192576,
+  "dataloader_cursor_exact": true,
+  "passed": true,
+  "parent_preinstalled": true,
+  "child_nested_class": true,
+  "environment_interactions": 0
+}

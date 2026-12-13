@@ -1,0 +1,146 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+399 trajectories
+  components 20/399
+  components 40/399
+  components 60/399
+  components 320/399
+  components 340/399
+{
+ "success_rate_by_family": {
+  "mine": "78/108",
+  "kill": "43/76",
+  "craft": "107/158",
+  "smelt": "18/57"
+ },
+ "default": {
+  "success": {
+   "n_traj": 246,
+   "seg_frac": {
+    "progress": 0.307,
+    "neutral": 0.596,
+    "regress": 0.098
+   },
+   "mean_step_frac_nonprogress": 0.614,
+   "mean_peak": 0.832,
+   "mean_final": 0.997,
+   "frac_peak_ge_0.5": 0.886,
+   "frac_lost_ge_0.2": 0.0,
+   "median_after_peak": 16.0
+  },
+  "failure": {
+   "n_traj": 153,
+   "seg_frac": {
+    "progress": 0.094,
+    "neutral": 0.823,
+    "regress": 0.083
+   },
+   "mean_step_frac_nonprogress": 0.918,
+   "mean_peak": 0.48,
+   "mean_final": 0.217,
+   "frac_peak_ge_0.5": 0.444,
+   "frac_lost_ge_0.2": 0.425,
+   "median_after_peak": null
+  }
+ },
+ "sensitivity": {
+  "default": {
+   "succ_nonprogress_steps": 0.614,
+   "succ_regress_segs": 0.098,
+   "fail_progress_segs": 0.094,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "uniform_weights": {
+   "succ_nonprogress_steps": 0.618,
+   "succ_regress_segs": 0.103,
+   "fail_progress_segs": 0.096,
+   "fail_mean_peak": 0.565,
+   "fail_frac_peak_ge_0.5": 0.536
+  },
+  "random_weights_range": {
+   "succ_nonprogress_steps": [
+    0.599,
+    0.637
+   ],
+   "succ_regress_segs": [
+    0.089,
+    0.098
+   ],
+   "fail_progress_segs": [
+    0.085,
+    0.101
+   ],
+   "fail_mean_peak": [
+    0.401,
+    0.553
+   ],
+   "fail_frac_peak_ge_0.5": [
+    0.301,
+    0.641
+   ]
+  },
+  "eps=0.01": {
+   "succ_nonprogress_steps": 0.595,
+   "succ_regress_segs": 0.101,
+   "fail_progress_segs": 0.102,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "eps=0.05": {
+   "succ_nonprogress_steps": 0.634,
+   "succ_regress_segs": 0.091,
+   "fail_progress_segs": 0.086,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "max_len=12": {
+   "succ_nonprogress_steps": 0.707,
+   "succ_regress_segs": 0.077,
+   "fail_progress_segs": 0.067,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  },
+  "max_len=40": {
+   "succ_nonprogress_steps": 0.467,
+   "succ_regress_segs": 0.116,
+   "fail_progress_segs": 0.136,
+   "fail_mean_peak": 0.48,
+   "fail_frac_peak_ge_0.5": 0.444
+  }
+ },
+ "predictive_auc": {
+  "all": {
+   "50": 0.604,
+   "100": 0.653,
+   "200": 0.702,
+   "300": 0.785
+  },
+  "mine": {
+   "50": 0.653,
+   "100": 0.701,
+   "200": 0.779,
+   "300": 0.808
+  },
+  "kill": {
+   "50": 0.624,
+   "100": 0.623,
+   "200": 0.606,
+   "300": 0.701
+  },
+  "craft": {
+   "50": 0.594,
+   "100": 0.665,
+   "200": 0.688,
+   "300": 0.736
+  },
+  "smelt": {
+   "50": 0.524,
+   "100": 0.597,
+   "200": 0.818,
+   "300": 0.944
+  }
+ }
+}

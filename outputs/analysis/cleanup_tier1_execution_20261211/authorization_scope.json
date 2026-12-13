@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-12T05:07:43.813758+00:00",
+  "scope": "First tier in user-supplied Claude handoff: exactly 664 files, 18 step-1 model sets and 65 optimizer sets. Second tier excluded.",
+  "source_manifest_sha256": "661361155b94d146721509d1ba58c8429efecbff35f744b6426ca6e2a30d305d",
+  "protected_complete_resume_points": [
+    "outputs/rl_runs/e4/ckpt/global_step_150",
+    "outputs/rl_runs/e4b/ckpt/global_step_150",
+    "outputs/rl_runs/e4L/ckpt/global_step_250"
+  ],
+  "capability_tradeoff": "Removes unique step-1 models and selected original optimizer states; compatible with the current queue plan, not zero loss of every hypothetical research capability."
+}

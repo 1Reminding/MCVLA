@@ -1,0 +1,20 @@
+{
+  "source_control": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207",
+  "source_failure_log_sha256": "a35a9cca7841231604bdf1d01bae973d5e44b6b71066b71c7de167c99290fceb",
+  "order": [
+    "e4bF development (alias ebf)",
+    "paired two-sequence and terminal-SFT analyses",
+    "e4b All"
+  ],
+  "logical_name": "e4bF",
+  "evaluation_alias": "ebf",
+  "checkpoint": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF",
+  "new_training_interactions": 0,
+  "repeated_diagnostic_interactions": 0,
+  "repeated_e4b_development_interactions": 0,
+  "scheduled_e4bF_development": 2392,
+  "scheduled_e4b_All": 2394,
+  "original_stop_marker_preserved": true,
+  "analysis_notes": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/docs/claude_notes_20261208.md",
+  "after_this_queue": "e4c/e4L full-state continuation remains next"
+}

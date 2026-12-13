@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:spruce_log",
+ "success": true,
+ "steps": 23,
+ "env_start_sec": 62.0,
+ "loop_sec": 3.3,
+ "model_calls": 6,
+ "model_sec": 1.4
+}

@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-12-02T09:57:32.691325+00:00",
+  "passed": true,
+  "steps_per_arm": {
+    "esmk2": 1
+  },
+  "sources": [
+    {
+      "experiment": "esmk2",
+      "offset": 25,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/esmk2/train.log",
+      "observed_steps": 1,
+      "expected_steps": 1,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    }
+  ],
+  "missing_experiments": [],
+  "entropy_definition": "actor/entropy_loss is the legacy token-mean, pre-update diagnostic including framework padding; it is not the trajectory-weighted entropy regularizer optimized by e4/EC.",
+  "precision_note": "Source console values are rounded to 0.001; these are not full-precision tensors.",
+  "train_success_definition": "episode/success_rate, equal weight per trajectory in that update, from the console logger.",
+  "credit_definition": "Absolute normalized-advantage mass with trajectory weights; not measured optimizer gradient credit.",
+  "plots": {
+    "status": "not_requested"
+  },
+  "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/diagnostics/esmk2_steps.csv",
+  "rows": [
+    {
+      "arm": "esmk2",
+      "experiment": "esmk2",
+      "global_step": 26,
+      "local_step": 1,
+      "source_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/esmk2/train.log",
+      "source_line": 3120,
+      "train_success_rate": 0.156,
+      "entropy_token_mean": 0.587,
+      "pg_loss": -0.11,
+      "grad_norm": 2.635,
+      "traj_positive_credit_fraction": 0.578,
+      "real_rollout_rows": 613,
+      "real_actor_rows": 613,
+      "actor_padding_rows": 155,
+      "trajectory_count": 32,
+      "actor_sampling_seed": 26.0,
+      "actor_weight_mean": 1.0,
+      "row_positive_credit_fraction": 0.5,
+      "mean_episode_turns": 19.156,
+      "step_seconds": 165.907
+    }
+  ]
+}

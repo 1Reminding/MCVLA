@@ -1,0 +1,6 @@
+{
+  "normal": "150 actual e4 metric lines accepted; six windows; repeat monitoring idempotent",
+  "low_entropy": "rejected at first five-update window",
+  "continuous_health_hook": "MCVLA_EC_HEALTH_STAGE is disabled during RL150; original 25-step-only EC hook cannot interrupt at update26",
+  "new_GPU_episodes": 0
+}

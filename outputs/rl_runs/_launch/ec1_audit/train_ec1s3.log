@@ -1,0 +1,4 @@
+2026-12-06 01:34:56 train_seq=1 arm=base sched=0 hint=0 swap=0 deltaw=0 tasks=/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json
+scripts/rl/launch_clean.sh: line 36: outputs/rl_runs/ec1s3/ckpt/latest_checkpointed_iteration.txt: No such file or directory
+2026-12-06 01:34:56 launch ec1s3 try 1 from step 0 (base /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2)
+2026-12-06 05:17:37 ec1s3 launcher exit (step 25)

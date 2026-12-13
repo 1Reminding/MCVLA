@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:white_bed",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 57.4,
+ "loop_sec": 88.7,
+ "model_calls": 150,
+ "model_sec": 40.6
+}

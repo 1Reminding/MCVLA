@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:netherrack",
+ "success": true,
+ "steps": 12,
+ "env_start_sec": 59.4,
+ "loop_sec": 1.7,
+ "model_calls": 3,
+ "model_sec": 0.6
+}

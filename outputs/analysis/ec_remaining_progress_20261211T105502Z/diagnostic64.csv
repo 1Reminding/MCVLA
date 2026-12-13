@@ -1,0 +1,13 @@
+arm,update,side,wins,total,success
+EC,150,before,45,64,0.703125
+EC,150,after,47,64,0.734375
+EC,175,before,46,64,0.71875
+EC,175,after,50,64,0.78125
+EC,200,before,46,64,0.71875
+EC,200,after,49,64,0.765625
+EC,225,before,50,64,0.78125
+EC,225,after,48,64,0.75
+RL,175,after_RL,45,64,0.703125
+RL,200,after_RL,38,64,0.59375
+RL,225,after_RL,47,64,0.734375
+RL,250,after_RL,43,64,0.671875

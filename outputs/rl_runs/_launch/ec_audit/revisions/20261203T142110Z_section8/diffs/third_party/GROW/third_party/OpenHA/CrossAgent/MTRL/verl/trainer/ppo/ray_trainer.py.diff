@@ -1,0 +1,22 @@
+--- before/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py
++++ after/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py
+@@ -1123,6 +1123,9 @@
+             assert val_metrics, f"{val_metrics=}"
+             pprint(f"Initial validation metrics: {val_metrics}")
+             logger.log(data=val_metrics, step=self.global_steps)
++            if __import__('os').environ.get('MCVLA_EC_HEALTH_STAGE'):  # MCVLA EC8
++                from mcvla.rl.ec_health import after_initial_validation
++                after_initial_validation()
+             if self.config.trainer.get("val_only", False):
+                 return
+ 
+@@ -1458,6 +1461,9 @@
+ 
+                 # TODO: make a canonical logger that supports various backend
+                 logger.log(data=metrics, step=self.global_steps)
++                if __import__('os').environ.get('MCVLA_EC_HEALTH_STAGE'):  # MCVLA EC8
++                    from mcvla.rl.ec_health import after_update
++                    after_update(metrics, self.global_steps)
+ 
+                 progress_bar.update(1)
+                 self.global_steps += 1

@@ -1,0 +1,15 @@
+task,seed,family,pre2,post2,pre3,post3,pre4,post4
+craft_item:andesite_wall,10000022,craft3x3,1,0,1,1,1,1
+craft_item:blackstone_stairs,10000026,craft3x3,1,0,0,1,1,0
+craft_item:blast_furnace,10000028,craft3x3,1,0,1,0,1,1
+craft_item:blue_wool,10000030,craft2x2,1,0,1,0,1,1
+craft_item:dark_oak_fence_gate,10000034,craft3x3,1,0,1,1,1,1
+craft_item:gray_bed,10000037,craft2x2,1,0,1,1,1,1
+craft_item:gray_bed,10000038,craft2x2,1,0,1,1,1,1
+craft_item:green_concrete_powder,10000039,craft3x3,1,0,0,1,1,1
+craft_item:green_concrete_powder,10000040,craft3x3,1,0,1,0,0,1
+craft_item:oak_door,10000048,craft3x3,1,0,1,0,0,1
+craft_item:orange_terracotta,10000051,craft3x3,1,0,1,1,1,0
+craft_item:polished_blackstone,10000053,craft2x2,1,0,1,1,1,1
+craft_item:spruce_fence_gate,10000062,craft3x3,1,0,1,0,0,1
+mine_block:campfire,10000070,mine,1,0,0,1,1,1

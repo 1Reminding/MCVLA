@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:composter",
+ "success": true,
+ "steps": 95,
+ "env_start_sec": 63.3,
+ "loop_sec": 10.9,
+ "model_calls": 24,
+ "model_sec": 4.3
+}

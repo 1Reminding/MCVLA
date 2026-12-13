@@ -1,0 +1,7 @@
+2026-11-24 05:49:01 start eval_r2_grow_s0_atlas_rl5_s150_c1 (64 episodes, try 1)
+2026-11-24 05:49:18 eval_r2_grow_s0_atlas_rl5_s150_c1 exited with 0/64 val episodes
+2026-11-24 05:49:48 start eval_r2_grow_s0_atlas_rl5_s150_c1 (64 episodes, try 2)
+2026-11-24 05:50:05 eval_r2_grow_s0_atlas_rl5_s150_c1 exited with 0/64 val episodes
+2026-11-24 05:50:36 start eval_r2_grow_s0_atlas_rl5_s150_c3 (64 episodes, try 1)
+2026-11-24 05:50:50 eval_r2_grow_s0_atlas_rl5_s150_c3 exited with 0/64 val episodes
+2026-11-24 05:51:20 start eval_r2_grow_s0_atlas_rl5_s150_c3 (64 episodes, try 2)

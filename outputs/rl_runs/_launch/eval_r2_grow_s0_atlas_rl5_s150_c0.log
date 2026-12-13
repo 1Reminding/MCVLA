@@ -1,0 +1,42 @@
+[2026-11-24 05:50:02,180] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+ray init
+Error executing job with overrides: ['algorithm.adv_estimator=grow', 'algorithm.gamma=0.995', 'algorithm.use_kl_in_reward=False', 'algorithm.filter_groups.enable=False', 'algorithm.filter_groups.max_num_gen_batches=1', 'algorithm.dynamic_rollouts=True', 'data.train_files=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_rl5_s150_c0/data/train.parquet', 'data.val_files=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_rl5_s150_c0/data/test.parquet', 'data.train_batch_size=32', 'data.val_batch_size=64', 'data.max_prompt_length=1536', 'data.max_response_length=64', 'data.filter_overlong_prompts=True', 'data.truncation=error', 'data.return_raw_chat=True', 'actor_rollout_ref.model.path=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/rl5_v1/hf/step_150', 'actor_rollout_ref.model.use_remove_padding=True', 'actor_rollout_ref.model.enable_gradient_checkpointing=True', 'actor_rollout_ref.actor.optim.lr=1e-6', 'actor_rollout_ref.actor.ppo_mini_batch_size=32', 'actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu=8', 'actor_rollout_ref.actor.use_kl_loss=False', 'actor_rollout_ref.actor.clip_ratio=0.2', 'actor_rollout_ref.actor.use_torch_compile=False', 'actor_rollout_ref.actor.fsdp_config.param_offload=False', 'actor_rollout_ref.actor.fsdp_config.optimizer_offload=False', 'actor_rollout_ref.rollout.name=vllm', 'actor_rollout_ref.rollout.tensor_model_parallel_size=1', 'actor_rollout_ref.rollout.temperature=1.0', 'actor_rollout_ref.rollout.top_p=0.99', 'actor_rollout_ref.rollout.limit_images=1', 'actor_rollout_ref.rollout.gpu_memory_utilization=0.4', 'actor_rollout_ref.rollout.enable_chunked_prefill=False', 'actor_rollout_ref.rollout.enforce_eager=False', 'actor_rollout_ref.rollout.free_cache_engine=False', 'actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu=8', 'actor_rollout_ref.rollout.val_kwargs.temperature=1.0', 'actor_rollout_ref.rollout.val_kwargs.do_sample=True', 'actor_rollout_ref.ref.log_prob_micro_batch_size_per_gpu=8', 'actor_rollout_ref.ref.fsdp_config.param_offload=True', 'actor_rollout_ref.actor.use_invalid_action_penalty=False', 'env.env_name=minecraft_grow', 'env.seed=0', "env.tasks='mine_block:oak_log,kill_entity:sheep,craft_item:crafting_table,craft_item:cooked_cod'", 'env.task_path=null', '+env.val_task_path=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/atlas_rl5_s150/c0.json', '+env.val_repeat=8', '+algorithm.max_update_rows=0', 'env.max_steps=600', 'env.maximum_history_length=0', 'env.rollout.n=1', '+env.add_generation_prompt=True', '+env.disable_openha_format_penalty=True', '+env.rollout_done_wait=1000000000', '+env.reset_max_workers=32', '+env.max_infer_batch_size=16', '+algorithm.phi.lam=0.3', '+algorithm.phi.time_cost=0.002', '+algorithm.phi.max_seg_turns=5', '+algorithm.phi.renorm=False', '+algorithm.msv.beta=1.0', '+algorithm.msv.gae_lambda=0.95', '+algorithm.msv.rho_min=0.1', "+algorithm.msv.fixed_rho=''", '+algorithm.msv.value_mode=shrink', 'ray_init.num_cpus=96', 'trainer.critic_warmup=0', "trainer.logger=['console']", 'trainer.project_name=mcvla', 'trainer.experiment_name=eval_r2_grow_s0_atlas_rl5_s150_c0', 'trainer.default_local_dir=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_atlas_rl5_s150_c0/ckpt', 'trainer.n_gpus_per_node=4', 'trainer.nnodes=1', 'trainer.save_freq=100000', 'trainer.test_freq=100000', 'trainer.total_epochs=1', 'trainer.val_before_train=True', 'trainer.resume_mode=disable', '+trainer.val_only=True']
+Traceback (most recent call last):
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/main_ppo.py", line 255, in <module>
+    main()
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/main.py", line 94, in decorated_main
+    _run_hydra(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 394, in _run_hydra
+    _run_app(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 457, in _run_app
+    run_and_report(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 223, in run_and_report
+    raise ex
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 220, in run_and_report
+    return func()
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 458, in <lambda>
+    lambda: hydra.run(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/hydra.py", line 132, in run
+    _ = ret.return_value
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/core/utils.py", line 263, in return_value
+    raise self._return_value
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/core/utils.py", line 189, in run_job
+    ret.return_value = task_function(task_cfg)
+  File "/mnt/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/main_ppo.py", line 30, in main
+    run_ppo(config)
+  File "/mnt/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/main_ppo.py", line 37, in run_ppo
+    ray.init(
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/client_mode_hook.py", line 103, in wrapper
+    return func(*args, **kwargs)
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/worker.py", line 1733, in init
+    _global_node = ray._private.node.Node(
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/node.py", line 271, in __init__
+    self._plasma_store_socket_name = self._prepare_socket_file(
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/node.py", line 1001, in _prepare_socket_file
+    raise OSError(
+OSError: AF_UNIX path length cannot exceed 107 bytes: '/tmp/mr_eval_r2_grow_s0_atlas_rl5_s150_c0/ray/session_2026-11-24_05-50-05_022892_2769163/sockets/plasma_store'
+[cleanup] killed 0 Minecraft processes of eval_r2_grow_s0_atlas_rl5_s150_c0

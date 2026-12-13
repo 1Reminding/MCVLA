@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-12T05:10:12.627005+00:00",
+  "receipt_status": "complete",
+  "exact_manifest_and_journal_match": true,
+  "deleted_file_count": 664,
+  "deleted_bytes": 2454332010736,
+  "per_directory_markers_verified": 65,
+  "second_tier_untouched_by_deletion_scope": true,
+  "broken_doc_links": [],
+  "known_FSDP_status_counts": {
+    "old_metadata_only": 22,
+    "old_model_only": 48,
+    "old_complete_by_file_presence": 3,
+    "current_queue_complete_by_file_presence": 11
+  },
+  "payload_hash_or_GPU_load_test": false
+}

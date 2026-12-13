@@ -1,0 +1,110 @@
+[
+ {
+  "task": "mine_block:oak_log",
+  "success": true,
+  "steps": 38,
+  "env_start_sec": 49.1,
+  "loop_sec": 8.1,
+  "model_calls": 10,
+  "model_sec": 4.9
+ },
+ {
+  "task": "mine_block:oak_log",
+  "success": true,
+  "steps": 36,
+  "env_start_sec": 45.7,
+  "loop_sec": 4.2,
+  "model_calls": 9,
+  "model_sec": 2.0
+ },
+ {
+  "task": "mine_block:oak_log",
+  "success": true,
+  "steps": 58,
+  "env_start_sec": 46.1,
+  "loop_sec": 6.6,
+  "model_calls": 15,
+  "model_sec": 3.3
+ },
+ {
+  "task": "mine_block:iron_ore",
+  "success": true,
+  "steps": 243,
+  "env_start_sec": 52.8,
+  "loop_sec": 29.4,
+  "model_calls": 61,
+  "model_sec": 14.2
+ },
+ {
+  "task": "mine_block:iron_ore",
+  "success": true,
+  "steps": 165,
+  "env_start_sec": 52.5,
+  "loop_sec": 23.4,
+  "model_calls": 42,
+  "model_sec": 10.1
+ },
+ {
+  "task": "mine_block:iron_ore",
+  "success": true,
+  "steps": 184,
+  "env_start_sec": 54.7,
+  "loop_sec": 24.6,
+  "model_calls": 46,
+  "model_sec": 10.7
+ },
+ {
+  "task": "mine_block:diamond_ore",
+  "success": true,
+  "steps": 19,
+  "env_start_sec": 48.6,
+  "loop_sec": 2.0,
+  "model_calls": 5,
+  "model_sec": 1.0
+ },
+ {
+  "task": "mine_block:diamond_ore",
+  "success": true,
+  "steps": 16,
+  "env_start_sec": 48.4,
+  "loop_sec": 1.5,
+  "model_calls": 4,
+  "model_sec": 0.8
+ },
+ {
+  "task": "mine_block:diamond_ore",
+  "success": true,
+  "steps": 19,
+  "env_start_sec": 49.1,
+  "loop_sec": 2.0,
+  "model_calls": 5,
+  "model_sec": 1.1
+ },
+ {
+  "task": "mine_block:sand",
+  "success": true,
+  "steps": 43,
+  "env_start_sec": 48.1,
+  "loop_sec": 5.3,
+  "model_calls": 11,
+  "model_sec": 2.6
+ },
+ {
+  "task": "mine_block:sand",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 50.1,
+  "loop_sec": 88.5,
+  "model_calls": 150,
+  "model_sec": 34.2
+ },
+ {
+  "task": "mine_block:sand",
+  "success": true,
+  "steps": 109,
+  "env_start_sec": 47.5,
+  "loop_sec": 14.4,
+  "model_calls": 28,
+  "model_sec": 6.8
+ }
+]

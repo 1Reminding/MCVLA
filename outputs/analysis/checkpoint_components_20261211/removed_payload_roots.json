@@ -1,0 +1,22 @@
+[
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4/ckpt/global_step_1",
+    "remaining_metadata_bytes": 16125015,
+    "reason": "authorized smoke/abandoned payload cleanup"
+  },
+  {
+    "path": "outputs/rl_runs/_attempts/ec_phase1/20261202T130742Z/e4/ckpt/global_step_1",
+    "remaining_metadata_bytes": 16125015,
+    "reason": "authorized smoke/abandoned payload cleanup"
+  },
+  {
+    "path": "outputs/rl_runs/esmk1/ckpt/global_step_1",
+    "remaining_metadata_bytes": 16125527,
+    "reason": "authorized smoke/abandoned payload cleanup"
+  },
+  {
+    "path": "outputs/rl_runs/esmk2/ckpt/global_step_1",
+    "remaining_metadata_bytes": 16125574,
+    "reason": "authorized smoke/abandoned payload cleanup"
+  }
+]

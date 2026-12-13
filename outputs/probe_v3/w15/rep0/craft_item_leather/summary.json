@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:leather",
+ "success": true,
+ "steps": 89,
+ "env_start_sec": 68.9,
+ "loop_sec": 14.8,
+ "model_calls": 23,
+ "model_sec": 8.9
+}

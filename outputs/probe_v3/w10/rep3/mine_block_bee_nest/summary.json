@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:bee_nest",
+ "success": true,
+ "steps": 165,
+ "env_start_sec": 55.5,
+ "loop_sec": 24.6,
+ "model_calls": 42,
+ "model_sec": 10.4
+}

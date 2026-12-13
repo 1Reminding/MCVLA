@@ -1,0 +1,19 @@
+{
+  "experiment": "ecLs8",
+  "local_step": 25,
+  "global_step": 200,
+  "round": 199,
+  "scheduled_training_slots": 64,
+  "retained_training_slots": 64,
+  "successes": 55,
+  "diagnostic_slots": 64,
+  "cumulative_excluded_groups": 1,
+  "metrics": {
+    "actor/entropy_loss": 0.43660175800323486,
+    "actor/pg_loss": -0.284204169309565,
+    "actor/grad_norm": 6.3203125,
+    "actor/lr": 2e-06,
+    "episode/success_rate": 0.859375
+  },
+  "utc": "2026-12-11T01:53:11.801498+00:00"
+}

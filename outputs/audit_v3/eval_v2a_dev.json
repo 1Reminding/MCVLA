@@ -1,0 +1,74 @@
+{
+ "split": "dev",
+ "n": 227,
+ "new": {
+  "A": {
+   "n": 121,
+   "agree_3class": 0.694,
+   "kappa_3class": 0.495,
+   "agree_bin": 0.76,
+   "kappa_bin": 0.455,
+   "precision": {
+    "PROGRESS": 0.658,
+    "NO_CHANGE": 0.723,
+    "REGRESS": 0.667
+   },
+   "precision_n": {
+    "PROGRESS": 38,
+    "NO_CHANGE": 65,
+    "REGRESS": 18
+   },
+   "recall_progress": 0.61,
+   "n_gold_progress": 41,
+   "confusion(phi->gold)": {
+    "NO_CHANGE->NO_CHANGE": 47,
+    "NO_CHANGE->PROGRESS": 11,
+    "NO_CHANGE->REGRESS": 7,
+    "PROGRESS->NO_CHANGE": 11,
+    "PROGRESS->PROGRESS": 25,
+    "PROGRESS->REGRESS": 2,
+    "REGRESS->NO_CHANGE": 1,
+    "REGRESS->PROGRESS": 5,
+    "REGRESS->REGRESS": 12
+   }
+  },
+  "B": {
+   "n": 106,
+   "agree_3class": 0.708,
+   "kappa_3class": 0.228,
+   "agree_bin": 0.821,
+   "kappa_bin": 0.206,
+   "precision": {
+    "PROGRESS": 0.444,
+    "NO_CHANGE": 0.736,
+    "REGRESS": 0.667
+   },
+   "precision_n": {
+    "PROGRESS": 9,
+    "NO_CHANGE": 91,
+    "REGRESS": 6
+   },
+   "recall_progress": 0.222,
+   "n_gold_progress": 18,
+   "confusion(phi->gold)": {
+    "NO_CHANGE->NO_CHANGE": 67,
+    "NO_CHANGE->PROGRESS": 14,
+    "NO_CHANGE->REGRESS": 10,
+    "PROGRESS->NO_CHANGE": 5,
+    "PROGRESS->PROGRESS": 4,
+    "REGRESS->NO_CHANGE": 2,
+    "REGRESS->REGRESS": 4
+   }
+  }
+ },
+ "new_by_family_bin_acc": {
+  "A/craft": 0.889,
+  "A/kill": 0.864,
+  "A/mine": 0.703,
+  "A/smelt": 0.657,
+  "B/craft": 0.917,
+  "B/kill": 0.778,
+  "B/mine": 0.7,
+  "B/smelt": 0.92
+ }
+}

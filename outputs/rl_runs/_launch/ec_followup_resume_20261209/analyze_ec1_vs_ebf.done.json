@@ -1,0 +1,24 @@
+{
+  "name": "analyze_ec1_vs_ebf",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/analyze_clean.py",
+    "--name",
+    "ec1",
+    "--ref",
+    "ebf",
+    "--invalid-models",
+    "e4",
+    "ec0",
+    "ec1",
+    "e4b",
+    "ebf",
+    "--out",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/ec1_vs_ebf.json"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.084165093954653,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-09T05:43:28.874758+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_ec1_vs_ebf.log"
+}

@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:skeleton",
+ "success": true,
+ "steps": 78,
+ "env_start_sec": 56.8,
+ "loop_sec": 11.0,
+ "model_calls": 20,
+ "model_sec": 5.3
+}

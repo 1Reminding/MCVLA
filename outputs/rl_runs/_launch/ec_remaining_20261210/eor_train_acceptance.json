@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "experiment": "eor",
+  "updates": 150,
+  "offset": 0,
+  "training_slots": 9600,
+  "retained_training_slots": 9576,
+  "diagnostic_slots": 448,
+  "train_sequence": 0,
+  "task_seed_mismatches": 0,
+  "cumulative_excluded_groups": 3
+}

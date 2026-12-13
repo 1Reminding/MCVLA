@@ -1,0 +1,306 @@
+{
+  "observed_utc": "2026-11-29T11:53:44.103167+00:00",
+  "processes": {
+    "stage2": {
+      "pid": 1838402,
+      "alive": true
+    },
+    "stage2_monitor": {
+      "pid": 2201741,
+      "alive": true
+    }
+  },
+  "queue_tail": [
+    "2026-11-28 16:04:13 [c2g] done",
+    "2026-11-28 16:04:13 [c0g] train arm=base base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=/mnt/liyang/xingqinghua/MCVLA/configs/clean_sched_prior_grow.json train_seq=0",
+    "2026-11-29 15:08:40 [c0g] merge step 150",
+    "2026-11-29 15:09:26 [c0g] eval as c0g",
+    "2026-11-29 18:48:58 eval_clean c0g done",
+    "2026-11-29 18:48:59 eval_clean c0g done",
+    "2026-11-29 18:48:59 [c0g] done",
+    "2026-11-29 18:48:59 [c2gb] train arm=full base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=/mnt/liyang/xingqinghua/MCVLA/configs/clean_sched_prior_grow.json train_seq=1"
+  ],
+  "active_arm": "c2gb",
+  "latest_metrics": {
+    "step": 6.0,
+    "episode/success_rate": 0.812,
+    "actor/entropy_loss": 0.579,
+    "actor/grad_norm": 2.297,
+    "timing_s/step": 456.018,
+    "mc/hint_rows": 0.0,
+    "mc/rows": 4096.0,
+    "mc/w_max": 1.0
+  },
+  "c2gb_error_counts": {
+    "Traceback (most recent call last)": 0,
+    "Failed to take a step (": 0,
+    "CUDA out of memory": 0,
+    "Failed to initialize GLFW": 0
+  },
+  "monitor_snapshot": {
+    "observed_utc": "2026-11-29T11:49:08.271104+00:00",
+    "queue_pid": 1838402,
+    "queue_alive": true,
+    "queue_done_marker": false,
+    "queue_tail": [
+      "2026-11-28 16:04:13 [c2g] done",
+      "2026-11-28 16:04:13 [c0g] train arm=base base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=/mnt/liyang/xingqinghua/MCVLA/configs/clean_sched_prior_grow.json train_seq=0",
+      "2026-11-29 15:08:40 [c0g] merge step 150",
+      "2026-11-29 15:09:26 [c0g] eval as c0g",
+      "2026-11-29 18:48:58 eval_clean c0g done",
+      "2026-11-29 18:48:59 eval_clean c0g done",
+      "2026-11-29 18:48:59 [c0g] done",
+      "2026-11-29 18:48:59 [c2gb] train arm=full base=/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8 prior=/mnt/liyang/xingqinghua/MCVLA/configs/clean_sched_prior_grow.json train_seq=1"
+    ],
+    "disk_free_GiB": 32459.2,
+    "gpu_index_memoryMiB_utilPercent": [
+      "0, 12851, 100",
+      "1, 12897, 100",
+      "2, 12951, 100",
+      "3, 12901, 100",
+      "4, 12903, 100",
+      "5, 12889, 100",
+      "6, 10717, 0",
+      "7, 10477, 0"
+    ],
+    "arms": {
+      "c2g": {
+        "state": "trained",
+        "checkpoint_step": 150,
+        "latest_training_rollout": {
+          "episodes": 64,
+          "success_rate": 0.71875,
+          "hinted_episodes": 8,
+          "complete_groups": 8,
+          "all_failed_groups": 0,
+          "all_successful_groups": 2
+        },
+        "validation_change_from_initial_pp": 7.8,
+        "latest_validation_short_failures": [
+          {
+            "task": "mine_block:gold_ore",
+            "env_id": 53,
+            "seed": 10000072,
+            "steps": 84,
+            "turns": 21
+          }
+        ],
+        "early_failed_episode_counts": {
+          "val": 6
+        },
+        "environment_step_error_count": 6,
+        "warnings": [
+          "latest_validation_has_early_failed_episodes"
+        ],
+        "metrics": {
+          "step": 150.0,
+          "val/success_rate": 0.672,
+          "episode/success_rate": 0.719,
+          "actor/entropy_loss": 0.572,
+          "actor/grad_norm": 2.561,
+          "timing_s/step": 908.991,
+          "mc/hint_rows": 898.0,
+          "mc/rows": 5632.0,
+          "mc/delta_mean": 0.092,
+          "mc/delta_std": 0.478,
+          "mc/w_max": 3.368
+        },
+        "validations": [
+          {
+            "step": 0,
+            "success_rate": 0.594
+          },
+          {
+            "step": 25,
+            "success_rate": 0.438
+          },
+          {
+            "step": 50,
+            "success_rate": 0.609
+          },
+          {
+            "step": 75,
+            "success_rate": 0.594
+          },
+          {
+            "step": 100,
+            "success_rate": 0.609
+          },
+          {
+            "step": 125,
+            "success_rate": 0.703
+          },
+          {
+            "step": 150,
+            "success_rate": 0.672
+          }
+        ],
+        "recent_entropies": [
+          0.605,
+          0.573,
+          0.572
+        ],
+        "episodes": {
+          "val": 448,
+          "train": 9600,
+          "train_hinted": 972
+        },
+        "cumulative_success_rates": {
+          "train": 0.6175,
+          "val": 0.6026785714285714
+        },
+        "latest_episode_round": 149,
+        "last_metric_observed_utc": "2026-11-28T04:17:17.360425+00:00",
+        "train_log_age_seconds": 113647,
+        "traceback_last_observed_utc": "2026-11-28T04:17:17.360153+00:00",
+        "alerts": []
+      },
+      "c0g": {
+        "state": "trained",
+        "checkpoint_step": 150,
+        "latest_training_rollout": {
+          "episodes": 64,
+          "success_rate": 0.59375,
+          "hinted_episodes": 0,
+          "complete_groups": 8,
+          "all_failed_groups": 0,
+          "all_successful_groups": 2
+        },
+        "validation_change_from_initial_pp": 12.5,
+        "latest_validation_short_failures": [],
+        "early_failed_episode_counts": {
+          "val": 3
+        },
+        "environment_step_error_count": 3,
+        "warnings": [],
+        "metrics": {
+          "step": 150.0,
+          "val/success_rate": 0.672,
+          "episode/success_rate": 0.594,
+          "actor/entropy_loss": 0.602,
+          "actor/grad_norm": 2.276,
+          "timing_s/step": 873.74
+        },
+        "validations": [
+          {
+            "step": 0,
+            "success_rate": 0.547
+          },
+          {
+            "step": 25,
+            "success_rate": 0.5
+          },
+          {
+            "step": 50,
+            "success_rate": 0.484
+          },
+          {
+            "step": 75,
+            "success_rate": 0.609
+          },
+          {
+            "step": 100,
+            "success_rate": 0.609
+          },
+          {
+            "step": 125,
+            "success_rate": 0.609
+          },
+          {
+            "step": 150,
+            "success_rate": 0.672
+          }
+        ],
+        "recent_entropies": [
+          0.583,
+          0.586,
+          0.602
+        ],
+        "episodes": {
+          "val": 448,
+          "train": 9600
+        },
+        "cumulative_success_rates": {
+          "train": 0.63375,
+          "val": 0.5758928571428571
+        },
+        "latest_episode_round": 149,
+        "last_metric_observed_utc": "2026-11-29T07:08:45.070829+00:00",
+        "train_log_age_seconds": 16889,
+        "traceback_last_observed_utc": "2026-11-29T03:23:35.803355+00:00",
+        "alerts": []
+      },
+      "c2gb": {
+        "state": "started",
+        "checkpoint_step": 1,
+        "latest_training_rollout": {
+          "episodes": 64,
+          "success_rate": 0.8125,
+          "hinted_episodes": 0,
+          "complete_groups": 8,
+          "all_failed_groups": 0,
+          "all_successful_groups": 3
+        },
+        "validation_change_from_initial_pp": null,
+        "latest_validation_short_failures": [],
+        "early_failed_episode_counts": {},
+        "environment_step_error_count": 0,
+        "warnings": [],
+        "metrics": {
+          "step": 5.0,
+          "val/success_rate": 0.5,
+          "episode/success_rate": 0.484,
+          "actor/entropy_loss": 0.568,
+          "actor/grad_norm": 2.222,
+          "timing_s/step": 545.709,
+          "mc/hint_rows": 1773.0,
+          "mc/rows": 6656.0,
+          "mc/delta_mean": 0.059,
+          "mc/delta_std": 0.406,
+          "mc/w_max": 4.585
+        },
+        "validations": [
+          {
+            "step": 0,
+            "success_rate": 0.5
+          }
+        ],
+        "recent_entropies": [
+          0.558,
+          0.577,
+          0.568
+        ],
+        "episodes": {
+          "val": 64,
+          "train": 384,
+          "train_hinted": 28
+        },
+        "cumulative_success_rates": {
+          "train": 0.6588541666666666,
+          "val": 0.5
+        },
+        "latest_episode_round": 5,
+        "last_metric_observed_utc": "2026-11-29T11:44:07.942300+00:00",
+        "train_log_age_seconds": 48,
+        "traceback_last_observed_utc": null,
+        "alerts": []
+      },
+      "c0gb": {
+        "state": "pending"
+      },
+      "c2v": {
+        "state": "pending"
+      }
+    },
+    "alerts": [],
+    "warnings": [
+      "c2g:latest_validation_has_early_failed_episodes"
+    ]
+  },
+  "analysis_commands": [
+    "scripts/rl/analyze_clean.py --name c0g c2g --ref c0g",
+    "scripts/rl/analyze_seeds.py --arm c2g --base c0g"
+  ],
+  "canonical_results": "outputs/rl_runs/_launch/stage2_first_pair_clean_results.json",
+  "canonical_weighted_intervals": "outputs/rl_runs/_launch/stage2_first_pair_seeds.log"
+}

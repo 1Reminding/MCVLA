@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:mooshroom",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 53.8,
+ "loop_sec": 108.2,
+ "model_calls": 150,
+ "model_sec": 45.0
+}

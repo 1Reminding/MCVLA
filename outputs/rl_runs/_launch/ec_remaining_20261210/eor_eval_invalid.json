@@ -1,0 +1,8 @@
+[
+  {
+    "task": "mine_block:cracked_stone_bricks_stairs",
+    "seed": 60000047,
+    "reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+    "source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/eval_r2_grow_s0_etr_eor_c14/episodes.jsonl"
+  }
+]

@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:stonecutter",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 55.1,
+ "loop_sec": 107.0,
+ "model_calls": 150,
+ "model_sec": 47.2
+}

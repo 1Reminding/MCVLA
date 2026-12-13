@@ -1,0 +1,13 @@
+{
+  "samples": 246700,
+  "source_rows": {
+    "original": 146794,
+    "continuation": 99906
+  },
+  "frames": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecL_frames"
+  ],
+  "max_round": 199,
+  "selection": "both roots offered to the unchanged cumulative newest-first builder"
+}

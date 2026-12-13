@@ -1,0 +1,807 @@
+{
+  "pool_lines": 753,
+  "unique_tasks": 507,
+  "task_multiplicity_histogram": {
+    "2": 246,
+    "1": 261
+  },
+  "by_family_pool": {
+    "craft3x3": {
+      "unique_tasks": 250,
+      "weighted_rows": 358
+    },
+    "craft2x2": {
+      "unique_tasks": 110,
+      "weighted_rows": 168
+    },
+    "kill": {
+      "unique_tasks": 26,
+      "weighted_rows": 43
+    },
+    "mine": {
+      "unique_tasks": 103,
+      "weighted_rows": 159
+    },
+    "smelt": {
+      "unique_tasks": 18,
+      "weighted_rows": 25
+    }
+  },
+  "c0g": {
+    "logged_training_rows": 9600,
+    "unique_training_rows": 9600,
+    "duplicate_rows": 0,
+    "rounds": 150,
+    "tasks_seen": 507,
+    "episodes_per_pool_task": {
+      "n": 507,
+      "sum": 9600,
+      "mean": 18.93491124260355,
+      "min": 8,
+      "p10": 8,
+      "p25": 16,
+      "p50": 16,
+      "p75": 24,
+      "p90": 32,
+      "max": 32
+    },
+    "seeds_per_pool_task": {
+      "n": 507,
+      "sum": 1200,
+      "mean": 2.366863905325444,
+      "min": 1,
+      "p10": 1,
+      "p25": 2,
+      "p50": 2,
+      "p75": 3,
+      "p90": 4,
+      "max": 4
+    },
+    "episodes_count_hist": {
+      "16": 200,
+      "24": 122,
+      "32": 83,
+      "8": 102
+    },
+    "seed_count_hist": {
+      "2": 200,
+      "3": 122,
+      "4": 83,
+      "1": 102
+    },
+    "tasks_ever_succeeded": 456,
+    "never_succeeded_tasks": 51,
+    "complete_groups": 1200,
+    "group_win_counts": {
+      "1": 48,
+      "4": 115,
+      "3": 104,
+      "8": 235,
+      "5": 141,
+      "6": 185,
+      "2": 67,
+      "0": 100,
+      "7": 205
+    },
+    "all_success_groups": 235,
+    "all_fail_groups": 100,
+    "mixed_groups": 865,
+    "all_groups_same_task_seed": true,
+    "by_family": {
+      "craft3x3": {
+        "tasks": 250,
+        "seen_tasks": 250,
+        "episodes": 4568,
+        "successes": 3062,
+        "episodes_per_task": {
+          "n": 250,
+          "sum": 4568,
+          "mean": 18.272,
+          "min": 8,
+          "p10": 8,
+          "p25": 16,
+          "p50": 16,
+          "p75": 24,
+          "p90": 32,
+          "max": 32
+        },
+        "seeds_per_task": {
+          "n": 250,
+          "sum": 571,
+          "mean": 2.284,
+          "min": 1,
+          "p10": 1,
+          "p25": 2,
+          "p50": 2,
+          "p75": 3,
+          "p90": 4,
+          "max": 4
+        },
+        "never_succeeded": 16
+      },
+      "craft2x2": {
+        "tasks": 110,
+        "seen_tasks": 110,
+        "episodes": 2112,
+        "successes": 1395,
+        "episodes_per_task": {
+          "n": 110,
+          "sum": 2112,
+          "mean": 19.2,
+          "min": 8,
+          "p10": 8,
+          "p25": 16,
+          "p50": 16,
+          "p75": 24,
+          "p90": 32,
+          "max": 32
+        },
+        "seeds_per_task": {
+          "n": 110,
+          "sum": 264,
+          "mean": 2.4,
+          "min": 1,
+          "p10": 1,
+          "p25": 2,
+          "p50": 2,
+          "p75": 3,
+          "p90": 4,
+          "max": 4
+        },
+        "never_succeeded": 7
+      },
+      "kill": {
+        "tasks": 26,
+        "seen_tasks": 26,
+        "episodes": 600,
+        "successes": 316,
+        "episodes_per_task": {
+          "n": 26,
+          "sum": 600,
+          "mean": 23.076923076923077,
+          "min": 8,
+          "p10": 8,
+          "p25": 16,
+          "p50": 24,
+          "p75": 32,
+          "p90": 32,
+          "max": 32
+        },
+        "seeds_per_task": {
+          "n": 26,
+          "sum": 75,
+          "mean": 2.8846153846153846,
+          "min": 1,
+          "p10": 1,
+          "p25": 2,
+          "p50": 3,
+          "p75": 4,
+          "p90": 4,
+          "max": 4
+        },
+        "never_succeeded": 2
+      },
+      "mine": {
+        "tasks": 103,
+        "seen_tasks": 103,
+        "episodes": 1976,
+        "successes": 1173,
+        "episodes_per_task": {
+          "n": 103,
+          "sum": 1976,
+          "mean": 19.184466019417474,
+          "min": 8,
+          "p10": 8,
+          "p25": 16,
+          "p50": 16,
+          "p75": 24,
+          "p90": 32,
+          "max": 32
+        },
+        "seeds_per_task": {
+          "n": 103,
+          "sum": 247,
+          "mean": 2.3980582524271843,
+          "min": 1,
+          "p10": 1,
+          "p25": 2,
+          "p50": 2,
+          "p75": 3,
+          "p90": 4,
+          "max": 4
+        },
+        "never_succeeded": 23
+      },
+      "smelt": {
+        "tasks": 18,
+        "seen_tasks": 18,
+        "episodes": 344,
+        "successes": 138,
+        "episodes_per_task": {
+          "n": 18,
+          "sum": 344,
+          "mean": 19.11111111111111,
+          "min": 8,
+          "p10": 16,
+          "p25": 16,
+          "p50": 16,
+          "p75": 24,
+          "p90": 32,
+          "max": 32
+        },
+        "seeds_per_task": {
+          "n": 18,
+          "sum": 43,
+          "mean": 2.388888888888889,
+          "min": 1,
+          "p10": 2,
+          "p25": 2,
+          "p50": 2,
+          "p75": 3,
+          "p90": 4,
+          "max": 4
+        },
+        "never_succeeded": 3
+      }
+    },
+    "by_multiplicity": {
+      "1": {
+        "tasks": 261,
+        "episodes": {
+          "n": 261,
+          "sum": 3360,
+          "mean": 12.873563218390805,
+          "min": 8,
+          "p10": 8,
+          "p25": 8,
+          "p50": 16,
+          "p75": 16,
+          "p90": 16,
+          "max": 16
+        },
+        "seeds": {
+          "n": 261,
+          "sum": 420,
+          "mean": 1.6091954022988506,
+          "min": 1,
+          "p10": 1,
+          "p25": 1,
+          "p50": 2,
+          "p75": 2,
+          "p90": 2,
+          "max": 2
+        }
+      },
+      "2": {
+        "tasks": 246,
+        "episodes": {
+          "n": 246,
+          "sum": 6240,
+          "mean": 25.365853658536587,
+          "min": 16,
+          "p10": 16,
+          "p25": 24,
+          "p50": 24,
+          "p75": 32,
+          "p90": 32,
+          "max": 32
+        },
+        "seeds": {
+          "n": 246,
+          "sum": 780,
+          "mean": 3.1707317073170733,
+          "min": 2,
+          "p10": 2,
+          "p25": 3,
+          "p50": 3,
+          "p75": 4,
+          "p90": 4,
+          "max": 4
+        }
+      }
+    }
+  },
+  "c0gb": {
+    "logged_training_rows": 896,
+    "unique_training_rows": 896,
+    "duplicate_rows": 0,
+    "rounds": 14,
+    "tasks_seen": 109,
+    "episodes_per_pool_task": {
+      "n": 507,
+      "sum": 896,
+      "mean": 1.767258382642998,
+      "min": 0,
+      "p10": 0,
+      "p25": 0,
+      "p50": 0,
+      "p75": 0,
+      "p90": 8,
+      "max": 16
+    },
+    "seeds_per_pool_task": {
+      "n": 507,
+      "sum": 112,
+      "mean": 0.22090729783037474,
+      "min": 0,
+      "p10": 0,
+      "p25": 0,
+      "p50": 0,
+      "p75": 0,
+      "p90": 1,
+      "max": 2
+    },
+    "episodes_count_hist": {
+      "0": 398,
+      "8": 106,
+      "16": 3
+    },
+    "seed_count_hist": {
+      "0": 398,
+      "1": 106,
+      "2": 3
+    },
+    "tasks_ever_succeeded": 101,
+    "never_succeeded_tasks": 406,
+    "complete_groups": 112,
+    "group_win_counts": {
+      "2": 16,
+      "4": 10,
+      "7": 20,
+      "6": 18,
+      "0": 8,
+      "5": 11,
+      "3": 10,
+      "8": 16,
+      "1": 3
+    },
+    "all_success_groups": 16,
+    "all_fail_groups": 8,
+    "mixed_groups": 88,
+    "all_groups_same_task_seed": true,
+    "by_family": {
+      "craft3x3": {
+        "tasks": 250,
+        "seen_tasks": 53,
+        "episodes": 432,
+        "successes": 260,
+        "episodes_per_task": {
+          "n": 250,
+          "sum": 432,
+          "mean": 1.728,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 8,
+          "max": 16
+        },
+        "seeds_per_task": {
+          "n": 250,
+          "sum": 54,
+          "mean": 0.216,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 1,
+          "max": 2
+        },
+        "never_succeeded": 200
+      },
+      "craft2x2": {
+        "tasks": 110,
+        "seen_tasks": 23,
+        "episodes": 192,
+        "successes": 137,
+        "episodes_per_task": {
+          "n": 110,
+          "sum": 192,
+          "mean": 1.7454545454545454,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 8,
+          "max": 16
+        },
+        "seeds_per_task": {
+          "n": 110,
+          "sum": 24,
+          "mean": 0.21818181818181817,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 1,
+          "max": 2
+        },
+        "never_succeeded": 88
+      },
+      "kill": {
+        "tasks": 26,
+        "seen_tasks": 9,
+        "episodes": 80,
+        "successes": 42,
+        "episodes_per_task": {
+          "n": 26,
+          "sum": 80,
+          "mean": 3.076923076923077,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 8,
+          "p90": 8,
+          "max": 16
+        },
+        "seeds_per_task": {
+          "n": 26,
+          "sum": 10,
+          "mean": 0.38461538461538464,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 1,
+          "p90": 1,
+          "max": 2
+        },
+        "never_succeeded": 18
+      },
+      "mine": {
+        "tasks": 103,
+        "seen_tasks": 20,
+        "episodes": 160,
+        "successes": 86,
+        "episodes_per_task": {
+          "n": 103,
+          "sum": 160,
+          "mean": 1.5533980582524272,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 8,
+          "max": 8
+        },
+        "seeds_per_task": {
+          "n": 103,
+          "sum": 20,
+          "mean": 0.1941747572815534,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 1,
+          "max": 1
+        },
+        "never_succeeded": 86
+      },
+      "smelt": {
+        "tasks": 18,
+        "seen_tasks": 4,
+        "episodes": 32,
+        "successes": 11,
+        "episodes_per_task": {
+          "n": 18,
+          "sum": 32,
+          "mean": 1.7777777777777777,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 8,
+          "max": 8
+        },
+        "seeds_per_task": {
+          "n": 18,
+          "sum": 4,
+          "mean": 0.2222222222222222,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 1,
+          "max": 1
+        },
+        "never_succeeded": 14
+      }
+    },
+    "by_multiplicity": {
+      "1": {
+        "tasks": 261,
+        "episodes": {
+          "n": 261,
+          "sum": 272,
+          "mean": 1.0421455938697317,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 8,
+          "max": 8
+        },
+        "seeds": {
+          "n": 261,
+          "sum": 34,
+          "mean": 0.13026819923371646,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0,
+          "p90": 1,
+          "max": 1
+        }
+      },
+      "2": {
+        "tasks": 246,
+        "episodes": {
+          "n": 246,
+          "sum": 624,
+          "mean": 2.5365853658536586,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 8,
+          "p90": 8,
+          "max": 16
+        },
+        "seeds": {
+          "n": 246,
+          "sum": 78,
+          "mean": 0.3170731707317073,
+          "min": 0,
+          "p10": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 1,
+          "p90": 1,
+          "max": 2
+        }
+      }
+    }
+  },
+  "sft": {
+    "samples": 119303,
+    "tasks_represented": 454,
+    "collection_tasks": 506,
+    "zero_success_tasks": 52,
+    "success_episodes": 2667,
+    "success_turns_before_cap": 119540,
+    "cap_hit_tasks": 4,
+    "discarded_by_cap": 237,
+    "per_collection_task_sample_summary": {
+      "n": 506,
+      "sum": 119303,
+      "mean": 235.77667984189722,
+      "min": 0,
+      "p10": 0,
+      "p25": 140,
+      "p50": 232,
+      "p75": 327,
+      "p90": 441,
+      "max": 600
+    },
+    "success_turns_summary": {
+      "n": 2667,
+      "sum": 119540,
+      "mean": 44.82189726284214,
+      "min": 2,
+      "p10": 13,
+      "p25": 19,
+      "p50": 32,
+      "p75": 63,
+      "p90": 101,
+      "max": 150
+    },
+    "failure_turns_summary": {
+      "n": 1381,
+      "sum": 207150,
+      "mean": 150,
+      "min": 150,
+      "p10": 150,
+      "p25": 150,
+      "p50": 150,
+      "p75": 150,
+      "p90": 150,
+      "max": 150
+    },
+    "by_family": {
+      "craft3x3": {
+        "collection_tasks": 250,
+        "represented_tasks": 233,
+        "zero_success_tasks": 17,
+        "successful_episodes": 1441,
+        "samples": 62970,
+        "pre_cap_turns": 63044,
+        "cap_hit_tasks": 3,
+        "sample_summary": {
+          "n": 250,
+          "sum": 62970,
+          "mean": 251.88,
+          "min": 0,
+          "p10": 82,
+          "p25": 166,
+          "p50": 239,
+          "p75": 340,
+          "p90": 448,
+          "max": 600
+        }
+      },
+      "craft2x2": {
+        "collection_tasks": 110,
+        "represented_tasks": 101,
+        "zero_success_tasks": 9,
+        "successful_episodes": 605,
+        "samples": 30406,
+        "pre_cap_turns": 30569,
+        "cap_hit_tasks": 1,
+        "sample_summary": {
+          "n": 110,
+          "sum": 30406,
+          "mean": 276.41818181818184,
+          "min": 0,
+          "p10": 95,
+          "p25": 188,
+          "p50": 285,
+          "p75": 365,
+          "p90": 450,
+          "max": 600
+        }
+      },
+      "kill": {
+        "collection_tasks": 26,
+        "represented_tasks": 23,
+        "zero_success_tasks": 3,
+        "successful_episodes": 109,
+        "samples": 5066,
+        "pre_cap_turns": 5066,
+        "cap_hit_tasks": 0,
+        "sample_summary": {
+          "n": 26,
+          "sum": 5066,
+          "mean": 194.84615384615384,
+          "min": 0,
+          "p10": 0,
+          "p25": 38,
+          "p50": 169,
+          "p75": 311,
+          "p90": 394,
+          "max": 513
+        }
+      },
+      "mine": {
+        "collection_tasks": 102,
+        "represented_tasks": 83,
+        "zero_success_tasks": 19,
+        "successful_episodes": 462,
+        "samples": 16095,
+        "pre_cap_turns": 16095,
+        "cap_hit_tasks": 0,
+        "sample_summary": {
+          "n": 102,
+          "sum": 16095,
+          "mean": 157.7941176470588,
+          "min": 0,
+          "p10": 0,
+          "p25": 47,
+          "p50": 132,
+          "p75": 254,
+          "p90": 311,
+          "max": 570
+        }
+      },
+      "smelt": {
+        "collection_tasks": 18,
+        "represented_tasks": 14,
+        "zero_success_tasks": 4,
+        "successful_episodes": 50,
+        "samples": 4766,
+        "pre_cap_turns": 4766,
+        "cap_hit_tasks": 0,
+        "sample_summary": {
+          "n": 18,
+          "sum": 4766,
+          "mean": 264.77777777777777,
+          "min": 0,
+          "p10": 0,
+          "p25": 153,
+          "p50": 239,
+          "p75": 409,
+          "p90": 458,
+          "max": 558
+        }
+      }
+    },
+    "sample_share_by_family": {
+      "craft3x3": 0.5278157296966547,
+      "craft2x2": 0.2548636664627042,
+      "kill": 0.04246330771229558,
+      "mine": 0.13490859408397107,
+      "smelt": 0.03994870204437441
+    }
+  },
+  "c0g_effective_group_diagnostics": {
+    "groups_by_type": {
+      "mixed": 865,
+      "all_success": 235,
+      "all_fail": 100
+    },
+    "environment_steps_by_group_type": {
+      "mixed": 2484870,
+      "all_success": 256662,
+      "all_fail": 480000
+    },
+    "turns_by_group_type": {
+      "mixed": 622895,
+      "all_success": 64911,
+      "all_fail": 120000
+    },
+    "environment_step_share": {
+      "mixed": 0.771331776310153,
+      "all_success": 0.07967079017063931,
+      "all_fail": 0.14899743351920763
+    },
+    "turn_share": {
+      "mixed": 0.7710947925615804,
+      "all_success": 0.0803546891209028,
+      "all_fail": 0.14855051831751684
+    },
+    "mixed_groups_per_task_hist": {
+      "0": 116,
+      "1": 118,
+      "2": 124,
+      "3": 97,
+      "4": 52
+    },
+    "tasks_no_mixed_group": 116,
+    "tasks_no_mixed_but_success": 65,
+    "tasks_only_allfail": 51,
+    "by_family": {
+      "craft3x3": {
+        "tasks": 250,
+        "no_mixed": 52,
+        "no_mixed_but_success": 36,
+        "allfail_only": 16
+      },
+      "mine": {
+        "tasks": 103,
+        "no_mixed": 37,
+        "no_mixed_but_success": 14,
+        "allfail_only": 23
+      },
+      "kill": {
+        "tasks": 26,
+        "no_mixed": 3,
+        "no_mixed_but_success": 1,
+        "allfail_only": 2
+      },
+      "craft2x2": {
+        "tasks": 110,
+        "no_mixed": 21,
+        "no_mixed_but_success": 14,
+        "allfail_only": 7
+      },
+      "smelt": {
+        "tasks": 18,
+        "no_mixed": 3,
+        "no_mixed_but_success": 0,
+        "allfail_only": 3
+      }
+    },
+    "sft_zero_success_tasks_ever_RL_success": 6,
+    "RL_never_success_tasks_with_SFT_success": 4
+  }
+}

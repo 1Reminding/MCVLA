@@ -1,0 +1,10 @@
+{
+  "name": "ebf",
+  "scheduled_episodes": 2392,
+  "executed_episode_attempts": 2392,
+  "full_episode_retries": 0,
+  "invalid_episodes": 0,
+  "nominal_scored_unseen": 1096,
+  "nominal_scored_trained": 1104,
+  "scoring": "analyze_clean.py removes union of invalid task/seed pairs from all compared models"
+}

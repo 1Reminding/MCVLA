@@ -1,0 +1,49 @@
+Evaluation exclusions: {"policy": "union_of_invalid_task_seed_pairs_across_all_compared_models", "invalid_pairs_by_model": {"GROW": 0, "ec0": 0, "e4c": 0, "e4": 0, "ec1": 0, "e4b": 0, "ebf": 0, "e4L": 1}, "union_invalid_pairs": 1, "excluded_task_seed_pairs": [["mine_block:cracked_stone_bricks_stairs", 60000047]], "note": "An invalid episode requires a failed full-episode retry. Earlier logs without validity fields cannot retrospectively identify infrastructure failures."}
+
+=== ec0 [unseen tasks]
+  vs GROW: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.681 -> 0.811  +13.1 [ +5.6, +21.1]
+    craft2x2    25 tasks   200 eps  0.635 -> 0.805  +17.0 [+10.0, +24.0]
+    mine        30 tasks   240 eps  0.642 -> 0.683   +4.2 [ -2.1, +11.7]
+    kill        20 tasks   160 eps  0.388 -> 0.519  +13.1 [ +6.9, +19.4]
+    smelt       17 tasks   136 eps  0.228 -> 0.699  +47.1 [+36.8, +57.4]
+    all        137 tasks  1096 eps  0.565 -> 0.725  +16.1 [+12.0, +20.3]
+    weighted by benchmark category counts (798 categorized tasks): 0.625 -> 0.762 (+13.7 [+9.6, +18.1])
+    paper gather   30 tasks  0.642 -> 0.683   +4.2 [ -2.1, +11.7]
+    paper GUI      87 tasks  0.579 -> 0.787  +20.8 [+15.2, +26.6]
+    paper combat   20 tasks  0.388 -> 0.519  +13.1 [ +6.9, +19.4]
+  vs e4c: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.769 -> 0.811   +4.2 [ -1.1, +10.0]
+    craft2x2    25 tasks   200 eps  0.715 -> 0.805   +9.0 [ +2.5, +15.5]
+    mine        30 tasks   240 eps  0.679 -> 0.683   +0.4 [ -4.6,  +5.8]
+    kill        20 tasks   160 eps  0.425 -> 0.519   +9.4 [ +0.0, +18.8]
+    smelt       17 tasks   136 eps  0.199 -> 0.699  +50.0 [+41.2, +58.1]
+    all        137 tasks  1096 eps  0.619 -> 0.725  +10.7 [ +6.8, +14.8]
+    weighted by benchmark category counts (798 categorized tasks): 0.694 -> 0.762 (+6.9 [+3.7, +10.1])
+    paper gather   30 tasks  0.679 -> 0.683   +0.4 [ -4.6,  +5.8]
+    paper GUI      87 tasks  0.642 -> 0.787  +14.5 [ +9.5, +20.0]
+    paper combat   20 tasks  0.425 -> 0.519   +9.4 [ +0.0, +18.8]
+
+=== ec0 [trained tasks]
+  vs GROW: 1103 paired episodes
+    craft3x3    45 tasks   360 eps  0.642 -> 0.772  +13.1 [ +7.5, +19.2]
+    craft2x2    25 tasks   200 eps  0.655 -> 0.795  +14.0 [ +7.5, +20.5]
+    mine        30 tasks   239 eps  0.450 -> 0.596  +14.6 [ +5.8, +22.5]
+    kill        20 tasks   160 eps  0.525 -> 0.600   +7.5 [ -2.5, +18.8]
+    smelt       18 tasks   144 eps  0.354 -> 0.799  +44.4 [+31.2, +57.6]
+    all        138 tasks  1103 eps  0.548 -> 0.716  +16.8 [+12.7, +21.0]
+    weighted by benchmark category counts (798 categorized tasks): 0.588 -> 0.734 (+14.6 [+11.0, +18.4])
+    paper gather   30 tasks  0.450 -> 0.596  +14.6 [ +5.8, +22.5]
+    paper GUI      88 tasks  0.587 -> 0.784  +19.7 [+14.8, +25.0]
+    paper combat   20 tasks  0.525 -> 0.600   +7.5 [ -2.5, +18.8]
+  vs e4c: 1103 paired episodes
+    craft3x3    45 tasks   360 eps  0.722 -> 0.772   +5.0 [ +0.0, +10.0]
+    craft2x2    25 tasks   200 eps  0.645 -> 0.795  +15.0 [ +9.5, +21.0]
+    mine        30 tasks   239 eps  0.546 -> 0.596   +5.0 [ -2.5, +12.5]
+    kill        20 tasks   160 eps  0.525 -> 0.600   +7.5 [ -1.9, +17.5]
+    smelt       18 tasks   144 eps  0.250 -> 0.799  +54.9 [+47.9, +61.8]
+    all        138 tasks  1103 eps  0.580 -> 0.716  +13.7 [ +9.6, +17.8]
+    weighted by benchmark category counts (798 categorized tasks): 0.638 -> 0.734 (+9.6 [+6.4, +12.8])
+    paper gather   30 tasks  0.546 -> 0.596   +5.0 [ -2.5, +12.5]
+    paper GUI      88 tasks  0.604 -> 0.784  +18.0 [+13.1, +23.3]
+    paper combat   20 tasks  0.525 -> 0.600   +7.5 [ -1.9, +17.5]

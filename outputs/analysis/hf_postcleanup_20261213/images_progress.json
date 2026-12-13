@@ -1,0 +1,9 @@
+{
+  "observed": "2026-12-13T18:37:47.774334+00:00",
+  "root": "MCVLA/outputs/rl_runs/e4b_frames",
+  "files_in_root": 758784,
+  "files_total": 758784,
+  "logical_bytes_in_root": 21523707907,
+  "root_elapsed_seconds": 493.6,
+  "errors": 0
+}

@@ -1,0 +1,26 @@
+{
+  "name": "sft_e4bF",
+  "command": [
+    "bash",
+    "scripts/sft/run_rft.sh",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF_data.jsonl",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF",
+    "--lr",
+    "3e-6",
+    "--epochs",
+    "1",
+    "--per-device-bs",
+    "4",
+    "--grad-accum",
+    "2",
+    "--max-len",
+    "1536",
+    "--seed",
+    "0"
+  ],
+  "returncode": 0,
+  "wall_seconds": 3334.0629928819835,
+  "allocated_GPU_hours": 7.409028873071074,
+  "completed_utc": "2026-12-08T18:00:04.813736+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/sft_e4bF.log"
+}

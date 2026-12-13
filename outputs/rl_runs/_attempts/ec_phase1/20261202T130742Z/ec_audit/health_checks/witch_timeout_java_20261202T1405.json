@@ -1,0 +1,124 @@
+[
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-04-53_1206.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:04:44] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:05:21] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]"
+    ],
+    "last_lines": [
+      "[21:05:18] [Render thread/INFO]: [MineRLAgent0: Replaced a slot on MineRLAgent0 with [Golden Leggings]]",
+      "[21:05:18] [Render thread/INFO]: Loaded 3 advancements",
+      "[21:05:18] [Render thread/INFO]: [MineRLAgent0: Teleported MineRLAgent0 to 331.5, 63.0, 5293.5]",
+      "[21:05:21] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:05:26] [Render thread/INFO]: Loaded 9 advancements"
+    ]
+  },
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-04-54_1580.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:04:45] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:05:21] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]"
+    ],
+    "last_lines": [
+      "[21:05:21] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:05:26] [Render thread/INFO]: Saving and pausing game...",
+      "[21:05:26] [Render thread/INFO]: Saving chunks for level 'ServerLevel[mcpworlda8068b70337c]'/minecraft:overworld",
+      "[21:05:26] [Render thread/INFO]: Saving chunks for level 'ServerLevel[mcpworlda8068b70337c]'/minecraft:the_nether",
+      "[21:05:26] [Render thread/INFO]: Saving chunks for level 'ServerLevel[mcpworlda8068b70337c]'/minecraft:the_end"
+    ]
+  },
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-04-54_1699.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:04:45] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:05:23] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]"
+    ],
+    "last_lines": [
+      "[21:05:20] [Render thread/INFO]: [MineRLAgent0: Replaced a slot on MineRLAgent0 with [Golden Leggings]]",
+      "[21:05:20] [Render thread/INFO]: Loaded 3 advancements",
+      "[21:05:21] [Render thread/INFO]: [MineRLAgent0: Teleported MineRLAgent0 to 331.5, 63.0, 5293.5]",
+      "[21:05:23] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:05:38] [Render thread/INFO]: Loaded 9 advancements"
+    ]
+  },
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-05-34_1818.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:05:25] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:06:03] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]"
+    ],
+    "last_lines": [
+      "[21:06:03] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:06:24] [Render thread/INFO]: Saving and pausing game...",
+      "[21:06:24] [Render thread/INFO]: Saving chunks for level 'ServerLevel[mcpworld588440395c6e]'/minecraft:overworld",
+      "[21:06:24] [Render thread/INFO]: Saving chunks for level 'ServerLevel[mcpworld588440395c6e]'/minecraft:the_nether",
+      "[21:06:24] [Render thread/INFO]: Saving chunks for level 'ServerLevel[mcpworld588440395c6e]'/minecraft:the_end"
+    ]
+  },
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-05-38_1954.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:05:29] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:06:07] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]"
+    ],
+    "last_lines": [
+      "[21:06:04] [Render thread/INFO]: [MineRLAgent0: Replaced a slot on MineRLAgent0 with [Leather Cap]]",
+      "[21:06:04] [Render thread/INFO]: [MineRLAgent0: Replaced a slot on MineRLAgent0 with [Golden Leggings]]",
+      "[21:06:04] [Render thread/INFO]: Loaded 3 advancements",
+      "[21:06:05] [Render thread/INFO]: [MineRLAgent0: Teleported MineRLAgent0 to 331.5, 63.0, 5293.5]",
+      "[21:06:07] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]"
+    ]
+  },
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-05-39_1325.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:05:29] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:06:08] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]"
+    ],
+    "last_lines": [
+      "[21:06:05] [Render thread/INFO]: [MineRLAgent0: Replaced a slot on MineRLAgent0 with [Golden Leggings]]",
+      "[21:06:05] [Render thread/INFO]: Loaded 3 advancements",
+      "[21:06:05] [Render thread/INFO]: [MineRLAgent0: Teleported MineRLAgent0 to 331.5, 63.0, 5293.5]",
+      "[21:06:08] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:06:12] [Render thread/INFO]: Loaded 9 advancements"
+    ]
+  },
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-05-39_1444.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:05:30] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:06:07] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:07:06] [EnvServerSocketHandler/INFO]: [STDOUT]: *** Stopping the replay, returning control to the inputs"
+    ],
+    "last_lines": [
+      "[21:06:07] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:06:10] [Render thread/INFO]: Loaded 9 advancements",
+      "[21:07:05] [Render thread/INFO]: MineRLAgent0 has made the advancement [Monster Hunter]",
+      "[21:07:05] [Render thread/INFO]: [CHAT] MineRLAgent0 has made the advancement [Monster Hunter]",
+      "[21:07:06] [EnvServerSocketHandler/INFO]: [STDOUT]: *** Stopping the replay, returning control to the inputs"
+    ]
+  },
+  {
+    "file": "third_party/GROW/third_party/OpenHA/logs/mc_2026-12-02_21-05-40_2073.log",
+    "DoneOnDeath": true,
+    "relevant_lines": [
+      "[21:05:30] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender",
+      "[21:06:08] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:06:40] [EnvServerSocketHandler/INFO]: [STDOUT]: *** Stopping the replay, returning control to the inputs"
+    ],
+    "last_lines": [
+      "[21:06:05] [Render thread/INFO]: [MineRLAgent0: Teleported MineRLAgent0 to 331.5, 63.0, 5293.5]",
+      "[21:06:08] [Render thread/INFO]: [MineRLAgent0: Summoned new Witch]",
+      "[21:06:39] [Render thread/INFO]: MineRLAgent0 has made the advancement [Monster Hunter]",
+      "[21:06:39] [Render thread/INFO]: [CHAT] MineRLAgent0 has made the advancement [Monster Hunter]",
+      "[21:06:40] [EnvServerSocketHandler/INFO]: [STDOUT]: *** Stopping the replay, returning control to the inputs"
+    ]
+  }
+]

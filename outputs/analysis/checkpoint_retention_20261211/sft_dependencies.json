@@ -1,0 +1,354 @@
+[
+  {
+    "model": "outputs/sft/e4bF",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/hf/step_150",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/hf/step_150"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec0_s1",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s1/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s1/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec0_s2",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s2/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s2/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec0_s3",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s3/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s3/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec0_s4",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s4_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s4/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s4/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec0_s5",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s5_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s5_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s5/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s5/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec0_s6",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s6/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s6/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec1_s1",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s1/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s1/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec1_s2",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s2/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s2/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec1_s3",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s3_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s3_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s3/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s3/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec1_s4",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s4_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s4_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s4/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s4/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec1_s5",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s5_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s5_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s5/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s5/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ec1_s6",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s6/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s6/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ecL_s10",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs10/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs10/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ecL_s7",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s7_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s7_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs7/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs7/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ecL_s8",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s8_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s8_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs8/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs8/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/ecL_s9",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s9_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s9_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs9/hf/step_25",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecLs9/hf/step_25"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/memprobe_a",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/hf/step_150",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/hf/step_150"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/memprobe_b",
+    "dependencies": {
+      "data": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/memprobe_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/hf/step_150",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/c0g/hf/step_150"
+      }
+    },
+    "history": true
+  },
+  {
+    "model": "outputs/sft/rft1_v1",
+    "dependencies": {
+      "data": {
+        "path": "outputs/sft/rft1_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/rft1_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/rftc",
+    "dependencies": {
+      "data": {
+        "path": "outputs/sft/rft_clean_plain4_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/rft_clean_plain4_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8"
+      }
+    },
+    "history": false
+  },
+  {
+    "model": "outputs/sft/v1c",
+    "dependencies": {
+      "data": {
+        "path": "outputs/sft/rft_clean_data.jsonl",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/rft_clean_data.jsonl"
+      },
+      "model": {
+        "path": "/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+        "exists": true,
+        "resolved": "/mnt/chenhanting/liyang/xingqinghua/V2A/.storage/models/GROW-b7d0a0b886b8"
+      }
+    },
+    "history": false
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "event": "stop_invalid_e4_attempt",
+  "utc": "2026-12-02T11:34:45.290950+00:00",
+  "reason": "Three round7 witch episodes terminated by environment step errors (264/84/196 steps) were already consumed by RL update8; stop before further budget use and preserve every artifact.",
+  "affected_env_ids": [
+    48,
+    50,
+    51
+  ],
+  "round": 7,
+  "launcher_pid": 2935839,
+  "signal": "SIGTERM to experiment-owned launcher process group",
+  "resume_policy": "Do not resume this contaminated attempt as a valid formal arm; audit before any new launch"
+}

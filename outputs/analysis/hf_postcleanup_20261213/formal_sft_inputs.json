@@ -1,0 +1,134 @@
+[
+  {
+    "output": "outputs/sft/e4bF",
+    "input_model": "outputs/rl_runs/e4b/hf/step_150",
+    "input_data": "outputs/sft/e4bF_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec0_s1",
+    "input_model": "outputs/rl_runs/ec0s1/hf/step_25",
+    "input_data": "outputs/sft/ec0_s1_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec0_s2",
+    "input_model": "outputs/rl_runs/ec0s2/hf/step_25",
+    "input_data": "outputs/sft/ec0_s2_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec0_s3",
+    "input_model": "outputs/rl_runs/ec0s3/hf/step_25",
+    "input_data": "outputs/sft/ec0_s3_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec0_s4",
+    "input_model": "outputs/rl_runs/ec0s4/hf/step_25",
+    "input_data": "outputs/sft/ec0_s4_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec0_s5",
+    "input_model": "outputs/rl_runs/ec0s5/hf/step_25",
+    "input_data": "outputs/sft/ec0_s5_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec0_s6",
+    "input_model": "outputs/rl_runs/ec0s6/hf/step_25",
+    "input_data": "outputs/sft/ec0_s6_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec1_s1",
+    "input_model": "outputs/rl_runs/ec1s1/hf/step_25",
+    "input_data": "outputs/sft/ec1_s1_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec1_s2",
+    "input_model": "outputs/rl_runs/ec1s2/hf/step_25",
+    "input_data": "outputs/sft/ec1_s2_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec1_s3",
+    "input_model": "outputs/rl_runs/ec1s3/hf/step_25",
+    "input_data": "outputs/sft/ec1_s3_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec1_s4",
+    "input_model": "outputs/rl_runs/ec1s4/hf/step_25",
+    "input_data": "outputs/sft/ec1_s4_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec1_s5",
+    "input_model": "outputs/rl_runs/ec1s5/hf/step_25",
+    "input_data": "outputs/sft/ec1_s5_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ec1_s6",
+    "input_model": "outputs/rl_runs/ec1s6/hf/step_25",
+    "input_data": "outputs/sft/ec1_s6_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ecL_s10",
+    "input_model": "outputs/rl_runs/ecLs10/hf/step_25",
+    "input_data": "outputs/sft/ecL_s10_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ecL_s7",
+    "input_model": "outputs/rl_runs/ecLs7/hf/step_25",
+    "input_data": "outputs/sft/ecL_s7_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ecL_s8",
+    "input_model": "outputs/rl_runs/ecLs8/hf/step_25",
+    "input_data": "outputs/sft/ecL_s8_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/ecL_s9",
+    "input_model": "outputs/rl_runs/ecLs9/hf/step_25",
+    "input_data": "outputs/sft/ecL_s9_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/memprobe_a",
+    "input_model": "outputs/rl_runs/c0g/hf/step_150",
+    "input_data": "outputs/sft/memprobe_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/memprobe_b",
+    "input_model": "outputs/rl_runs/c0g/hf/step_150",
+    "input_data": "outputs/sft/memprobe_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/rft1_v1",
+    "input_model": "assets/models/GROW-b7d0a0b886b8",
+    "input_data": "outputs/sft/rft1_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/rftc",
+    "input_model": "assets/models/GROW-b7d0a0b886b8",
+    "input_data": "outputs/sft/rft_clean_plain4_data.jsonl",
+    "covered": true
+  },
+  {
+    "output": "outputs/sft/v1c",
+    "input_model": "assets/models/GROW-b7d0a0b886b8",
+    "input_data": "outputs/sft/rft_clean_data.jsonl",
+    "covered": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:brown_stained_glass",
+ "success": true,
+ "steps": 129,
+ "env_start_sec": 62.4,
+ "loop_sec": 14.9,
+ "model_calls": 33,
+ "model_sec": 6.3
+}

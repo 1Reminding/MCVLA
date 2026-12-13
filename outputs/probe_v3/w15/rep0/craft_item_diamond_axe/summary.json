@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:diamond_axe",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 63.9,
+ "loop_sec": 80.2,
+ "model_calls": 150,
+ "model_sec": 31.0
+}

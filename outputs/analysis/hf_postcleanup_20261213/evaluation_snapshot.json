@@ -1,0 +1,110 @@
+{
+  "observed_utc": "2026-12-13T18:56:17.848581+00:00",
+  "previous_queue": {
+    "phase": "ecL_eor_complete",
+    "utc": "2026-12-12T21:00:02.267581+00:00",
+    "ecL_update": 250,
+    "eor_update": 150,
+    "new_training_slots": 16000,
+    "diagnostic_slots": 960,
+    "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/final/report.md",
+    "next": "Other benchmarks not started by this queue"
+  },
+  "current_status": {
+    "utc": "2026-12-13T18:56:11.445517+00:00",
+    "suite": "hard",
+    "model": "ec1",
+    "completed": 1368,
+    "scheduled": 2394,
+    "children": {
+      "2465700": null,
+      "2465701": null,
+      "2465702": null,
+      "2465703": null,
+      "2465704": null,
+      "2465705": null,
+      "2465706": null,
+      "2465707": null
+    },
+    "engines": 8,
+    "phase": "running",
+    "accepted_first_batch": true,
+    "wall_seconds": 5664.872757459059
+  },
+  "controller_matches_start_ticks": true,
+  "controller_pid": 389630,
+  "frozen_count": 54,
+  "frozen_mismatches": [],
+  "selected": "hard",
+  "formal": [
+    {
+      "model": "GROW",
+      "completed": 2394,
+      "scheduled": 2394,
+      "logical_bytes": 1377855071,
+      "complete": true
+    },
+    {
+      "model": "e4",
+      "completed": 2394,
+      "scheduled": 2394,
+      "logical_bytes": 1325730701,
+      "complete": true
+    },
+    {
+      "model": "e4b",
+      "completed": 2394,
+      "scheduled": 2394,
+      "logical_bytes": 1256512442,
+      "complete": true
+    },
+    {
+      "model": "ec0",
+      "completed": 2394,
+      "scheduled": 2394,
+      "logical_bytes": 1258201595,
+      "complete": true
+    },
+    {
+      "model": "ec1",
+      "completed": 1368,
+      "scheduled": 2394,
+      "logical_bytes": 729643790,
+      "complete": false
+    },
+    {
+      "model": "ecL",
+      "completed": 0,
+      "scheduled": 2394,
+      "logical_bytes": 0,
+      "complete": false
+    }
+  ],
+  "formal_scheduled": 14364,
+  "formal_remaining": 3420,
+  "completed_models": 4,
+  "estimated_remaining_bytes_for_formal_eval": 1863678503,
+  "observed_complete_model_bytes": [
+    1256512442,
+    1377855071
+  ],
+  "deferred_active_roots": {
+    "outputs/eval/ec_robust_20261213": 6166299170,
+    "outputs/analysis/ec_benchmark_audit_20261213": 267155,
+    "outputs/analysis/ec_hard_progress_20261213T1830Z": 419646
+  },
+  "active_regular_files": 452,
+  "active_source_bytes": 6166985971,
+  "active_suffix_bytes": {
+    ".json": 47688015,
+    ".log": 35241114,
+    ".md": 12180,
+    ".jsonl": 6083468375,
+    ".csv": 349424,
+    ".py": 16993,
+    ".png": 165579,
+    ".pdf": 44291
+  },
+  "shared_live_log_bytes": 520612931,
+  "notes": "All current evaluation output and progress roots deferred. Estimate uses the per-episode mean of completed formal models and excludes transient simulator data, engine logs, retries beyond observations and any future jobs."
+}

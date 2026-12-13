@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-12T05:07:48.160348+00:00",
+  "checkpoint": "outputs/rl_runs/e4/ckpt/global_step_1",
+  "status": "metadata_only_model_and_optimizer_removed",
+  "can_resume_with_existing_FSDP_loader": false,
+  "model_shards_remaining": 0,
+  "optimizer_shards_remaining": 0,
+  "HF_export_possible_from_remaining_model": false,
+  "deleted_file_count": 16,
+  "removed_logical_bytes": 49751829152,
+  "receipt": "outputs/analysis/cleanup_tier1_execution_20261211/receipt.json",
+  "journal": "outputs/analysis/cleanup_tier1_execution_20261211/deletion_journal.jsonl",
+  "note": "Original optimizer state cannot be reconstructed from HF weights. Metadata-only step-1 directories cannot load a model. Trackers and historical logs were deliberately preserved."
+}

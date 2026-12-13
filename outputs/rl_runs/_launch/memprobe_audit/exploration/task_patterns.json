@@ -1,0 +1,1627 @@
+{
+  "unseen": {
+    "models": {
+      "GROW": {
+        "tasks": 137,
+        "episodes": 1096,
+        "successes": 619,
+        "pass1": 0.5647810218978102,
+        "pass8": 0.8759124087591241,
+        "all8": 28,
+        "zero8": 17,
+        "mixed": 92,
+        "failed_eps": 477,
+        "failed_eps_on_success_capable_tasks": 341,
+        "frac_failures_on_success_capable_tasks": 0.7148846960167715
+      },
+      "c0g": {
+        "tasks": 137,
+        "episodes": 1096,
+        "successes": 682,
+        "pass1": 0.6222627737226277,
+        "pass8": 0.8613138686131386,
+        "all8": 33,
+        "zero8": 19,
+        "mixed": 85,
+        "failed_eps": 414,
+        "failed_eps_on_success_capable_tasks": 262,
+        "frac_failures_on_success_capable_tasks": 0.6328502415458938
+      },
+      "ma": {
+        "tasks": 137,
+        "episodes": 1096,
+        "successes": 700,
+        "pass1": 0.6386861313868614,
+        "pass8": 0.8686131386861314,
+        "all8": 39,
+        "zero8": 18,
+        "mixed": 80,
+        "failed_eps": 396,
+        "failed_eps_on_success_capable_tasks": 252,
+        "frac_failures_on_success_capable_tasks": 0.6363636363636364
+      },
+      "mb": {
+        "tasks": 137,
+        "episodes": 1096,
+        "successes": 689,
+        "pass1": 0.6286496350364964,
+        "pass8": 0.8613138686131386,
+        "all8": 38,
+        "zero8": 19,
+        "mixed": 80,
+        "failed_eps": 407,
+        "failed_eps_on_success_capable_tasks": 255,
+        "frac_failures_on_success_capable_tasks": 0.6265356265356266
+      }
+    },
+    "families": {
+      "mine": {
+        "GROW": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 154,
+          "pass1": 0.6416666666666667,
+          "pass8": 0.8333333333333334,
+          "all8": 11,
+          "zero8": 5,
+          "mixed": 14,
+          "failed_eps": 86,
+          "failed_eps_on_success_capable_tasks": 46,
+          "frac_failures_on_success_capable_tasks": 0.5348837209302325
+        },
+        "c0g": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 160,
+          "pass1": 0.6666666666666666,
+          "pass8": 0.8333333333333334,
+          "all8": 12,
+          "zero8": 5,
+          "mixed": 13,
+          "failed_eps": 80,
+          "failed_eps_on_success_capable_tasks": 40,
+          "frac_failures_on_success_capable_tasks": 0.5
+        },
+        "ma": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 173,
+          "pass1": 0.7208333333333333,
+          "pass8": 0.8333333333333334,
+          "all8": 16,
+          "zero8": 5,
+          "mixed": 9,
+          "failed_eps": 67,
+          "failed_eps_on_success_capable_tasks": 27,
+          "frac_failures_on_success_capable_tasks": 0.40298507462686567
+        },
+        "mb": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 166,
+          "pass1": 0.6916666666666667,
+          "pass8": 0.8333333333333334,
+          "all8": 13,
+          "zero8": 5,
+          "mixed": 12,
+          "failed_eps": 74,
+          "failed_eps_on_success_capable_tasks": 34,
+          "frac_failures_on_success_capable_tasks": 0.4594594594594595
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 4,
+          "negative": 6,
+          "equal": 20,
+          "mean_pp": -2.9166666666666665
+        }
+      },
+      "kill": {
+        "GROW": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 62,
+          "pass1": 0.3875,
+          "pass8": 0.8,
+          "all8": 1,
+          "zero8": 4,
+          "mixed": 15,
+          "failed_eps": 98,
+          "failed_eps_on_success_capable_tasks": 66,
+          "frac_failures_on_success_capable_tasks": 0.673469387755102
+        },
+        "c0g": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 75,
+          "pass1": 0.46875,
+          "pass8": 0.75,
+          "all8": 3,
+          "zero8": 5,
+          "mixed": 12,
+          "failed_eps": 85,
+          "failed_eps_on_success_capable_tasks": 45,
+          "frac_failures_on_success_capable_tasks": 0.5294117647058824
+        },
+        "ma": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 68,
+          "pass1": 0.425,
+          "pass8": 0.75,
+          "all8": 2,
+          "zero8": 5,
+          "mixed": 13,
+          "failed_eps": 92,
+          "failed_eps_on_success_capable_tasks": 52,
+          "frac_failures_on_success_capable_tasks": 0.5652173913043478
+        },
+        "mb": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 63,
+          "pass1": 0.39375,
+          "pass8": 0.7,
+          "all8": 1,
+          "zero8": 6,
+          "mixed": 13,
+          "failed_eps": 97,
+          "failed_eps_on_success_capable_tasks": 49,
+          "frac_failures_on_success_capable_tasks": 0.5051546391752577
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 2,
+          "negative": 7,
+          "equal": 11,
+          "mean_pp": -3.125
+        }
+      },
+      "craft2x2": {
+        "GROW": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 127,
+          "pass1": 0.635,
+          "pass8": 0.92,
+          "all8": 3,
+          "zero8": 2,
+          "mixed": 20,
+          "failed_eps": 73,
+          "failed_eps_on_success_capable_tasks": 57,
+          "frac_failures_on_success_capable_tasks": 0.7808219178082192
+        },
+        "c0g": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 143,
+          "pass1": 0.715,
+          "pass8": 0.92,
+          "all8": 6,
+          "zero8": 2,
+          "mixed": 17,
+          "failed_eps": 57,
+          "failed_eps_on_success_capable_tasks": 41,
+          "frac_failures_on_success_capable_tasks": 0.7192982456140351
+        },
+        "ma": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 149,
+          "pass1": 0.745,
+          "pass8": 0.92,
+          "all8": 7,
+          "zero8": 2,
+          "mixed": 16,
+          "failed_eps": 51,
+          "failed_eps_on_success_capable_tasks": 35,
+          "frac_failures_on_success_capable_tasks": 0.6862745098039216
+        },
+        "mb": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 140,
+          "pass1": 0.7,
+          "pass8": 0.92,
+          "all8": 5,
+          "zero8": 2,
+          "mixed": 18,
+          "failed_eps": 60,
+          "failed_eps_on_success_capable_tasks": 44,
+          "frac_failures_on_success_capable_tasks": 0.7333333333333333
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 4,
+          "negative": 11,
+          "equal": 10,
+          "mean_pp": -4.5
+        }
+      },
+      "craft3x3": {
+        "GROW": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 245,
+          "pass1": 0.6805555555555556,
+          "pass8": 0.9555555555555556,
+          "all8": 13,
+          "zero8": 2,
+          "mixed": 30,
+          "failed_eps": 115,
+          "failed_eps_on_success_capable_tasks": 99,
+          "frac_failures_on_success_capable_tasks": 0.8608695652173913
+        },
+        "c0g": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 270,
+          "pass1": 0.75,
+          "pass8": 0.9333333333333333,
+          "all8": 12,
+          "zero8": 3,
+          "mixed": 30,
+          "failed_eps": 90,
+          "failed_eps_on_success_capable_tasks": 66,
+          "frac_failures_on_success_capable_tasks": 0.7333333333333333
+        },
+        "ma": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 270,
+          "pass1": 0.75,
+          "pass8": 0.9555555555555556,
+          "all8": 14,
+          "zero8": 2,
+          "mixed": 29,
+          "failed_eps": 90,
+          "failed_eps_on_success_capable_tasks": 74,
+          "frac_failures_on_success_capable_tasks": 0.8222222222222222
+        },
+        "mb": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 284,
+          "pass1": 0.7888888888888889,
+          "pass8": 0.9555555555555556,
+          "all8": 19,
+          "zero8": 2,
+          "mixed": 24,
+          "failed_eps": 76,
+          "failed_eps_on_success_capable_tasks": 60,
+          "frac_failures_on_success_capable_tasks": 0.7894736842105263
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 17,
+          "negative": 9,
+          "equal": 19,
+          "mean_pp": 3.888888888888889
+        }
+      },
+      "smelt": {
+        "GROW": {
+          "tasks": 17,
+          "episodes": 136,
+          "successes": 31,
+          "pass1": 0.22794117647058823,
+          "pass8": 0.7647058823529411,
+          "all8": 0,
+          "zero8": 4,
+          "mixed": 13,
+          "failed_eps": 105,
+          "failed_eps_on_success_capable_tasks": 73,
+          "frac_failures_on_success_capable_tasks": 0.6952380952380952
+        },
+        "c0g": {
+          "tasks": 17,
+          "episodes": 136,
+          "successes": 34,
+          "pass1": 0.25,
+          "pass8": 0.7647058823529411,
+          "all8": 0,
+          "zero8": 4,
+          "mixed": 13,
+          "failed_eps": 102,
+          "failed_eps_on_success_capable_tasks": 70,
+          "frac_failures_on_success_capable_tasks": 0.6862745098039216
+        },
+        "ma": {
+          "tasks": 17,
+          "episodes": 136,
+          "successes": 40,
+          "pass1": 0.29411764705882354,
+          "pass8": 0.7647058823529411,
+          "all8": 0,
+          "zero8": 4,
+          "mixed": 13,
+          "failed_eps": 96,
+          "failed_eps_on_success_capable_tasks": 64,
+          "frac_failures_on_success_capable_tasks": 0.6666666666666666
+        },
+        "mb": {
+          "tasks": 17,
+          "episodes": 136,
+          "successes": 36,
+          "pass1": 0.2647058823529412,
+          "pass8": 0.7647058823529411,
+          "all8": 0,
+          "zero8": 4,
+          "mixed": 13,
+          "failed_eps": 100,
+          "failed_eps_on_success_capable_tasks": 68,
+          "frac_failures_on_success_capable_tasks": 0.68
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 5,
+          "negative": 8,
+          "equal": 4,
+          "mean_pp": -2.941176470588235
+        }
+      }
+    },
+    "independent_grow_difficulty": {
+      "0..0": {
+        "tasks": 17,
+        "family_tasks": {
+          "smelt": 4,
+          "mine": 5,
+          "kill": 4,
+          "craft2x2": 2,
+          "craft3x3": 2
+        },
+        "A_pass1": 0.022058823529411766,
+        "B_pass1": 0.007352941176470588,
+        "raw_B_minus_A_pp": -1.4705882352941175,
+        "reweighted_B_minus_A_pp": -0.2741228070175438,
+        "reweighted_ci95_pp": [
+          -0.8223684210526315,
+          0.0
+        ]
+      },
+      "1..3": {
+        "tasks": 33,
+        "family_tasks": {
+          "craft2x2": 5,
+          "mine": 4,
+          "kill": 8,
+          "craft3x3": 7,
+          "smelt": 9
+        },
+        "A_pass1": 0.4393939393939394,
+        "B_pass1": 0.4128787878787879,
+        "raw_B_minus_A_pp": -2.6515151515151514,
+        "reweighted_B_minus_A_pp": -0.5312885388073358,
+        "reweighted_ci95_pp": [
+          -8.712050308061823,
+          8.17960871300274
+        ]
+      },
+      "4..7": {
+        "tasks": 59,
+        "family_tasks": {
+          "craft3x3": 23,
+          "craft2x2": 15,
+          "mine": 10,
+          "kill": 7,
+          "smelt": 4
+        },
+        "A_pass1": 0.7796610169491526,
+        "B_pass1": 0.7690677966101694,
+        "raw_B_minus_A_pp": -1.059322033898305,
+        "reweighted_B_minus_A_pp": -0.35960598961171025,
+        "reweighted_ci95_pp": [
+          -4.487076783898152,
+          3.8224674571392248
+        ]
+      },
+      "8..8": {
+        "tasks": 28,
+        "family_tasks": {
+          "mine": 11,
+          "craft3x3": 13,
+          "craft2x2": 3,
+          "kill": 1
+        },
+        "A_pass1": 0.9508928571428571,
+        "B_pass1": 0.9642857142857143,
+        "raw_B_minus_A_pp": 1.3392857142857142,
+        "reweighted_B_minus_A_pp": 1.566858218234365,
+        "reweighted_ci95_pp": [
+          -1.376693833689246,
+          4.699085318351374
+        ]
+      }
+    },
+    "task_delta": {
+      "positive": 32,
+      "negative": 41,
+      "equal": 64,
+      "hist_counts": {
+        "1": 19,
+        "0": 64,
+        "-1": 25,
+        "3": 5,
+        "2": 8,
+        "-2": 12,
+        "-3": 4
+      }
+    },
+    "transitions": {
+      "GROW_to_c0g": {
+        "newly_solved_tasks": 2,
+        "lost_solved_tasks": 4,
+        "new_family": {
+          "smelt": 2
+        },
+        "lost_family": {
+          "craft3x3": 1,
+          "kill": 1,
+          "smelt": 2
+        }
+      },
+      "c0g_to_ma": {
+        "newly_solved_tasks": 2,
+        "lost_solved_tasks": 1,
+        "new_family": {
+          "craft3x3": 1,
+          "smelt": 1
+        },
+        "lost_family": {
+          "smelt": 1
+        }
+      },
+      "ma_to_mb": {
+        "newly_solved_tasks": 2,
+        "lost_solved_tasks": 3,
+        "new_family": {
+          "smelt": 2
+        },
+        "lost_family": {
+          "kill": 1,
+          "smelt": 2
+        }
+      }
+    },
+    "episode_disagreement": {
+      "ma_vs_mb": {
+        "both_success": 563,
+        "both_fail": 270,
+        "first_only": 137,
+        "second_only": 126,
+        "disagree_frac": 0.23996350364963503,
+        "oracle_union_rate": 0.7536496350364963
+      },
+      "c0g_vs_ma": {
+        "both_success": 556,
+        "both_fail": 270,
+        "first_only": 126,
+        "second_only": 144,
+        "disagree_frac": 0.24635036496350365,
+        "oracle_union_rate": 0.7536496350364963
+      },
+      "c0g_vs_mb": {
+        "both_success": 555,
+        "both_fail": 280,
+        "first_only": 127,
+        "second_only": 134,
+        "disagree_frac": 0.23813868613138686,
+        "oracle_union_rate": 0.7445255474452555
+      }
+    },
+    "all_four_models_zero": {
+      "tasks": 15,
+      "family": {
+        "mine": 5,
+        "kill": 4,
+        "craft2x2": 2,
+        "craft3x3": 2,
+        "smelt": 2
+      },
+      "task_names": [
+        "mine_block:iron_bars",
+        "mine_block:vine",
+        "kill_entity:phantom",
+        "mine_block:yellow_stained_glass",
+        "craft_item:oak_planks",
+        "kill_entity:creeper",
+        "craft_item:quartz_stairs",
+        "kill_entity:enderman",
+        "craft_item:jungle_boat",
+        "mine_block:bricks",
+        "mine_block:sand_stone",
+        "craft_item:purpur_pillar",
+        "kill_entity:iron_golem",
+        "craft_item:sponge",
+        "craft_item:green_dye"
+      ]
+    }
+  },
+  "trained": {
+    "models": {
+      "GROW": {
+        "tasks": 138,
+        "episodes": 1104,
+        "successes": 605,
+        "pass1": 0.5480072463768116,
+        "pass8": 0.8840579710144928,
+        "all8": 15,
+        "zero8": 16,
+        "mixed": 107,
+        "failed_eps": 499,
+        "failed_eps_on_success_capable_tasks": 371,
+        "frac_failures_on_success_capable_tasks": 0.7434869739478958
+      },
+      "c0g": {
+        "tasks": 138,
+        "episodes": 1104,
+        "successes": 657,
+        "pass1": 0.595108695652174,
+        "pass8": 0.8695652173913043,
+        "all8": 25,
+        "zero8": 18,
+        "mixed": 95,
+        "failed_eps": 447,
+        "failed_eps_on_success_capable_tasks": 303,
+        "frac_failures_on_success_capable_tasks": 0.6778523489932886
+      },
+      "ma": {
+        "tasks": 138,
+        "episodes": 1104,
+        "successes": 693,
+        "pass1": 0.6277173913043478,
+        "pass8": 0.8985507246376812,
+        "all8": 33,
+        "zero8": 14,
+        "mixed": 91,
+        "failed_eps": 411,
+        "failed_eps_on_success_capable_tasks": 299,
+        "frac_failures_on_success_capable_tasks": 0.7274939172749392
+      },
+      "mb": {
+        "tasks": 138,
+        "episodes": 1104,
+        "successes": 682,
+        "pass1": 0.6177536231884058,
+        "pass8": 0.8913043478260869,
+        "all8": 32,
+        "zero8": 15,
+        "mixed": 91,
+        "failed_eps": 422,
+        "failed_eps_on_success_capable_tasks": 302,
+        "frac_failures_on_success_capable_tasks": 0.7156398104265402
+      }
+    },
+    "families": {
+      "mine": {
+        "GROW": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 108,
+          "pass1": 0.45,
+          "pass8": 0.8,
+          "all8": 0,
+          "zero8": 6,
+          "mixed": 24,
+          "failed_eps": 132,
+          "failed_eps_on_success_capable_tasks": 84,
+          "frac_failures_on_success_capable_tasks": 0.6363636363636364
+        },
+        "c0g": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 124,
+          "pass1": 0.5166666666666667,
+          "pass8": 0.7666666666666667,
+          "all8": 4,
+          "zero8": 7,
+          "mixed": 19,
+          "failed_eps": 116,
+          "failed_eps_on_success_capable_tasks": 60,
+          "frac_failures_on_success_capable_tasks": 0.5172413793103449
+        },
+        "ma": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 133,
+          "pass1": 0.5541666666666667,
+          "pass8": 0.8666666666666667,
+          "all8": 5,
+          "zero8": 4,
+          "mixed": 21,
+          "failed_eps": 107,
+          "failed_eps_on_success_capable_tasks": 75,
+          "frac_failures_on_success_capable_tasks": 0.7009345794392523
+        },
+        "mb": {
+          "tasks": 30,
+          "episodes": 240,
+          "successes": 126,
+          "pass1": 0.525,
+          "pass8": 0.8333333333333334,
+          "all8": 4,
+          "zero8": 5,
+          "mixed": 21,
+          "failed_eps": 114,
+          "failed_eps_on_success_capable_tasks": 74,
+          "frac_failures_on_success_capable_tasks": 0.6491228070175439
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 7,
+          "negative": 10,
+          "equal": 13,
+          "mean_pp": -2.9166666666666665
+        }
+      },
+      "kill": {
+        "GROW": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 84,
+          "pass1": 0.525,
+          "pass8": 0.85,
+          "all8": 1,
+          "zero8": 3,
+          "mixed": 16,
+          "failed_eps": 76,
+          "failed_eps_on_success_capable_tasks": 52,
+          "frac_failures_on_success_capable_tasks": 0.6842105263157895
+        },
+        "c0g": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 87,
+          "pass1": 0.54375,
+          "pass8": 0.85,
+          "all8": 3,
+          "zero8": 3,
+          "mixed": 14,
+          "failed_eps": 73,
+          "failed_eps_on_success_capable_tasks": 49,
+          "frac_failures_on_success_capable_tasks": 0.6712328767123288
+        },
+        "ma": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 85,
+          "pass1": 0.53125,
+          "pass8": 0.8,
+          "all8": 2,
+          "zero8": 4,
+          "mixed": 14,
+          "failed_eps": 75,
+          "failed_eps_on_success_capable_tasks": 43,
+          "frac_failures_on_success_capable_tasks": 0.5733333333333334
+        },
+        "mb": {
+          "tasks": 20,
+          "episodes": 160,
+          "successes": 89,
+          "pass1": 0.55625,
+          "pass8": 0.85,
+          "all8": 3,
+          "zero8": 3,
+          "mixed": 14,
+          "failed_eps": 71,
+          "failed_eps_on_success_capable_tasks": 47,
+          "frac_failures_on_success_capable_tasks": 0.6619718309859155
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 7,
+          "negative": 4,
+          "equal": 9,
+          "mean_pp": 2.5
+        }
+      },
+      "craft2x2": {
+        "GROW": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 131,
+          "pass1": 0.655,
+          "pass8": 0.92,
+          "all8": 3,
+          "zero8": 2,
+          "mixed": 20,
+          "failed_eps": 69,
+          "failed_eps_on_success_capable_tasks": 53,
+          "frac_failures_on_success_capable_tasks": 0.7681159420289855
+        },
+        "c0g": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 129,
+          "pass1": 0.645,
+          "pass8": 0.88,
+          "all8": 5,
+          "zero8": 3,
+          "mixed": 17,
+          "failed_eps": 71,
+          "failed_eps_on_success_capable_tasks": 47,
+          "frac_failures_on_success_capable_tasks": 0.6619718309859155
+        },
+        "ma": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 148,
+          "pass1": 0.74,
+          "pass8": 0.92,
+          "all8": 10,
+          "zero8": 2,
+          "mixed": 13,
+          "failed_eps": 52,
+          "failed_eps_on_success_capable_tasks": 36,
+          "frac_failures_on_success_capable_tasks": 0.6923076923076923
+        },
+        "mb": {
+          "tasks": 25,
+          "episodes": 200,
+          "successes": 138,
+          "pass1": 0.69,
+          "pass8": 0.88,
+          "all8": 8,
+          "zero8": 3,
+          "mixed": 14,
+          "failed_eps": 62,
+          "failed_eps_on_success_capable_tasks": 38,
+          "frac_failures_on_success_capable_tasks": 0.6129032258064516
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 5,
+          "negative": 10,
+          "equal": 10,
+          "mean_pp": -5.0
+        }
+      },
+      "craft3x3": {
+        "GROW": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 231,
+          "pass1": 0.6416666666666667,
+          "pass8": 0.9555555555555556,
+          "all8": 11,
+          "zero8": 2,
+          "mixed": 32,
+          "failed_eps": 129,
+          "failed_eps_on_success_capable_tasks": 113,
+          "frac_failures_on_success_capable_tasks": 0.875968992248062
+        },
+        "c0g": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 268,
+          "pass1": 0.7444444444444445,
+          "pass8": 0.9555555555555556,
+          "all8": 13,
+          "zero8": 2,
+          "mixed": 30,
+          "failed_eps": 92,
+          "failed_eps_on_success_capable_tasks": 76,
+          "frac_failures_on_success_capable_tasks": 0.8260869565217391
+        },
+        "ma": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 273,
+          "pass1": 0.7583333333333333,
+          "pass8": 0.9555555555555556,
+          "all8": 16,
+          "zero8": 2,
+          "mixed": 27,
+          "failed_eps": 87,
+          "failed_eps_on_success_capable_tasks": 71,
+          "frac_failures_on_success_capable_tasks": 0.8160919540229885
+        },
+        "mb": {
+          "tasks": 45,
+          "episodes": 360,
+          "successes": 274,
+          "pass1": 0.7611111111111111,
+          "pass8": 0.9555555555555556,
+          "all8": 17,
+          "zero8": 2,
+          "mixed": 26,
+          "failed_eps": 86,
+          "failed_eps_on_success_capable_tasks": 70,
+          "frac_failures_on_success_capable_tasks": 0.813953488372093
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 14,
+          "negative": 12,
+          "equal": 19,
+          "mean_pp": 0.2777777777777778
+        }
+      },
+      "smelt": {
+        "GROW": {
+          "tasks": 18,
+          "episodes": 144,
+          "successes": 51,
+          "pass1": 0.3541666666666667,
+          "pass8": 0.8333333333333334,
+          "all8": 0,
+          "zero8": 3,
+          "mixed": 15,
+          "failed_eps": 93,
+          "failed_eps_on_success_capable_tasks": 69,
+          "frac_failures_on_success_capable_tasks": 0.7419354838709677
+        },
+        "c0g": {
+          "tasks": 18,
+          "episodes": 144,
+          "successes": 49,
+          "pass1": 0.3402777777777778,
+          "pass8": 0.8333333333333334,
+          "all8": 0,
+          "zero8": 3,
+          "mixed": 15,
+          "failed_eps": 95,
+          "failed_eps_on_success_capable_tasks": 71,
+          "frac_failures_on_success_capable_tasks": 0.7473684210526316
+        },
+        "ma": {
+          "tasks": 18,
+          "episodes": 144,
+          "successes": 54,
+          "pass1": 0.375,
+          "pass8": 0.8888888888888888,
+          "all8": 0,
+          "zero8": 2,
+          "mixed": 16,
+          "failed_eps": 90,
+          "failed_eps_on_success_capable_tasks": 74,
+          "frac_failures_on_success_capable_tasks": 0.8222222222222222
+        },
+        "mb": {
+          "tasks": 18,
+          "episodes": 144,
+          "successes": 55,
+          "pass1": 0.3819444444444444,
+          "pass8": 0.8888888888888888,
+          "all8": 0,
+          "zero8": 2,
+          "mixed": 16,
+          "failed_eps": 89,
+          "failed_eps_on_success_capable_tasks": 73,
+          "frac_failures_on_success_capable_tasks": 0.8202247191011236
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 6,
+          "negative": 9,
+          "equal": 3,
+          "mean_pp": 0.6944444444444444
+        }
+      }
+    },
+    "independent_grow_difficulty": {
+      "0..0": {
+        "tasks": 16,
+        "family_tasks": {
+          "mine": 6,
+          "craft3x3": 2,
+          "smelt": 3,
+          "craft2x2": 2,
+          "kill": 3
+        },
+        "A_pass1": 0.046875,
+        "B_pass1": 0.046875,
+        "raw_B_minus_A_pp": 0.0,
+        "reweighted_B_minus_A_pp": -0.21668755221386798,
+        "reweighted_ci95_pp": [
+          -1.1983082706766917,
+          0.36549707602339176
+        ]
+      },
+      "1..3": {
+        "tasks": 38,
+        "family_tasks": {
+          "craft3x3": 11,
+          "mine": 9,
+          "smelt": 9,
+          "kill": 6,
+          "craft2x2": 3
+        },
+        "A_pass1": 0.4473684210526316,
+        "B_pass1": 0.46381578947368424,
+        "raw_B_minus_A_pp": 1.644736842105263,
+        "reweighted_B_minus_A_pp": -0.3222228551175919,
+        "reweighted_ci95_pp": [
+          -9.203954092934357,
+          8.7412324213311
+        ]
+      },
+      "4..7": {
+        "tasks": 69,
+        "family_tasks": {
+          "craft2x2": 17,
+          "craft3x3": 21,
+          "smelt": 6,
+          "mine": 15,
+          "kill": 10
+        },
+        "A_pass1": 0.7971014492753623,
+        "B_pass1": 0.7771739130434783,
+        "raw_B_minus_A_pp": -1.9927536231884055,
+        "reweighted_B_minus_A_pp": -1.1891993639561087,
+        "reweighted_ci95_pp": [
+          -4.5052382795223345,
+          2.0978300311352602
+        ]
+      },
+      "8..8": {
+        "tasks": 15,
+        "family_tasks": {
+          "craft3x3": 11,
+          "craft2x2": 3,
+          "kill": 1
+        },
+        "A_pass1": 0.925,
+        "B_pass1": 0.8833333333333333,
+        "raw_B_minus_A_pp": -4.166666666666666,
+        "reweighted_B_minus_A_pp": -3.530178837555887,
+        "reweighted_ci95_pp": [
+          -10.98919523099851,
+          3.0234724292101345
+        ]
+      }
+    },
+    "task_delta": {
+      "positive": 39,
+      "negative": 45,
+      "equal": 54,
+      "hist_counts": {
+        "-2": 14,
+        "2": 8,
+        "1": 26,
+        "0": 54,
+        "3": 3,
+        "-1": 26,
+        "5": 1,
+        "-3": 3,
+        "-4": 2,
+        "4": 1
+      }
+    },
+    "transitions": {
+      "GROW_to_c0g": {
+        "newly_solved_tasks": 1,
+        "lost_solved_tasks": 3,
+        "new_family": {
+          "smelt": 1
+        },
+        "lost_family": {
+          "smelt": 1,
+          "craft2x2": 1,
+          "mine": 1
+        }
+      },
+      "c0g_to_ma": {
+        "newly_solved_tasks": 7,
+        "lost_solved_tasks": 3,
+        "new_family": {
+          "smelt": 3,
+          "mine": 3,
+          "craft2x2": 1
+        },
+        "lost_family": {
+          "smelt": 2,
+          "kill": 1
+        }
+      },
+      "ma_to_mb": {
+        "newly_solved_tasks": 3,
+        "lost_solved_tasks": 4,
+        "new_family": {
+          "smelt": 2,
+          "kill": 1
+        },
+        "lost_family": {
+          "smelt": 2,
+          "craft2x2": 1,
+          "mine": 1
+        }
+      }
+    },
+    "episode_disagreement": {
+      "ma_vs_mb": {
+        "both_success": 543,
+        "both_fail": 272,
+        "first_only": 150,
+        "second_only": 139,
+        "disagree_frac": 0.2617753623188406,
+        "oracle_union_rate": 0.7536231884057971
+      },
+      "c0g_vs_ma": {
+        "both_success": 522,
+        "both_fail": 276,
+        "first_only": 135,
+        "second_only": 171,
+        "disagree_frac": 0.27717391304347827,
+        "oracle_union_rate": 0.75
+      },
+      "c0g_vs_mb": {
+        "both_success": 516,
+        "both_fail": 281,
+        "first_only": 141,
+        "second_only": 166,
+        "disagree_frac": 0.27807971014492755,
+        "oracle_union_rate": 0.7454710144927537
+      }
+    },
+    "all_four_models_zero": {
+      "tasks": 11,
+      "family": {
+        "craft3x3": 2,
+        "mine": 4,
+        "craft2x2": 2,
+        "kill": 3
+      },
+      "task_names": [
+        "craft_item:oak_boat",
+        "mine_block:cut_sandstone",
+        "craft_item:chiseled_polished_blackstone",
+        "kill_entity:vex",
+        "kill_entity:cat",
+        "kill_entity:wither",
+        "mine_block:cracked_stone_bricks_stairs",
+        "craft_item:chiseled_stone_bricks",
+        "craft_item:purpur_stairs",
+        "mine_block:wheat",
+        "mine_block:white_bed"
+      ]
+    }
+  },
+  "all": {
+    "models": {
+      "GROW": {
+        "tasks": 275,
+        "episodes": 2200,
+        "successes": 1224,
+        "pass1": 0.5563636363636364,
+        "pass8": 0.88,
+        "all8": 43,
+        "zero8": 33,
+        "mixed": 199,
+        "failed_eps": 976,
+        "failed_eps_on_success_capable_tasks": 712,
+        "frac_failures_on_success_capable_tasks": 0.7295081967213115
+      },
+      "c0g": {
+        "tasks": 275,
+        "episodes": 2200,
+        "successes": 1339,
+        "pass1": 0.6086363636363636,
+        "pass8": 0.8654545454545455,
+        "all8": 58,
+        "zero8": 37,
+        "mixed": 180,
+        "failed_eps": 861,
+        "failed_eps_on_success_capable_tasks": 565,
+        "frac_failures_on_success_capable_tasks": 0.6562137049941928
+      },
+      "ma": {
+        "tasks": 275,
+        "episodes": 2200,
+        "successes": 1393,
+        "pass1": 0.6331818181818182,
+        "pass8": 0.8836363636363637,
+        "all8": 72,
+        "zero8": 32,
+        "mixed": 171,
+        "failed_eps": 807,
+        "failed_eps_on_success_capable_tasks": 551,
+        "frac_failures_on_success_capable_tasks": 0.6827757125154895
+      },
+      "mb": {
+        "tasks": 275,
+        "episodes": 2200,
+        "successes": 1371,
+        "pass1": 0.6231818181818182,
+        "pass8": 0.8763636363636363,
+        "all8": 70,
+        "zero8": 34,
+        "mixed": 171,
+        "failed_eps": 829,
+        "failed_eps_on_success_capable_tasks": 557,
+        "frac_failures_on_success_capable_tasks": 0.6718938480096501
+      }
+    },
+    "families": {
+      "mine": {
+        "GROW": {
+          "tasks": 60,
+          "episodes": 480,
+          "successes": 262,
+          "pass1": 0.5458333333333333,
+          "pass8": 0.8166666666666667,
+          "all8": 11,
+          "zero8": 11,
+          "mixed": 38,
+          "failed_eps": 218,
+          "failed_eps_on_success_capable_tasks": 130,
+          "frac_failures_on_success_capable_tasks": 0.5963302752293578
+        },
+        "c0g": {
+          "tasks": 60,
+          "episodes": 480,
+          "successes": 284,
+          "pass1": 0.5916666666666667,
+          "pass8": 0.8,
+          "all8": 16,
+          "zero8": 12,
+          "mixed": 32,
+          "failed_eps": 196,
+          "failed_eps_on_success_capable_tasks": 100,
+          "frac_failures_on_success_capable_tasks": 0.5102040816326531
+        },
+        "ma": {
+          "tasks": 60,
+          "episodes": 480,
+          "successes": 306,
+          "pass1": 0.6375,
+          "pass8": 0.85,
+          "all8": 21,
+          "zero8": 9,
+          "mixed": 30,
+          "failed_eps": 174,
+          "failed_eps_on_success_capable_tasks": 102,
+          "frac_failures_on_success_capable_tasks": 0.5862068965517241
+        },
+        "mb": {
+          "tasks": 60,
+          "episodes": 480,
+          "successes": 292,
+          "pass1": 0.6083333333333333,
+          "pass8": 0.8333333333333334,
+          "all8": 17,
+          "zero8": 10,
+          "mixed": 33,
+          "failed_eps": 188,
+          "failed_eps_on_success_capable_tasks": 108,
+          "frac_failures_on_success_capable_tasks": 0.574468085106383
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 11,
+          "negative": 16,
+          "equal": 33,
+          "mean_pp": -2.9166666666666665
+        }
+      },
+      "kill": {
+        "GROW": {
+          "tasks": 40,
+          "episodes": 320,
+          "successes": 146,
+          "pass1": 0.45625,
+          "pass8": 0.825,
+          "all8": 2,
+          "zero8": 7,
+          "mixed": 31,
+          "failed_eps": 174,
+          "failed_eps_on_success_capable_tasks": 118,
+          "frac_failures_on_success_capable_tasks": 0.6781609195402298
+        },
+        "c0g": {
+          "tasks": 40,
+          "episodes": 320,
+          "successes": 162,
+          "pass1": 0.50625,
+          "pass8": 0.8,
+          "all8": 6,
+          "zero8": 8,
+          "mixed": 26,
+          "failed_eps": 158,
+          "failed_eps_on_success_capable_tasks": 94,
+          "frac_failures_on_success_capable_tasks": 0.5949367088607594
+        },
+        "ma": {
+          "tasks": 40,
+          "episodes": 320,
+          "successes": 153,
+          "pass1": 0.478125,
+          "pass8": 0.775,
+          "all8": 4,
+          "zero8": 9,
+          "mixed": 27,
+          "failed_eps": 167,
+          "failed_eps_on_success_capable_tasks": 95,
+          "frac_failures_on_success_capable_tasks": 0.5688622754491018
+        },
+        "mb": {
+          "tasks": 40,
+          "episodes": 320,
+          "successes": 152,
+          "pass1": 0.475,
+          "pass8": 0.775,
+          "all8": 4,
+          "zero8": 9,
+          "mixed": 27,
+          "failed_eps": 168,
+          "failed_eps_on_success_capable_tasks": 96,
+          "frac_failures_on_success_capable_tasks": 0.5714285714285714
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 9,
+          "negative": 11,
+          "equal": 20,
+          "mean_pp": -0.3125
+        }
+      },
+      "craft2x2": {
+        "GROW": {
+          "tasks": 50,
+          "episodes": 400,
+          "successes": 258,
+          "pass1": 0.645,
+          "pass8": 0.92,
+          "all8": 6,
+          "zero8": 4,
+          "mixed": 40,
+          "failed_eps": 142,
+          "failed_eps_on_success_capable_tasks": 110,
+          "frac_failures_on_success_capable_tasks": 0.7746478873239436
+        },
+        "c0g": {
+          "tasks": 50,
+          "episodes": 400,
+          "successes": 272,
+          "pass1": 0.68,
+          "pass8": 0.9,
+          "all8": 11,
+          "zero8": 5,
+          "mixed": 34,
+          "failed_eps": 128,
+          "failed_eps_on_success_capable_tasks": 88,
+          "frac_failures_on_success_capable_tasks": 0.6875
+        },
+        "ma": {
+          "tasks": 50,
+          "episodes": 400,
+          "successes": 297,
+          "pass1": 0.7425,
+          "pass8": 0.92,
+          "all8": 17,
+          "zero8": 4,
+          "mixed": 29,
+          "failed_eps": 103,
+          "failed_eps_on_success_capable_tasks": 71,
+          "frac_failures_on_success_capable_tasks": 0.6893203883495146
+        },
+        "mb": {
+          "tasks": 50,
+          "episodes": 400,
+          "successes": 278,
+          "pass1": 0.695,
+          "pass8": 0.9,
+          "all8": 13,
+          "zero8": 5,
+          "mixed": 32,
+          "failed_eps": 122,
+          "failed_eps_on_success_capable_tasks": 82,
+          "frac_failures_on_success_capable_tasks": 0.6721311475409836
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 9,
+          "negative": 21,
+          "equal": 20,
+          "mean_pp": -4.75
+        }
+      },
+      "craft3x3": {
+        "GROW": {
+          "tasks": 90,
+          "episodes": 720,
+          "successes": 476,
+          "pass1": 0.6611111111111111,
+          "pass8": 0.9555555555555556,
+          "all8": 24,
+          "zero8": 4,
+          "mixed": 62,
+          "failed_eps": 244,
+          "failed_eps_on_success_capable_tasks": 212,
+          "frac_failures_on_success_capable_tasks": 0.8688524590163934
+        },
+        "c0g": {
+          "tasks": 90,
+          "episodes": 720,
+          "successes": 538,
+          "pass1": 0.7472222222222222,
+          "pass8": 0.9444444444444444,
+          "all8": 25,
+          "zero8": 5,
+          "mixed": 60,
+          "failed_eps": 182,
+          "failed_eps_on_success_capable_tasks": 142,
+          "frac_failures_on_success_capable_tasks": 0.7802197802197802
+        },
+        "ma": {
+          "tasks": 90,
+          "episodes": 720,
+          "successes": 543,
+          "pass1": 0.7541666666666667,
+          "pass8": 0.9555555555555556,
+          "all8": 30,
+          "zero8": 4,
+          "mixed": 56,
+          "failed_eps": 177,
+          "failed_eps_on_success_capable_tasks": 145,
+          "frac_failures_on_success_capable_tasks": 0.8192090395480226
+        },
+        "mb": {
+          "tasks": 90,
+          "episodes": 720,
+          "successes": 558,
+          "pass1": 0.775,
+          "pass8": 0.9555555555555556,
+          "all8": 36,
+          "zero8": 4,
+          "mixed": 50,
+          "failed_eps": 162,
+          "failed_eps_on_success_capable_tasks": 130,
+          "frac_failures_on_success_capable_tasks": 0.8024691358024691
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 31,
+          "negative": 21,
+          "equal": 38,
+          "mean_pp": 2.083333333333333
+        }
+      },
+      "smelt": {
+        "GROW": {
+          "tasks": 35,
+          "episodes": 280,
+          "successes": 82,
+          "pass1": 0.29285714285714287,
+          "pass8": 0.8,
+          "all8": 0,
+          "zero8": 7,
+          "mixed": 28,
+          "failed_eps": 198,
+          "failed_eps_on_success_capable_tasks": 142,
+          "frac_failures_on_success_capable_tasks": 0.7171717171717171
+        },
+        "c0g": {
+          "tasks": 35,
+          "episodes": 280,
+          "successes": 83,
+          "pass1": 0.29642857142857143,
+          "pass8": 0.8,
+          "all8": 0,
+          "zero8": 7,
+          "mixed": 28,
+          "failed_eps": 197,
+          "failed_eps_on_success_capable_tasks": 141,
+          "frac_failures_on_success_capable_tasks": 0.7157360406091371
+        },
+        "ma": {
+          "tasks": 35,
+          "episodes": 280,
+          "successes": 94,
+          "pass1": 0.3357142857142857,
+          "pass8": 0.8285714285714286,
+          "all8": 0,
+          "zero8": 6,
+          "mixed": 29,
+          "failed_eps": 186,
+          "failed_eps_on_success_capable_tasks": 138,
+          "frac_failures_on_success_capable_tasks": 0.7419354838709677
+        },
+        "mb": {
+          "tasks": 35,
+          "episodes": 280,
+          "successes": 91,
+          "pass1": 0.325,
+          "pass8": 0.8285714285714286,
+          "all8": 0,
+          "zero8": 6,
+          "mixed": 29,
+          "failed_eps": 189,
+          "failed_eps_on_success_capable_tasks": 141,
+          "frac_failures_on_success_capable_tasks": 0.746031746031746
+        },
+        "B_minus_A_task_distribution": {
+          "positive": 11,
+          "negative": 17,
+          "equal": 7,
+          "mean_pp": -1.0714285714285714
+        }
+      }
+    },
+    "independent_grow_difficulty": {
+      "0..0": {
+        "tasks": 33,
+        "family_tasks": {
+          "mine": 11,
+          "kill": 7,
+          "smelt": 7,
+          "craft2x2": 4,
+          "craft3x3": 4
+        },
+        "A_pass1": 0.03409090909090909,
+        "B_pass1": 0.026515151515151516,
+        "raw_B_minus_A_pp": -0.7575757575757576,
+        "reweighted_B_minus_A_pp": -0.2961950330371383,
+        "reweighted_ci95_pp": [
+          -0.8885850991114148,
+          0.15664160401002505
+        ]
+      },
+      "1..3": {
+        "tasks": 71,
+        "family_tasks": {
+          "craft2x2": 8,
+          "mine": 13,
+          "craft3x3": 18,
+          "smelt": 18,
+          "kill": 14
+        },
+        "A_pass1": 0.44366197183098594,
+        "B_pass1": 0.44014084507042256,
+        "raw_B_minus_A_pp": -0.35211267605633806,
+        "reweighted_B_minus_A_pp": -0.7795262729473259,
+        "reweighted_ci95_pp": [
+          -6.865313658076816,
+          5.385955875265085
+        ]
+      },
+      "4..7": {
+        "tasks": 128,
+        "family_tasks": {
+          "craft2x2": 32,
+          "craft3x3": 44,
+          "mine": 25,
+          "kill": 17,
+          "smelt": 10
+        },
+        "A_pass1": 0.7890625,
+        "B_pass1": 0.7734375,
+        "raw_B_minus_A_pp": -1.5625,
+        "reweighted_B_minus_A_pp": -0.6345199563078822,
+        "reweighted_ci95_pp": [
+          -3.387756374978221,
+          2.121462742543189
+        ]
+      },
+      "8..8": {
+        "tasks": 43,
+        "family_tasks": {
+          "mine": 11,
+          "craft2x2": 6,
+          "craft3x3": 24,
+          "kill": 2
+        },
+        "A_pass1": 0.9418604651162791,
+        "B_pass1": 0.936046511627907,
+        "raw_B_minus_A_pp": -0.5813953488372093,
+        "reweighted_B_minus_A_pp": -0.4703200087374399,
+        "reweighted_ci95_pp": [
+          -4.099022871241907,
+          3.0859669764486277
+        ]
+      }
+    },
+    "task_delta": {
+      "positive": 71,
+      "negative": 86,
+      "equal": 118,
+      "hist_counts": {
+        "1": 45,
+        "0": 118,
+        "-1": 51,
+        "3": 8,
+        "2": 16,
+        "-2": 26,
+        "-3": 7,
+        "5": 1,
+        "-4": 2,
+        "4": 1
+      }
+    },
+    "transitions": {
+      "GROW_to_c0g": {
+        "newly_solved_tasks": 3,
+        "lost_solved_tasks": 7,
+        "new_family": {
+          "smelt": 3
+        },
+        "lost_family": {
+          "craft3x3": 1,
+          "kill": 1,
+          "smelt": 3,
+          "craft2x2": 1,
+          "mine": 1
+        }
+      },
+      "c0g_to_ma": {
+        "newly_solved_tasks": 9,
+        "lost_solved_tasks": 4,
+        "new_family": {
+          "craft3x3": 1,
+          "smelt": 4,
+          "mine": 3,
+          "craft2x2": 1
+        },
+        "lost_family": {
+          "smelt": 3,
+          "kill": 1
+        }
+      },
+      "ma_to_mb": {
+        "newly_solved_tasks": 5,
+        "lost_solved_tasks": 7,
+        "new_family": {
+          "smelt": 4,
+          "kill": 1
+        },
+        "lost_family": {
+          "kill": 1,
+          "smelt": 4,
+          "craft2x2": 1,
+          "mine": 1
+        }
+      }
+    },
+    "episode_disagreement": {
+      "ma_vs_mb": {
+        "both_success": 1106,
+        "both_fail": 542,
+        "first_only": 287,
+        "second_only": 265,
+        "disagree_frac": 0.2509090909090909,
+        "oracle_union_rate": 0.7536363636363637
+      },
+      "c0g_vs_ma": {
+        "both_success": 1078,
+        "both_fail": 546,
+        "first_only": 261,
+        "second_only": 315,
+        "disagree_frac": 0.26181818181818184,
+        "oracle_union_rate": 0.7518181818181818
+      },
+      "c0g_vs_mb": {
+        "both_success": 1071,
+        "both_fail": 561,
+        "first_only": 268,
+        "second_only": 300,
+        "disagree_frac": 0.2581818181818182,
+        "oracle_union_rate": 0.745
+      }
+    },
+    "all_four_models_zero": {
+      "tasks": 26,
+      "family": {
+        "mine": 9,
+        "kill": 7,
+        "craft2x2": 4,
+        "craft3x3": 4,
+        "smelt": 2
+      },
+      "task_names": [
+        "mine_block:iron_bars",
+        "mine_block:vine",
+        "kill_entity:phantom",
+        "mine_block:yellow_stained_glass",
+        "craft_item:oak_planks",
+        "kill_entity:creeper",
+        "craft_item:quartz_stairs",
+        "kill_entity:enderman",
+        "craft_item:jungle_boat",
+        "mine_block:bricks",
+        "mine_block:sand_stone",
+        "craft_item:purpur_pillar",
+        "kill_entity:iron_golem",
+        "craft_item:sponge",
+        "craft_item:green_dye",
+        "craft_item:oak_boat",
+        "mine_block:cut_sandstone",
+        "craft_item:chiseled_polished_blackstone",
+        "kill_entity:vex",
+        "kill_entity:cat",
+        "kill_entity:wither",
+        "mine_block:cracked_stone_bricks_stairs",
+        "craft_item:chiseled_stone_bricks",
+        "craft_item:purpur_stairs",
+        "mine_block:wheat",
+        "mine_block:white_bed"
+      ]
+    }
+  }
+}

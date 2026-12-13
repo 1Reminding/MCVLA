@@ -1,0 +1,42 @@
+{
+  "accepted": true,
+  "jobs": {
+    "ecLs7": {
+      "accepted": true,
+      "updates": 25,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6",
+      "rollout_seed_override": false
+    },
+    "ecLs8": {
+      "accepted": true,
+      "updates": 25,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s7",
+      "rollout_seed_override": false
+    },
+    "ecLs9": {
+      "accepted": true,
+      "updates": 25,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s8",
+      "rollout_seed_override": false
+    },
+    "ecLs10": {
+      "accepted": true,
+      "updates": 25,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s9",
+      "rollout_seed_override": false
+    },
+    "ecLv10": {
+      "accepted": true,
+      "updates": 0,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+      "rollout_seed_override": false
+    },
+    "eor": {
+      "accepted": true,
+      "updates": 150,
+      "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+      "rollout_seed_override": false
+    }
+  },
+  "GPU_interactions": 0
+}

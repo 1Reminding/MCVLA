@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/run_ec_all.py", line 94, in <module>
+    main()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/run_ec_all.py", line 62, in main
+    time.sleep(15)
+KeyboardInterrupt

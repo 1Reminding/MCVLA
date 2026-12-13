@@ -1,0 +1,9 @@
+{
+  "phase": "updated_step2_complete",
+  "utc": "2026-12-09T08:10:17.531593+00:00",
+  "e4bF": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF",
+  "evaluation_alias": "ebf",
+  "development_metrics": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paper_metrics.json",
+  "All_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_phase2_all/extensions/e4b/table.md",
+  "next_planned_stage": "e4c/e4L full-state continuation with207.1988GPUh checkpoint and250updates"
+}

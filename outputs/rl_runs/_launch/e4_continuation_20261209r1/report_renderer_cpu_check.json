@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "fixture_only": true,
+  "actual_new_evaluation_results": false,
+  "generated": [
+    "md",
+    "png",
+    "pdf",
+    "csv"
+  ],
+  "GPU_allocations": 0
+}

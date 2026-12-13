@@ -1,0 +1,46 @@
+{
+  "source_notes": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/docs/claude_notes_20261207.md",
+  "source_notes_sha256": "13447522bf8e180ba612dc76959b3f2a2d152aaa9bf2fe8b94282084ed0e4170",
+  "execution_order": [
+    "wait ec1 All acceptance and report",
+    "e4b continuous RL150",
+    "e4bF terminal SFT",
+    "e4bF diagnostic64",
+    "e4b development",
+    "e4bF development",
+    "paired two-sequence analysis",
+    "e4b official All"
+  ],
+  "starting_model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+  "training_updates": 150,
+  "training_slots": 9600,
+  "training_sequence": 1,
+  "paired_with": "ec1",
+  "rl_lr": 2e-06,
+  "training_diagnostic_slots": 448,
+  "post_sft_diagnostic_slots": 64,
+  "frames": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b_frames",
+  "additional_training_interactions": 0,
+  "sft": {
+    "max_rows_per_task": 600,
+    "newest_first": true,
+    "valid_successful_train_only": true,
+    "learning_rate": 3e-06,
+    "epochs": 1,
+    "batch_size": 64,
+    "max_len": 1536,
+    "seed": 0
+  },
+  "development_episodes_each": 2392,
+  "development_scored_slots_each": 2200,
+  "e4b_All_episodes": 2394,
+  "optimizer": "same single continuous run as e4; never reset within150 updates",
+  "health": "Existing environment exclusion limits; first-five entropy by25-update window monitored outside trainer; one final64-slot post-SFT diagnostic",
+  "after_this_queue": [
+    "e4c/e4L full-state continuation",
+    "ecL250 and evaluations",
+    "Mini/Bench/perturbed All",
+    "e4r"
+  ],
+  "mechanism_ablations": "Remain deferred to the separate Claude decision"
+}

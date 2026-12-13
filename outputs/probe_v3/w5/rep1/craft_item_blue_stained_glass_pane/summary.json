@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:blue_stained_glass_pane",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 53.9,
+ "loop_sec": 74.6,
+ "model_calls": 150,
+ "model_sec": 31.3
+}

@@ -1,0 +1,8 @@
+{
+  "rank": 5,
+  "ray_gpu_ids": [
+    "5"
+  ],
+  "cuda_visible_devices": "5",
+  "device_uuid": "003b4274-0fe7-d921-2a7d-68e70367f2ef"
+}

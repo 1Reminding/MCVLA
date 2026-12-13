@@ -1,0 +1,240 @@
+{
+  "phase": "updated_step2_complete",
+  "completed": [
+    "eval_ebf",
+    "analyze_ec1_vs_e4b",
+    "analyze_ec0_vs_e4",
+    "analyze_e4b_vs_e4",
+    "analyze_ec1_vs_ec0",
+    "analyze_ec1_vs_ebf",
+    "analyze_ebf_vs_e4b",
+    "paired_two_sequence",
+    "paper_metrics",
+    "prepare_e4b_All",
+    "run_e4b_All"
+  ],
+  "children": [
+    {
+      "name": "eval_ebf",
+      "pid": 591741,
+      "proc_start_ticks": "119270740",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/eval_ebf.log",
+      "command": [
+        "bash",
+        "scripts/rl/eval_clean.sh",
+        "ebf",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF"
+      ]
+    },
+    {
+      "name": "analyze_ec1_vs_e4b",
+      "pid": 892982,
+      "proc_start_ticks": "120592751",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_ec1_vs_e4b.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "ec1",
+        "--ref",
+        "e4b",
+        "--invalid-models",
+        "e4",
+        "ec0",
+        "ec1",
+        "e4b",
+        "ebf",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/ec1_vs_e4b.json"
+      ]
+    },
+    {
+      "name": "analyze_ec0_vs_e4",
+      "pid": 893051,
+      "proc_start_ticks": "120595820",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_ec0_vs_e4.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "ec0",
+        "--ref",
+        "e4",
+        "--invalid-models",
+        "e4",
+        "ec0",
+        "ec1",
+        "e4b",
+        "ebf",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/ec0_vs_e4.json"
+      ]
+    },
+    {
+      "name": "analyze_e4b_vs_e4",
+      "pid": 893124,
+      "proc_start_ticks": "120598960",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_e4b_vs_e4.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "e4b",
+        "--ref",
+        "e4",
+        "--invalid-models",
+        "e4",
+        "ec0",
+        "ec1",
+        "e4b",
+        "ebf",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/e4b_vs_e4.json"
+      ]
+    },
+    {
+      "name": "analyze_ec1_vs_ec0",
+      "pid": 893193,
+      "proc_start_ticks": "120602039",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_ec1_vs_ec0.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "ec1",
+        "--ref",
+        "ec0",
+        "--invalid-models",
+        "e4",
+        "ec0",
+        "ec1",
+        "e4b",
+        "ebf",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/ec1_vs_ec0.json"
+      ]
+    },
+    {
+      "name": "analyze_ec1_vs_ebf",
+      "pid": 893268,
+      "proc_start_ticks": "120605169",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_ec1_vs_ebf.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "ec1",
+        "--ref",
+        "ebf",
+        "--invalid-models",
+        "e4",
+        "ec0",
+        "ec1",
+        "e4b",
+        "ebf",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/ec1_vs_ebf.json"
+      ]
+    },
+    {
+      "name": "analyze_ebf_vs_e4b",
+      "pid": 893337,
+      "proc_start_ticks": "120608246",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_ebf_vs_e4b.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/rl/analyze_clean.py",
+        "--name",
+        "ebf",
+        "--ref",
+        "e4b",
+        "--invalid-models",
+        "e4",
+        "ec0",
+        "ec1",
+        "e4b",
+        "ebf",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/ebf_vs_e4b.json"
+      ]
+    },
+    {
+      "name": "paired_two_sequence",
+      "pid": 893407,
+      "proc_start_ticks": "120611377",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paired_two_sequence.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/analysis/analyze_ec_replicates.py",
+        "--arm",
+        "ec0",
+        "ec1",
+        "--base",
+        "e4",
+        "e4b",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paired_two_sequence.json"
+      ]
+    },
+    {
+      "name": "paper_metrics",
+      "pid": 893477,
+      "proc_start_ticks": "120614440",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paper_metrics.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/analysis/paper_metrics_phase2.py",
+        "--models",
+        "e4",
+        "ec0",
+        "ec1",
+        "e4b",
+        "ebf",
+        "--reference",
+        "e4",
+        "--out",
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paper_metrics.json"
+      ]
+    },
+    {
+      "name": "prepare_e4b_All",
+      "pid": 893550,
+      "proc_start_ticks": "120617578",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/prepare_e4b_All.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/eval/run_ec_all_extension.py",
+        "--prepare",
+        "--model",
+        "e4b"
+      ]
+    },
+    {
+      "name": "run_e4b_All",
+      "pid": 893620,
+      "proc_start_ticks": "120620731",
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/run_e4b_All.log",
+      "command": [
+        "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+        "scripts/eval/run_ec_all_extension.py",
+        "--run",
+        "--model",
+        "e4b"
+      ]
+    }
+  ],
+  "plan": "Resume remaining Claude steps1-2 after pre-execution name-length failure",
+  "logical_model": "e4bF",
+  "evaluation_alias": "ebf",
+  "previous_control": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207",
+  "training_log": null,
+  "completed_local_updates": null,
+  "latest_training_metrics": null,
+  "observed_utc": "2026-12-09T08:10:17.532635+00:00",
+  "disk_free_GiB": 112387.5,
+  "utc": "2026-12-09T08:10:17.531593+00:00",
+  "e4bF": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/e4bF",
+  "development_metrics": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/paper_metrics.json",
+  "All_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_phase2_all/extensions/e4b/table.md",
+  "next_planned_stage": "e4c/e4L full-state continuation with207.1988GPUh checkpoint and250updates"
+}

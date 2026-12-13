@@ -1,0 +1,238 @@
+{
+  "observed_utc": "2026-11-29T05:53:00.827257+00:00",
+  "phase": "stage2_c0g_training_near_completion",
+  "queue_alive": true,
+  "monitor_pid": 2201741,
+  "c0g": {
+    "state": "started",
+    "checkpoint_step": 125,
+    "latest_training_rollout": {
+      "episodes": 64,
+      "success_rate": 0.671875,
+      "hinted_episodes": 0,
+      "complete_groups": 8,
+      "all_failed_groups": 0,
+      "all_successful_groups": 3
+    },
+    "validation_change_from_initial_pp": 6.2,
+    "latest_validation_short_failures": [
+      {
+        "task": "mine_block:gold_ore",
+        "env_id": 53,
+        "seed": 10000072,
+        "steps": 132,
+        "turns": 33
+      }
+    ],
+    "early_failed_episode_counts": {
+      "val": 3
+    },
+    "environment_step_error_count": 3,
+    "warnings": [
+      "latest_validation_has_early_failed_episodes"
+    ],
+    "metrics": {
+      "step": 142.0,
+      "val/success_rate": 0.609,
+      "episode/success_rate": 0.672,
+      "actor/entropy_loss": 0.558,
+      "actor/grad_norm": 1.82,
+      "timing_s/step": 487.357
+    },
+    "validations": [
+      {
+        "step": 0,
+        "success_rate": 0.547
+      },
+      {
+        "step": 25,
+        "success_rate": 0.5
+      },
+      {
+        "step": 50,
+        "success_rate": 0.484
+      },
+      {
+        "step": 75,
+        "success_rate": 0.609
+      },
+      {
+        "step": 100,
+        "success_rate": 0.609
+      },
+      {
+        "step": 125,
+        "success_rate": 0.609
+      }
+    ],
+    "recent_entropies": [
+      0.622,
+      0.544,
+      0.558
+    ],
+    "episodes": {
+      "val": 384,
+      "train": 9088
+    },
+    "cumulative_success_rates": {
+      "train": 0.6332526408450704,
+      "val": 0.5598958333333334
+    },
+    "latest_episode_round": 141,
+    "last_metric_observed_utc": "2026-11-29T05:53:00.690255+00:00",
+    "train_log_age_seconds": 0,
+    "traceback_last_observed_utc": "2026-11-29T05:53:00.372345+00:00",
+    "alerts": []
+  },
+  "c2g_complete_results": {
+    "unseen": {
+      "expected_tasks": 137,
+      "expected_episodes": 1096,
+      "observed_tasks": 137,
+      "observed_episodes": 1096,
+      "complete": true,
+      "baseline_episodes": 1096,
+      "wins": {
+        "grow": 655.0,
+        "c2g": 711.0
+      },
+      "comparison": {
+        "families": {
+          "craft3x3": {
+            "a": 0.725,
+            "b": 0.7583333333333333,
+            "ci95": [
+              -0.011111111111111112,
+              0.08611111111111111
+            ]
+          },
+          "craft2x2": {
+            "a": 0.655,
+            "b": 0.71,
+            "ci95": [
+              0.005,
+              0.115
+            ]
+          },
+          "mine": {
+            "a": 0.6458333333333334,
+            "b": 0.6833333333333333,
+            "ci95": [
+              0.0,
+              0.08333333333333333
+            ]
+          },
+          "kill": {
+            "a": 0.43125,
+            "b": 0.4625,
+            "ci95": [
+              0.0,
+              0.06875
+            ]
+          },
+          "smelt": {
+            "a": 0.2867647058823529,
+            "b": 0.4264705882352941,
+            "ci95": [
+              0.058823529411764705,
+              0.22794117647058823
+            ]
+          },
+          "all": {
+            "a": 0.5976277372262774,
+            "b": 0.6487226277372263,
+            "ci95": [
+              0.02737226277372263,
+              0.07664233576642336
+            ]
+          }
+        },
+        "weighted": [
+          0.6565983893557423,
+          0.7002096540370534
+        ]
+      }
+    },
+    "trained": {
+      "expected_tasks": 138,
+      "expected_episodes": 1104,
+      "observed_tasks": 138,
+      "observed_episodes": 1104,
+      "complete": true,
+      "baseline_episodes": 1104,
+      "wins": {
+        "grow": 658.0,
+        "c2g": 689.0
+      },
+      "comparison": {
+        "families": {
+          "craft3x3": {
+            "a": 0.7083333333333334,
+            "b": 0.7333333333333333,
+            "ci95": [
+              -0.019444444444444445,
+              0.06944444444444445
+            ]
+          },
+          "craft2x2": {
+            "a": 0.665,
+            "b": 0.69,
+            "ci95": [
+              -0.02,
+              0.08
+            ]
+          },
+          "mine": {
+            "a": 0.4791666666666667,
+            "b": 0.5083333333333333,
+            "ci95": [
+              -0.004166666666666667,
+              0.06666666666666667
+            ]
+          },
+          "kill": {
+            "a": 0.575,
+            "b": 0.5875,
+            "ci95": [
+              -0.06875,
+              0.09375
+            ]
+          },
+          "smelt": {
+            "a": 0.4375,
+            "b": 0.4930555555555556,
+            "ci95": [
+              -0.013888888888888888,
+              0.13194444444444445
+            ]
+          },
+          "all": {
+            "a": 0.5960144927536232,
+            "b": 0.6240942028985508,
+            "ci95": [
+              0.004528985507246377,
+              0.051630434782608696
+            ]
+          }
+        },
+        "weighted": [
+          0.6344465329991646,
+          0.6608180172653857
+        ]
+      }
+    }
+  },
+  "remaining_arms": [
+    "c2gb",
+    "c0gb",
+    "c2v"
+  ],
+  "estimate": {
+    "c0g_training_hours_remaining": [
+      1,
+      1.5
+    ],
+    "subsequent_evaluation_hours": 4,
+    "basis": "last ten ordinary c0g updates average 504 seconds; prior c2g evaluation took about 3 h 47 min"
+  }
+}

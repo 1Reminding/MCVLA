@@ -1,0 +1,18 @@
+{"event": "stage_started", "utc": "2026-12-02T14:56:47.610947+00:00", "client_time": "2026-12-02T06:56:47.613120-08:00", "disk_free_GiB": 38381.8, "name": "train_e4", "pid": 3077846, "proc_start_ticks": "63448051", "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log", "command": ["bash", "scripts/rl/launch_clean.sh", "e4", "base", "150", "2e-6"]}
+{"event": "stage_complete", "utc": "2026-12-03T13:43:47.766708+00:00", "client_time": "2026-12-03T05:43:47.766731-08:00", "disk_free_GiB": 133478.8, "name": "train_e4", "command": ["bash", "scripts/rl/launch_clean.sh", "e4", "base", "150", "2e-6"], "returncode": 0, "wall_seconds": 82020.142717854, "allocated_GPU_hours": 182.26698381745334, "completed_utc": "2026-12-03T13:43:47.747944+00:00", "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/train_e4.log"}
+{"event": "training_accepted", "utc": "2026-12-03T13:43:48.578898+00:00", "client_time": "2026-12-03T05:43:48.578914-08:00", "disk_free_GiB": 133478.9, "experiment": "e4", "offset": 0, "iterations": 150, "episodes": 9600, "retained_training_episodes": 9592, "excluded_training_episodes": 8, "infra_groups_excluded": 1, "infra_groups_excluded_cumulative": 1, "train_success_rate": 0.6502293577981652, "mismatched_schedule_slots": 0, "unique_tasks": 506, "observed_environment_steps": 3154226, "environment_step_count_is_lower_bound": true, "actual_decision_rows": 791032, "terminal_reasons": {"time_limit": 3361, "success": 6238, "infra_error": 1}, "diagnostic_validation_episodes": 448, "diagnostic_validation_attempts": 448, "invalid_validation_episodes": 0, "reset_retry_attempts": 0, "requested_initialization_mismatches": 0, "compared_initializations": 0, "observed_initial_state_mismatches": null, "initialization_note": "Requested configurations and RNG are paired; actual infrastructure exclusion sets and Java state differences are separately reported."}
+{"event": "STOP", "utc": "2026-12-03T13:43:48.661190+00:00", "client_time": "2026-12-03T05:43:48.661195-08:00", "disk_free_GiB": 133478.9, "error": "RuntimeError('Frozen execution input changed: docs/codex_runbook_ec.md')"}
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 432, in <module>
+    main()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 406, in main
+    accept_training('e4', 0, 150)
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 267, in accept_training
+    run('diagnostics_' + experiment, [PYTHON, 'scripts/rl/ec_training_diagnostics.py', '--experiment', experiment, '--offset', str(offset), '--expected-steps', str(iterations)])
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 136, in run
+    check_frozen()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 99, in check_frozen
+    require(sha(ROOT / path) == digest, f'Frozen execution input changed: {path}')
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/rl/run_ec_pipeline.py", line 76, in require
+    raise RuntimeError(message)
+RuntimeError: Frozen execution input changed: docs/codex_runbook_ec.md

@@ -1,0 +1,157 @@
+{
+  "checked_at": "2026-12-07T04:07:13.037161-08:00",
+  "scope": "798 official records, 788 names; 3 trials; no interact; shared mask",
+  "exclusions": {
+    "rule": "union_of_final_invalid_trial_ids",
+    "union_trials": 1,
+    "by_model": {
+      "GROW": 1,
+      "e4": 0,
+      "ec0": 0
+    },
+    "trial_ids": [
+      "openha606efc6_0047_r0"
+    ]
+  },
+  "macro_comparisons": {
+    "ec0_minus_GROW": {
+      "difference": 0.10507317518108411,
+      "ci95": [
+        0.07062159083325395,
+        0.1418767451425014
+      ],
+      "method": "paired task-name cluster bootstrap stratified by three report categories; original record multiplicity retained; 10000 resamples"
+    },
+    "ec0_minus_e4": {
+      "difference": 0.05118711665625733,
+      "ci95": [
+        0.020405868486322396,
+        0.08119129133134731
+      ],
+      "method": "paired task-name cluster bootstrap stratified by three report categories; original record multiplicity retained; 10000 resamples"
+    }
+  },
+  "families": {
+    "mine": {
+      "asr": {
+        "GROW": 0.6154684095860565,
+        "e4": 0.6383442265795207,
+        "ec0": 0.6503267973856209
+      },
+      "ec0_minus_e4": {
+        "ASR_difference": 0.011982570806100216,
+        "ci95": [
+          -0.03159041394335512,
+          0.05446623093681916
+        ],
+        "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+        "task_win_tie_loss": {
+          "tie": 88,
+          "loss": 30,
+          "win": 35
+        },
+        "paired_success_episodes": 250,
+        "paired_steps_base": 106.032,
+        "paired_steps_method": 98.628,
+        "paired_steps_difference": -7.404
+      }
+    },
+    "craft3x3": {
+      "asr": {
+        "GROW": 0.635004397537379,
+        "e4": 0.7642919964819701,
+        "ec0": 0.8003518029903254
+      },
+      "ec0_minus_e4": {
+        "ASR_difference": 0.03605980650835532,
+        "ci95": [
+          0.0070546737213403885,
+          0.06437389770723104
+        ],
+        "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+        "task_win_tie_loss": {
+          "tie": 229,
+          "win": 89,
+          "loss": 59
+        },
+        "paired_success_episodes": 765,
+        "paired_steps_base": 158.68627450980392,
+        "paired_steps_method": 154.99869281045753,
+        "paired_steps_difference": -3.6875816993464055
+      }
+    },
+    "craft2x2": {
+      "asr": {
+        "GROW": 0.6538461538461537,
+        "e4": 0.7051282051282051,
+        "ec0": 0.8406593406593407
+      },
+      "ec0_minus_e4": {
+        "ASR_difference": 0.13553113553113555,
+        "ci95": [
+          0.09170736670736672,
+          0.18018018018018014
+        ],
+        "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+        "task_win_tie_loss": {
+          "win": 72,
+          "tie": 82,
+          "loss": 20
+        },
+        "paired_success_episodes": 352,
+        "paired_steps_base": 169.95170454545453,
+        "paired_steps_method": 146.2215909090909,
+        "paired_steps_difference": -23.730113636363637
+      }
+    },
+    "smelt": {
+      "asr": {
+        "GROW": 0.4095238095238095,
+        "e4": 0.29523809523809524,
+        "ec0": 0.8
+      },
+      "ec0_minus_e4": {
+        "ASR_difference": 0.5047619047619047,
+        "ci95": [
+          0.37142857142857144,
+          0.6285714285714286
+        ],
+        "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+        "task_win_tie_loss": {
+          "win": 29,
+          "loss": 3,
+          "tie": 3
+        },
+        "paired_success_episodes": 27,
+        "paired_steps_base": 484.2962962962963,
+        "paired_steps_method": 395.18518518518516,
+        "paired_steps_difference": -89.11111111111111
+      }
+    },
+    "kill": {
+      "asr": {
+        "GROW": 0.5102040816326531,
+        "e4": 0.5578231292517006,
+        "ec0": 0.6054421768707483
+      },
+      "ec0_minus_e4": {
+        "ASR_difference": 0.04761904761904762,
+        "ci95": [
+          -0.0272108843537415,
+          0.12925170068027209
+        ],
+        "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+        "task_win_tie_loss": {
+          "tie": 26,
+          "win": 14,
+          "loss": 9
+        },
+        "paired_success_episodes": 68,
+        "paired_steps_base": 164.86764705882354,
+        "paired_steps_method": 142.63235294117646,
+        "paired_steps_difference": -22.235294117647058
+      }
+    }
+  },
+  "disk_free_TiB": 142.93607330322266
+}

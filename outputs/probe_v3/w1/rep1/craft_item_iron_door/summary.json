@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:iron_door",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 59.8,
+ "loop_sec": 81.5,
+ "model_calls": 150,
+ "model_sec": 32.9
+}

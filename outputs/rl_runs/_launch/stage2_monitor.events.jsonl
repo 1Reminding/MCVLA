@@ -1,0 +1,58 @@
+{"observed_utc": "2026-11-27T05:02:46.912083+00:00", "event": "validation", "arm": "c2g", "step": 0, "success_rate": 0.594}
+{"observed_utc": "2026-11-27T08:47:56.420405+00:00", "event": "validation", "arm": "c2g", "step": 25, "success_rate": 0.438}
+{"observed_utc": "2026-11-27T12:15:40.473062+00:00", "event": "validation", "arm": "c2g", "step": 0, "success_rate": 0.594}
+{"observed_utc": "2026-11-27T12:15:40.481278+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 24.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-27T12:15:40.487833+00:00", "event": "validation", "arm": "c2g", "step": 25, "success_rate": 0.438}
+{"observed_utc": "2026-11-27T12:15:40.492423+00:00", "event": "review_warning", "message": "c2g:latest_validation_down_at_least_10pp_from_initial"}
+{"observed_utc": "2026-11-27T12:15:40.494395+00:00", "event": "review_warning", "message": "c2g:latest_validation_has_early_failed_episodes"}
+{"observed_utc": "2026-11-27T12:50:41.706348+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 49.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-27T12:50:41.714686+00:00", "event": "validation", "arm": "c2g", "step": 50, "success_rate": 0.609}
+{"observed_utc": "2026-11-27T12:50:41.722335+00:00", "event": "alert", "message": "c2g:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-27T13:46:41.747920+00:00", "event": "validation", "arm": "c2g", "step": 0, "success_rate": 0.594}
+{"observed_utc": "2026-11-27T13:46:41.752168+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 24.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-27T13:46:41.754061+00:00", "event": "validation", "arm": "c2g", "step": 25, "success_rate": 0.438}
+{"observed_utc": "2026-11-27T13:46:41.755831+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 49.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-27T13:46:41.758272+00:00", "event": "validation", "arm": "c2g", "step": 50, "success_rate": 0.609}
+{"observed_utc": "2026-11-27T13:46:41.765362+00:00", "event": "review_warning", "message": "c2g:latest_validation_has_early_failed_episodes"}
+{"observed_utc": "2026-11-27T16:46:49.047133+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 74.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-27T16:46:49.071062+00:00", "event": "validation", "arm": "c2g", "step": 75, "success_rate": 0.594}
+{"observed_utc": "2026-11-27T18:46:53.788978+00:00", "event": "alert", "message": "c2g:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-27T20:31:57.830705+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 99.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-27T20:31:57.856835+00:00", "event": "validation", "arm": "c2g", "step": 100, "success_rate": 0.609}
+{"observed_utc": "2026-11-27T22:27:02.484704+00:00", "event": "alert", "message": "c2g:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-27T23:57:06.327375+00:00", "event": "alert", "message": "c2g:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-28T00:22:07.241504+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 124.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-28T00:22:07.245324+00:00", "event": "validation", "arm": "c2g", "step": 125, "success_rate": 0.703}
+{"observed_utc": "2026-11-28T04:17:17.605735+00:00", "event": "environment_step_error", "arm": "c2g", "last_logged_step": 149.0, "message": "(TaskRunner pid=1839084) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-28T04:17:17.611422+00:00", "event": "validation", "arm": "c2g", "step": 150, "success_rate": 0.672}
+{"observed_utc": "2026-11-28T08:17:49.052304+00:00", "event": "validation", "arm": "c0g", "step": 0, "success_rate": 0.547}
+{"observed_utc": "2026-11-28T12:02:57.451014+00:00", "event": "validation", "arm": "c0g", "step": 25, "success_rate": 0.5}
+{"observed_utc": "2026-11-28T15:53:06.806493+00:00", "event": "environment_step_error", "arm": "c0g", "last_logged_step": 49.0, "message": "(TaskRunner pid=3094192) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-28T15:53:06.811985+00:00", "event": "validation", "arm": "c0g", "step": 50, "success_rate": 0.484}
+{"observed_utc": "2026-11-28T15:53:06.815029+00:00", "event": "review_warning", "message": "c0g:latest_validation_has_early_failed_episodes"}
+{"observed_utc": "2026-11-28T19:43:16.132552+00:00", "event": "environment_step_error", "arm": "c0g", "last_logged_step": 74.0, "message": "(TaskRunner pid=3094192) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-28T19:43:16.136960+00:00", "event": "validation", "arm": "c0g", "step": 75, "success_rate": 0.609}
+{"observed_utc": "2026-11-28T23:33:26.405896+00:00", "event": "validation", "arm": "c0g", "step": 100, "success_rate": 0.609}
+{"observed_utc": "2026-11-29T03:23:35.986438+00:00", "event": "environment_step_error", "arm": "c0g", "last_logged_step": 124.0, "message": "(TaskRunner pid=3094192) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-29T03:23:36.013355+00:00", "event": "validation", "arm": "c0g", "step": 125, "success_rate": 0.609}
+{"observed_utc": "2026-11-29T03:23:36.015382+00:00", "event": "review_warning", "message": "c0g:latest_validation_has_early_failed_episodes"}
+{"observed_utc": "2026-11-29T07:08:45.311389+00:00", "event": "validation", "arm": "c0g", "step": 150, "success_rate": 0.672}
+{"observed_utc": "2026-11-29T11:04:06.600646+00:00", "event": "validation", "arm": "c2gb", "step": 0, "success_rate": 0.5}
+{"observed_utc": "2026-11-29T14:54:15.102835+00:00", "event": "environment_step_error", "arm": "c2gb", "last_logged_step": 24.0, "message": "(TaskRunner pid=193732) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-29T14:54:15.112548+00:00", "event": "validation", "arm": "c2gb", "step": 25, "success_rate": 0.516}
+{"observed_utc": "2026-11-29T14:54:15.115086+00:00", "event": "review_warning", "message": "c2gb:latest_validation_has_early_failed_episodes"}
+{"observed_utc": "2026-11-29T16:09:18.043313+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-29T17:39:21.586349+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-29T18:49:24.948245+00:00", "event": "validation", "arm": "c2gb", "step": 50, "success_rate": 0.625}
+{"observed_utc": "2026-11-29T19:04:25.441895+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-29T21:49:32.175673+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-29T22:44:34.251609+00:00", "event": "validation", "arm": "c2gb", "step": 75, "success_rate": 0.625}
+{"observed_utc": "2026-11-30T01:39:41.493870+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-30T02:09:42.853433+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-30T02:29:43.833648+00:00", "event": "validation", "arm": "c2gb", "step": 100, "success_rate": 0.688}
+{"observed_utc": "2026-11-30T02:29:43.837583+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-30T02:49:44.732000+00:00", "event": "alert", "message": "c2gb:delta_weight_exceeds_5"}
+{"observed_utc": "2026-11-30T06:24:53.888164+00:00", "event": "validation", "arm": "c2gb", "step": 125, "success_rate": 0.578}
+{"observed_utc": "2026-11-30T10:15:10.804136+00:00", "event": "environment_step_error", "arm": "c2gb", "last_logged_step": 149.0, "message": "(TaskRunner pid=193732) ERROR:minestudio.simulator.minerl.env._multiagent:Failed to take a step (error timed out). Terminating episode and sending random observation, be aware. To account for this failure case in your code check to see if `'error' in info` where info is the info dictionary returned by the step function."}
+{"observed_utc": "2026-11-30T10:15:10.809712+00:00", "event": "validation", "arm": "c2gb", "step": 150, "success_rate": 0.75}
+{"observed_utc": "2026-11-30T10:15:10.812750+00:00", "event": "review_warning", "message": "c2gb:latest_validation_has_early_failed_episodes"}

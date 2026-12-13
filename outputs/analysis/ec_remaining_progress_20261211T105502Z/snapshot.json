@@ -1,0 +1,451 @@
+{
+  "snapshot_utc": "2026-12-11T10:55:02.355391+00:00",
+  "snapshot_client_time": "2026-12-11T02:55:02.355391-08:00",
+  "phase": "train_ecLs10",
+  "controller_alive": true,
+  "stop_requested": false,
+  "completed_global_updates": 247,
+  "new_updates": 97,
+  "new_scheduled_slots": 6208,
+  "new_retained_slots": 6200,
+  "final_target_updates": 250,
+  "remaining_updates": 3,
+  "last_update": {
+    "experiment": "ecLs10",
+    "local_step": 22,
+    "global_step": 247,
+    "round": 246,
+    "scheduled_training_slots": 64,
+    "retained_training_slots": 64,
+    "successes": 53,
+    "diagnostic_slots": 0,
+    "cumulative_excluded_groups": 2,
+    "metrics": {
+      "actor/entropy_loss": 0.3685142993927002,
+      "actor/pg_loss": -0.399111628648825,
+      "actor/grad_norm": 8.41796875,
+      "actor/lr": 2e-06,
+      "episode/success_rate": 0.828125
+    },
+    "utc": "2026-12-11T10:51:11.705218+00:00",
+    "stage": 10
+  },
+  "stages": [
+    {
+      "stage": 7,
+      "first_update": 151,
+      "last_update": 175,
+      "updates": 25,
+      "scheduled": 1600,
+      "ec_retained": 1600,
+      "paired_episodes": 1600,
+      "ec_train_success": 0.774375,
+      "rl_train_success": 0.651875,
+      "paired_ec_success": 0.774375,
+      "paired_rl_success": 0.651875,
+      "ec_entropy_mean": 0.44258206367492675,
+      "ec_entropy_first5": 0.46636446118354796,
+      "ec_entropy_last5": 0.44001169204711915,
+      "ec_entropy_min": 0.3732939660549164,
+      "ec_entropy_below_030_updates": [],
+      "ec_entropy_min_rolling5": 0.4195793330669403,
+      "rl_entropy_mean": 0.47104039788246155,
+      "ec_grad_mean": 7.345716308719509,
+      "rl_grad_mean": 3.8068647003173828
+    },
+    {
+      "stage": 8,
+      "first_update": 176,
+      "last_update": 200,
+      "updates": 25,
+      "scheduled": 1600,
+      "ec_retained": 1600,
+      "paired_episodes": 1600,
+      "ec_train_success": 0.7575,
+      "rl_train_success": 0.646875,
+      "paired_ec_success": 0.7575,
+      "paired_rl_success": 0.646875,
+      "ec_entropy_mean": 0.4047627782821655,
+      "ec_entropy_first5": 0.40213718414306643,
+      "ec_entropy_last5": 0.42366111278533936,
+      "ec_entropy_min": 0.3233685791492462,
+      "ec_entropy_below_030_updates": [],
+      "ec_entropy_min_rolling5": 0.3808188080787659,
+      "rl_entropy_mean": 0.44969503045082093,
+      "ec_grad_mean": 9.31728822059009,
+      "rl_grad_mean": 3.3098152366051306
+    },
+    {
+      "stage": 9,
+      "first_update": 201,
+      "last_update": 225,
+      "updates": 25,
+      "scheduled": 1600,
+      "ec_retained": 1592,
+      "paired_episodes": 1592,
+      "ec_train_success": 0.7900892857142857,
+      "rl_train_success": 0.69375,
+      "paired_ec_success": 0.7908291457286433,
+      "paired_rl_success": 0.6934673366834171,
+      "ec_entropy_mean": 0.36363226294517514,
+      "ec_entropy_first5": 0.38113138675689695,
+      "ec_entropy_last5": 0.35260615944862367,
+      "ec_entropy_min": 0.3136281669139862,
+      "ec_entropy_below_030_updates": [],
+      "ec_entropy_min_rolling5": 0.34859914779663087,
+      "rl_entropy_mean": 0.44032647252082824,
+      "ec_grad_mean": 9.821112764449346,
+      "rl_grad_mean": 3.141128954206194
+    },
+    {
+      "stage": 10,
+      "first_update": 226,
+      "last_update": 247,
+      "updates": 22,
+      "scheduled": 1408,
+      "ec_retained": 1408,
+      "paired_episodes": 1408,
+      "ec_train_success": 0.8061079545454546,
+      "rl_train_success": 0.7073863636363636,
+      "paired_ec_success": 0.8061079545454546,
+      "paired_rl_success": 0.7073863636363636,
+      "ec_entropy_mean": 0.34634412689642474,
+      "ec_entropy_first5": 0.36899954080581665,
+      "ec_entropy_last5": 0.33699827790260317,
+      "ec_entropy_min": 0.292437344789505,
+      "ec_entropy_below_030_updates": [
+        239,
+        241
+      ],
+      "ec_entropy_min_rolling5": 0.3153968632221222,
+      "rl_entropy_mean": 0.4465342882004651,
+      "ec_grad_mean": 10.385256327008753,
+      "rl_grad_mean": 2.707508909642756
+    }
+  ],
+  "health_first5": [
+    {
+      "stage": 7,
+      "mean": 0.46636446118354796,
+      "complete": true
+    },
+    {
+      "stage": 8,
+      "mean": 0.40213718414306643,
+      "complete": true
+    },
+    {
+      "stage": 9,
+      "mean": 0.38113138675689695,
+      "complete": true
+    },
+    {
+      "stage": 10,
+      "mean": 0.36899954080581665,
+      "complete": true
+    }
+  ],
+  "paired_training": {
+    "episodes": 6200,
+    "ec_success": 0.7814516129032258,
+    "rl_success": 0.6738709677419354,
+    "config_mismatches": 0
+  },
+  "latest_rounded_ppo": [
+    {
+      "update": 243,
+      "clipfrac": 0.016,
+      "ppo_kl": -0.001,
+      "seconds": 418.658
+    },
+    {
+      "update": 244,
+      "clipfrac": 0.01,
+      "ppo_kl": 0.0,
+      "seconds": 483.171
+    },
+    {
+      "update": 245,
+      "clipfrac": 0.02,
+      "ppo_kl": 0.0,
+      "seconds": 407.83
+    },
+    {
+      "update": 246,
+      "clipfrac": 0.019,
+      "ppo_kl": 0.001,
+      "seconds": 442.024
+    },
+    {
+      "update": 247,
+      "clipfrac": 0.02,
+      "ppo_kl": -0.001,
+      "seconds": 454.864
+    }
+  ],
+  "all_logged_metrics_finite": true,
+  "diagnostic64": [
+    {
+      "arm": "EC",
+      "update": 150,
+      "side": "before",
+      "wins": 45,
+      "total": 64,
+      "success": 0.703125
+    },
+    {
+      "arm": "EC",
+      "update": 150,
+      "side": "after",
+      "wins": 47,
+      "total": 64,
+      "success": 0.734375
+    },
+    {
+      "arm": "EC",
+      "update": 175,
+      "side": "before",
+      "wins": 46,
+      "total": 64,
+      "success": 0.71875
+    },
+    {
+      "arm": "EC",
+      "update": 175,
+      "side": "after",
+      "wins": 50,
+      "total": 64,
+      "success": 0.78125
+    },
+    {
+      "arm": "EC",
+      "update": 200,
+      "side": "before",
+      "wins": 46,
+      "total": 64,
+      "success": 0.71875
+    },
+    {
+      "arm": "EC",
+      "update": 200,
+      "side": "after",
+      "wins": 49,
+      "total": 64,
+      "success": 0.765625
+    },
+    {
+      "arm": "EC",
+      "update": 225,
+      "side": "before",
+      "wins": 50,
+      "total": 64,
+      "success": 0.78125
+    },
+    {
+      "arm": "EC",
+      "update": 225,
+      "side": "after",
+      "wins": 48,
+      "total": 64,
+      "success": 0.75
+    },
+    {
+      "arm": "RL",
+      "update": 175,
+      "side": "after_RL",
+      "wins": 45,
+      "total": 64,
+      "success": 0.703125
+    },
+    {
+      "arm": "RL",
+      "update": 200,
+      "side": "after_RL",
+      "wins": 38,
+      "total": 64,
+      "success": 0.59375
+    },
+    {
+      "arm": "RL",
+      "update": 225,
+      "side": "after_RL",
+      "wins": 47,
+      "total": 64,
+      "success": 0.734375
+    },
+    {
+      "arm": "RL",
+      "update": 250,
+      "side": "after_RL",
+      "wins": 43,
+      "total": 64,
+      "success": 0.671875
+    }
+  ],
+  "sft": [
+    {
+      "stage": 7,
+      "samples": 232899,
+      "tasks": 462,
+      "loss": 0.3644252836327528,
+      "passed": true,
+      "truncated": 0,
+      "train_test_disjoint": true
+    },
+    {
+      "stage": 8,
+      "samples": 246700,
+      "tasks": 464,
+      "loss": 0.32126468365912925,
+      "passed": true,
+      "truncated": 0,
+      "train_test_disjoint": true
+    },
+    {
+      "stage": 9,
+      "samples": 252653,
+      "tasks": 464,
+      "loss": 0.28736949957371244,
+      "passed": true,
+      "truncated": 0,
+      "train_test_disjoint": true
+    }
+  ],
+  "infra_ledger": [
+    {
+      "group_id": 6,
+      "round": 7,
+      "train_seq": 0,
+      "task": "kill_entity:witch",
+      "seed": 700027,
+      "env_ids": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "reasons": [
+        {
+          "env_id": 48,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 245,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 51,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 261,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 54,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 399,
+          "steps_lower_bound": true
+        }
+      ],
+      "time": 1796312727.7437217
+    },
+    {
+      "group_id": 5,
+      "round": 213,
+      "train_seq": 0,
+      "task": "craft_item:warped_button",
+      "seed": 21300644,
+      "env_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "reasons": [
+        {
+          "env_id": 42,
+          "error_reason": "timed out",
+          "error_kind": "reset_exception",
+          "steps": 0,
+          "steps_lower_bound": false
+        }
+      ],
+      "time": 1796965228.8700874
+    }
+  ],
+  "gpu_hours": {
+    "completed_stages": 108.49279348440469,
+    "ongoing_stage_estimate": 23.900940646666665,
+    "new_total_estimate": 132.39373413107134,
+    "with_original_ec0_estimate": 339.5925341310713
+  },
+  "ecL_development_started": false,
+  "eor_started": false,
+  "completed_development": [
+    {
+      "model": "e4",
+      "unseen_ASR": 0.6874198158795679,
+      "trained_ASR": 0.6659788359788363,
+      "unseen_AUC": 0.4968179558884957,
+      "unseen_ASR_at_200": 0.49493890977443605
+    },
+    {
+      "model": "e4c",
+      "unseen_ASR": 0.6935281627270795,
+      "trained_ASR": 0.6379695767195773,
+      "unseen_AUC": 0.49582313151137647,
+      "unseen_ASR_at_200": 0.49302022417154
+    },
+    {
+      "model": "e4L",
+      "unseen_ASR": 0.6973662813078447,
+      "trained_ASR": 0.6795347744360906,
+      "unseen_AUC": 0.5143472494724006,
+      "unseen_ASR_at_200": 0.5266520467836259
+    },
+    {
+      "model": "e4b",
+      "unseen_ASR": 0.7049842232214525,
+      "trained_ASR": 0.6690178571428571,
+      "unseen_AUC": 0.5292710897102507,
+      "unseen_ASR_at_200": 0.5438074352548037
+    },
+    {
+      "model": "e4bF",
+      "unseen_ASR": 0.7483138299179318,
+      "trained_ASR": 0.7062444305207467,
+      "unseen_AUC": 0.5600693786652089,
+      "unseen_ASR_at_200": 0.5722538986354777
+    },
+    {
+      "model": "ec0",
+      "unseen_ASR": 0.762328810179042,
+      "trained_ASR": 0.7341805903648011,
+      "unseen_AUC": 0.5618078758135808,
+      "unseen_ASR_at_200": 0.5756982734614312
+    },
+    {
+      "model": "ec1",
+      "unseen_ASR": 0.7810744999754287,
+      "trained_ASR": 0.7612252854358115,
+      "unseen_AUC": 0.5780507173264041,
+      "unseen_ASR_at_200": 0.5829824561403509
+    }
+  ],
+  "limitations": [
+    "Training curves are on-policy diagnostics, not held-out performance.",
+    "Console-derived early points and PPO diagnostics are rounded to 0.001. Extension metrics are full precision.",
+    "Entropy is the existing token-mean diagnostic; gradient norm is before clipping.",
+    "The 0.30 entropy stop applies to the first-five mean of each new EC segment only.",
+    "Diagnostic64 is small and repeatedly observed; it is not the complete development benchmark.",
+    "Snapshot excludes uncommitted updates and unfinished rollout episodes. No training settings were changed."
+  ]
+}

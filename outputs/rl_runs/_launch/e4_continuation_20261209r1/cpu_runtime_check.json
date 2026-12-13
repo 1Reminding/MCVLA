@@ -1,0 +1,13 @@
+{
+  "pid": 1177602,
+  "trainer_hook": true,
+  "child": {
+    "pid": 1177785,
+    "trainer_hook": true,
+    "actor_hook": true
+  },
+  "cpu_only": true,
+  "GPU_allocations": 0,
+  "environment_interactions": 0,
+  "dataloader_cursor_exact": true
+}

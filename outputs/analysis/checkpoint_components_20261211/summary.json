@@ -1,0 +1,46 @@
+{
+  "observed_utc": "2026-12-12T03:44:51.323108+00:00",
+  "authorized_cleanup_receipt": "outputs/analysis/disposable_payload_cleanup_20261211/receipt.json",
+  "new_deletions": 0,
+  "old_research_FSDP_states_with_model": 69,
+  "current_queue_FSDP_states_observed": 11,
+  "remaining_component_bytes_all_observed_states": {
+    "metadata": 1280710589,
+    "extra_state": 9383232,
+    "model": 1326871292160,
+    "optimizer": 2620109102000
+  },
+  "existing_HF_model_directories_retained": 47,
+  "tier_A": {
+    "checkpoint_count": 48,
+    "file_count": 384,
+    "optimizer_bytes": 1591965024000,
+    "keep_all_model_weights": true,
+    "keep_latest_complete_snapshot_per_old_run": 20,
+    "lost_capability": "Resume an older intermediate checkpoint with its original Adam moments/steps. HF export and model-only use remain possible."
+  },
+  "tier_B_additional": {
+    "checkpoint_count": 18,
+    "file_count": 144,
+    "optimizer_bytes": 596986884000,
+    "cumulative_optimizer_bytes_with_A": 2188951908000,
+    "lost_capability": "Original-optimizer continuation from 18 additional historical final/latest points. Only e4/150,e4L/250 plus all current queue states stay complete."
+  },
+  "tier_C_conditional": {
+    "checkpoint_count": 18,
+    "file_count": 144,
+    "FSDP_model_bytes": 298546040736,
+    "cumulative_bytes_with_A_B": 2487497948736,
+    "requires": "Same-step HF value/load verification; also removes FSDP resume ability if optimizer had otherwise been kept. Not recommended on top of A alone."
+  },
+  "HF_correspondences": 18,
+  "export_header_errors": [],
+  "current_queue_phase": "train_eor",
+  "all_new_candidates_delete_authorized": false,
+  "limits": [
+    "No tensors loaded; no GPU work; no payload equality/full hashes",
+    "Metadata-only smoke directories are not loadable",
+    "Current ecL/eor states, all research HF models, all frames/logs/results remain protected",
+    "Scope is existing old inventory; new queue saves may appear after observation"
+  ]
+}

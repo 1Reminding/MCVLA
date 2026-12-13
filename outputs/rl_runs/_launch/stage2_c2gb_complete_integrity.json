@@ -1,0 +1,243 @@
+{
+  "observed_utc": "2026-11-30T14:39:46.396544+00:00",
+  "arm": "c2gb",
+  "eval_alias": "c2b",
+  "complete_chunks": 38,
+  "raw_episodes": 2392,
+  "completion_utc": "2026-11-30T13:43:57+00:00",
+  "errors_in_eval_launch_logs": {},
+  "early_failures": 0,
+  "task_seed_and_hint_checks": "passed for all expected episodes",
+  "chunks": [
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c0",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c1",
+      "episodes": 64,
+      "wins": 46,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c2",
+      "episodes": 64,
+      "wins": 37,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c3",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c4",
+      "episodes": 64,
+      "wins": 54,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c5",
+      "episodes": 64,
+      "wins": 36,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c6",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c7",
+      "episodes": 64,
+      "wins": 47,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c8",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c9",
+      "episodes": 64,
+      "wins": 46,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c10",
+      "episodes": 64,
+      "wins": 62,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c11",
+      "episodes": 64,
+      "wins": 41,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c12",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c13",
+      "episodes": 64,
+      "wins": 45,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_atlas_c2b_c14",
+      "episodes": 64,
+      "wins": 51,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c0",
+      "episodes": 64,
+      "wins": 25,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c1",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c2",
+      "episodes": 64,
+      "wins": 29,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c3",
+      "episodes": 56,
+      "wins": 27,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c4",
+      "episodes": 56,
+      "wins": 27,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c5",
+      "episodes": 56,
+      "wins": 19,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c6",
+      "episodes": 56,
+      "wins": 30,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_r4probe2_c2b_c7",
+      "episodes": 56,
+      "wins": 25,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c0",
+      "episodes": 64,
+      "wins": 33,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c1",
+      "episodes": 64,
+      "wins": 46,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c2",
+      "episodes": 64,
+      "wins": 35,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c3",
+      "episodes": 64,
+      "wins": 48,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c4",
+      "episodes": 64,
+      "wins": 40,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c5",
+      "episodes": 64,
+      "wins": 38,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c6",
+      "episodes": 64,
+      "wins": 42,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c7",
+      "episodes": 64,
+      "wins": 38,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c8",
+      "episodes": 64,
+      "wins": 45,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c9",
+      "episodes": 64,
+      "wins": 39,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c10",
+      "episodes": 64,
+      "wins": 36,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c11",
+      "episodes": 64,
+      "wins": 52,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c12",
+      "episodes": 64,
+      "wins": 32,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c13",
+      "episodes": 64,
+      "wins": 56,
+      "early_failures": 0
+    },
+    {
+      "name": "eval_r2_grow_s0_etr_c2b_c14",
+      "episodes": 64,
+      "wins": 31,
+      "early_failures": 0
+    }
+  ],
+  "c0gb_started": false,
+  "stage2_queue_state": "T"
+}

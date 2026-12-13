@@ -1,0 +1,228 @@
+{
+  "scores": {
+    "e4": {
+      "unseen": {
+        "families": {
+          "mine": {
+            "tasks": 30,
+            "episodes": 240,
+            "pass1": 0.6791666666666667,
+            "pass8": 0.8333333333333334,
+            "pass8_complete_tasks": 30
+          },
+          "kill": {
+            "tasks": 20,
+            "episodes": 160,
+            "pass1": 0.4625,
+            "pass8": 0.65,
+            "pass8_complete_tasks": 20
+          },
+          "craft2x2": {
+            "tasks": 25,
+            "episodes": 200,
+            "pass1": 0.71,
+            "pass8": 0.92,
+            "pass8_complete_tasks": 25
+          },
+          "craft3x3": {
+            "tasks": 45,
+            "episodes": 360,
+            "pass1": 0.7527777777777778,
+            "pass8": 0.9333333333333333,
+            "pass8_complete_tasks": 45
+          },
+          "smelt": {
+            "tasks": 17,
+            "episodes": 136,
+            "pass1": 0.21323529411764705,
+            "pass8": 0.7058823529411765,
+            "pass8_complete_tasks": 17
+          }
+        },
+        "weighted_pass1": 0.6874198158795682,
+        "weighted_pass8": 0.8837458843186398,
+        "pass8_note": "Only tasks retaining all8 paired valid trials; incomplete tasks are excluded from pass@8 and their coverage is reported."
+      },
+      "trained": {
+        "families": {
+          "smelt": {
+            "tasks": 18,
+            "episodes": 144,
+            "pass1": 0.3333333333333333,
+            "pass8": 0.9444444444444444,
+            "pass8_complete_tasks": 18
+          },
+          "craft3x3": {
+            "tasks": 45,
+            "episodes": 360,
+            "pass1": 0.7444444444444445,
+            "pass8": 0.9555555555555556,
+            "pass8_complete_tasks": 45
+          },
+          "craft2x2": {
+            "tasks": 25,
+            "episodes": 200,
+            "pass1": 0.695,
+            "pass8": 0.92,
+            "pass8_complete_tasks": 25
+          },
+          "mine": {
+            "tasks": 30,
+            "episodes": 240,
+            "pass1": 0.5583333333333333,
+            "pass8": 0.8333333333333334,
+            "pass8_complete_tasks": 30
+          },
+          "kill": {
+            "tasks": 20,
+            "episodes": 160,
+            "pass1": 0.525,
+            "pass8": 0.85,
+            "pass8_complete_tasks": 20
+          }
+        },
+        "weighted_pass1": 0.665978835978836,
+        "weighted_pass8": 0.917043998886104,
+        "pass8_note": "Only tasks retaining all8 paired valid trials; incomplete tasks are excluded from pass@8 and their coverage is reported."
+      }
+    },
+    "ec0": {
+      "unseen": {
+        "families": {
+          "mine": {
+            "tasks": 30,
+            "episodes": 240,
+            "pass1": 0.6833333333333333,
+            "pass8": 0.8333333333333334,
+            "pass8_complete_tasks": 30
+          },
+          "kill": {
+            "tasks": 20,
+            "episodes": 160,
+            "pass1": 0.51875,
+            "pass8": 0.85,
+            "pass8_complete_tasks": 20
+          },
+          "craft2x2": {
+            "tasks": 25,
+            "episodes": 200,
+            "pass1": 0.805,
+            "pass8": 0.92,
+            "pass8_complete_tasks": 25
+          },
+          "craft3x3": {
+            "tasks": 45,
+            "episodes": 360,
+            "pass1": 0.8111111111111111,
+            "pass8": 0.9333333333333333,
+            "pass8_complete_tasks": 45
+          },
+          "smelt": {
+            "tasks": 17,
+            "episodes": 136,
+            "pass1": 0.6985294117647058,
+            "pass8": 1.0,
+            "pass8_complete_tasks": 17
+          }
+        },
+        "weighted_pass1": 0.7623288101790423,
+        "weighted_pass8": 0.9089264828738514,
+        "pass8_note": "Only tasks retaining all8 paired valid trials; incomplete tasks are excluded from pass@8 and their coverage is reported."
+      },
+      "trained": {
+        "families": {
+          "smelt": {
+            "tasks": 18,
+            "episodes": 144,
+            "pass1": 0.7986111111111112,
+            "pass8": 1.0,
+            "pass8_complete_tasks": 18
+          },
+          "craft3x3": {
+            "tasks": 45,
+            "episodes": 360,
+            "pass1": 0.7722222222222223,
+            "pass8": 0.9555555555555556,
+            "pass8_complete_tasks": 45
+          },
+          "craft2x2": {
+            "tasks": 25,
+            "episodes": 200,
+            "pass1": 0.795,
+            "pass8": 0.92,
+            "pass8_complete_tasks": 25
+          },
+          "mine": {
+            "tasks": 30,
+            "episodes": 240,
+            "pass1": 0.5958333333333333,
+            "pass8": 0.8333333333333334,
+            "pass8_complete_tasks": 30
+          },
+          "kill": {
+            "tasks": 20,
+            "episodes": 160,
+            "pass1": 0.6,
+            "pass8": 0.85,
+            "pass8_complete_tasks": 20
+          }
+        },
+        "weighted_pass1": 0.7341805903648009,
+        "weighted_pass8": 0.9194806460595935,
+        "pass8_note": "Only tasks retaining all8 paired valid trials; incomplete tasks are excluded from pass@8 and their coverage is reported."
+      }
+    }
+  },
+  "allocated_GPU_hours": {
+    "e4": {
+      "RL_including_in_process_validation": 182.26698381745334,
+      "SFT": 0.0,
+      "separate_diagnostic_validation": 0.0,
+      "evaluation": 29.91749582107774
+    },
+    "ec0": {
+      "RL_including_in_process_validation": 175.4647975049799,
+      "SFT": 30.330781877851116,
+      "separate_diagnostic_validation": 1.4032449240801441,
+      "evaluation": 28.641218548444513
+    }
+  },
+  "EC_SFT_over_RL_ratio": 0.17285964084613775,
+  "unseen_gain_pp": 7.4908994299474285,
+  "trained_gain_pp": 6.820175438596488,
+  "unseen_ci95_pp": [
+    4.5536428643094675,
+    10.522116335569317
+  ],
+  "recommendation": "Passes first-stage practical gate; paired second training seed is required before confirmation.",
+  "limitations": [
+    "EC also resets the RL optimizer between segments; the contrast estimates the whole recipe.",
+    "Timing includes stage setup and allocated eight-GPU wall time, not measured hardware utilization. RL timing includes in-process diagnostic validation.",
+    "Section8 adds384 EC diagnostic episodes; neither arm gains training episodes or uses validation for checkpoint selection.",
+    "Pass@8 is observed8-trial coverage at the specified initial conditions."
+  ],
+  "diagnostic_validation_episodes_by_arm": {
+    "e4": 448,
+    "ec0": 832
+  },
+  "evaluation_exclusions": {
+    "policy": "union_of_invalid_task_seed_pairs_across_all_compared_models",
+    "invalid_pairs_by_model": {
+      "GROW": 0,
+      "e4": 0,
+      "ec0": 0,
+      "c0g": 0
+    },
+    "union_invalid_pairs": 0,
+    "excluded_task_seed_pairs": [],
+    "note": "An invalid episode requires a failed full-episode retry. Earlier logs without validity fields cannot retrospectively identify infrastructure failures."
+  },
+  "training_group_exclusions": {
+    "e4": 1,
+    "ec0": 1,
+    "intersection": 1,
+    "e4_only": [],
+    "ec0_only": [],
+    "note": "Equal scheduled seeds do not guarantee equal exclusions for different policies; scheduled and retained budgets are both reported."
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:rabbit",
+ "success": true,
+ "steps": 27,
+ "env_start_sec": 62.4,
+ "loop_sec": 3.4,
+ "model_calls": 7,
+ "model_sec": 1.7
+}

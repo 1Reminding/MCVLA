@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-11T18:52:22.619747+00:00",
+  "updates": 250,
+  "new_training_slots": 6400,
+  "new_diagnostic_slots": 512,
+  "development_slots": 2392,
+  "All_slots": 2394,
+  "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+  "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ecL/report.md"
+}

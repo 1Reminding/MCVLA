@@ -1,0 +1,5228 @@
+{
+  "snapshot_PST": "2026-12-06T03:40:40.688712-08:00",
+  "snapshot_UTC": "2026-12-06T11:40:40.688712+00:00",
+  "through_update": 150,
+  "status": {
+    "phase": "sft_ec1_s6",
+    "arm": "ec1",
+    "train_sequence": 1,
+    "completed": [
+      "train_ec1s1",
+      "diagnostics_ec1s1",
+      "merge_ec1s1",
+      "build_ec1_s1",
+      "check_ec1_s1_data",
+      "sft_ec1_s1",
+      "train_ec1s2",
+      "diagnostics_ec1s2",
+      "merge_ec1s2",
+      "build_ec1_s2",
+      "check_ec1_s2_data",
+      "sft_ec1_s2",
+      "train_ec1s3",
+      "diagnostics_ec1s3",
+      "merge_ec1s3",
+      "build_ec1_s3",
+      "check_ec1_s3_data",
+      "sft_ec1_s3",
+      "train_ec1s4",
+      "diagnostics_ec1s4",
+      "merge_ec1s4",
+      "build_ec1_s4",
+      "check_ec1_s4_data",
+      "sft_ec1_s4",
+      "train_ec1s5",
+      "diagnostics_ec1s5",
+      "merge_ec1s5",
+      "build_ec1_s5",
+      "check_ec1_s5_data",
+      "sft_ec1_s5",
+      "train_ec1s6",
+      "diagnostics_ec1s6",
+      "merge_ec1s6",
+      "build_ec1_s6",
+      "check_ec1_s6_data"
+    ],
+    "children": [
+      {
+        "name": "train_ec1s1",
+        "pid": 1411789,
+        "proc_start_ticks": "87225627",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/train_ec1s1.log",
+        "command": [
+          "bash",
+          "scripts/rl/launch_clean.sh",
+          "ec1s1",
+          "base",
+          "25",
+          "2e-6"
+        ]
+      },
+      {
+        "name": "diagnostics_ec1s1",
+        "pid": 1571296,
+        "proc_start_ticks": "88638494",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics_ec1s1.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/rl/ec_training_diagnostics.py",
+          "--experiment",
+          "ec1s1",
+          "--offset",
+          "0",
+          "--expected-steps",
+          "25",
+          "--out-dir",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics"
+        ]
+      },
+      {
+        "name": "merge_ec1s1",
+        "pid": 1571336,
+        "proc_start_ticks": "88650247",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/merge_ec1s1.log",
+        "command": [
+          "bash",
+          "scripts/rl/merge_ckpt.sh",
+          "ec1s1",
+          "25",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8"
+        ]
+      },
+      {
+        "name": "build_ec1_s1",
+        "pid": 1571483,
+        "proc_start_ticks": "88656386",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/build_ec1_s1.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/build_rft_data.py",
+          "--frames",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1_frames",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1_data.jsonl",
+          "--max-per-task",
+          "600",
+          "--seed",
+          "0",
+          "--newest-first",
+          "--train-only",
+          "--plain-only",
+          "--strict",
+          "--through-round",
+          "24",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "check_ec1_s1_data",
+        "pid": 1571492,
+        "proc_start_ticks": "88659490",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/check_ec1_s1_data.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/check_ec_data.py",
+          "--data",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1_data.jsonl",
+          "--model",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s1/hf/step_25",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_s1_data_check.json",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "sft_ec1_s1",
+        "pid": 1571970,
+        "proc_start_ticks": "88662638",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/sft_ec1_s1.log",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ]
+      },
+      {
+        "name": "train_ec1s2",
+        "pid": 1573675,
+        "proc_start_ticks": "88740981",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/train_ec1s2.log",
+        "command": [
+          "bash",
+          "scripts/rl/launch_clean.sh",
+          "ec1s2",
+          "base",
+          "25",
+          "2e-6"
+        ]
+      },
+      {
+        "name": "diagnostics_ec1s2",
+        "pid": 1733413,
+        "proc_start_ticks": "90109372",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics_ec1s2.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/rl/ec_training_diagnostics.py",
+          "--experiment",
+          "ec1s2",
+          "--offset",
+          "25",
+          "--expected-steps",
+          "25",
+          "--out-dir",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics"
+        ]
+      },
+      {
+        "name": "merge_ec1s2",
+        "pid": 1733513,
+        "proc_start_ticks": "90138463",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/merge_ec1s2.log",
+        "command": [
+          "bash",
+          "scripts/rl/merge_ckpt.sh",
+          "ec1s2",
+          "25",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1"
+        ]
+      },
+      {
+        "name": "build_ec1_s2",
+        "pid": 1733681,
+        "proc_start_ticks": "90147705",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/build_ec1_s2.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/build_rft_data.py",
+          "--frames",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1_frames",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2_data.jsonl",
+          "--max-per-task",
+          "600",
+          "--seed",
+          "0",
+          "--newest-first",
+          "--train-only",
+          "--plain-only",
+          "--strict",
+          "--through-round",
+          "49",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "check_ec1_s2_data",
+        "pid": 1733717,
+        "proc_start_ticks": "90157078",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/check_ec1_s2_data.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/check_ec_data.py",
+          "--data",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2_data.jsonl",
+          "--model",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s2/hf/step_25",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_s2_data_check.json",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "sft_ec1_s2",
+        "pid": 1734211,
+        "proc_start_ticks": "90166362",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/sft_ec1_s2.log",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ]
+      },
+      {
+        "name": "train_ec1s3",
+        "pid": 1736199,
+        "proc_start_ticks": "90316946",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/train_ec1s3.log",
+        "command": [
+          "bash",
+          "scripts/rl/launch_clean.sh",
+          "ec1s3",
+          "base",
+          "25",
+          "2e-6"
+        ]
+      },
+      {
+        "name": "diagnostics_ec1s3",
+        "pid": 1893885,
+        "proc_start_ticks": "91654646",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics_ec1s3.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/rl/ec_training_diagnostics.py",
+          "--experiment",
+          "ec1s3",
+          "--offset",
+          "50",
+          "--expected-steps",
+          "25",
+          "--out-dir",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics"
+        ]
+      },
+      {
+        "name": "merge_ec1s3",
+        "pid": 1893952,
+        "proc_start_ticks": "91680684",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/merge_ec1s3.log",
+        "command": [
+          "bash",
+          "scripts/rl/merge_ckpt.sh",
+          "ec1s3",
+          "25",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s2"
+        ]
+      },
+      {
+        "name": "build_ec1_s3",
+        "pid": 1894106,
+        "proc_start_ticks": "91686823",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/build_ec1_s3.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/build_rft_data.py",
+          "--frames",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1_frames",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s3_data.jsonl",
+          "--max-per-task",
+          "600",
+          "--seed",
+          "0",
+          "--newest-first",
+          "--train-only",
+          "--plain-only",
+          "--strict",
+          "--through-round",
+          "74",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "check_ec1_s3_data",
+        "pid": 1894132,
+        "proc_start_ticks": "91696133",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/check_ec1_s3_data.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/check_ec_data.py",
+          "--data",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s3_data.jsonl",
+          "--model",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s3/hf/step_25",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_s3_data_check.json",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "sft_ec1_s3",
+        "pid": 1894612,
+        "proc_start_ticks": "91702289",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/sft_ec1_s3.log",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s3_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s3",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ]
+      },
+      {
+        "name": "train_ec1s4",
+        "pid": 1897142,
+        "proc_start_ticks": "91921913",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/train_ec1s4.log",
+        "command": [
+          "bash",
+          "scripts/rl/launch_clean.sh",
+          "ec1s4",
+          "base",
+          "25",
+          "2e-6"
+        ]
+      },
+      {
+        "name": "diagnostics_ec1s4",
+        "pid": 2056103,
+        "proc_start_ticks": "93262192",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics_ec1s4.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/rl/ec_training_diagnostics.py",
+          "--experiment",
+          "ec1s4",
+          "--offset",
+          "75",
+          "--expected-steps",
+          "25",
+          "--out-dir",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics"
+        ]
+      },
+      {
+        "name": "merge_ec1s4",
+        "pid": 2056699,
+        "proc_start_ticks": "93289817",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/merge_ec1s4.log",
+        "command": [
+          "bash",
+          "scripts/rl/merge_ckpt.sh",
+          "ec1s4",
+          "25",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s3"
+        ]
+      },
+      {
+        "name": "build_ec1_s4",
+        "pid": 2056855,
+        "proc_start_ticks": "93295948",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/build_ec1_s4.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/build_rft_data.py",
+          "--frames",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1_frames",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s4_data.jsonl",
+          "--max-per-task",
+          "600",
+          "--seed",
+          "0",
+          "--newest-first",
+          "--train-only",
+          "--plain-only",
+          "--strict",
+          "--through-round",
+          "99",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "check_ec1_s4_data",
+        "pid": 2056886,
+        "proc_start_ticks": "93308297",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/check_ec1_s4_data.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/check_ec_data.py",
+          "--data",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s4_data.jsonl",
+          "--model",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s4/hf/step_25",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_s4_data_check.json",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "sft_ec1_s4",
+        "pid": 2057376,
+        "proc_start_ticks": "93317437",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/sft_ec1_s4.log",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s4_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s4",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ]
+      },
+      {
+        "name": "train_ec1s5",
+        "pid": 2061502,
+        "proc_start_ticks": "93597019",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/train_ec1s5.log",
+        "command": [
+          "bash",
+          "scripts/rl/launch_clean.sh",
+          "ec1s5",
+          "base",
+          "25",
+          "2e-6"
+        ]
+      },
+      {
+        "name": "diagnostics_ec1s5",
+        "pid": 2227332,
+        "proc_start_ticks": "94886169",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics_ec1s5.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/rl/ec_training_diagnostics.py",
+          "--experiment",
+          "ec1s5",
+          "--offset",
+          "100",
+          "--expected-steps",
+          "25",
+          "--out-dir",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics"
+        ]
+      },
+      {
+        "name": "merge_ec1s5",
+        "pid": 2227620,
+        "proc_start_ticks": "94917114",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/merge_ec1s5.log",
+        "command": [
+          "bash",
+          "scripts/rl/merge_ckpt.sh",
+          "ec1s5",
+          "25",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s4"
+        ]
+      },
+      {
+        "name": "build_ec1_s5",
+        "pid": 2227984,
+        "proc_start_ticks": "94923580",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/build_ec1_s5.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/build_rft_data.py",
+          "--frames",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1_frames",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s5_data.jsonl",
+          "--max-per-task",
+          "600",
+          "--seed",
+          "0",
+          "--newest-first",
+          "--train-only",
+          "--plain-only",
+          "--strict",
+          "--through-round",
+          "124",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "check_ec1_s5_data",
+        "pid": 2228035,
+        "proc_start_ticks": "94942024",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/check_ec1_s5_data.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/check_ec_data.py",
+          "--data",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s5_data.jsonl",
+          "--model",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s5/hf/step_25",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_s5_data_check.json",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "sft_ec1_s5",
+        "pid": 2228519,
+        "proc_start_ticks": "94951272",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/sft_ec1_s5.log",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s5_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s5",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ]
+      },
+      {
+        "name": "train_ec1s6",
+        "pid": 2233026,
+        "proc_start_ticks": "95267098",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/train_ec1s6.log",
+        "command": [
+          "bash",
+          "scripts/rl/launch_clean.sh",
+          "ec1s6",
+          "base",
+          "25",
+          "2e-6"
+        ]
+      },
+      {
+        "name": "diagnostics_ec1s6",
+        "pid": 2386745,
+        "proc_start_ticks": "96541141",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics_ec1s6.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/rl/ec_training_diagnostics.py",
+          "--experiment",
+          "ec1s6",
+          "--offset",
+          "125",
+          "--expected-steps",
+          "25",
+          "--out-dir",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/diagnostics"
+        ]
+      },
+      {
+        "name": "merge_ec1s6",
+        "pid": 2386847,
+        "proc_start_ticks": "96579497",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/merge_ec1s6.log",
+        "command": [
+          "bash",
+          "scripts/rl/merge_ckpt.sh",
+          "ec1s6",
+          "25",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s5"
+        ]
+      },
+      {
+        "name": "build_ec1_s6",
+        "pid": 2387007,
+        "proc_start_ticks": "96585618",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/build_ec1_s6.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/build_rft_data.py",
+          "--frames",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1_frames",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6_data.jsonl",
+          "--max-per-task",
+          "600",
+          "--seed",
+          "0",
+          "--newest-first",
+          "--train-only",
+          "--plain-only",
+          "--strict",
+          "--through-round",
+          "149",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "check_ec1_s6_data",
+        "pid": 2387051,
+        "proc_start_ticks": "96601017",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/check_ec1_s6_data.log",
+        "command": [
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+          "scripts/sft/check_ec_data.py",
+          "--data",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6_data.jsonl",
+          "--model",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s6/hf/step_25",
+          "--out",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_s6_data_check.json",
+          "--excluded-groups",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl"
+        ]
+      },
+      {
+        "name": "sft_ec1_s6",
+        "pid": 2387540,
+        "proc_start_ticks": "96610154",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/sft_ec1_s6.log",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ]
+      }
+    ],
+    "completed_global_updates": 150,
+    "current_stage": 6,
+    "segment_base_round": 125,
+    "observed_utc": "2026-12-06T11:40:22.188820+00:00",
+    "disk_free_GiB": 104155.7,
+    "training_log": null,
+    "completed_local_updates": null,
+    "latest_training_metrics": null
+  },
+  "totals": {
+    "ec0": {
+      "episodes": 9592,
+      "wins": 6679,
+      "rate": 0.6963094245204337,
+      "tasks": 506,
+      "successful_tasks": 461,
+      "raw_episodes": 9600,
+      "excluded_episodes": 8
+    },
+    "ec1": {
+      "episodes": 9592,
+      "wins": 6667,
+      "rate": 0.6950583819849875,
+      "tasks": 506,
+      "successful_tasks": 461,
+      "raw_episodes": 9600,
+      "excluded_episodes": 8
+    },
+    "e4": {
+      "episodes": 9592,
+      "wins": 6237,
+      "rate": 0.6502293577981652,
+      "tasks": 506,
+      "successful_tasks": 461,
+      "raw_episodes": 9600,
+      "excluded_episodes": 8
+    }
+  },
+  "stages": [
+    {
+      "arm": "ec0",
+      "stage": 1,
+      "episodes": 1592,
+      "wins": 925,
+      "rate": 0.5810301507537688,
+      "tasks": 180,
+      "successful_tasks": 164,
+      "entropy": 0.57656,
+      "grad_min": 2.344,
+      "grad_max": 6.765,
+      "mean_step_seconds": 520.12032
+    },
+    {
+      "arm": "ec0",
+      "stage": 2,
+      "episodes": 1600,
+      "wins": 1091,
+      "rate": 0.681875,
+      "tasks": 191,
+      "successful_tasks": 177,
+      "entropy": 0.56068,
+      "grad_min": 2.245,
+      "grad_max": 6.081,
+      "mean_step_seconds": 494.30216
+    },
+    {
+      "arm": "ec0",
+      "stage": 3,
+      "episodes": 1600,
+      "wins": 1116,
+      "rate": 0.6975,
+      "tasks": 185,
+      "successful_tasks": 176,
+      "entropy": 0.5326,
+      "grad_min": 2.146,
+      "grad_max": 5.762,
+      "mean_step_seconds": 494.72568
+    },
+    {
+      "arm": "ec0",
+      "stage": 4,
+      "episodes": 1600,
+      "wins": 1111,
+      "rate": 0.694375,
+      "tasks": 187,
+      "successful_tasks": 169,
+      "entropy": 0.51544,
+      "grad_min": 2.269,
+      "grad_max": 9.067,
+      "mean_step_seconds": 494.7104
+    },
+    {
+      "arm": "ec0",
+      "stage": 5,
+      "episodes": 1600,
+      "wins": 1191,
+      "rate": 0.744375,
+      "tasks": 183,
+      "successful_tasks": 170,
+      "entropy": 0.50732,
+      "grad_min": 2.782,
+      "grad_max": 9.45,
+      "mean_step_seconds": 479.806
+    },
+    {
+      "arm": "ec0",
+      "stage": 6,
+      "episodes": 1600,
+      "wins": 1245,
+      "rate": 0.778125,
+      "tasks": 190,
+      "successful_tasks": 176,
+      "entropy": 0.46996,
+      "grad_min": 2.441,
+      "grad_max": 7.255,
+      "mean_step_seconds": 461.89044
+    },
+    {
+      "arm": "ec1",
+      "stage": 1,
+      "episodes": 1592,
+      "wins": 961,
+      "rate": 0.6036432160804021,
+      "tasks": 187,
+      "successful_tasks": 171,
+      "entropy": 0.57264,
+      "grad_min": 2.438,
+      "grad_max": 5.483,
+      "mean_step_seconds": 527.48476
+    },
+    {
+      "arm": "ec1",
+      "stage": 2,
+      "episodes": 1600,
+      "wins": 1068,
+      "rate": 0.6675,
+      "tasks": 183,
+      "successful_tasks": 168,
+      "entropy": 0.5582,
+      "grad_min": 1.757,
+      "grad_max": 7.213,
+      "mean_step_seconds": 510.45956
+    },
+    {
+      "arm": "ec1",
+      "stage": 3,
+      "episodes": 1600,
+      "wins": 1135,
+      "rate": 0.709375,
+      "tasks": 184,
+      "successful_tasks": 177,
+      "entropy": 0.5376,
+      "grad_min": 2.08,
+      "grad_max": 10.478,
+      "mean_step_seconds": 497.3224
+    },
+    {
+      "arm": "ec1",
+      "stage": 4,
+      "episodes": 1600,
+      "wins": 1132,
+      "rate": 0.7075,
+      "tasks": 185,
+      "successful_tasks": 164,
+      "entropy": 0.509,
+      "grad_min": 1.98,
+      "grad_max": 9.807,
+      "mean_step_seconds": 500.90388
+    },
+    {
+      "arm": "ec1",
+      "stage": 5,
+      "episodes": 1600,
+      "wins": 1173,
+      "rate": 0.733125,
+      "tasks": 178,
+      "successful_tasks": 166,
+      "entropy": 0.4994,
+      "grad_min": 2.591,
+      "grad_max": 7.498,
+      "mean_step_seconds": 480.73864
+    },
+    {
+      "arm": "ec1",
+      "stage": 6,
+      "episodes": 1600,
+      "wins": 1198,
+      "rate": 0.74875,
+      "tasks": 184,
+      "successful_tasks": 167,
+      "entropy": 0.47604,
+      "grad_min": 3.334,
+      "grad_max": 9.957,
+      "mean_step_seconds": 475.70784
+    },
+    {
+      "arm": "e4",
+      "stage": 1,
+      "episodes": 1592,
+      "wins": 935,
+      "rate": 0.5873115577889447,
+      "tasks": 180,
+      "successful_tasks": 163,
+      "entropy": 0.5788,
+      "grad_min": 2.57,
+      "grad_max": 7.555,
+      "mean_step_seconds": 528.89924
+    },
+    {
+      "arm": "e4",
+      "stage": 2,
+      "episodes": 1600,
+      "wins": 1040,
+      "rate": 0.65,
+      "tasks": 191,
+      "successful_tasks": 175,
+      "entropy": 0.55308,
+      "grad_min": 2.406,
+      "grad_max": 5.921,
+      "mean_step_seconds": 519.1351999999999
+    },
+    {
+      "arm": "e4",
+      "stage": 3,
+      "episodes": 1600,
+      "wins": 1019,
+      "rate": 0.636875,
+      "tasks": 185,
+      "successful_tasks": 174,
+      "entropy": 0.53224,
+      "grad_min": 2.42,
+      "grad_max": 13.316,
+      "mean_step_seconds": 531.34196
+    },
+    {
+      "arm": "e4",
+      "stage": 4,
+      "episodes": 1600,
+      "wins": 1072,
+      "rate": 0.67,
+      "tasks": 187,
+      "successful_tasks": 171,
+      "entropy": 0.5038400000000001,
+      "grad_min": 2.201,
+      "grad_max": 6.73,
+      "mean_step_seconds": 528.57184
+    },
+    {
+      "arm": "e4",
+      "stage": 5,
+      "episodes": 1600,
+      "wins": 1062,
+      "rate": 0.66375,
+      "tasks": 183,
+      "successful_tasks": 172,
+      "entropy": 0.50072,
+      "grad_min": 2.089,
+      "grad_max": 5.218,
+      "mean_step_seconds": 527.89804
+    },
+    {
+      "arm": "e4",
+      "stage": 6,
+      "episodes": 1600,
+      "wins": 1109,
+      "rate": 0.693125,
+      "tasks": 190,
+      "successful_tasks": 174,
+      "entropy": 0.47564,
+      "grad_min": 2.281,
+      "grad_max": 4.922,
+      "mean_step_seconds": 513.85436
+    }
+  ],
+  "training_families": [
+    {
+      "arm": "ec0",
+      "stage": 1,
+      "family": "craft3x3",
+      "episodes": 632,
+      "wins": 361,
+      "rate": 0.5712025316455697,
+      "tasks": 75,
+      "successful_tasks": 69
+    },
+    {
+      "arm": "ec0",
+      "stage": 1,
+      "family": "craft2x2",
+      "episodes": 384,
+      "wins": 235,
+      "rate": 0.6119791666666666,
+      "tasks": 44,
+      "successful_tasks": 40
+    },
+    {
+      "arm": "ec0",
+      "stage": 1,
+      "family": "mine",
+      "episodes": 352,
+      "wins": 211,
+      "rate": 0.5994318181818182,
+      "tasks": 38,
+      "successful_tasks": 36
+    },
+    {
+      "arm": "ec0",
+      "stage": 1,
+      "family": "kill",
+      "episodes": 168,
+      "wins": 91,
+      "rate": 0.5416666666666666,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "ec0",
+      "stage": 1,
+      "family": "smelt",
+      "episodes": 56,
+      "wins": 27,
+      "rate": 0.48214285714285715,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "stage": 2,
+      "family": "craft3x3",
+      "episodes": 808,
+      "wins": 555,
+      "rate": 0.6868811881188119,
+      "tasks": 96,
+      "successful_tasks": 90
+    },
+    {
+      "arm": "ec0",
+      "stage": 2,
+      "family": "craft2x2",
+      "episodes": 360,
+      "wins": 265,
+      "rate": 0.7361111111111112,
+      "tasks": 42,
+      "successful_tasks": 40
+    },
+    {
+      "arm": "ec0",
+      "stage": 2,
+      "family": "mine",
+      "episodes": 336,
+      "wins": 216,
+      "rate": 0.6428571428571429,
+      "tasks": 41,
+      "successful_tasks": 35
+    },
+    {
+      "arm": "ec0",
+      "stage": 2,
+      "family": "kill",
+      "episodes": 48,
+      "wins": 25,
+      "rate": 0.5208333333333334,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec0",
+      "stage": 2,
+      "family": "smelt",
+      "episodes": 48,
+      "wins": 30,
+      "rate": 0.625,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec0",
+      "stage": 3,
+      "family": "craft3x3",
+      "episodes": 792,
+      "wins": 582,
+      "rate": 0.7348484848484849,
+      "tasks": 91,
+      "successful_tasks": 90
+    },
+    {
+      "arm": "ec0",
+      "stage": 3,
+      "family": "craft2x2",
+      "episodes": 368,
+      "wins": 269,
+      "rate": 0.7309782608695652,
+      "tasks": 44,
+      "successful_tasks": 42
+    },
+    {
+      "arm": "ec0",
+      "stage": 3,
+      "family": "mine",
+      "episodes": 280,
+      "wins": 173,
+      "rate": 0.6178571428571429,
+      "tasks": 32,
+      "successful_tasks": 28
+    },
+    {
+      "arm": "ec0",
+      "stage": 3,
+      "family": "kill",
+      "episodes": 80,
+      "wins": 46,
+      "rate": 0.575,
+      "tasks": 10,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "ec0",
+      "stage": 3,
+      "family": "smelt",
+      "episodes": 80,
+      "wins": 46,
+      "rate": 0.575,
+      "tasks": 8,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "ec0",
+      "stage": 4,
+      "family": "craft3x3",
+      "episodes": 792,
+      "wins": 582,
+      "rate": 0.7348484848484849,
+      "tasks": 93,
+      "successful_tasks": 88
+    },
+    {
+      "arm": "ec0",
+      "stage": 4,
+      "family": "craft2x2",
+      "episodes": 312,
+      "wins": 241,
+      "rate": 0.7724358974358975,
+      "tasks": 34,
+      "successful_tasks": 33
+    },
+    {
+      "arm": "ec0",
+      "stage": 4,
+      "family": "mine",
+      "episodes": 360,
+      "wins": 194,
+      "rate": 0.5388888888888889,
+      "tasks": 43,
+      "successful_tasks": 33
+    },
+    {
+      "arm": "ec0",
+      "stage": 4,
+      "family": "kill",
+      "episodes": 104,
+      "wins": 71,
+      "rate": 0.6826923076923077,
+      "tasks": 13,
+      "successful_tasks": 11
+    },
+    {
+      "arm": "ec0",
+      "stage": 4,
+      "family": "smelt",
+      "episodes": 32,
+      "wins": 23,
+      "rate": 0.71875,
+      "tasks": 4,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec0",
+      "stage": 5,
+      "family": "craft3x3",
+      "episodes": 640,
+      "wins": 491,
+      "rate": 0.7671875,
+      "tasks": 75,
+      "successful_tasks": 68
+    },
+    {
+      "arm": "ec0",
+      "stage": 5,
+      "family": "craft2x2",
+      "episodes": 408,
+      "wins": 321,
+      "rate": 0.7867647058823529,
+      "tasks": 48,
+      "successful_tasks": 45
+    },
+    {
+      "arm": "ec0",
+      "stage": 5,
+      "family": "mine",
+      "episodes": 352,
+      "wins": 239,
+      "rate": 0.6789772727272727,
+      "tasks": 38,
+      "successful_tasks": 36
+    },
+    {
+      "arm": "ec0",
+      "stage": 5,
+      "family": "kill",
+      "episodes": 136,
+      "wins": 98,
+      "rate": 0.7205882352941176,
+      "tasks": 14,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec0",
+      "stage": 5,
+      "family": "smelt",
+      "episodes": 64,
+      "wins": 42,
+      "rate": 0.65625,
+      "tasks": 8,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "ec0",
+      "stage": 6,
+      "family": "craft3x3",
+      "episodes": 824,
+      "wins": 656,
+      "rate": 0.7961165048543689,
+      "tasks": 97,
+      "successful_tasks": 92
+    },
+    {
+      "arm": "ec0",
+      "stage": 6,
+      "family": "craft2x2",
+      "episodes": 344,
+      "wins": 284,
+      "rate": 0.8255813953488372,
+      "tasks": 40,
+      "successful_tasks": 38
+    },
+    {
+      "arm": "ec0",
+      "stage": 6,
+      "family": "mine",
+      "episodes": 320,
+      "wins": 225,
+      "rate": 0.703125,
+      "tasks": 39,
+      "successful_tasks": 32
+    },
+    {
+      "arm": "ec0",
+      "stage": 6,
+      "family": "kill",
+      "episodes": 48,
+      "wins": 33,
+      "rate": 0.6875,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec0",
+      "stage": 6,
+      "family": "smelt",
+      "episodes": 64,
+      "wins": 47,
+      "rate": 0.734375,
+      "tasks": 8,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "ec1",
+      "stage": 1,
+      "family": "craft3x3",
+      "episodes": 800,
+      "wins": 494,
+      "rate": 0.6175,
+      "tasks": 95,
+      "successful_tasks": 88
+    },
+    {
+      "arm": "ec1",
+      "stage": 1,
+      "family": "craft2x2",
+      "episodes": 336,
+      "wins": 245,
+      "rate": 0.7291666666666666,
+      "tasks": 40,
+      "successful_tasks": 39
+    },
+    {
+      "arm": "ec1",
+      "stage": 1,
+      "family": "mine",
+      "episodes": 336,
+      "wins": 158,
+      "rate": 0.47023809523809523,
+      "tasks": 39,
+      "successful_tasks": 32
+    },
+    {
+      "arm": "ec1",
+      "stage": 1,
+      "family": "kill",
+      "episodes": 72,
+      "wins": 41,
+      "rate": 0.5694444444444444,
+      "tasks": 8,
+      "successful_tasks": 7
+    },
+    {
+      "arm": "ec1",
+      "stage": 1,
+      "family": "smelt",
+      "episodes": 48,
+      "wins": 23,
+      "rate": 0.4791666666666667,
+      "tasks": 5,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "stage": 2,
+      "family": "craft3x3",
+      "episodes": 816,
+      "wins": 575,
+      "rate": 0.7046568627450981,
+      "tasks": 92,
+      "successful_tasks": 87
+    },
+    {
+      "arm": "ec1",
+      "stage": 2,
+      "family": "craft2x2",
+      "episodes": 296,
+      "wins": 194,
+      "rate": 0.6554054054054054,
+      "tasks": 35,
+      "successful_tasks": 33
+    },
+    {
+      "arm": "ec1",
+      "stage": 2,
+      "family": "mine",
+      "episodes": 320,
+      "wins": 219,
+      "rate": 0.684375,
+      "tasks": 38,
+      "successful_tasks": 33
+    },
+    {
+      "arm": "ec1",
+      "stage": 2,
+      "family": "kill",
+      "episodes": 112,
+      "wins": 56,
+      "rate": 0.5,
+      "tasks": 12,
+      "successful_tasks": 10
+    },
+    {
+      "arm": "ec1",
+      "stage": 2,
+      "family": "smelt",
+      "episodes": 56,
+      "wins": 24,
+      "rate": 0.42857142857142855,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "stage": 3,
+      "family": "craft3x3",
+      "episodes": 760,
+      "wins": 564,
+      "rate": 0.7421052631578947,
+      "tasks": 90,
+      "successful_tasks": 87
+    },
+    {
+      "arm": "ec1",
+      "stage": 3,
+      "family": "craft2x2",
+      "episodes": 368,
+      "wins": 256,
+      "rate": 0.6956521739130435,
+      "tasks": 41,
+      "successful_tasks": 40
+    },
+    {
+      "arm": "ec1",
+      "stage": 3,
+      "family": "mine",
+      "episodes": 360,
+      "wins": 250,
+      "rate": 0.6944444444444444,
+      "tasks": 39,
+      "successful_tasks": 38
+    },
+    {
+      "arm": "ec1",
+      "stage": 3,
+      "family": "kill",
+      "episodes": 80,
+      "wins": 42,
+      "rate": 0.525,
+      "tasks": 10,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "ec1",
+      "stage": 3,
+      "family": "smelt",
+      "episodes": 32,
+      "wins": 23,
+      "rate": 0.71875,
+      "tasks": 4,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec1",
+      "stage": 4,
+      "family": "craft3x3",
+      "episodes": 672,
+      "wins": 502,
+      "rate": 0.7470238095238095,
+      "tasks": 79,
+      "successful_tasks": 74
+    },
+    {
+      "arm": "ec1",
+      "stage": 4,
+      "family": "craft2x2",
+      "episodes": 432,
+      "wins": 339,
+      "rate": 0.7847222222222222,
+      "tasks": 48,
+      "successful_tasks": 45
+    },
+    {
+      "arm": "ec1",
+      "stage": 4,
+      "family": "mine",
+      "episodes": 304,
+      "wins": 168,
+      "rate": 0.5526315789473685,
+      "tasks": 37,
+      "successful_tasks": 27
+    },
+    {
+      "arm": "ec1",
+      "stage": 4,
+      "family": "kill",
+      "episodes": 112,
+      "wins": 70,
+      "rate": 0.625,
+      "tasks": 12,
+      "successful_tasks": 10
+    },
+    {
+      "arm": "ec1",
+      "stage": 4,
+      "family": "smelt",
+      "episodes": 80,
+      "wins": 53,
+      "rate": 0.6625,
+      "tasks": 9,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "ec1",
+      "stage": 5,
+      "family": "craft3x3",
+      "episodes": 808,
+      "wins": 607,
+      "rate": 0.7512376237623762,
+      "tasks": 90,
+      "successful_tasks": 85
+    },
+    {
+      "arm": "ec1",
+      "stage": 5,
+      "family": "craft2x2",
+      "episodes": 336,
+      "wins": 277,
+      "rate": 0.8244047619047619,
+      "tasks": 38,
+      "successful_tasks": 37
+    },
+    {
+      "arm": "ec1",
+      "stage": 5,
+      "family": "mine",
+      "episodes": 328,
+      "wins": 200,
+      "rate": 0.6097560975609756,
+      "tasks": 36,
+      "successful_tasks": 30
+    },
+    {
+      "arm": "ec1",
+      "stage": 5,
+      "family": "kill",
+      "episodes": 80,
+      "wins": 59,
+      "rate": 0.7375,
+      "tasks": 9,
+      "successful_tasks": 9
+    },
+    {
+      "arm": "ec1",
+      "stage": 5,
+      "family": "smelt",
+      "episodes": 48,
+      "wins": 30,
+      "rate": 0.625,
+      "tasks": 5,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "stage": 6,
+      "family": "craft3x3",
+      "episodes": 816,
+      "wins": 625,
+      "rate": 0.7659313725490197,
+      "tasks": 95,
+      "successful_tasks": 89
+    },
+    {
+      "arm": "ec1",
+      "stage": 6,
+      "family": "craft2x2",
+      "episodes": 296,
+      "wins": 224,
+      "rate": 0.7567567567567568,
+      "tasks": 35,
+      "successful_tasks": 32
+    },
+    {
+      "arm": "ec1",
+      "stage": 6,
+      "family": "mine",
+      "episodes": 368,
+      "wins": 277,
+      "rate": 0.7527173913043478,
+      "tasks": 41,
+      "successful_tasks": 35
+    },
+    {
+      "arm": "ec1",
+      "stage": 6,
+      "family": "kill",
+      "episodes": 80,
+      "wins": 45,
+      "rate": 0.5625,
+      "tasks": 8,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec1",
+      "stage": 6,
+      "family": "smelt",
+      "episodes": 40,
+      "wins": 27,
+      "rate": 0.675,
+      "tasks": 5,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "stage": 1,
+      "family": "craft3x3",
+      "episodes": 632,
+      "wins": 374,
+      "rate": 0.5917721518987342,
+      "tasks": 75,
+      "successful_tasks": 69
+    },
+    {
+      "arm": "e4",
+      "stage": 1,
+      "family": "craft2x2",
+      "episodes": 384,
+      "wins": 219,
+      "rate": 0.5703125,
+      "tasks": 44,
+      "successful_tasks": 39
+    },
+    {
+      "arm": "e4",
+      "stage": 1,
+      "family": "mine",
+      "episodes": 352,
+      "wins": 218,
+      "rate": 0.6193181818181818,
+      "tasks": 38,
+      "successful_tasks": 36
+    },
+    {
+      "arm": "e4",
+      "stage": 1,
+      "family": "kill",
+      "episodes": 168,
+      "wins": 92,
+      "rate": 0.5476190476190477,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "e4",
+      "stage": 1,
+      "family": "smelt",
+      "episodes": 56,
+      "wins": 32,
+      "rate": 0.5714285714285714,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "stage": 2,
+      "family": "craft3x3",
+      "episodes": 808,
+      "wins": 535,
+      "rate": 0.6621287128712872,
+      "tasks": 96,
+      "successful_tasks": 90
+    },
+    {
+      "arm": "e4",
+      "stage": 2,
+      "family": "craft2x2",
+      "episodes": 360,
+      "wins": 255,
+      "rate": 0.7083333333333334,
+      "tasks": 42,
+      "successful_tasks": 39
+    },
+    {
+      "arm": "e4",
+      "stage": 2,
+      "family": "mine",
+      "episodes": 336,
+      "wins": 206,
+      "rate": 0.6130952380952381,
+      "tasks": 41,
+      "successful_tasks": 35
+    },
+    {
+      "arm": "e4",
+      "stage": 2,
+      "family": "kill",
+      "episodes": 48,
+      "wins": 19,
+      "rate": 0.3958333333333333,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "stage": 2,
+      "family": "smelt",
+      "episodes": 48,
+      "wins": 25,
+      "rate": 0.5208333333333334,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "e4",
+      "stage": 3,
+      "family": "craft3x3",
+      "episodes": 792,
+      "wins": 528,
+      "rate": 0.6666666666666666,
+      "tasks": 91,
+      "successful_tasks": 90
+    },
+    {
+      "arm": "e4",
+      "stage": 3,
+      "family": "craft2x2",
+      "episodes": 368,
+      "wins": 254,
+      "rate": 0.6902173913043478,
+      "tasks": 44,
+      "successful_tasks": 42
+    },
+    {
+      "arm": "e4",
+      "stage": 3,
+      "family": "mine",
+      "episodes": 280,
+      "wins": 166,
+      "rate": 0.5928571428571429,
+      "tasks": 32,
+      "successful_tasks": 27
+    },
+    {
+      "arm": "e4",
+      "stage": 3,
+      "family": "kill",
+      "episodes": 80,
+      "wins": 40,
+      "rate": 0.5,
+      "tasks": 10,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "e4",
+      "stage": 3,
+      "family": "smelt",
+      "episodes": 80,
+      "wins": 31,
+      "rate": 0.3875,
+      "tasks": 8,
+      "successful_tasks": 7
+    },
+    {
+      "arm": "e4",
+      "stage": 4,
+      "family": "craft3x3",
+      "episodes": 792,
+      "wins": 570,
+      "rate": 0.7196969696969697,
+      "tasks": 93,
+      "successful_tasks": 89
+    },
+    {
+      "arm": "e4",
+      "stage": 4,
+      "family": "craft2x2",
+      "episodes": 312,
+      "wins": 226,
+      "rate": 0.7243589743589743,
+      "tasks": 34,
+      "successful_tasks": 33
+    },
+    {
+      "arm": "e4",
+      "stage": 4,
+      "family": "mine",
+      "episodes": 360,
+      "wins": 197,
+      "rate": 0.5472222222222223,
+      "tasks": 43,
+      "successful_tasks": 34
+    },
+    {
+      "arm": "e4",
+      "stage": 4,
+      "family": "kill",
+      "episodes": 104,
+      "wins": 65,
+      "rate": 0.625,
+      "tasks": 13,
+      "successful_tasks": 12
+    },
+    {
+      "arm": "e4",
+      "stage": 4,
+      "family": "smelt",
+      "episodes": 32,
+      "wins": 14,
+      "rate": 0.4375,
+      "tasks": 4,
+      "successful_tasks": 3
+    },
+    {
+      "arm": "e4",
+      "stage": 5,
+      "family": "craft3x3",
+      "episodes": 640,
+      "wins": 457,
+      "rate": 0.7140625,
+      "tasks": 75,
+      "successful_tasks": 68
+    },
+    {
+      "arm": "e4",
+      "stage": 5,
+      "family": "craft2x2",
+      "episodes": 408,
+      "wins": 266,
+      "rate": 0.6519607843137255,
+      "tasks": 48,
+      "successful_tasks": 46
+    },
+    {
+      "arm": "e4",
+      "stage": 5,
+      "family": "mine",
+      "episodes": 352,
+      "wins": 227,
+      "rate": 0.6448863636363636,
+      "tasks": 38,
+      "successful_tasks": 37
+    },
+    {
+      "arm": "e4",
+      "stage": 5,
+      "family": "kill",
+      "episodes": 136,
+      "wins": 94,
+      "rate": 0.6911764705882353,
+      "tasks": 14,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "e4",
+      "stage": 5,
+      "family": "smelt",
+      "episodes": 64,
+      "wins": 18,
+      "rate": 0.28125,
+      "tasks": 8,
+      "successful_tasks": 8
+    },
+    {
+      "arm": "e4",
+      "stage": 6,
+      "family": "craft3x3",
+      "episodes": 824,
+      "wins": 614,
+      "rate": 0.7451456310679612,
+      "tasks": 97,
+      "successful_tasks": 92
+    },
+    {
+      "arm": "e4",
+      "stage": 6,
+      "family": "craft2x2",
+      "episodes": 344,
+      "wins": 242,
+      "rate": 0.7034883720930233,
+      "tasks": 40,
+      "successful_tasks": 39
+    },
+    {
+      "arm": "e4",
+      "stage": 6,
+      "family": "mine",
+      "episodes": 320,
+      "wins": 206,
+      "rate": 0.64375,
+      "tasks": 39,
+      "successful_tasks": 32
+    },
+    {
+      "arm": "e4",
+      "stage": 6,
+      "family": "kill",
+      "episodes": 48,
+      "wins": 30,
+      "rate": 0.625,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "stage": 6,
+      "family": "smelt",
+      "episodes": 64,
+      "wins": 17,
+      "rate": 0.265625,
+      "tasks": 8,
+      "successful_tasks": 6
+    }
+  ],
+  "diagnostics": [
+    {
+      "arm": "ec0",
+      "point": "initial",
+      "update": 0,
+      "episodes": 64,
+      "wins": 29,
+      "rate": 0.453125,
+      "tasks": 32,
+      "successful_tasks": 23
+    },
+    {
+      "arm": "ec0",
+      "point": "pre1",
+      "update": 25,
+      "episodes": 64,
+      "wins": 36,
+      "rate": 0.5625,
+      "tasks": 32,
+      "successful_tasks": 23
+    },
+    {
+      "arm": "ec0",
+      "point": "post1",
+      "update": 25,
+      "episodes": 64,
+      "wins": 40,
+      "rate": 0.625,
+      "tasks": 32,
+      "successful_tasks": 26
+    },
+    {
+      "arm": "ec0",
+      "point": "pre2",
+      "update": 50,
+      "episodes": 64,
+      "wins": 37,
+      "rate": 0.578125,
+      "tasks": 32,
+      "successful_tasks": 24
+    },
+    {
+      "arm": "ec0",
+      "point": "post2",
+      "update": 50,
+      "episodes": 64,
+      "wins": 39,
+      "rate": 0.609375,
+      "tasks": 32,
+      "successful_tasks": 25
+    },
+    {
+      "arm": "ec0",
+      "point": "pre3",
+      "update": 75,
+      "episodes": 64,
+      "wins": 39,
+      "rate": 0.609375,
+      "tasks": 32,
+      "successful_tasks": 24
+    },
+    {
+      "arm": "ec0",
+      "point": "post3",
+      "update": 75,
+      "episodes": 64,
+      "wins": 45,
+      "rate": 0.703125,
+      "tasks": 32,
+      "successful_tasks": 26
+    },
+    {
+      "arm": "ec0",
+      "point": "pre4",
+      "update": 100,
+      "episodes": 64,
+      "wins": 46,
+      "rate": 0.71875,
+      "tasks": 32,
+      "successful_tasks": 26
+    },
+    {
+      "arm": "ec0",
+      "point": "post4",
+      "update": 100,
+      "episodes": 64,
+      "wins": 45,
+      "rate": 0.703125,
+      "tasks": 32,
+      "successful_tasks": 27
+    },
+    {
+      "arm": "ec0",
+      "point": "pre5",
+      "update": 125,
+      "episodes": 64,
+      "wins": 43,
+      "rate": 0.671875,
+      "tasks": 32,
+      "successful_tasks": 27
+    },
+    {
+      "arm": "ec0",
+      "point": "post5",
+      "update": 125,
+      "episodes": 64,
+      "wins": 45,
+      "rate": 0.703125,
+      "tasks": 32,
+      "successful_tasks": 28
+    },
+    {
+      "arm": "ec0",
+      "point": "pre6",
+      "update": 150,
+      "episodes": 64,
+      "wins": 45,
+      "rate": 0.703125,
+      "tasks": 32,
+      "successful_tasks": 25
+    },
+    {
+      "arm": "ec0",
+      "point": "post6",
+      "update": 150,
+      "episodes": 64,
+      "wins": 47,
+      "rate": 0.734375,
+      "tasks": 32,
+      "successful_tasks": 27
+    },
+    {
+      "arm": "ec1",
+      "point": "initial",
+      "update": 0,
+      "episodes": 64,
+      "wins": 33,
+      "rate": 0.515625,
+      "tasks": 32,
+      "successful_tasks": 23
+    },
+    {
+      "arm": "ec1",
+      "point": "pre1",
+      "update": 25,
+      "episodes": 64,
+      "wins": 38,
+      "rate": 0.59375,
+      "tasks": 32,
+      "successful_tasks": 24
+    },
+    {
+      "arm": "ec1",
+      "point": "post1",
+      "update": 25,
+      "episodes": 64,
+      "wins": 39,
+      "rate": 0.609375,
+      "tasks": 32,
+      "successful_tasks": 23
+    },
+    {
+      "arm": "ec1",
+      "point": "pre2",
+      "update": 50,
+      "episodes": 64,
+      "wins": 45,
+      "rate": 0.703125,
+      "tasks": 32,
+      "successful_tasks": 26
+    },
+    {
+      "arm": "ec1",
+      "point": "post2",
+      "update": 50,
+      "episodes": 64,
+      "wins": 37,
+      "rate": 0.578125,
+      "tasks": 32,
+      "successful_tasks": 23
+    },
+    {
+      "arm": "ec1",
+      "point": "pre3",
+      "update": 75,
+      "episodes": 64,
+      "wins": 45,
+      "rate": 0.703125,
+      "tasks": 32,
+      "successful_tasks": 27
+    },
+    {
+      "arm": "ec1",
+      "point": "post3",
+      "update": 75,
+      "episodes": 64,
+      "wins": 44,
+      "rate": 0.6875,
+      "tasks": 32,
+      "successful_tasks": 26
+    },
+    {
+      "arm": "ec1",
+      "point": "pre4",
+      "update": 100,
+      "episodes": 64,
+      "wins": 43,
+      "rate": 0.671875,
+      "tasks": 32,
+      "successful_tasks": 26
+    },
+    {
+      "arm": "ec1",
+      "point": "post4",
+      "update": 100,
+      "episodes": 64,
+      "wins": 45,
+      "rate": 0.703125,
+      "tasks": 32,
+      "successful_tasks": 27
+    },
+    {
+      "arm": "ec1",
+      "point": "pre5",
+      "update": 125,
+      "episodes": 64,
+      "wins": 44,
+      "rate": 0.6875,
+      "tasks": 32,
+      "successful_tasks": 26
+    },
+    {
+      "arm": "ec1",
+      "point": "post5",
+      "update": 125,
+      "episodes": 64,
+      "wins": 43,
+      "rate": 0.671875,
+      "tasks": 32,
+      "successful_tasks": 25
+    },
+    {
+      "arm": "ec1",
+      "point": "pre6",
+      "update": 150,
+      "episodes": 64,
+      "wins": 51,
+      "rate": 0.796875,
+      "tasks": 32,
+      "successful_tasks": 28
+    },
+    {
+      "arm": "e4",
+      "point": "initial",
+      "update": 0,
+      "episodes": 64,
+      "wins": 31,
+      "rate": 0.484375,
+      "tasks": 32,
+      "successful_tasks": 18
+    },
+    {
+      "arm": "e4",
+      "point": "pre1",
+      "update": 25,
+      "episodes": 64,
+      "wins": 35,
+      "rate": 0.546875,
+      "tasks": 32,
+      "successful_tasks": 24
+    },
+    {
+      "arm": "e4",
+      "point": "pre2",
+      "update": 50,
+      "episodes": 64,
+      "wins": 36,
+      "rate": 0.5625,
+      "tasks": 32,
+      "successful_tasks": 23
+    },
+    {
+      "arm": "e4",
+      "point": "pre3",
+      "update": 75,
+      "episodes": 64,
+      "wins": 41,
+      "rate": 0.640625,
+      "tasks": 32,
+      "successful_tasks": 24
+    },
+    {
+      "arm": "e4",
+      "point": "pre4",
+      "update": 100,
+      "episodes": 64,
+      "wins": 41,
+      "rate": 0.640625,
+      "tasks": 32,
+      "successful_tasks": 25
+    },
+    {
+      "arm": "e4",
+      "point": "pre5",
+      "update": 125,
+      "episodes": 64,
+      "wins": 43,
+      "rate": 0.671875,
+      "tasks": 32,
+      "successful_tasks": 25
+    },
+    {
+      "arm": "e4",
+      "point": "pre6",
+      "update": 150,
+      "episodes": 64,
+      "wins": 39,
+      "rate": 0.609375,
+      "tasks": 32,
+      "successful_tasks": 25
+    }
+  ],
+  "diagnostic_families": [
+    {
+      "arm": "ec0",
+      "point": "initial",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 14,
+      "rate": 0.4117647058823529,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec0",
+      "point": "initial",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 6,
+      "rate": 0.5,
+      "tasks": 6,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec0",
+      "point": "initial",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 6,
+      "rate": 0.42857142857142855,
+      "tasks": 7,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec0",
+      "point": "initial",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "initial",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "pre1",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 17,
+      "rate": 0.5,
+      "tasks": 17,
+      "successful_tasks": 11
+    },
+    {
+      "arm": "ec0",
+      "point": "pre1",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 7,
+      "rate": 0.5833333333333334,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre1",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 8,
+      "rate": 0.5714285714285714,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre1",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "pre1",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "post1",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 20,
+      "rate": 0.5882352941176471,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "ec0",
+      "point": "post1",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 8,
+      "rate": 0.6666666666666666,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post1",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post1",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "post1",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "pre2",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 19,
+      "rate": 0.5588235294117647,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec0",
+      "point": "pre2",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 5,
+      "rate": 0.4166666666666667,
+      "tasks": 6,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec0",
+      "point": "pre2",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre2",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "pre2",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "post2",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 17,
+      "rate": 0.5,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec0",
+      "point": "post2",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 9,
+      "rate": 0.75,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post2",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post2",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "post2",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "pre3",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 20,
+      "rate": 0.5882352941176471,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec0",
+      "point": "pre3",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 8,
+      "rate": 0.6666666666666666,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre3",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 7,
+      "rate": 0.5,
+      "tasks": 7,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec0",
+      "point": "pre3",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "pre3",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "post3",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 21,
+      "rate": 0.6176470588235294,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec0",
+      "point": "post3",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 10,
+      "rate": 0.8333333333333334,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec0",
+      "point": "post3",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post3",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "post3",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "pre4",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 23,
+      "rate": 0.6764705882352942,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "ec0",
+      "point": "pre4",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 9,
+      "rate": 0.75,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre4",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre4",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "pre4",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "post4",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 23,
+      "rate": 0.6764705882352942,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "ec0",
+      "point": "post4",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 10,
+      "rate": 0.8333333333333334,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post4",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post4",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "post4",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "pre5",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 26,
+      "rate": 0.7647058823529411,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "ec0",
+      "point": "pre5",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 6,
+      "rate": 0.5,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre5",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 8,
+      "rate": 0.5714285714285714,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre5",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "pre5",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "post5",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 24,
+      "rate": 0.7058823529411765,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "ec0",
+      "point": "post5",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 8,
+      "rate": 0.6666666666666666,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec0",
+      "point": "post5",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post5",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "post5",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "pre6",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 24,
+      "rate": 0.7058823529411765,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec0",
+      "point": "pre6",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 9,
+      "rate": 0.75,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre6",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "pre6",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "pre6",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec0",
+      "point": "post6",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 26,
+      "rate": 0.7647058823529411,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "ec0",
+      "point": "post6",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 8,
+      "rate": 0.6666666666666666,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post6",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec0",
+      "point": "post6",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec0",
+      "point": "post6",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "initial",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 16,
+      "rate": 0.47058823529411764,
+      "tasks": 17,
+      "successful_tasks": 12
+    },
+    {
+      "arm": "ec1",
+      "point": "initial",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 7,
+      "rate": 0.5833333333333334,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "initial",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 7,
+      "rate": 0.5,
+      "tasks": 7,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec1",
+      "point": "initial",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "initial",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "pre1",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 20,
+      "rate": 0.5882352941176471,
+      "tasks": 17,
+      "successful_tasks": 12
+    },
+    {
+      "arm": "ec1",
+      "point": "pre1",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 6,
+      "rate": 0.5,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre1",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre1",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "pre1",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "post1",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 18,
+      "rate": 0.5294117647058824,
+      "tasks": 17,
+      "successful_tasks": 12
+    },
+    {
+      "arm": "ec1",
+      "point": "post1",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 7,
+      "rate": 0.5833333333333334,
+      "tasks": 6,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "ec1",
+      "point": "post1",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "post1",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "post1",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "pre2",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 27,
+      "rate": 0.7941176470588235,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "ec1",
+      "point": "pre2",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 7,
+      "rate": 0.5833333333333334,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre2",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre2",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 2,
+      "rate": 0.5,
+      "tasks": 2,
+      "successful_tasks": 1
+    },
+    {
+      "arm": "ec1",
+      "point": "pre2",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "post2",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 20,
+      "rate": 0.5882352941176471,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec1",
+      "point": "post2",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 5,
+      "rate": 0.4166666666666667,
+      "tasks": 6,
+      "successful_tasks": 3
+    },
+    {
+      "arm": "ec1",
+      "point": "post2",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "post2",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "post2",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "pre3",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 23,
+      "rate": 0.6764705882352942,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "ec1",
+      "point": "pre3",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 10,
+      "rate": 0.8333333333333334,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec1",
+      "point": "pre3",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre3",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "pre3",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "post3",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 23,
+      "rate": 0.6764705882352942,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "ec1",
+      "point": "post3",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 10,
+      "rate": 0.8333333333333334,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec1",
+      "point": "post3",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "post3",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 2,
+      "rate": 0.5,
+      "tasks": 2,
+      "successful_tasks": 1
+    },
+    {
+      "arm": "ec1",
+      "point": "post3",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "pre4",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 22,
+      "rate": 0.6470588235294118,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "ec1",
+      "point": "pre4",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 11,
+      "rate": 0.9166666666666666,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec1",
+      "point": "pre4",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 8,
+      "rate": 0.5714285714285714,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre4",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 2,
+      "rate": 0.5,
+      "tasks": 2,
+      "successful_tasks": 1
+    },
+    {
+      "arm": "ec1",
+      "point": "pre4",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "post4",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 23,
+      "rate": 0.6764705882352942,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "ec1",
+      "point": "post4",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 10,
+      "rate": 0.8333333333333334,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec1",
+      "point": "post4",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "post4",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "post4",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "pre5",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 26,
+      "rate": 0.7647058823529411,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "ec1",
+      "point": "pre5",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 7,
+      "rate": 0.5833333333333334,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre5",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre5",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 2,
+      "rate": 0.5,
+      "tasks": 2,
+      "successful_tasks": 1
+    },
+    {
+      "arm": "ec1",
+      "point": "pre5",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "post5",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 22,
+      "rate": 0.6470588235294118,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "ec1",
+      "point": "post5",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 9,
+      "rate": 0.75,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "post5",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "post5",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "post5",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "ec1",
+      "point": "pre6",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 27,
+      "rate": 0.7941176470588235,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "ec1",
+      "point": "pre6",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 11,
+      "rate": 0.9166666666666666,
+      "tasks": 6,
+      "successful_tasks": 6
+    },
+    {
+      "arm": "ec1",
+      "point": "pre6",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "ec1",
+      "point": "pre6",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "ec1",
+      "point": "pre6",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "e4",
+      "point": "initial",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 15,
+      "rate": 0.4411764705882353,
+      "tasks": 17,
+      "successful_tasks": 10
+    },
+    {
+      "arm": "e4",
+      "point": "initial",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 4,
+      "rate": 0.3333333333333333,
+      "tasks": 6,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "e4",
+      "point": "initial",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 8,
+      "rate": 0.5714285714285714,
+      "tasks": 7,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "e4",
+      "point": "initial",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 4,
+      "rate": 1.0,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "e4",
+      "point": "initial",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "e4",
+      "point": "pre1",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 15,
+      "rate": 0.4411764705882353,
+      "tasks": 17,
+      "successful_tasks": 12
+    },
+    {
+      "arm": "e4",
+      "point": "pre1",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 9,
+      "rate": 0.75,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre1",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 8,
+      "rate": 0.5714285714285714,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre1",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "e4",
+      "point": "pre1",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "e4",
+      "point": "pre2",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 20,
+      "rate": 0.5882352941176471,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "e4",
+      "point": "pre2",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 5,
+      "rate": 0.4166666666666667,
+      "tasks": 6,
+      "successful_tasks": 3
+    },
+    {
+      "arm": "e4",
+      "point": "pre2",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 8,
+      "rate": 0.5714285714285714,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre2",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "e4",
+      "point": "pre2",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "e4",
+      "point": "pre3",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 20,
+      "rate": 0.5882352941176471,
+      "tasks": 17,
+      "successful_tasks": 12
+    },
+    {
+      "arm": "e4",
+      "point": "pre3",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 9,
+      "rate": 0.75,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre3",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 9,
+      "rate": 0.6428571428571429,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre3",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "e4",
+      "point": "pre3",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "e4",
+      "point": "pre4",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 25,
+      "rate": 0.7352941176470589,
+      "tasks": 17,
+      "successful_tasks": 15
+    },
+    {
+      "arm": "e4",
+      "point": "pre4",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 7,
+      "rate": 0.5833333333333334,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre4",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 7,
+      "rate": 0.5,
+      "tasks": 7,
+      "successful_tasks": 4
+    },
+    {
+      "arm": "e4",
+      "point": "pre4",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 2,
+      "rate": 0.5,
+      "tasks": 2,
+      "successful_tasks": 1
+    },
+    {
+      "arm": "e4",
+      "point": "pre4",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "e4",
+      "point": "pre5",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 22,
+      "rate": 0.6470588235294118,
+      "tasks": 17,
+      "successful_tasks": 13
+    },
+    {
+      "arm": "e4",
+      "point": "pre5",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 8,
+      "rate": 0.6666666666666666,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre5",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre5",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 3,
+      "rate": 0.75,
+      "tasks": 2,
+      "successful_tasks": 2
+    },
+    {
+      "arm": "e4",
+      "point": "pre5",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    },
+    {
+      "arm": "e4",
+      "point": "pre6",
+      "family": "craft3x3",
+      "episodes": 34,
+      "wins": 19,
+      "rate": 0.5588235294117647,
+      "tasks": 17,
+      "successful_tasks": 14
+    },
+    {
+      "arm": "e4",
+      "point": "pre6",
+      "family": "craft2x2",
+      "episodes": 12,
+      "wins": 8,
+      "rate": 0.6666666666666666,
+      "tasks": 6,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre6",
+      "family": "mine",
+      "episodes": 14,
+      "wins": 10,
+      "rate": 0.7142857142857143,
+      "tasks": 7,
+      "successful_tasks": 5
+    },
+    {
+      "arm": "e4",
+      "point": "pre6",
+      "family": "kill",
+      "episodes": 4,
+      "wins": 2,
+      "rate": 0.5,
+      "tasks": 2,
+      "successful_tasks": 1
+    },
+    {
+      "arm": "e4",
+      "point": "pre6",
+      "family": "smelt",
+      "episodes": 0,
+      "wins": 0,
+      "rate": null,
+      "tasks": 0,
+      "successful_tasks": 0
+    }
+  ],
+  "sft": [
+    {
+      "arm": "ec0",
+      "consolidation": 1,
+      "finished": true,
+      "samples": 43197,
+      "tasks": 164,
+      "selected_success_episodes": 910,
+      "loss": 0.5457657831686514,
+      "max_length": 512,
+      "truncated": 0
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 2,
+      "finished": true,
+      "samples": 90589,
+      "tasks": 300,
+      "selected_success_episodes": 1953,
+      "loss": 0.5252885259082376,
+      "max_length": 512,
+      "truncated": 0
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 3,
+      "finished": true,
+      "samples": 138634,
+      "tasks": 407,
+      "selected_success_episodes": 2988,
+      "loss": 0.49999552871601954,
+      "max_length": 512,
+      "truncated": 0
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 4,
+      "finished": true,
+      "samples": 175819,
+      "tasks": 458,
+      "selected_success_episodes": 3931,
+      "loss": 0.47368357040077547,
+      "max_length": 512,
+      "truncated": 0
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 5,
+      "finished": true,
+      "samples": 195764,
+      "tasks": 460,
+      "selected_success_episodes": 4588,
+      "loss": 0.4451896443636677,
+      "max_length": 512,
+      "truncated": 0
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 6,
+      "finished": true,
+      "samples": 216177,
+      "tasks": 461,
+      "selected_success_episodes": 5242,
+      "loss": 0.40665934776116436,
+      "max_length": 512,
+      "truncated": 0
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 1,
+      "finished": true,
+      "samples": 44678,
+      "tasks": 171,
+      "selected_success_episodes": 955,
+      "loss": 0.5381031446265628,
+      "max_length": 512,
+      "truncated": 0
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 2,
+      "finished": true,
+      "samples": 91842,
+      "tasks": 301,
+      "selected_success_episodes": 1998,
+      "loss": 0.5166572966226717,
+      "max_length": 513,
+      "truncated": 0
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 3,
+      "finished": true,
+      "samples": 140794,
+      "tasks": 411,
+      "selected_success_episodes": 3049,
+      "loss": 0.49790660164572975,
+      "max_length": 513,
+      "truncated": 0
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 4,
+      "finished": true,
+      "samples": 179491,
+      "tasks": 459,
+      "selected_success_episodes": 3971,
+      "loss": 0.470203593452984,
+      "max_length": 513,
+      "truncated": 0
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 5,
+      "finished": true,
+      "samples": 202149,
+      "tasks": 460,
+      "selected_success_episodes": 4679,
+      "loss": 0.4380763403484058,
+      "max_length": 513,
+      "truncated": 0
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 6,
+      "finished": false,
+      "samples": 222035,
+      "tasks": 461,
+      "selected_success_episodes": 5325,
+      "loss": null,
+      "max_length": 512,
+      "truncated": 0
+    }
+  ],
+  "sft_families": [
+    {
+      "arm": "ec0",
+      "consolidation": 1,
+      "family": "craft3x3",
+      "tasks": 69,
+      "samples": 16589
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 1,
+      "family": "craft2x2",
+      "tasks": 40,
+      "samples": 12559
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 1,
+      "family": "mine",
+      "tasks": 36,
+      "samples": 8387
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 1,
+      "family": "kill",
+      "tasks": 14,
+      "samples": 3675
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 1,
+      "family": "smelt",
+      "tasks": 5,
+      "samples": 1987
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 2,
+      "family": "craft3x3",
+      "tasks": 143,
+      "samples": 41906
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 2,
+      "family": "craft2x2",
+      "tasks": 69,
+      "samples": 24165
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 2,
+      "family": "mine",
+      "tasks": 60,
+      "samples": 15669
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 2,
+      "family": "kill",
+      "tasks": 18,
+      "samples": 4545
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 2,
+      "family": "smelt",
+      "tasks": 10,
+      "samples": 4304
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 3,
+      "family": "craft3x3",
+      "tasks": 205,
+      "samples": 67780
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 3,
+      "family": "craft2x2",
+      "tasks": 91,
+      "samples": 35566
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 3,
+      "family": "mine",
+      "tasks": 75,
+      "samples": 21825
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 3,
+      "family": "kill",
+      "tasks": 21,
+      "samples": 6167
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 3,
+      "family": "smelt",
+      "tasks": 15,
+      "samples": 7296
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 4,
+      "family": "craft3x3",
+      "tasks": 234,
+      "samples": 89522
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 4,
+      "family": "craft2x2",
+      "tasks": 102,
+      "samples": 43421
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 4,
+      "family": "mine",
+      "tasks": 82,
+      "samples": 26382
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 4,
+      "family": "kill",
+      "tasks": 22,
+      "samples": 7590
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 4,
+      "family": "smelt",
+      "tasks": 18,
+      "samples": 8904
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 5,
+      "family": "craft3x3",
+      "tasks": 234,
+      "samples": 98588
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 5,
+      "family": "craft2x2",
+      "tasks": 103,
+      "samples": 48215
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 5,
+      "family": "mine",
+      "tasks": 83,
+      "samples": 30561
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 5,
+      "family": "kill",
+      "tasks": 22,
+      "samples": 8475
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 5,
+      "family": "smelt",
+      "tasks": 18,
+      "samples": 9925
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 6,
+      "family": "craft3x3",
+      "tasks": 235,
+      "samples": 111478
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 6,
+      "family": "craft2x2",
+      "tasks": 103,
+      "samples": 51755
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 6,
+      "family": "mine",
+      "tasks": 83,
+      "samples": 33257
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 6,
+      "family": "kill",
+      "tasks": 22,
+      "samples": 9245
+    },
+    {
+      "arm": "ec0",
+      "consolidation": 6,
+      "family": "smelt",
+      "tasks": 18,
+      "samples": 10442
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 1,
+      "family": "craft3x3",
+      "tasks": 88,
+      "samples": 22263
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 1,
+      "family": "craft2x2",
+      "tasks": 39,
+      "samples": 11721
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 1,
+      "family": "mine",
+      "tasks": 32,
+      "samples": 7221
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 1,
+      "family": "kill",
+      "tasks": 7,
+      "samples": 1316
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 1,
+      "family": "smelt",
+      "tasks": 5,
+      "samples": 2157
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 2,
+      "family": "craft3x3",
+      "tasks": 155,
+      "samples": 49002
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 2,
+      "family": "craft2x2",
+      "tasks": 63,
+      "samples": 20731
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 2,
+      "family": "mine",
+      "tasks": 58,
+      "samples": 13426
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 2,
+      "family": "kill",
+      "tasks": 15,
+      "samples": 4132
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 2,
+      "family": "smelt",
+      "tasks": 10,
+      "samples": 4551
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 3,
+      "family": "craft3x3",
+      "tasks": 207,
+      "samples": 74666
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 3,
+      "family": "craft2x2",
+      "tasks": 94,
+      "samples": 32581
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 3,
+      "family": "mine",
+      "tasks": 79,
+      "samples": 21875
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 3,
+      "family": "kill",
+      "tasks": 19,
+      "samples": 6036
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 3,
+      "family": "smelt",
+      "tasks": 12,
+      "samples": 5636
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 4,
+      "family": "craft3x3",
+      "tasks": 233,
+      "samples": 91748
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 4,
+      "family": "craft2x2",
+      "tasks": 104,
+      "samples": 43981
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 4,
+      "family": "mine",
+      "tasks": 83,
+      "samples": 26837
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 4,
+      "family": "kill",
+      "tasks": 22,
+      "samples": 8195
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 4,
+      "family": "smelt",
+      "tasks": 17,
+      "samples": 8730
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 5,
+      "family": "craft3x3",
+      "tasks": 234,
+      "samples": 103998
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 5,
+      "family": "craft2x2",
+      "tasks": 104,
+      "samples": 48407
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 5,
+      "family": "mine",
+      "tasks": 83,
+      "samples": 31405
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 5,
+      "family": "kill",
+      "tasks": 22,
+      "samples": 9064
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 5,
+      "family": "smelt",
+      "tasks": 17,
+      "samples": 9275
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 6,
+      "family": "craft3x3",
+      "tasks": 234,
+      "samples": 115739
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 6,
+      "family": "craft2x2",
+      "tasks": 104,
+      "samples": 51286
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 6,
+      "family": "mine",
+      "tasks": 83,
+      "samples": 35364
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 6,
+      "family": "kill",
+      "tasks": 22,
+      "samples": 9875
+    },
+    {
+      "arm": "ec1",
+      "consolidation": 6,
+      "family": "smelt",
+      "tasks": 18,
+      "samples": 9771
+    }
+  ],
+  "late_seed_difference_decomposition": [
+    {
+      "segment": 5,
+      "total_pp": -1.1249999999999982,
+      "composition_pp": 0.1877711577505715,
+      "within_family_pp": -1.3127711577505756,
+      "components": [
+        {
+          "family": "craft3x3",
+          "ec0_episodes": 640,
+          "ec1_episodes": 808,
+          "ec0_rate": 0.7671875,
+          "ec1_rate": 0.7512376237623762,
+          "composition_pp": 7.9717318997524735,
+          "within_family_pp": -0.7217318997524762
+        },
+        {
+          "family": "craft2x2",
+          "ec0_episodes": 408,
+          "ec1_episodes": 336,
+          "ec0_rate": 0.7867647058823529,
+          "ec1_rate": 0.8244047619047619,
+          "composition_pp": -3.6251313025210092,
+          "within_family_pp": 0.8751313025210079
+        },
+        {
+          "family": "mine",
+          "ec0_episodes": 352,
+          "ec1_episodes": 328,
+          "ec0_rate": 0.6789772727272727,
+          "ec1_rate": 0.6097560975609756,
+          "composition_pp": -0.966550027716187,
+          "within_family_pp": -1.4709499722838135
+        },
+        {
+          "family": "kill",
+          "ec0_episodes": 136,
+          "ec1_episodes": 80,
+          "ec0_rate": 0.7205882352941176,
+          "ec1_rate": 0.7375,
+          "composition_pp": -2.551654411764706,
+          "within_family_pp": 0.11415441176470624
+        },
+        {
+          "family": "smelt",
+          "ec0_episodes": 64,
+          "ec1_episodes": 48,
+          "ec0_rate": 0.65625,
+          "ec1_rate": 0.625,
+          "composition_pp": -0.6406250000000001,
+          "within_family_pp": -0.10937500000000001
+        }
+      ]
+    },
+    {
+      "segment": 6,
+      "total_pp": -2.937499999999993,
+      "composition_pp": -0.3872868605527168,
+      "within_family_pp": -2.5502131394472802,
+      "components": [
+        {
+          "family": "craft3x3",
+          "ec0_episodes": 824,
+          "ec1_episodes": 816,
+          "ec0_rate": 0.7961165048543689,
+          "ec1_rate": 0.7659313725490197,
+          "composition_pp": -0.3905119693508475,
+          "within_family_pp": -1.5469880306491488
+        },
+        {
+          "family": "craft2x2",
+          "ec0_episodes": 344,
+          "ec1_episodes": 296,
+          "ec0_rate": 0.8255813953488372,
+          "ec1_rate": 0.7567567567567568,
+          "composition_pp": -2.373507228158391,
+          "within_family_pp": -1.3764927718416087
+        },
+        {
+          "family": "mine",
+          "ec0_episodes": 320,
+          "ec1_episodes": 368,
+          "ec0_rate": 0.703125,
+          "ec1_rate": 0.7527173913043478,
+          "composition_pp": 2.183763586956521,
+          "within_family_pp": 1.0662364130434774
+        },
+        {
+          "family": "kill",
+          "ec0_episodes": 48,
+          "ec1_episodes": 80,
+          "ec0_rate": 0.6875,
+          "ec1_rate": 0.5625,
+          "composition_pp": 1.2500000000000002,
+          "within_family_pp": -0.5
+        },
+        {
+          "family": "smelt",
+          "ec0_episodes": 64,
+          "ec1_episodes": 40,
+          "ec0_rate": 0.734375,
+          "ec1_rate": 0.675,
+          "composition_pp": -1.05703125,
+          "within_family_pp": -0.19296874999999986
+        }
+      ]
+    },
+    {
+      "segment": "last50",
+      "total_pp": -2.0312499999999956,
+      "composition_pp": 0.026195673974298804,
+      "within_family_pp": -2.057445673974302,
+      "components": [
+        {
+          "family": "craft3x3",
+          "ec0_episodes": 1464,
+          "ec1_episodes": 1624,
+          "ec0_rate": 0.7834699453551912,
+          "ec1_rate": 0.7586206896551724,
+          "composition_pp": 3.855226587525904,
+          "within_family_pp": -1.1989765875259086
+        },
+        {
+          "family": "craft2x2",
+          "ec0_episodes": 752,
+          "ec1_episodes": 632,
+          "ec0_rate": 0.8045212765957447,
+          "ec1_rate": 0.7927215189873418,
+          "composition_pp": -2.9948302417182853,
+          "within_family_pp": -0.25516975828171284
+        },
+        {
+          "family": "mine",
+          "ec0_episodes": 672,
+          "ec1_episodes": 696,
+          "ec0_rate": 0.6904761904761905,
+          "ec1_rate": 0.6853448275862069,
+          "composition_pp": 0.5159328817733995,
+          "within_family_pp": -0.10968288177339977
+        },
+        {
+          "family": "kill",
+          "ec0_episodes": 184,
+          "ec1_episodes": 160,
+          "ec0_rate": 0.7119565217391305,
+          "ec1_rate": 0.65,
+          "composition_pp": -0.5107336956521739,
+          "within_family_pp": -0.33301630434782625
+        },
+        {
+          "family": "smelt",
+          "ec0_episodes": 128,
+          "ec1_episodes": 88,
+          "ec0_rate": 0.6953125,
+          "ec1_rate": 0.6477272727272727,
+          "composition_pp": -0.8393998579545455,
+          "within_family_pp": -0.16060014204545464
+        }
+      ]
+    }
+  ],
+  "pre_final_diagnostic_between_seeds": {
+    "ec0_wins": 45,
+    "ec1_wins": 51,
+    "ec0_only": 1,
+    "ec1_only": 7,
+    "config_mismatches": 0,
+    "state_mismatches": 9
+  },
+  "health": {
+    "consolidation1": {
+      "consolidation": 1,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s1/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s2/episodes.jsonl",
+      "consecutive_large_drops": 0,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 38,
+        "success_rate": 0.59375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 39,
+        "success_rate": 0.609375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 38,
+      "paired_after_wins": 39,
+      "lost_wins": -1,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": false,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-05T13:21:05.907178+00:00",
+      "disk_free_GiB": 134905.6015625
+    },
+    "consolidation2": {
+      "consolidation": 2,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s2/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s3/episodes.jsonl",
+      "consecutive_large_drops": 1,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 37,
+        "success_rate": 0.578125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 45,
+      "paired_after_wins": 37,
+      "lost_wins": 8,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": true,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-05T17:44:24.546041+00:00",
+      "disk_free_GiB": 129183.4765625
+    },
+    "consolidation3": {
+      "consolidation": 3,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s3/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s4/episodes.jsonl",
+      "consecutive_large_drops": 0,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 44,
+        "success_rate": 0.6875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 45,
+      "paired_after_wins": 44,
+      "lost_wins": 1,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": false,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-05T22:11:04.752271+00:00",
+      "disk_free_GiB": 111464.75
+    },
+    "consolidation4": {
+      "consolidation": 4,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s4/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s5/episodes.jsonl",
+      "consecutive_large_drops": 0,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 43,
+        "success_rate": 0.671875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 43,
+      "paired_after_wins": 45,
+      "lost_wins": -2,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": false,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-06T02:50:24.100650+00:00",
+      "disk_free_GiB": 91943.3828125
+    },
+    "consolidation5": {
+      "consolidation": 5,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s5/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec1s6/episodes.jsonl",
+      "consecutive_large_drops": 0,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 44,
+        "success_rate": 0.6875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 43,
+        "success_rate": 0.671875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 44,
+      "paired_after_wins": 43,
+      "lost_wins": 1,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": false,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-06T07:28:36.665301+00:00",
+      "disk_free_GiB": 101531.65625
+    },
+    "stage1_before_sft": {
+      "stage": 1,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 38,
+        "success_rate": 0.59375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-05T12:53:59.823750+00:00",
+      "disk_free_GiB": 136889.19140625
+    },
+    "stage1_first5": {
+      "stage": 1,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.5856662392616272,
+          "train_success_rate": 0.390625
+        },
+        {
+          "step": 2,
+          "entropy": 0.5262565612792969,
+          "train_success_rate": 0.609375
+        },
+        {
+          "step": 3,
+          "entropy": 0.5738352537155151,
+          "train_success_rate": 0.5625
+        },
+        {
+          "step": 4,
+          "entropy": 0.5990893840789795,
+          "train_success_rate": 0.59375
+        },
+        {
+          "step": 5,
+          "entropy": 0.58700031042099,
+          "train_success_rate": 0.6875
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.5743695497512817,
+      "train_success_mean": 0.56875,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-05T09:52:07.838020+00:00",
+      "disk_free_GiB": 116320.2734375
+    },
+    "stage1_initial": {
+      "stage": 1,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 33,
+        "success_rate": 0.515625,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-05T09:08:39.202163+00:00",
+      "disk_free_GiB": 114602.0703125
+    },
+    "stage2_before_sft": {
+      "stage": 2,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-05T16:58:59.907621+00:00",
+      "disk_free_GiB": 131823.66015625
+    },
+    "stage2_first5": {
+      "stage": 2,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.5580097436904907,
+          "train_success_rate": 0.625
+        },
+        {
+          "step": 2,
+          "entropy": 0.5682581663131714,
+          "train_success_rate": 0.625
+        },
+        {
+          "step": 3,
+          "entropy": 0.574765682220459,
+          "train_success_rate": 0.71875
+        },
+        {
+          "step": 4,
+          "entropy": 0.5840253829956055,
+          "train_success_rate": 0.5625
+        },
+        {
+          "step": 5,
+          "entropy": 0.5434008836746216,
+          "train_success_rate": 0.78125
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.5656919717788697,
+      "train_success_mean": 0.6625,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-05T14:03:48.547316+00:00",
+      "disk_free_GiB": 131656.12109375
+    },
+    "stage2_initial": {
+      "stage": 2,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 39,
+        "success_rate": 0.609375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-05T13:21:05.830928+00:00",
+      "disk_free_GiB": 134905.6015625
+    },
+    "stage3_before_sft": {
+      "stage": 3,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-05T21:16:53.759479+00:00",
+      "disk_free_GiB": 115842.8359375
+    },
+    "stage3_first5": {
+      "stage": 3,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.5378100275993347,
+          "train_success_rate": 0.78125
+        },
+        {
+          "step": 2,
+          "entropy": 0.5671315789222717,
+          "train_success_rate": 0.734375
+        },
+        {
+          "step": 3,
+          "entropy": 0.5903971195220947,
+          "train_success_rate": 0.65625
+        },
+        {
+          "step": 4,
+          "entropy": 0.5354342460632324,
+          "train_success_rate": 0.625
+        },
+        {
+          "step": 5,
+          "entropy": 0.5588209629058838,
+          "train_success_rate": 0.484375
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.5579187870025635,
+      "train_success_mean": 0.65625,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-05T18:24:23.200578+00:00",
+      "disk_free_GiB": 126503.06640625
+    },
+    "stage3_initial": {
+      "stage": 3,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 37,
+        "success_rate": 0.578125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-05T17:44:24.460359+00:00",
+      "disk_free_GiB": 129167.65234375
+    },
+    "stage4_before_sft": {
+      "stage": 4,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 43,
+        "success_rate": 0.671875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-06T01:44:56.441267+00:00",
+      "disk_free_GiB": 98283.55859375
+    },
+    "stage4_first5": {
+      "stage": 4,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.5204358696937561,
+          "train_success_rate": 0.703125
+        },
+        {
+          "step": 2,
+          "entropy": 0.5644527077674866,
+          "train_success_rate": 0.515625
+        },
+        {
+          "step": 3,
+          "entropy": 0.4956790804862976,
+          "train_success_rate": 0.9375
+        },
+        {
+          "step": 4,
+          "entropy": 0.49700623750686646,
+          "train_success_rate": 0.625
+        },
+        {
+          "step": 5,
+          "entropy": 0.5350750684738159,
+          "train_success_rate": 0.59375
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.5225297927856445,
+      "train_success_mean": 0.675,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-05T22:51:43.798540+00:00",
+      "disk_free_GiB": 108490.5390625
+    },
+    "stage4_initial": {
+      "stage": 4,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 44,
+        "success_rate": 0.6875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-05T22:11:04.674690+00:00",
+      "disk_free_GiB": 111464.75
+    },
+    "stage5_before_sft": {
+      "stage": 5,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 44,
+        "success_rate": 0.6875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-06T06:15:29.658444+00:00",
+      "disk_free_GiB": 104288.02734375
+    },
+    "stage5_first5": {
+      "stage": 5,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.5229294896125793,
+          "train_success_rate": 0.578125
+        },
+        {
+          "step": 2,
+          "entropy": 0.5118568539619446,
+          "train_success_rate": 0.75
+        },
+        {
+          "step": 3,
+          "entropy": 0.5355498194694519,
+          "train_success_rate": 0.703125
+        },
+        {
+          "step": 4,
+          "entropy": 0.5075325965881348,
+          "train_success_rate": 0.671875
+        },
+        {
+          "step": 5,
+          "entropy": 0.48082423210144043,
+          "train_success_rate": 0.734375
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.5117385983467102,
+      "train_success_mean": 0.6875,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-06T03:30:59.504821+00:00",
+      "disk_free_GiB": 115027.68359375
+    },
+    "stage5_initial": {
+      "stage": 5,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-06T02:50:24.017227+00:00",
+      "disk_free_GiB": 91943.3828125
+    },
+    "stage6_before_sft": {
+      "stage": 6,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 51,
+        "success_rate": 0.796875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-06T10:51:19.928027+00:00",
+      "disk_free_GiB": 101220.546875
+    },
+    "stage6_first5": {
+      "stage": 6,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.4555213451385498,
+          "train_success_rate": 0.671875
+        },
+        {
+          "step": 2,
+          "entropy": 0.4326808750629425,
+          "train_success_rate": 0.703125
+        },
+        {
+          "step": 3,
+          "entropy": 0.5090990662574768,
+          "train_success_rate": 0.640625
+        },
+        {
+          "step": 4,
+          "entropy": 0.5187269449234009,
+          "train_success_rate": 0.78125
+        },
+        {
+          "step": 5,
+          "entropy": 0.4454919099807739,
+          "train_success_rate": 0.796875
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.4723040282726288,
+      "train_success_mean": 0.71875,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-06T08:07:51.083230+00:00",
+      "disk_free_GiB": 98261.34765625
+    },
+    "stage6_initial": {
+      "stage": 6,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 43,
+        "success_rate": 0.671875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-06T07:28:36.588091+00:00",
+      "disk_free_GiB": 101531.65625
+    }
+  },
+  "exclusions": [
+    {
+      "group_id": 7,
+      "round": 6,
+      "train_seq": 1,
+      "task": "mine_block:cyan_bed",
+      "seed": 1600028,
+      "env_ids": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "reasons": [
+        {
+          "env_id": 56,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 80,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 57,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 74,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 59,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 14,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 61,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 5,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 62,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 405,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 63,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 21,
+          "steps_lower_bound": true
+        }
+      ],
+      "time": 1796465228.567351
+    }
+  ],
+  "frozen_files_verified": 1506,
+  "schedule_mismatches": 0,
+  "cost_completed_GPU_stages": [
+    {
+      "name": "train_ec1s1",
+      "GPUh": 31.391307599177686,
+      "wall_seconds": 14126.08841962996
+    },
+    {
+      "name": "sft_ec1_s1",
+      "GPUh": 1.7360073263332663,
+      "wall_seconds": 781.2032968499698
+    },
+    {
+      "name": "train_ec1s2",
+      "GPUh": 30.400728415733255,
+      "wall_seconds": 13680.327787079965
+    },
+    {
+      "name": "sft_ec1_s2",
+      "GPUh": 3.3400487416734297,
+      "wall_seconds": 1503.0219337530434
+    },
+    {
+      "name": "train_ec1s3",
+      "GPUh": 29.72145150814671,
+      "wall_seconds": 13374.65317866602
+    },
+    {
+      "name": "sft_ec1_s3",
+      "GPUh": 4.874230536142261,
+      "wall_seconds": 2193.4037412640173
+    },
+    {
+      "name": "train_ec1s4",
+      "GPUh": 29.77881605734221,
+      "wall_seconds": 13400.467225803994
+    },
+    {
+      "name": "sft_ec1_s4",
+      "GPUh": 6.2088598861353885,
+      "wall_seconds": 2793.986948760925
+    },
+    {
+      "name": "train_ec1s5",
+      "GPUh": 28.6441852796978,
+      "wall_seconds": 12889.88337586401
+    },
+    {
+      "name": "sft_ec1_s5",
+      "GPUh": 7.0108504199622095,
+      "wall_seconds": 3154.8826889829943
+    },
+    {
+      "name": "train_ec1s6",
+      "GPUh": 28.30746224061793,
+      "wall_seconds": 12738.358008278068
+    }
+  ],
+  "disk_TiB": 101.75165176391602,
+  "entropy_note": "actor/entropy_loss is the legacy token-mean, pre-update diagnostic including framework padding; it is not the trajectory-weighted entropy regularizer optimized by e4/EC.",
+  "formal_ec1_evaluation_available": false
+}

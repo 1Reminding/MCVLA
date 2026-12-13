@@ -1,0 +1,122 @@
+[
+  {
+    "run": "c0g",
+    "path": "outputs/rl_runs/c0g/ckpt/latest_checkpointed_iteration.txt",
+    "value": "150",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "c0gb",
+    "path": "outputs/rl_runs/c0gb/ckpt/latest_checkpointed_iteration.txt",
+    "value": "50",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "c2g",
+    "path": "outputs/rl_runs/c2g/ckpt/latest_checkpointed_iteration.txt",
+    "value": "150",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "c2gb",
+    "path": "outputs/rl_runs/c2gb/ckpt/latest_checkpointed_iteration.txt",
+    "value": "150",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "e4",
+    "path": "outputs/rl_runs/e4/ckpt/latest_checkpointed_iteration.txt",
+    "value": "150",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "e4L",
+    "path": "outputs/rl_runs/e4L/ckpt/latest_checkpointed_iteration.txt",
+    "value": "250",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "e4b",
+    "path": "outputs/rl_runs/e4b/ckpt/latest_checkpointed_iteration.txt",
+    "value": "150",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec0s1",
+    "path": "outputs/rl_runs/ec0s1/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec0s2",
+    "path": "outputs/rl_runs/ec0s2/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec0s3",
+    "path": "outputs/rl_runs/ec0s3/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec0s4",
+    "path": "outputs/rl_runs/ec0s4/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec0s5",
+    "path": "outputs/rl_runs/ec0s5/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec0s6",
+    "path": "outputs/rl_runs/ec0s6/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec1s1",
+    "path": "outputs/rl_runs/ec1s1/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec1s2",
+    "path": "outputs/rl_runs/ec1s2/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec1s3",
+    "path": "outputs/rl_runs/ec1s3/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec1s4",
+    "path": "outputs/rl_runs/ec1s4/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec1s5",
+    "path": "outputs/rl_runs/ec1s5/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "ec1s6",
+    "path": "outputs/rl_runs/ec1s6/ckpt/latest_checkpointed_iteration.txt",
+    "value": "25",
+    "matches_highest_saved_step": true
+  },
+  {
+    "run": "rl5_v1",
+    "path": "outputs/rl_runs/rl5_v1/ckpt/latest_checkpointed_iteration.txt",
+    "value": "150",
+    "matches_highest_saved_step": true
+  }
+]

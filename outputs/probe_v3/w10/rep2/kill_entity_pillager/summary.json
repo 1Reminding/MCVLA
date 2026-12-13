@@ -1,0 +1,9 @@
+{
+ "task": "kill_entity:pillager",
+ "success": true,
+ "steps": 204,
+ "env_start_sec": 52.5,
+ "loop_sec": 24.5,
+ "model_calls": 51,
+ "model_sec": 10.2
+}

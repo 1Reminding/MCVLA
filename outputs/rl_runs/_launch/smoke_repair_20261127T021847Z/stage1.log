@@ -1,0 +1,81 @@
+2026-11-27 02:41:58 stage1 start
+2026-11-27 04:12:32 extra plain collection: 998 / 998 episodes, 998 frame dirs
+sanity (same tasks, GROW, no hint): new machine 0.618 vs round-1 collection 0.646 over 499 tasks
+{
+ "stats": {
+  "episodes": 2604,
+  "episodes_plain": 2604,
+  "success_plain": 1607,
+  "excluded_hinted": 998,
+  "excluded_test_task": 548
+ },
+ "samples": 73283,
+ "tasks": 562,
+ "by_family": {
+  "craft": 59239,
+  "mine": 9272,
+  "smelt": 2168,
+  "kill": 2604
+ },
+ "by_source": {
+  "plain": 73283
+ }
+}
+2026-11-27 04:31:26 sft v1c: train_runtime': 998.5738
+2026-11-27 04:49:08 sft rftc: train_runtime': 980.5482
+2026-11-27 06:20:46 eval_clean grow done
+2026-11-27 06:20:48 eval_clean grow done
+2026-11-27 10:06:11 eval_clean v1c done
+2026-11-27 10:06:15 eval_clean v1c done
+
+=== v1c [unseen tasks]
+  vs GROW: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.681 -> 0.672   -0.8 [ -6.4,  +4.7]
+    craft2x2    25 tasks   200 eps  0.635 -> 0.695   +6.0 [ -1.0, +13.5]
+    mine        30 tasks   240 eps  0.642 -> 0.679   +3.7 [ -2.1, +10.0]
+    kill        20 tasks   160 eps  0.388 -> 0.394   +0.6 [ -5.0,  +5.6]
+    smelt       17 tasks   136 eps  0.228 -> 0.338  +11.0 [ +4.4, +17.6]
+    all        137 tasks  1096 eps  0.565 -> 0.596   +3.1 [ +0.2,  +6.1]
+    weighted by the 811-task pool: 0.625 -> 0.647 (+2.2)
+
+=== v1c [trained tasks]
+  vs GROW: 1104 paired episodes
+    craft3x3    45 tasks   360 eps  0.642 -> 0.614   -2.8 [ -7.5,  +2.0]
+    craft2x2    25 tasks   200 eps  0.655 -> 0.645   -1.0 [ -9.0,  +7.0]
+    mine        30 tasks   240 eps  0.450 -> 0.537   +8.7 [ +1.2, +15.8]
+    kill        20 tasks   160 eps  0.525 -> 0.494   -3.1 [-13.1,  +6.9]
+    smelt       18 tasks   144 eps  0.354 -> 0.375   +2.1 [ -9.7, +13.9]
+    all        138 tasks  1104 eps  0.548 -> 0.554   +0.6 [ -3.0,  +4.0]
+    weighted by the 811-task pool: 0.588 -> 0.588 (+0.0)
+
+=== v1 [unseen tasks]
+  vs GROW: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.681 -> 0.697   +1.7 [ -3.1,  +6.7]
+    craft2x2    25 tasks   200 eps  0.635 -> 0.735  +10.0 [ +2.5, +18.5]
+    mine        30 tasks   240 eps  0.642 -> 0.650   +0.8 [ -4.2,  +5.8]
+    kill        20 tasks   160 eps  0.388 -> 0.444   +5.6 [ -1.9, +13.8]
+    smelt       17 tasks   136 eps  0.228 -> 0.449  +22.1 [+11.0, +33.1]
+    all        137 tasks  1096 eps  0.565 -> 0.626   +6.1 [ +2.9,  +9.4]
+    weighted by the 811-task pool: 0.625 -> 0.670 (+4.5)
+
+=== v1 [trained tasks]
+  vs GROW: 144 paired episodes
+    smelt       18 tasks   144 eps  0.354 -> 0.521  +16.7 [ +4.9, +27.8]
+    all         18 tasks   144 eps  0.354 -> 0.521  +16.7 [ +4.9, +27.8]
+    weighted by the 811-task pool: 0.354 -> 0.521 (+16.7)
+
+=== r5 [unseen tasks]
+  vs GROW: 1096 paired episodes
+    craft3x3    45 tasks   360 eps  0.681 -> 0.803  +12.2 [ +6.4, +18.6]
+    craft2x2    25 tasks   200 eps  0.635 -> 0.755  +12.0 [ +4.0, +19.5]
+    mine        30 tasks   240 eps  0.642 -> 0.688   +4.6 [ -1.7, +11.7]
+    kill        20 tasks   160 eps  0.388 -> 0.469   +8.1 [ +0.6, +15.6]
+    smelt       17 tasks   136 eps  0.228 -> 0.412  +18.4 [ +8.1, +28.7]
+    all        137 tasks  1096 eps  0.565 -> 0.672  +10.7 [ +7.3, +14.1]
+    weighted by the 811-task pool: 0.625 -> 0.732 (+10.7)
+
+=== r5 [trained tasks]
+  vs GROW: 144 paired episodes
+    smelt       18 tasks   144 eps  0.354 -> 0.389   +3.5 [ -6.2, +13.9]
+    all         18 tasks   144 eps  0.354 -> 0.389   +3.5 [ -6.2, +13.9]
+    weighted by the 811-task pool: 0.354 -> 0.389 (+3.5)

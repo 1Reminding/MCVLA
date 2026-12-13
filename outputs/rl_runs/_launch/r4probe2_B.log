@@ -1,0 +1,9 @@
+2026-11-22 07:19:29 start eval_r2_grow_s0_r4probe2_c1 (64 episodes, try 1)
+2026-11-22 07:33:02 eval_r2_grow_s0_r4probe2_c1 exited with 64/64 val episodes
+2026-11-22 07:33:03 start eval_r2_grow_s0_r4probe2_c3 (56 episodes, try 1)
+2026-11-22 07:46:43 eval_r2_grow_s0_r4probe2_c3 exited with 56/56 val episodes
+2026-11-22 07:46:43 start eval_r2_grow_s0_r4probe2_c5 (56 episodes, try 1)
+2026-11-22 07:59:45 eval_r2_grow_s0_r4probe2_c5 exited with 56/56 val episodes
+2026-11-22 07:59:45 start eval_r2_grow_s0_r4probe2_c7 (56 episodes, try 1)
+2026-11-22 08:11:17 eval_r2_grow_s0_r4probe2_c7 exited with 56/56 val episodes
+2026-11-22 08:11:17 probe queue done

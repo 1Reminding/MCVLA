@@ -1,0 +1,496 @@
+[2026-12-09 21:17:58,660] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+ray init
+2026-12-09 21:18:03,313	INFO services.py:2097 -- object_store_memory is not verified when plasma_directory is set.
+2026-12-09 21:18:03,456	INFO worker.py:1832 -- Started a local Ray instance. View the dashboard at [1m[32m127.0.0.1:8265 [39m[22m
+Ray version: 2.43.0
+Python version: 3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]
+[36m(ContinuationTaskRunner pid=1186695)[0m [2026-12-09 21:18:13,729] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(ContinuationTaskRunner pid=1186695)[0m [2026-12-09 21:18:13,732] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+[36m(ContinuationTaskRunner pid=1186695)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(ContinuationTaskRunner pid=1186695)[0m {'actor_rollout_ref': {'actor': {'checkpoint': {'contents': ['model',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                              'optimizer',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                              'extra']},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'clip_ratio': 0.2,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'clip_ratio_c': 3.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'clip_ratio_high': 0.2,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'clip_ratio_low': 0.2,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'entropy_coeff': 0.001,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'fsdp_config': {'fsdp_size': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                  'model_dtype': 'bfloat16',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                  'offload_policy': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                  'optimizer_offload': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                  'param_offload': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                  'reshard_after_forward': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                  'wrap_policy': {'min_num_params': 0}},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'grad_clip': 1.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'invalid_action_penalty_coef': 0.1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'kl_loss_coef': 0.001,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'kl_loss_type': 'low_var_kl',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'loss_agg_mode': 'token-mean',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'optim': {'lr': 2e-06,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                            'lr_warmup_steps': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                            'lr_warmup_steps_ratio': 0.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                            'min_lr_ratio': 0.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                            'num_cycles': 0.5,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                            'total_training_steps': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                            'warmup_style': 'constant',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                            'weight_decay': 0.01},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'ppo_epochs': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'ppo_max_token_len_per_gpu': 16384,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'ppo_micro_batch_size': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'ppo_micro_batch_size_per_gpu': 8,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'ppo_mini_batch_size': 256,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'shuffle': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'strategy': 'fsdp',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'ulysses_sequence_parallel_size': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_dynamic_bsz': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_invalid_action_penalty': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_kl_loss': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_torch_compile': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'hybrid_engine': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'model': {'enable_activation_offload': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'enable_gradient_checkpointing': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'external_lib': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'lora_alpha': 16,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'lora_rank': 0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'override_config': {},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'path': '/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'target_modules': 'all-linear',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'trust_remote_code': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_fused_kernels': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_liger': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_remove_padding': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                  'use_shm': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'ref': {'fsdp_config': {'param_offload': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                'reshard_after_forward': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                'wrap_policy': {'min_num_params': 0}},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                'log_prob_max_token_len_per_gpu': 16384,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                'log_prob_micro_batch_size': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                'log_prob_micro_batch_size_per_gpu': 8,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                'log_prob_use_dynamic_bsz': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                'strategy': 'fsdp',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                'ulysses_sequence_parallel_size': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                'use_torch_compile': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'rollout': {'chat_scheduler': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'disable_log_stats': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'do_sample': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'dtype': 'bfloat16',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'enable_chunked_prefill': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'enforce_eager': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'engine_kwargs': {'sglang': {'attention_backend': None},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                      'vllm': {'swap_space': None}},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'free_cache_engine': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'gpu_memory_utilization': 0.4,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'ignore_eos': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'layered_summon': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'limit_images': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'load_format': 'dummy_dtensor',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'log_prob_max_token_len_per_gpu': 16384,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'log_prob_micro_batch_size': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'log_prob_micro_batch_size_per_gpu': 8,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'log_prob_use_dynamic_bsz': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'max_model_len': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'max_num_batched_tokens': 8192,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'max_num_seqs': 1024,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'mode': 'sync',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'multi_turn': {'enable': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                   'format': 'chatml',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                   'max_turns': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                   'tool_config_path': None},
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'n': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'name': 'vllm',
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'prompt_length': 1536,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'response_length': 64,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'temperature': 1.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'tensor_model_parallel_size': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'top_k': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'top_p': 0.99,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'use_fire_sampling': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                    'val_kwargs': {'do_sample': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                   'n': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                   'temperature': 1.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                   'top_k': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                                   'top_p': 1.0}}},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'algorithm': {'adv_estimator': 'grow',
+[36m(ContinuationTaskRunner pid=1186695)[0m                'dynamic_rollouts': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                'filter_groups': {'enable': False, 'max_num_gen_batches': 1},
+[36m(ContinuationTaskRunner pid=1186695)[0m                'gamma': 0.995,
+[36m(ContinuationTaskRunner pid=1186695)[0m                'gigpo': {'mode': 'mean_norm', 'step_advantage_w': 1.0},
+[36m(ContinuationTaskRunner pid=1186695)[0m                'kl_ctrl': {'horizon': 10000,
+[36m(ContinuationTaskRunner pid=1186695)[0m                            'kl_coef': 0.001,
+[36m(ContinuationTaskRunner pid=1186695)[0m                            'target_kl': 0.1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                            'type': 'fixed'},
+[36m(ContinuationTaskRunner pid=1186695)[0m                'kl_penalty': 'kl',
+[36m(ContinuationTaskRunner pid=1186695)[0m                'lam': 1.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                'max_update_rows': 4096,
+[36m(ContinuationTaskRunner pid=1186695)[0m                'msv': {'beta': 1.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'fixed_rho': '',
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'gae_lambda': 0.95,
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'rho_min': 0.1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'value_mode': 'shrink'},
+[36m(ContinuationTaskRunner pid=1186695)[0m                'norm_adv_by_std_in_grpo': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                'pf_ppo': {'reweight_method': 'pow', 'weight_pow': 2.0},
+[36m(ContinuationTaskRunner pid=1186695)[0m                'phi': {'lam': 0.3,
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'max_seg_turns': 5,
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'renorm': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                        'time_cost': 0.002},
+[36m(ContinuationTaskRunner pid=1186695)[0m                'use_kl_in_reward': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                'use_pf_ppo': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'critic': {'checkpoint': {'contents': ['model', 'optimizer', 'extra']},
+[36m(ContinuationTaskRunner pid=1186695)[0m             'cliprange_value': 0.5,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'forward_max_token_len_per_gpu': 32768,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'forward_micro_batch_size': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'forward_micro_batch_size_per_gpu': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'grad_clip': 1.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'loss_agg_mode': 'token-mean',
+[36m(ContinuationTaskRunner pid=1186695)[0m             'model': {'enable_activation_offload': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'enable_gradient_checkpointing': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'external_lib': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'fsdp_config': {'fsdp_size': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                       'offload_policy': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                       'optimizer_offload': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                       'param_offload': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                       'reshard_after_forward': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                       'wrap_policy': {'min_num_params': 0}},
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'lora_alpha': 16,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'lora_rank': 0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'override_config': {},
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'path': '~/models/deepseek-llm-7b-chat',
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'target_modules': 'all-linear',
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'tokenizer_path': '/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'trust_remote_code': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'use_remove_padding': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'use_shm': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m             'optim': {'lr': 1e-05,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'lr_warmup_steps_ratio': 0.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'min_lr_ratio': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'total_training_steps': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'warmup_style': 'constant',
+[36m(ContinuationTaskRunner pid=1186695)[0m                       'weight_decay': 0.01},
+[36m(ContinuationTaskRunner pid=1186695)[0m             'ppo_epochs': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'ppo_max_token_len_per_gpu': 32768,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'ppo_micro_batch_size': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'ppo_micro_batch_size_per_gpu': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'ppo_mini_batch_size': 256,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'rollout_n': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'shuffle': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'strategy': 'fsdp',
+[36m(ContinuationTaskRunner pid=1186695)[0m             'ulysses_sequence_parallel_size': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m             'use_dynamic_bsz': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'custom_reward_function': {'name': 'compute_score', 'path': None},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'data': {'custom_cls': {'name': None, 'path': None},
+[36m(ContinuationTaskRunner pid=1186695)[0m           'filter_overlong_prompts': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'filter_overlong_prompts_workers': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'image_key': 'images',
+[36m(ContinuationTaskRunner pid=1186695)[0m           'max_prompt_length': 1536,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'max_response_length': 64,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'prompt_key': 'prompt',
+[36m(ContinuationTaskRunner pid=1186695)[0m           'return_full_prompt': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'return_raw_chat': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'return_raw_input_ids': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'reward_fn_key': 'data_source',
+[36m(ContinuationTaskRunner pid=1186695)[0m           'shuffle': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'tokenizer': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'train_batch_size': 8,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'train_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/data/train.parquet',
+[36m(ContinuationTaskRunner pid=1186695)[0m           'truncation': 'error',
+[36m(ContinuationTaskRunner pid=1186695)[0m           'trust_remote_code': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'use_shm': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'val_batch_size': 64,
+[36m(ContinuationTaskRunner pid=1186695)[0m           'val_files': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/data/test.parquet',
+[36m(ContinuationTaskRunner pid=1186695)[0m           'video_key': 'videos'},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'env': {'add_generation_prompt': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'disable_openha_format_penalty': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'env_name': 'minecraft_grow',
+[36m(ContinuationTaskRunner pid=1186695)[0m          'format_penalty': 0,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'history_length': 2,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'max_infer_batch_size': 16,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'max_steps': 600,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'maximum_history_length': 0,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'reset_max_workers': 32,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'rollout': {'n': 8},
+[36m(ContinuationTaskRunner pid=1186695)[0m          'rollout_done_wait': 1000000000,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'rollout_path': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'seed': 0,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'sokoban': {'dim_room': [6, 6],
+[36m(ContinuationTaskRunner pid=1186695)[0m                      'mode': 'tiny_rgb_array',
+[36m(ContinuationTaskRunner pid=1186695)[0m                      'num_boxes': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                      'search_depth': 30},
+[36m(ContinuationTaskRunner pid=1186695)[0m          'system_prompt_tag': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'task_path': '/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json',
+[36m(ContinuationTaskRunner pid=1186695)[0m          'tasks': 'mine_block:oak_log,kill_entity:sheep,craft_item:crafting_table,craft_item:cooked_cod',
+[36m(ContinuationTaskRunner pid=1186695)[0m          'val_repeat': 2,
+[36m(ContinuationTaskRunner pid=1186695)[0m          'val_task_path': '/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/clean_val_tasks.json',
+[36m(ContinuationTaskRunner pid=1186695)[0m          'webshop': {'human_goals': False, 'use_small': True}},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'ray_init': {'num_cpus': 96},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'reward_model': {'enable': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'forward_max_token_len_per_gpu': 32768,
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'launch_reward_fn_async': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'max_length': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'micro_batch_size': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'micro_batch_size_per_gpu': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'model': {'external_lib': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m                             'fsdp_config': {'fsdp_size': -1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                             'param_offload': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                             'reshard_after_forward': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m                                             'wrap_policy': {'min_num_params': 0}},
+[36m(ContinuationTaskRunner pid=1186695)[0m                             'input_tokenizer': '/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8',
+[36m(ContinuationTaskRunner pid=1186695)[0m                             'path': '~/models/FsfairX-LLaMA3-RM-v0.1',
+[36m(ContinuationTaskRunner pid=1186695)[0m                             'trust_remote_code': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                             'use_fused_kernels': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                             'use_remove_padding': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m                             'use_shm': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'reward_manager': 'episode',
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'sandbox_fusion': {'max_concurrent': 64, 'url': None},
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'strategy': 'fsdp',
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'ulysses_sequence_parallel_size': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m                   'use_dynamic_bsz': False},
+[36m(ContinuationTaskRunner pid=1186695)[0m  'trainer': {'balance_batch': True,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'critic_warmup': 0,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'default_hdfs_dir': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'default_local_dir': '/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/ckpt',
+[36m(ContinuationTaskRunner pid=1186695)[0m              'del_local_ckpt_after_load': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'device': 'cuda',
+[36m(ContinuationTaskRunner pid=1186695)[0m              'experiment_name': 'e4L',
+[36m(ContinuationTaskRunner pid=1186695)[0m              'log_val_generations': 0,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'logger': ['console'],
+[36m(ContinuationTaskRunner pid=1186695)[0m              'max_actor_ckpt_to_keep': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'max_critic_ckpt_to_keep': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'n_gpus_per_node': 8,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'nnodes': 1,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'ppl_mask_frame_ratio': 0.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'ppl_mask_ratio': 0.0,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'project_name': 'mcvla',
+[36m(ContinuationTaskRunner pid=1186695)[0m              'ray_wait_register_center_timeout': 300,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'resume_from_path': '/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150',
+[36m(ContinuationTaskRunner pid=1186695)[0m              'resume_mode': 'resume_path',
+[36m(ContinuationTaskRunner pid=1186695)[0m              'rollout_data_dir': None,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'save_freq': 25,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'test_freq': 25,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'total_epochs': 250,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'total_training_steps': 250,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'val_before_train': False,
+[36m(ContinuationTaskRunner pid=1186695)[0m              'validation_data_dir': None}}
+[36m(ContinuationTaskRunner pid=1186695)[0m Using dataset class: RLHFDataset
+[36m(ContinuationTaskRunner pid=1186695)[0m Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 8 examples [00:00, 2964.43 examples/s]
+[36m(ContinuationTaskRunner pid=1186695)[0m dataset len: 8
+[36m(ContinuationTaskRunner pid=1186695)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/8 [00:00<?, ? examples/s]Filtering prompts longer than 1536 tokens: 100%|██████████| 8/8 [00:00<00:00, 585.80 examples/s]
+[36m(ContinuationTaskRunner pid=1186695)[0m Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 64 examples [00:00, 34134.72 examples/s]
+[36m(ContinuationTaskRunner pid=1186695)[0m filter dataset len: 8
+[36m(ContinuationTaskRunner pid=1186695)[0m Using dataset class: RLHFDataset
+[36m(ContinuationTaskRunner pid=1186695)[0m dataset len: 64
+[36m(ContinuationTaskRunner pid=1186695)[0m Filtering prompts longer than 1536 tokens:   0%|          | 0/64 [00:00<?, ? examples/s]Filtering prompts longer than 1536 tokens: 100%|██████████| 64/64 [00:00<00:00, 5586.70 examples/s]
+[36m(ContinuationTaskRunner pid=1186695)[0m DeprecationWarning: `ray.state.available_resources_per_node` is a private attribute and access will be removed in a future Ray version.
+[36m(ContinuationTaskRunner pid=1186695)[0m filter dataset len: 64
+[36m(ContinuationTaskRunner pid=1186695)[0m WARNING: val_batch_size is deprecated. Validation datasets are sent to inference engines as a whole batch, which will schedule the memory themselves.
+[36m(ContinuationTaskRunner pid=1186695)[0m [validate_config] All configuration checks passed successfully!
+[36m(ContinuationTaskRunner pid=1186695)[0m Size of train dataloader: 1, Size of val dataloader: 1
+[36m(ContinuationTaskRunner pid=1186695)[0m Total training steps: 250
+[36m(ContinuationTaskRunner pid=1186695)[0m 1
+[36m(ContinuationTaskRunner pid=1186695)[0m 2
+[36m(ContinuationTaskRunner pid=1186695)[0m 3
+[36m(ContinuationTaskRunner pid=1186695)[0m 4
+[36m(ContinuationTaskRunner pid=1186695)[0m colocated worker base class <class 'verl.single_controller.base.worker.Worker'>
+[36m(ContinuationTaskRunner pid=1186695)[0m WARNING:2026-12-09 21:19:07,798:Waiting for register center actor Bo1bSH_register_center to be ready. Elapsed time: 0 seconds out of 300 seconds.
+[36m(pid=1187888)[0m [2026-12-09 21:19:18,468] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=1187888)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(ContinuationTaskRunner pid=1186695)[0m 5
+[36m(ContinuationTaskRunner pid=1186695)[0m 6
+[36m(ContinuationTaskRunner pid=1186695)[0m 6.5
+[36m(ContinuationTaskRunner pid=1186695)[0m 7
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(pid=1188149)[0m [2026-12-09 21:19:32,699] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=1188148)[0m [2026-12-09 21:19:32,931] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[36m(pid=1188149)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}
+[36m(WorkerDict pid=1188154)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[36m(WorkerDict pid=1188153)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+[36m(WorkerDict pid=1187888)[0m Model config after override: Qwen2VLConfig {
+[36m(WorkerDict pid=1187888)[0m   "architectures": [
+[36m(WorkerDict pid=1187888)[0m     "Qwen2VLForConditionalGeneration"
+[36m(WorkerDict pid=1187888)[0m   ],
+[36m(WorkerDict pid=1187888)[0m   "attention_dropout": 0.0,
+[36m(WorkerDict pid=1187888)[0m   "eos_token_id": 151645,
+[36m(WorkerDict pid=1187888)[0m   "hidden_act": "silu",
+[36m(WorkerDict pid=1187888)[0m   "hidden_size": 3584,
+[36m(WorkerDict pid=1187888)[0m   "image_token_id": 151655,
+[36m(WorkerDict pid=1187888)[0m   "initializer_range": 0.02,
+[36m(WorkerDict pid=1187888)[0m   "intermediate_size": 18944,
+[36m(WorkerDict pid=1187888)[0m   "max_position_embeddings": 32768,
+[36m(WorkerDict pid=1187888)[0m   "max_window_layers": 28,
+[36m(WorkerDict pid=1187888)[0m   "model_type": "qwen2_vl",
+[36m(WorkerDict pid=1187888)[0m   "num_attention_heads": 28,
+[36m(WorkerDict pid=1187888)[0m   "num_hidden_layers": 28,
+[36m(WorkerDict pid=1187888)[0m   "num_key_value_heads": 4,
+[36m(WorkerDict pid=1187888)[0m   "pad_token_id": 151643,
+[36m(WorkerDict pid=1187888)[0m   "rms_norm_eps": 1e-06,
+[36m(WorkerDict pid=1187888)[0m   "rope_scaling": {
+[36m(WorkerDict pid=1187888)[0m     "mrope_section": [
+[36m(WorkerDict pid=1187888)[0m       16,
+[36m(WorkerDict pid=1187888)[0m       24,
+[36m(WorkerDict pid=1187888)[0m       24
+[36m(WorkerDict pid=1187888)[0m     ],
+[36m(WorkerDict pid=1187888)[0m     "rope_type": "default",
+[36m(WorkerDict pid=1187888)[0m     "type": "default"
+[36m(WorkerDict pid=1187888)[0m   },
+[36m(WorkerDict pid=1187888)[0m   "rope_theta": 1000000.0,
+[36m(WorkerDict pid=1187888)[0m   "sliding_window": 32768,
+[36m(WorkerDict pid=1187888)[0m   "tie_word_embeddings": false,
+[36m(WorkerDict pid=1187888)[0m   "torch_dtype": "float16",
+[36m(WorkerDict pid=1187888)[0m   "transformers_version": "4.51.1",
+[36m(WorkerDict pid=1187888)[0m   "use_cache": true,
+[36m(WorkerDict pid=1187888)[0m   "use_sliding_window": false,
+[36m(WorkerDict pid=1187888)[0m   "video_token_id": 151656,
+[36m(WorkerDict pid=1187888)[0m   "vision_config": {
+[36m(WorkerDict pid=1187888)[0m     "depth": 32,
+[36m(WorkerDict pid=1187888)[0m     "embed_dim": 1280,
+[36m(WorkerDict pid=1187888)[0m     "hidden_act": "quick_gelu",
+[36m(WorkerDict pid=1187888)[0m     "hidden_size": 3584,
+[36m(WorkerDict pid=1187888)[0m     "in_channels": 3,
+[36m(WorkerDict pid=1187888)[0m     "in_chans": 3,
+[36m(WorkerDict pid=1187888)[0m     "mlp_ratio": 4,
+[36m(WorkerDict pid=1187888)[0m     "model_type": "qwen2_vl",
+[36m(WorkerDict pid=1187888)[0m     "num_heads": 16,
+[36m(WorkerDict pid=1187888)[0m     "patch_size": 14,
+[36m(WorkerDict pid=1187888)[0m     "spatial_merge_size": 2,
+[36m(WorkerDict pid=1187888)[0m     "spatial_patch_size": 14,
+[36m(WorkerDict pid=1187888)[0m     "temporal_patch_size": 2,
+[36m(WorkerDict pid=1187888)[0m     "torch_dtype": "float16"
+[36m(WorkerDict pid=1187888)[0m   },
+[36m(WorkerDict pid=1187888)[0m   "vision_end_token_id": 151653,
+[36m(WorkerDict pid=1187888)[0m   "vision_start_token_id": 151652,
+[36m(WorkerDict pid=1187888)[0m   "vision_token_id": 151654,
+[36m(WorkerDict pid=1187888)[0m   "vocab_size": 152064
+[36m(WorkerDict pid=1187888)[0m }
+[36m(WorkerDict pid=1187888)[0m 
+[36m(WorkerDict pid=1188154)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 52.04it/s]
+[36m(WorkerDict pid=1188154)[0m Monkey patch FlashAttention2.forward in Qwen2VL
+[36m(WorkerDict pid=1188150)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[36m(WorkerDict pid=1188150)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 54.87it/s]
+[36m(WorkerDict pid=1187888)[0m Qwen2VLForConditionalGeneration contains 8.29B parameters
+[36m(WorkerDict pid=1187888)[0m wrap_policy: functools.partial(<function _or_policy at 0x7fdad463ecb0>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7fdad463eb90>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>})])
+[36m(WorkerDict pid=1187888)[0m NCCL version 2.21.5+cuda12.4
+[36m(WorkerDict pid=1188149)[0m Total steps: 250, num_warmup_steps: 0
+[36m(WorkerDict pid=1188149)[0m Actor use_remove_padding=True
+[36m(WorkerDict pid=1188149)[0m Actor use_fused_kernels=False
+[36m(pid=1188154)[0m [2026-12-09 21:19:33,461] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)[32m [repeated 5x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(pid=1188151)[0m {'dispatch_mode': <Dispatch.DP_COMPUTE_PROTO: 9>, 'execute_mode': <Execute.ALL: 0>, 'blocking': True}[32m [repeated 6x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m Monkey patch FlashAttention2.forward in Qwen2VL[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1188154)[0m wrap_policy: functools.partial(<function _or_policy at 0x7f429903ecb0>, policies=[functools.partial(<function transformer_auto_wrap_policy at 0x7f429903eb90>, transformer_layer_cls={<class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLDecoderLayer'>, <class 'transformers.models.qwen2_vl.modeling_qwen2_vl.Qwen2VLVisionBlock'>})])[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1188149)[0m WARNING 12-09 21:19:48 [config.py:2972] Casting torch.float16 to torch.bfloat16.
+[36m(WorkerDict pid=1188153)[0m WARNING 12-09 21:20:02 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.
+[36m(WorkerDict pid=1188153)[0m WARNING 12-09 21:20:02 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.
+[36m(WorkerDict pid=1187888)[0m Total steps: 250, num_warmup_steps: 0[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m Actor use_remove_padding=True[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m Actor use_fused_kernels=False[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1188154)[0m WARNING 12-09 21:19:48 [config.py:2972] Casting torch.float16 to torch.bfloat16.[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1188149)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]
+[36m(WorkerDict pid=1187888)[0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1188151)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 55.18it/s][32m [repeated 4x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s][32m [repeated 2x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 42.02it/s][32m [repeated 2x across cluster][0m
+[36m(WorkerDict pid=1188149)[0m Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:16,  2.07it/s]
+[36m(WorkerDict pid=1188154)[0m Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s][32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1188150)[0m Capturing CUDA graph shapes:  40%|████      | 14/35 [00:05<00:08,  2.61it/s][32m [repeated 78x across cluster][0m
+[36m(WorkerDict pid=1188148)[0m Capturing CUDA graph shapes:  54%|█████▍    | 19/35 [00:09<00:07,  2.07it/s][32m [repeated 86x across cluster][0m
+[36m(WorkerDict pid=1188149)[0m Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:12<00:01,  2.60it/s]
+[36m(WorkerDict pid=1188149)[0m Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:12<00:00,  2.66it/s]
+[36m(WorkerDict pid=1188149)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:12<00:00,  2.70it/s]
+[36m(WorkerDict pid=1188149)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:13<00:00,  2.56it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:13<00:00,  2.62it/s]
+[36m(WorkerDict pid=1188153)[0m Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:15<00:01,  2.48it/s][32m [repeated 74x across cluster][0m
+[36m(WorkerDict pid=1188148)[0m Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:15<00:01,  1.86it/s][32m [repeated 13x across cluster][0m
+[36m(WorkerDict pid=1188152)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:17<00:00,  2.08it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:17<00:00,  2.03it/s][32m [repeated 5x across cluster][0m
+[36m(WorkerDict pid=1188149)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}
+[36m(WorkerDict pid=1187888)[0m WARNING 12-09 21:20:03 [arg_utils.py:1658] VLLM_ATTENTION_BACKEND=XFORMERS is not supported by the V1 Engine. Falling back to V0. We recommend to remove VLLM_ATTENTION_BACKEND=XFORMERS from your config in favor of the V1 Engine.[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m WARNING 12-09 21:20:03 [arg_utils.py:1550] --enable-prefix-caching is not supported for multimodal models in V0 and has been disabled.[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1188149)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .
+[36m(WorkerDict pid=1188149)[0m   warnings.warn(
+[36m(WorkerDict pid=1187888)[0m Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:16<00:02,  1.86it/s][32m [repeated 9x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:17<00:00,  2.04it/s][32m [repeated 8x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:18<00:00,  2.11it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:18<00:00,  1.92it/s][32m [repeated 2x across cluster][0m
+[36m(WorkerDict pid=1188151)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .[32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=1188151)[0m   warnings.warn([32m [repeated 3x across cluster][0m
+[36m(WorkerDict pid=1188151)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}[32m [repeated 3x across cluster][0m
+[36m(ContinuationTaskRunner pid=1186695)[0m 8
+[36m(ContinuationTaskRunner pid=1186695)[0m enter_ray_trainer
+[36m(ContinuationTaskRunner pid=1186695)[0m Using LocalLogger is deprecated. The constructor API will change 
+[36m(ContinuationTaskRunner pid=1186695)[0m Found checkpoint: %s /mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/ckpt/global_step_150
+[36m(ContinuationTaskRunner pid=1186695)[0m Load from checkpoint folder: /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150
+[36m(ContinuationTaskRunner pid=1186695)[0m Setting global step to 150
+[36m(ContinuationTaskRunner pid=1186695)[0m Resuming from /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(ContinuationTaskRunner pid=1186695)[0m execute_remote_single_worker
+[36m(WorkerDict pid=1187888)[0m [rank-0]: Loading from /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150/actor/model_world_size_8_rank_0.pt and /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150/actor/optim_world_size_8_rank_0.pt and /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150/actor/extra_state_world_size_8_rank_0.pt
+Error executing job with overrides: ['algorithm.adv_estimator=grow', 'algorithm.gamma=0.995', 'algorithm.use_kl_in_reward=False', 'algorithm.filter_groups.enable=False', 'algorithm.filter_groups.max_num_gen_batches=1', 'algorithm.dynamic_rollouts=True', 'data.train_files=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/data/train.parquet', 'data.val_files=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/data/test.parquet', 'data.train_batch_size=8', 'data.val_batch_size=64', 'data.max_prompt_length=1536', 'data.max_response_length=64', 'data.filter_overlong_prompts=True', 'data.truncation=error', 'data.return_raw_chat=True', 'actor_rollout_ref.model.path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8', 'actor_rollout_ref.model.use_remove_padding=True', 'actor_rollout_ref.model.enable_gradient_checkpointing=True', 'actor_rollout_ref.actor.optim.lr=2e-6', 'actor_rollout_ref.actor.ppo_mini_batch_size=256', 'actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu=8', 'actor_rollout_ref.actor.use_kl_loss=False', 'actor_rollout_ref.actor.clip_ratio=0.2', 'actor_rollout_ref.actor.use_torch_compile=False', 'actor_rollout_ref.actor.fsdp_config.param_offload=False', 'actor_rollout_ref.actor.fsdp_config.optimizer_offload=False', 'actor_rollout_ref.rollout.name=vllm', 'actor_rollout_ref.rollout.tensor_model_parallel_size=1', 'actor_rollout_ref.rollout.temperature=1.0', 'actor_rollout_ref.rollout.top_p=0.99', 'actor_rollout_ref.rollout.limit_images=1', 'actor_rollout_ref.rollout.gpu_memory_utilization=0.4', 'actor_rollout_ref.rollout.enable_chunked_prefill=False', 'actor_rollout_ref.rollout.enforce_eager=False', 'actor_rollout_ref.rollout.free_cache_engine=False', 'actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu=8', 'actor_rollout_ref.rollout.val_kwargs.temperature=1.0', 'actor_rollout_ref.rollout.val_kwargs.do_sample=True', 'actor_rollout_ref.ref.log_prob_micro_batch_size_per_gpu=8', 'actor_rollout_ref.ref.fsdp_config.param_offload=True', 'actor_rollout_ref.actor.use_invalid_action_penalty=False', 'env.env_name=minecraft_grow', 'env.seed=0', "env.tasks='mine_block:oak_log,kill_entity:sheep,craft_item:crafting_table,craft_item:cooked_cod'", 'env.task_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/ec_train_pool_tasks.json', '+env.val_task_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/configs/clean_val_tasks.json', '+env.val_repeat=2', '+algorithm.max_update_rows=4096', 'env.max_steps=600', 'env.maximum_history_length=0', 'env.rollout.n=8', '+env.add_generation_prompt=True', '+env.disable_openha_format_penalty=True', '+env.rollout_done_wait=1000000000', '+env.reset_max_workers=32', '+env.max_infer_batch_size=16', '+algorithm.phi.lam=0.3', '+algorithm.phi.time_cost=0.002', '+algorithm.phi.max_seg_turns=5', '+algorithm.phi.renorm=False', '+algorithm.msv.beta=1.0', '+algorithm.msv.gae_lambda=0.95', '+algorithm.msv.rho_min=0.1', "+algorithm.msv.fixed_rho=''", '+algorithm.msv.value_mode=shrink', 'ray_init.num_cpus=96', 'trainer.critic_warmup=0', "trainer.logger=['console']", 'trainer.project_name=mcvla', 'trainer.experiment_name=e4L', 'trainer.default_local_dir=/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4L/ckpt', 'trainer.n_gpus_per_node=8', 'trainer.nnodes=1', 'trainer.save_freq=25', 'trainer.test_freq=25', 'trainer.total_epochs=250', 'trainer.val_before_train=False', 'trainer.resume_mode=resume_path', 'trainer.resume_from_path=/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150', 'trainer.del_local_ckpt_after_load=False', 'trainer.total_training_steps=250']
+Traceback (most recent call last):
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/e4_continuation.py", line 358, in <module>
+    main()
+  File "/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/e4_continuation.py", line 353, in main
+    hydra.main(config_path=str(Path(main_ppo.__file__).parent/'config'),
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/main.py", line 94, in decorated_main
+    _run_hydra(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 394, in _run_hydra
+    _run_app(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 457, in _run_app
+    run_and_report(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 223, in run_and_report
+    raise ex
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 220, in run_and_report
+    return func()
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/utils.py", line 458, in <lambda>
+    lambda: hydra.run(
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/_internal/hydra.py", line 132, in run
+    _ = ret.return_value
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/core/utils.py", line 263, in return_value
+    raise self._return_value
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/hydra/core/utils.py", line 189, in run_job
+    ret.return_value = task_function(task_cfg)
+  File "/mnt/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/main_ppo.py", line 55, in run_ppo
+    ray.get(runner.run.remote(config))
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/auto_init_hook.py", line 21, in auto_init_wrapper
+    return fn(*args, **kwargs)
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/client_mode_hook.py", line 103, in wrapper
+    return func(*args, **kwargs)
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/worker.py", line 2771, in get
+    values, debugger_breakpoint = worker.get_objects(object_refs, timeout=timeout)
+  File "/mnt/liyang/xingqinghua/MCVLA/.venv-rl/lib/python3.10/site-packages/ray/_private/worker.py", line 919, in get_objects
+    raise value.as_instanceof_cause()
+ray.exceptions.RayTaskError(FileNotFoundError): [36mray::ContinuationTaskRunner.run()[39m (pid=1186695, ip=[internal-host], actor_id=00803d1d5dc4ca37a9a2e43b01000000, repr=<e4_continuation.ContinuationTaskRunner object at 0x7f4b8ae6d1b0>)
+  File "/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/e4_continuation.py", line 346, in run
+    return FrozenTaskRunner.__ray_metadata__.modified_class.run(self, config)
+  File "/mnt/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/main_ppo.py", line 193, in run
+    trainer.fit()
+  File "/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/e4_continuation.py", line 296, in fit
+    return original_fit(trainer)
+  File "/mnt/liyang/xingqinghua/MCVLA/third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/verl/trainer/ppo/ray_trainer.py", line 1117, in fit
+    self._load_checkpoint()
+  File "/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/e4_continuation.py", line 256, in load
+    ranks = [json.loads((directory / f'restore_rank{i}.json').read_text()) for i in range(8)]
+  File "/mnt/liyang/xingqinghua/MCVLA/src/mcvla/rl/e4_continuation.py", line 256, in <listcomp>
+    ranks = [json.loads((directory / f'restore_rank{i}.json').read_text()) for i in range(8)]
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/e4_continuation_20261209r2/restore_rank0.json'
+[36m(WorkerDict pid=1187888)[0m kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 64, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 0.99, 'ignore_eos': False}[32m [repeated 4x across cluster][0m
+[36m(WorkerDict pid=1188154)[0m [rank-7]: Loading from /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150/actor/model_world_size_8_rank_7.pt and /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150/actor/optim_world_size_8_rank_7.pt and /mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/ckpt/global_step_150/actor/extra_state_world_size_8_rank_7.pt[32m [repeated 7x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m /mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py:690: FutureWarning: FSDP.state_dict_type() and FSDP.set_state_dict_type() are being deprecated. Please use APIs, get_state_dict() and set_state_dict(), which can support different parallelisms, FSDP1, FSDP2, DDP. API doc: https://pytorch.org/docs/stable/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict .Tutorial: https://pytorch.org/tutorials/recipes/distributed_checkpoint_recipe.html .[32m [repeated 4x across cluster][0m
+[36m(WorkerDict pid=1187888)[0m   warnings.warn([32m [repeated 4x across cluster][0m

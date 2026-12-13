@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:iron_ore",
+ "success": true,
+ "steps": 184,
+ "env_start_sec": 54.7,
+ "loop_sec": 24.6,
+ "model_calls": 46,
+ "model_sec": 10.7
+}

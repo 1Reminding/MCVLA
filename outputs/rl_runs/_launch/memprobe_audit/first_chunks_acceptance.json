@@ -1,0 +1,16 @@
+{
+  "completed_episodes": 128,
+  "target_episodes": 4048,
+  "completed_chunks": [
+    0,
+    1
+  ],
+  "successes": 76,
+  "success_rate": 0.59375,
+  "next_chunks": [
+    2,
+    3
+  ],
+  "baseline_raw_eval_episodes": 2392,
+  "disk_free_GiB": 17164.5
+}

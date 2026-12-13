@@ -1,0 +1,18 @@
+{
+  "observed_utc": "2026-12-13T18:43:34.056630+00:00",
+  "distinct": 1263872,
+  "matched": 1263872,
+  "matches_by_tree": {
+    "outputs/rl_runs/e4b_frames": 213194,
+    "outputs/rl_runs/ec0_frames": 301564,
+    "outputs/rl_runs/ec1_frames": 302625,
+    "outputs/rl_runs/ecL_frames": 210211,
+    "outputs/rl_runs/ec_smoke_frames": 38,
+    "outputs/rl_runs/memprobe_frames": 119303,
+    "outputs/rl_runs/rft1_frames": 87750,
+    "outputs/rl_runs/rftpx_frames": 29187
+  },
+  "missing_count": 0,
+  "missing_examples": [],
+  "method": "Joined SFT reference paths to ordinary files recorded in archive tables. No image decoding."
+}

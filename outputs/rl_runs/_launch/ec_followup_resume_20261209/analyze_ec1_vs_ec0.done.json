@@ -1,0 +1,24 @@
+{
+  "name": "analyze_ec1_vs_ec0",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/rl/analyze_clean.py",
+    "--name",
+    "ec1",
+    "--ref",
+    "ec0",
+    "--invalid-models",
+    "e4",
+    "ec0",
+    "ec1",
+    "e4b",
+    "ebf",
+    "--out",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/ec1_vs_ec0.json"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.07981089106761,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-09T05:42:57.565355+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_resume_20261209/analyze_ec1_vs_ec0.log"
+}

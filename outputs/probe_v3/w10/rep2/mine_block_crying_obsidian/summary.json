@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:crying_obsidian",
+ "success": true,
+ "steps": 548,
+ "env_start_sec": 60.6,
+ "loop_sec": 75.1,
+ "model_calls": 137,
+ "model_sec": 30.0
+}

@@ -1,0 +1,9 @@
+{
+  "scheduled_episodes": 9600,
+  "retained_training_episodes": 9592,
+  "infra_groups_excluded": 1,
+  "schedule_mismatches": 0,
+  "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6",
+  "observed_environment_steps": 2979037,
+  "environment_step_count_is_lower_bound": true
+}

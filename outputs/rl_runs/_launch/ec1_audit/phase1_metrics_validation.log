@@ -1,0 +1,6 @@
+GROW unseen weighted 62.486 columns {'Embodied': (64.167, 38.828), 'GUI': (64.006, 32.12), 'Combat': (38.75, 34.21)}
+GROW trained weighted 58.819 columns {'Embodied': (45.0, 30.89), 'GUI': (62.885, 29.825), 'Combat': (52.5, 30.771)}
+e4 unseen weighted 68.742 columns {'Embodied': (67.917, 36.039), 'GUI': (70.803, 32.255), 'Combat': (46.25, 40.908)}
+e4 trained weighted 66.598 columns {'Embodied': (55.833, 34.268), 'GUI': (70.52, 30.604), 'Combat': (52.5, 32.016)}
+ec0 unseen weighted 76.233 columns {'Embodied': (68.333, 35.901), 'GUI': (80.263, 26.249), 'Combat': (51.875, 38.38)}
+ec0 trained weighted 73.418 columns {'Embodied': (59.583, 37.177), 'GUI': (78.073, 28.025), 'Combat': (60.0, 32.74)}

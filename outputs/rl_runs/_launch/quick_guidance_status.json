@@ -1,0 +1,12 @@
+{
+  "updated_utc": "2026-11-30T13:26:07.882956+00:00",
+  "status": "deferred_not_launched",
+  "reason": "Latest user instruction: stop designing subsequent experiments and first analyze actual algorithmic contribution; prompt guidance is only an auxiliary performance trick.",
+  "new_training_started": false,
+  "new_evaluation_started": false,
+  "hints_restored_byte_for_byte": true,
+  "archived_draft": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/quick_guidance_preflight/deferred_draft",
+  "stage2_queue_pid": 1838402,
+  "stage2_queue_remains_stopped": true,
+  "ongoing_c2gb_evaluation_continues": true
+}

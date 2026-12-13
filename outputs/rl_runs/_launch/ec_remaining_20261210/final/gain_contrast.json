@@ -1,0 +1,44 @@
+{
+  "definition": "(ecL - ec0) - (e4L - e4)",
+  "bootstrap": "paired task clusters within benchmark family; fixed training runs",
+  "exclusions": {
+    "policy": "union_of_invalid_task_seed_pairs_across_all_compared_models",
+    "invalid_pairs_by_model": {
+      "e4": 0,
+      "ec0": 0,
+      "ec1": 0,
+      "e4b": 0,
+      "ebf": 0,
+      "e4c": 0,
+      "e4L": 1,
+      "ecL": 0,
+      "eor": 1
+    },
+    "union_invalid_pairs": 1,
+    "excluded_task_seed_pairs": [
+      [
+        "mine_block:cracked_stone_bricks_stairs",
+        60000047
+      ]
+    ],
+    "note": "An invalid episode requires a failed full-episode retry. Earlier logs without validity fields cannot retrospectively identify infrastructure failures."
+  },
+  "splits": {
+    "unseen": {
+      "difference_pp": 1.0251568463642768,
+      "ci95_pp": [
+        -2.6698356645289696,
+        4.8098670133257935
+      ],
+      "paired_episodes": 1096
+    },
+    "trained": {
+      "difference_pp": 0.9461326928432191,
+      "ci95_pp": [
+        -3.2209286236424393,
+        5.181010686438317
+      ],
+      "paired_episodes": 1103
+    }
+  }
+}

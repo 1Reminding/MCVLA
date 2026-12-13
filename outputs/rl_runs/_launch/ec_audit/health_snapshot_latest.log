@@ -1,0 +1,296 @@
+{
+  "checked_utc": "2026-12-03T06:21:11.613154+00:00",
+  "client_time": "2026-12-02T22:21:11.613154-08:00",
+  "phase": "train_e4",
+  "completed_updates": 100,
+  "target_updates": 150,
+  "train_logged_for_completed_updates": 6400,
+  "retained_train_episodes": 6392,
+  "retained_successes": 4066,
+  "pooled_retained_train_success_rate": 0.636107634543179,
+  "excluded_groups": 1,
+  "excluded_episodes": 8,
+  "excluded_group_fraction_so_far": 0.00125,
+  "exclusion_records": [
+    {
+      "group_id": 6,
+      "round": 7,
+      "train_seq": 0,
+      "task": "kill_entity:witch",
+      "seed": 700027,
+      "env_ids": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "reasons": [
+        {
+          "env_id": 49,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 173,
+          "steps_lower_bound": true
+        }
+      ],
+      "time": 1796227917.9918833
+    }
+  ],
+  "validation_slots": 320,
+  "validation_successes": 184,
+  "validation_invalid": 0,
+  "deaths_increase_episodes": 99,
+  "valid_success_mean_environment_steps": 181.9530250860797,
+  "valid_failure_mean_environment_steps": 600,
+  "latest_metrics": {
+    "arm": "e4",
+    "experiment": "e4",
+    "global_step": 100,
+    "local_step": 100,
+    "source_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/train.log",
+    "source_line": 1463126,
+    "train_success_rate": 0.672,
+    "entropy_token_mean": 0.446,
+    "pg_loss": -0.336,
+    "grad_norm": 2.852,
+    "traj_positive_credit_fraction": 0.682,
+    "real_rollout_rows": 5413,
+    "real_actor_rows": 4096,
+    "actor_padding_rows": 0,
+    "trajectory_count": 64,
+    "actor_sampling_seed": 100.0,
+    "actor_weight_mean": 0.993,
+    "row_positive_credit_fraction": 0.5,
+    "mean_episode_turns": 84.578,
+    "step_seconds": 860.767,
+    "infra_groups_excluded": 0.0,
+    "infra_groups_excluded_cumulative": 1.0,
+    "infra_excluded_rows": 0.0,
+    "infra_valid_rows": 5413.0
+  },
+  "metric_summary": {
+    "train_success_rate": {
+      "min": 0.281,
+      "max": 0.906,
+      "mean": 0.63605,
+      "latest": 0.672
+    },
+    "entropy_token_mean": {
+      "min": 0.405,
+      "max": 0.623,
+      "mean": 0.54199,
+      "latest": 0.446
+    },
+    "pg_loss": {
+      "min": -1.23,
+      "max": -0.199,
+      "mean": -0.48303,
+      "latest": -0.336
+    },
+    "grad_norm": {
+      "min": 2.201,
+      "max": 13.316,
+      "mean": 3.93947,
+      "latest": 2.852
+    },
+    "traj_positive_credit_fraction": {
+      "min": 0.655,
+      "max": 0.866,
+      "mean": 0.75037,
+      "latest": 0.682
+    },
+    "step_seconds": {
+      "min": 427.398,
+      "max": 880.793,
+      "mean": 526.98706,
+      "latest": 860.767
+    }
+  },
+  "audit_passed": true,
+  "checks": [
+    "Frozen1500execution files unchanged",
+    "Every completed round has64 unique scheduled slots",
+    "All task/seed assignments match",
+    "Full8-episode group exclusions",
+    "Success-rate denominator excludes invalid group",
+    "Valid-only row counts/sampling",
+    "Respawn protocol v2",
+    "All logged metrics finite"
+  ],
+  "fatal_log_pattern_counts": {
+    "Error executing job": 0,
+    "RayTaskError": 0,
+    "CUDA out of memory": 0,
+    "NCCL.*(?:Error|error)": 0
+  },
+  "disk_free_TiB": 145.25345993041992,
+  "notes": [
+    "Train tasks change each round; the success trace is not fixed-task evaluation.",
+    "Entropy is the pre-update token-mean logger diagnostic, including framework padding.",
+    "Positive credit is absolute normalized-advantage mass with trajectory weights, not gradient contribution.",
+    "Policy-gradient loss can be negative and is not an SFT cross-entropy loss.",
+    "Only early e4 exists; EC and final paired evaluation have not started."
+  ],
+  "diagnostic_validation": {
+    "points": [
+      {
+        "step": 0,
+        "episodes": 64,
+        "wins": 31,
+        "success_rate": 0.484375,
+        "unique_tasks": 32,
+        "training_pool_tasks": 32,
+        "families": {
+          "craft_item": {
+            "wins": 19,
+            "episodes": 46
+          },
+          "kill_entity": {
+            "wins": 4,
+            "episodes": 4
+          },
+          "mine_block": {
+            "wins": 8,
+            "episodes": 14
+          }
+        }
+      },
+      {
+        "step": 25,
+        "episodes": 64,
+        "wins": 35,
+        "success_rate": 0.546875,
+        "unique_tasks": 32,
+        "training_pool_tasks": 32,
+        "families": {
+          "craft_item": {
+            "wins": 24,
+            "episodes": 46
+          },
+          "kill_entity": {
+            "wins": 3,
+            "episodes": 4
+          },
+          "mine_block": {
+            "wins": 8,
+            "episodes": 14
+          }
+        }
+      },
+      {
+        "step": 50,
+        "episodes": 64,
+        "wins": 36,
+        "success_rate": 0.5625,
+        "unique_tasks": 32,
+        "training_pool_tasks": 32,
+        "families": {
+          "craft_item": {
+            "wins": 25,
+            "episodes": 46
+          },
+          "kill_entity": {
+            "wins": 3,
+            "episodes": 4
+          },
+          "mine_block": {
+            "wins": 8,
+            "episodes": 14
+          }
+        }
+      },
+      {
+        "step": 75,
+        "episodes": 64,
+        "wins": 41,
+        "success_rate": 0.640625,
+        "unique_tasks": 32,
+        "training_pool_tasks": 32,
+        "families": {
+          "craft_item": {
+            "wins": 29,
+            "episodes": 46
+          },
+          "kill_entity": {
+            "wins": 3,
+            "episodes": 4
+          },
+          "mine_block": {
+            "wins": 9,
+            "episodes": 14
+          }
+        }
+      },
+      {
+        "step": 100,
+        "episodes": 64,
+        "wins": 41,
+        "success_rate": 0.640625,
+        "unique_tasks": 32,
+        "training_pool_tasks": 32,
+        "families": {
+          "craft_item": {
+            "wins": 32,
+            "episodes": 46
+          },
+          "kill_entity": {
+            "wins": 2,
+            "episodes": 4
+          },
+          "mine_block": {
+            "wins": 7,
+            "episodes": 14
+          }
+        }
+      }
+    ],
+    "paired_initial_to_latest": {
+      "gain_pp": 15.625,
+      "task_cluster_ci95_pp": [
+        -1.5625,
+        31.25
+      ],
+      "gain_pairs": 17,
+      "loss_pairs": 7
+    },
+    "note": "32 training-pool tasks x2 fixed seeds; unweighted diagnostic, not unseen or final275-task evaluation. Intervals are task-cluster bootstrap snapshots, not sequentially adjusted significance tests."
+  },
+  "early_and_recent": {
+    "first20": {
+      "train_success_rate": 0.57775,
+      "entropy_token_mean": 0.58185,
+      "pg_loss": -0.5344,
+      "grad_norm": 4.4532,
+      "traj_positive_credit_fraction": 0.76215,
+      "step_seconds": 517.8558
+    },
+    "last20": {
+      "train_success_rate": 0.6617999999999999,
+      "entropy_token_mean": 0.49795,
+      "pg_loss": -0.45705,
+      "grad_norm": 3.47705,
+      "traj_positive_credit_fraction": 0.7466,
+      "step_seconds": 535.5627
+    }
+  },
+  "remaining_e4_training_hours_estimate": 7.400648391812865,
+  "remaining_time_note": "Recent ordinary iteration durations plus6min per remaining periodic validation; excludes EC and final evaluation, and can vary.",
+  "checkpoint_verified": {
+    "step": 100,
+    "shards": {
+      "model": 8,
+      "optim": 8,
+      "extra_state": 8
+    }
+  },
+  "artifacts": {
+    "png": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T062111Z/e4_health.png",
+    "pdf": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T062111Z/e4_health.pdf",
+    "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T062111Z/e4_steps.csv",
+    "validation_csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T062111Z/validation_steps.csv"
+  }
+}

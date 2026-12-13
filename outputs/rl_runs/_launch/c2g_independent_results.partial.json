@@ -1,0 +1,94 @@
+{
+  "observed_utc": "2026-11-28T07:56:30.481484+00:00",
+  "comparison": "c2g versus official GROW starting weights; c0g comparison is not available",
+  "splits": {
+    "unseen": {
+      "expected_tasks": 137,
+      "expected_episodes": 1096,
+      "observed_tasks": 137,
+      "observed_episodes": 1096,
+      "complete": true,
+      "missing_or_incomplete_tasks": [],
+      "baseline_episodes": 1096,
+      "comparison": {
+        "families": {
+          "craft3x3": {
+            "a": 0.725,
+            "b": 0.7583333333333333,
+            "ci95": [
+              -0.011111111111111112,
+              0.08611111111111111
+            ]
+          },
+          "craft2x2": {
+            "a": 0.655,
+            "b": 0.71,
+            "ci95": [
+              0.005,
+              0.115
+            ]
+          },
+          "mine": {
+            "a": 0.6458333333333334,
+            "b": 0.6833333333333333,
+            "ci95": [
+              0.0,
+              0.08333333333333333
+            ]
+          },
+          "kill": {
+            "a": 0.43125,
+            "b": 0.4625,
+            "ci95": [
+              0.0,
+              0.06875
+            ]
+          },
+          "smelt": {
+            "a": 0.2867647058823529,
+            "b": 0.4264705882352941,
+            "ci95": [
+              0.058823529411764705,
+              0.22794117647058823
+            ]
+          },
+          "all": {
+            "a": 0.5976277372262774,
+            "b": 0.6487226277372263,
+            "ci95": [
+              0.02737226277372263,
+              0.07664233576642336
+            ]
+          }
+        },
+        "weighted": [
+          0.6565983893557423,
+          0.7002096540370534
+        ]
+      },
+      "wins": {
+        "grow": 655.0,
+        "c2g": 711.0
+      }
+    },
+    "trained": {
+      "expected_tasks": 138,
+      "expected_episodes": 1104,
+      "observed_tasks": 130,
+      "observed_episodes": 1040,
+      "complete": false,
+      "missing_or_incomplete_tasks": [
+        "craft_item:daylight_detector",
+        "craft_item:netherite_ingot",
+        "craft_item:oak_button",
+        "craft_item:wooden_axe",
+        "kill_entity:dolphin",
+        "kill_entity:zombie_villager",
+        "mine_block:cracked_stone_bricks_stairs",
+        "mine_block:prismarine_bricks"
+      ],
+      "baseline_episodes": 1104
+    }
+  },
+  "task_and_seed_pairs_verified": 2136
+}

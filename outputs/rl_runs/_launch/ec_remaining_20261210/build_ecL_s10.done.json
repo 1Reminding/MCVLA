@@ -1,0 +1,29 @@
+{
+  "name": "build_ecL_s10",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/sft/build_rft_data.py",
+    "--frames",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0_frames",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ecL_frames",
+    "--out",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10_data.jsonl",
+    "--max-per-task",
+    "600",
+    "--seed",
+    "0",
+    "--newest-first",
+    "--train-only",
+    "--plain-only",
+    "--strict",
+    "--through-round",
+    "249",
+    "--excluded-groups",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/ecL_infra_groups.jsonl"
+  ],
+  "returncode": 0,
+  "wall_seconds": 330.44133392488584,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-11T11:31:57.367860+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/build_ecL_s10.log"
+}

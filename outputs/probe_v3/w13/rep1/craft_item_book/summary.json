@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:book",
+ "success": true,
+ "steps": 412,
+ "env_start_sec": 54.7,
+ "loop_sec": 53.2,
+ "model_calls": 103,
+ "model_sec": 25.4
+}

@@ -1,0 +1,74 @@
+{
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/model-00004-of-00004.safetensors": {
+    "bytes": 1691924384,
+    "mtime_ns": 1796405871157190849
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/model-00003-of-00004.safetensors": {
+    "bytes": 4932751040,
+    "mtime_ns": 1796405869320188652
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/config.json": {
+    "bytes": 1344,
+    "mtime_ns": 1796405860755178412
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/tokenizer.json": {
+    "bytes": 11471909,
+    "mtime_ns": 1796405872380192311
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/tokenizer_config.json": {
+    "bytes": 62190,
+    "mtime_ns": 1796405872263192171
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/model-00002-of-00004.safetensors": {
+    "bytes": 4991495816,
+    "mtime_ns": 1796405866063184758
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/model.safetensors.index.json": {
+    "bytes": 56470,
+    "mtime_ns": 1796405872002191859
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/preprocessor_config.json": {
+    "bytes": 570,
+    "mtime_ns": 1796405872260192168
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6/model-00001-of-00004.safetensors": {
+    "bytes": 4966659944,
+    "mtime_ns": 1796405862951181037
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/model-00004-of-00004.safetensors": {
+    "bytes": 1713460464,
+    "mtime_ns": 1794676104985402267
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/model-00003-of-00004.safetensors": {
+    "bytes": 4928255120,
+    "mtime_ns": 1794676108994295214
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/config.json": {
+    "bytes": 1162,
+    "mtime_ns": 1794676061765096279
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/tokenizer.json": {
+    "bytes": 11471909,
+    "mtime_ns": 1794676124025717643
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/tokenizer_config.json": {
+    "bytes": 62190,
+    "mtime_ns": 1794676111640692727
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/model-00002-of-00004.safetensors": {
+    "bytes": 4991370256,
+    "mtime_ns": 1794676115344183013
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/model.safetensors.index.json": {
+    "bytes": 56470,
+    "mtime_ns": 1794676106264990015
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/preprocessor_config.json": {
+    "bytes": 570,
+    "mtime_ns": 1794676107222607442
+  },
+  "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8/model-00001-of-00004.safetensors": {
+    "bytes": 4949745256,
+    "mtime_ns": 1794676554951092807
+  }
+}

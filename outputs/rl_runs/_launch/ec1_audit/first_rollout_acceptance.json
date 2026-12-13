@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "train_episodes": 64,
+  "wins": 25,
+  "task_seed_mismatches": 0,
+  "sequence": 1,
+  "excluded_groups": 0,
+  "family_counts": {
+    "craft": 56,
+    "mine": 8
+  },
+  "disk_free_GiB": 114061.1
+}

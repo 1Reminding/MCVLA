@@ -1,0 +1,4268 @@
+[
+  {
+    "checkpoint": "outputs/rl_runs/c0g/ckpt/global_step_150",
+    "HF": {
+      "path": "outputs/rl_runs/c0g/hf/step_150",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c0g/ckpt/global_step_150/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/c2g/ckpt/global_step_150",
+    "HF": {
+      "path": "outputs/rl_runs/c2g/hf/step_150",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2g/ckpt/global_step_150/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/c2gb/ckpt/global_step_150",
+    "HF": {
+      "path": "outputs/rl_runs/c2gb/hf/step_150",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/c2gb/ckpt/global_step_150/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/e4L/ckpt/global_step_172",
+    "HF": {
+      "path": "outputs/rl_runs/e4L/hf/step_172",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4L/ckpt/global_step_172/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/e4b/ckpt/global_step_150",
+    "HF": {
+      "path": "outputs/rl_runs/e4b/hf/step_150",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239561,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239561,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/e4b/ckpt/global_step_150/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec0s1/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec0s1/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s1/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec0s2/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec0s2/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s2/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec0s3/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec0s3/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s3/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec0s4/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec0s4/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s4/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec0s5/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec0s5/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s5/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec0s6/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec0s6/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec0s6/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec1s1/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec1s1/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s1/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec1s2/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec1s2/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s2/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec1s3/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec1s3/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s3/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec1s4/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec1s4/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s4/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec1s5/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec1s5/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s5/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/ec1s6/ckpt/global_step_25",
+    "HF": {
+      "path": "outputs/rl_runs/ec1s6/hf/step_25",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/ec1s6/ckpt/global_step_25/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  },
+  {
+    "checkpoint": "outputs/rl_runs/rl5_v1/ckpt/global_step_150",
+    "HF": {
+      "path": "outputs/rl_runs/rl5_v1/hf/step_150",
+      "shards": 4,
+      "tensor_count": 730,
+      "tensor_dtypes": {
+        "BF16": 730
+      },
+      "tensor_payload_bytes": 16582751232,
+      "errors": [],
+      "validation": "index, headers, datatype, tensor shape/offsets/file size; not tensor values"
+    },
+    "source_shard_count": 8,
+    "source_keys_differ_from_HF": [],
+    "source_dtype_metadata_issues": [],
+    "source_pickle_headers": [
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_0.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_1.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_2.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_3.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_4.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_5.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_6.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      {
+        "path": "outputs/rl_runs/rl5_v1/ckpt/global_step_150/actor/model_world_size_8_rank_7.pt",
+        "pickle_bytes_read": 239562,
+        "tensor_payload_bytes_read": 0,
+        "pickle_executed": false,
+        "globals": [
+          "collections OrderedDict",
+          "torch BFloat16Storage",
+          "torch IntStorage",
+          "torch Size",
+          "torch bfloat16",
+          "torch device",
+          "torch._tensor _rebuild_from_type_v2",
+          "torch._utils _rebuild_tensor_v2",
+          "torch._utils _rebuild_wrapper_subclass",
+          "torch.distributed.device_mesh DeviceMesh",
+          "torch.distributed.tensor DTensor",
+          "torch.distributed.tensor._dtensor_spec DTensorSpec",
+          "torch.distributed.tensor._dtensor_spec TensorMeta",
+          "torch.distributed.tensor.placement_types Shard",
+          "torch.serialization _get_layout"
+        ],
+        "selected_keys": [
+          "cpu",
+          "cuda"
+        ]
+      }
+    ],
+    "tensor_value_equality_verified": false,
+    "deletion_precondition": "Validate full export tensors/loading and accept loss of this FSDP resume point before removing source model shards."
+  }
+]

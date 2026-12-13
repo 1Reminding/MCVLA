@@ -1,0 +1,15 @@
+{
+  "name": "merge_ec1s2",
+  "command": [
+    "bash",
+    "scripts/rl/merge_ckpt.sh",
+    "ec1s2",
+    "25",
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s1"
+  ],
+  "returncode": 0,
+  "wall_seconds": 90.22527846693993,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-05T17:06:41.952571+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/merge_ec1s2.log"
+}

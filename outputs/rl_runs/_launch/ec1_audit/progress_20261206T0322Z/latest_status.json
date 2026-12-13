@@ -1,0 +1,10 @@
+{
+  "time_PST": "2026-12-05T19:29:22.040944-08:00",
+  "updates": 104,
+  "phase": "train_ec1s5",
+  "stage5_first5_complete": false,
+  "stage5_entropy_mean": 0.5194671899080276,
+  "disk_TiB": 112.3804702758789,
+  "controller_alive": true,
+  "stop_files": []
+}

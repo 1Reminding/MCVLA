@@ -1,0 +1,182 @@
+[
+ {
+  "task": "mine_block:netherrack",
+  "success": true,
+  "steps": 395,
+  "env_start_sec": 74.2,
+  "loop_sec": 69.4,
+  "model_calls": 99,
+  "model_sec": 35.3
+ },
+ {
+  "task": "mine_block:netherrack",
+  "success": true,
+  "steps": 18,
+  "env_start_sec": 63.0,
+  "loop_sec": 3.1,
+  "model_calls": 5,
+  "model_sec": 1.7
+ },
+ {
+  "task": "mine_block:netherrack",
+  "success": true,
+  "steps": 12,
+  "env_start_sec": 59.4,
+  "loop_sec": 1.7,
+  "model_calls": 3,
+  "model_sec": 0.6
+ },
+ {
+  "task": "mine_block:netherrack",
+  "success": true,
+  "steps": 32,
+  "env_start_sec": 60.1,
+  "loop_sec": 4.9,
+  "model_calls": 8,
+  "model_sec": 2.2
+ },
+ {
+  "task": "craft_item:composter",
+  "success": true,
+  "steps": 64,
+  "env_start_sec": 56.2,
+  "loop_sec": 7.6,
+  "model_calls": 16,
+  "model_sec": 3.1
+ },
+ {
+  "task": "craft_item:composter",
+  "success": true,
+  "steps": 42,
+  "env_start_sec": 59.6,
+  "loop_sec": 5.1,
+  "model_calls": 11,
+  "model_sec": 2.3
+ },
+ {
+  "task": "craft_item:composter",
+  "success": true,
+  "steps": 95,
+  "env_start_sec": 63.3,
+  "loop_sec": 10.9,
+  "model_calls": 24,
+  "model_sec": 4.3
+ },
+ {
+  "task": "craft_item:composter",
+  "success": true,
+  "steps": 49,
+  "env_start_sec": 61.8,
+  "loop_sec": 7.0,
+  "model_calls": 13,
+  "model_sec": 3.3
+ },
+ {
+  "task": "mine_block:oxeye_daisy",
+  "success": true,
+  "steps": 107,
+  "env_start_sec": 62.9,
+  "loop_sec": 16.1,
+  "model_calls": 27,
+  "model_sec": 6.8
+ },
+ {
+  "task": "mine_block:oxeye_daisy",
+  "success": true,
+  "steps": 73,
+  "env_start_sec": 60.7,
+  "loop_sec": 11.2,
+  "model_calls": 19,
+  "model_sec": 5.8
+ },
+ {
+  "task": "mine_block:oxeye_daisy",
+  "success": true,
+  "steps": 61,
+  "env_start_sec": 58.9,
+  "loop_sec": 8.9,
+  "model_calls": 16,
+  "model_sec": 4.0
+ },
+ {
+  "task": "mine_block:oxeye_daisy",
+  "success": true,
+  "steps": 37,
+  "env_start_sec": 56.4,
+  "loop_sec": 5.4,
+  "model_calls": 10,
+  "model_sec": 2.3
+ },
+ {
+  "task": "mine_block:oak_slab",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 58.9,
+  "loop_sec": 90.5,
+  "model_calls": 150,
+  "model_sec": 40.7
+ },
+ {
+  "task": "mine_block:oak_slab",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 61.9,
+  "loop_sec": 89.5,
+  "model_calls": 150,
+  "model_sec": 41.6
+ },
+ {
+  "task": "mine_block:oak_slab",
+  "success": false,
+  "steps": 600,
+  "env_start_sec": 56.5,
+  "loop_sec": 83.1,
+  "model_calls": 150,
+  "model_sec": 39.1
+ },
+ {
+  "task": "mine_block:oak_slab",
+  "success": true,
+  "steps": 493,
+  "env_start_sec": 59.3,
+  "loop_sec": 68.3,
+  "model_calls": 124,
+  "model_sec": 32.3
+ },
+ {
+  "task": "craft_item:warped_stairs",
+  "success": true,
+  "steps": 275,
+  "env_start_sec": 59.1,
+  "loop_sec": 33.6,
+  "model_calls": 69,
+  "model_sec": 13.5
+ },
+ {
+  "task": "craft_item:warped_stairs",
+  "success": true,
+  "steps": 307,
+  "env_start_sec": 58.0,
+  "loop_sec": 41.4,
+  "model_calls": 77,
+  "model_sec": 15.8
+ },
+ {
+  "task": "craft_item:warped_stairs",
+  "success": true,
+  "steps": 178,
+  "env_start_sec": 59.0,
+  "loop_sec": 23.4,
+  "model_calls": 45,
+  "model_sec": 9.1
+ },
+ {
+  "task": "craft_item:warped_stairs",
+  "success": true,
+  "steps": 67,
+  "env_start_sec": 56.0,
+  "loop_sec": 8.3,
+  "model_calls": 17,
+  "model_sec": 3.9
+ }
+]

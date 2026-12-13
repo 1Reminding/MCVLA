@@ -1,0 +1,38 @@
+{
+  "tasks": 506,
+  "episodes": 4048,
+  "frame_directories": 4048,
+  "hinted_episodes": 0,
+  "unique_seeds_per_task": 8,
+  "success_rate": 0.6588438735177866,
+  "by_family": {
+    "craft3x3": {
+      "episodes": 2000,
+      "successes": 1441,
+      "success_rate": 0.7205
+    },
+    "craft2x2": {
+      "episodes": 880,
+      "successes": 605,
+      "success_rate": 0.6875
+    },
+    "kill": {
+      "episodes": 208,
+      "successes": 109,
+      "success_rate": 0.5240384615384616
+    },
+    "mine": {
+      "episodes": 816,
+      "successes": 462,
+      "success_rate": 0.5661764705882353
+    },
+    "smelt": {
+      "episodes": 144,
+      "successes": 50,
+      "success_rate": 0.3472222222222222
+    }
+  },
+  "state_alignment": "turn_ends/pos/seen/approach/aim include terminal state; length=actions+1",
+  "success_rate_in_expected_range": true,
+  "disk_free_GiB": 11299.8
+}

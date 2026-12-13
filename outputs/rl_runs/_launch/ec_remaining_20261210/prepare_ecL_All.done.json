@@ -1,0 +1,15 @@
+{
+  "name": "prepare_ecL_All",
+  "command": [
+    "/mnt/chenhanting/liyang/xingqinghua/MCVLA/.venv-rl/bin/python",
+    "scripts/eval/run_ec_all_extension.py",
+    "--model",
+    "ecL",
+    "--prepare"
+  ],
+  "returncode": 0,
+  "wall_seconds": 30.08465813891962,
+  "allocated_GPU_hours": 0.0,
+  "completed_utc": "2026-12-11T16:28:09.094874+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/prepare_ecL_All.log"
+}

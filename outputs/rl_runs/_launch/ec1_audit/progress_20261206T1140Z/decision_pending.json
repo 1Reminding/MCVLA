@@ -1,0 +1,14 @@
+{
+  "status": "pending_formal_ec1_evaluation",
+  "threshold_gain_pp": 3.0,
+  "e4_previous_unseen_weighted": 0.6874198158795682,
+  "indicative_ec1_minimum_if_valid_cohort_unchanged": 0.7174198158795683,
+  "ec0_unseen_weighted": 0.7623288101790423,
+  "ec0_gain_pp": 7.4908994299474285,
+  "ec0_ci95_pp": [
+    4.5536428643094675,
+    10.522116335569317
+  ],
+  "condition": "ec1-e4 weighted unseen gain >=3pp; gate is continuation only, final replication requires sequence1 e4b and two-seed mean",
+  "not_a_gate_receipt": true
+}

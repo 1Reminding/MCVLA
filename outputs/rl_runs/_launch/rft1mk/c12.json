@@ -1,0 +1,17 @@
+[
+"kill_entity:evoker",
+"kill_entity:pillager",
+"kill_entity:stray",
+"mine_block:acacia_log",
+"mine_block:blue_bed",
+"mine_block:cobweb",
+"mine_block:dark_oak_slab",
+"mine_block:granite",
+"mine_block:large_fern",
+"mine_block:oak_door",
+"mine_block:pink_carpet",
+"mine_block:redstone_ore",
+"mine_block:spruce_leaves",
+"mine_block:sugar_cane",
+"mine_block:white_tulip"
+]

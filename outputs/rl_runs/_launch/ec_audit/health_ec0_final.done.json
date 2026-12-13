@@ -1,0 +1,15 @@
+{
+  "name": "health_ec0_final",
+  "command": [
+    "bash",
+    "scripts/rl/train_grow.sh",
+    "ec0v6",
+    "grow",
+    "+trainer.val_only=True"
+  ],
+  "returncode": 0,
+  "wall_seconds": 631.4602158360649,
+  "allocated_GPU_hours": 1.4032449240801441,
+  "completed_utc": "2026-12-04T17:49:00.955342+00:00",
+  "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_ec0_final.log"
+}

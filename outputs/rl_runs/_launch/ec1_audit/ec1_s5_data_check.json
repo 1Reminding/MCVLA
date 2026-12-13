@@ -1,0 +1,293 @@
+{
+  "accepted": true,
+  "samples": 202149,
+  "tasks": 460,
+  "success_episodes": 4679,
+  "max_sequence_length": 513,
+  "truncated_samples": 0,
+  "train_test_disjoint": true,
+  "action_labels_match_meta": true,
+  "prompt_token_ids_equal": true,
+  "pixels_equal": true,
+  "checks": [
+    {
+      "row": 100989,
+      "prompt_tokens": 472,
+      "full_tokens": 500,
+      "equal": true
+    },
+    {
+      "row": 198693,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "row": 110250,
+      "prompt_tokens": 470,
+      "full_tokens": 488,
+      "equal": true
+    },
+    {
+      "row": 10612,
+      "prompt_tokens": 471,
+      "full_tokens": 492,
+      "equal": true
+    },
+    {
+      "row": 67873,
+      "prompt_tokens": 473,
+      "full_tokens": 494,
+      "equal": true
+    },
+    {
+      "row": 134027,
+      "prompt_tokens": 470,
+      "full_tokens": 499,
+      "equal": true
+    },
+    {
+      "row": 127383,
+      "prompt_tokens": 473,
+      "full_tokens": 493,
+      "equal": true
+    },
+    {
+      "row": 106151,
+      "prompt_tokens": 470,
+      "full_tokens": 495,
+      "equal": true
+    },
+    {
+      "row": 79511,
+      "prompt_tokens": 471,
+      "full_tokens": 488,
+      "equal": true
+    },
+    {
+      "row": 124937,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "row": 93860,
+      "prompt_tokens": 472,
+      "full_tokens": 498,
+      "equal": true
+    },
+    {
+      "row": 152930,
+      "prompt_tokens": 471,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "row": 57263,
+      "prompt_tokens": 473,
+      "full_tokens": 494,
+      "equal": true
+    },
+    {
+      "row": 132300,
+      "prompt_tokens": 471,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "row": 36509,
+      "prompt_tokens": 471,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "row": 73882,
+      "prompt_tokens": 472,
+      "full_tokens": 489,
+      "equal": true
+    },
+    {
+      "row": 36633,
+      "prompt_tokens": 470,
+      "full_tokens": 494,
+      "equal": true
+    },
+    {
+      "row": 198129,
+      "prompt_tokens": 472,
+      "full_tokens": 497,
+      "equal": true
+    },
+    {
+      "row": 24859,
+      "prompt_tokens": 470,
+      "full_tokens": 491,
+      "equal": true
+    },
+    {
+      "row": 162101,
+      "prompt_tokens": 470,
+      "full_tokens": 497,
+      "equal": true
+    }
+  ],
+  "length_report": {
+    "samples": 202149,
+    "tasks": 460,
+    "success_episodes": 4679,
+    "min_sequence_length": 486,
+    "max_sequence_length": 513,
+    "p99_sequence_length": 504,
+    "total_sequence_tokens": 99528003,
+    "over_limit": 0,
+    "image_dimensions": {
+      "(640, 360)": 202149
+    },
+    "actual_processor_checks": [
+      {
+        "row": 10612,
+        "prompt_tokens": 471,
+        "full_tokens": 492,
+        "tokens_equal": true
+      },
+      {
+        "row": 24859,
+        "prompt_tokens": 470,
+        "full_tokens": 491,
+        "tokens_equal": true
+      },
+      {
+        "row": 36509,
+        "prompt_tokens": 471,
+        "full_tokens": 489,
+        "tokens_equal": true
+      },
+      {
+        "row": 36633,
+        "prompt_tokens": 470,
+        "full_tokens": 494,
+        "tokens_equal": true
+      },
+      {
+        "row": 57263,
+        "prompt_tokens": 473,
+        "full_tokens": 494,
+        "tokens_equal": true
+      },
+      {
+        "row": 67873,
+        "prompt_tokens": 473,
+        "full_tokens": 494,
+        "tokens_equal": true
+      },
+      {
+        "row": 73882,
+        "prompt_tokens": 472,
+        "full_tokens": 489,
+        "tokens_equal": true
+      },
+      {
+        "row": 79511,
+        "prompt_tokens": 471,
+        "full_tokens": 488,
+        "tokens_equal": true
+      },
+      {
+        "row": 93860,
+        "prompt_tokens": 472,
+        "full_tokens": 498,
+        "tokens_equal": true
+      },
+      {
+        "row": 100989,
+        "prompt_tokens": 472,
+        "full_tokens": 500,
+        "tokens_equal": true
+      },
+      {
+        "row": 106151,
+        "prompt_tokens": 470,
+        "full_tokens": 495,
+        "tokens_equal": true
+      },
+      {
+        "row": 110250,
+        "prompt_tokens": 470,
+        "full_tokens": 488,
+        "tokens_equal": true
+      },
+      {
+        "row": 124937,
+        "prompt_tokens": 470,
+        "full_tokens": 491,
+        "tokens_equal": true
+      },
+      {
+        "row": 127383,
+        "prompt_tokens": 473,
+        "full_tokens": 493,
+        "tokens_equal": true
+      },
+      {
+        "row": 132300,
+        "prompt_tokens": 471,
+        "full_tokens": 489,
+        "tokens_equal": true
+      },
+      {
+        "row": 134027,
+        "prompt_tokens": 470,
+        "full_tokens": 499,
+        "tokens_equal": true
+      },
+      {
+        "row": 152930,
+        "prompt_tokens": 471,
+        "full_tokens": 491,
+        "tokens_equal": true
+      },
+      {
+        "row": 162101,
+        "prompt_tokens": 470,
+        "full_tokens": 497,
+        "tokens_equal": true
+      },
+      {
+        "row": 198129,
+        "prompt_tokens": 472,
+        "full_tokens": 497,
+        "tokens_equal": true
+      },
+      {
+        "row": 198693,
+        "prompt_tokens": 470,
+        "full_tokens": 491,
+        "tokens_equal": true
+      }
+    ],
+    "max_verified_prompt_tokens": 473,
+    "length_method": "All tokenizer sequences with exact image-grid token counts; sampled complete token-ID comparison.",
+    "data_sha256": "3af587dd8f71b3cd3029ef471d63b2279d7de3c88847f22677392df77554bd2f",
+    "processor_sha256": "09ac8ba1140f1621bb9c902383d35826e781d3205b9752553fa91cff5ec77011",
+    "max_len_limit": 1536,
+    "history": false,
+    "audit_version": 1,
+    "accepted": true,
+    "truncated_samples": 0,
+    "scan_seconds": 36.6917487650644,
+    "immutable_input_contract": "Do not modify completed episode dumps or data JSONL."
+  },
+  "infrastructure_mask": {
+    "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec1_audit/ec1_infra_groups.jsonl",
+    "sha256": "3174fd3dc6fca15fe03629f9c80830e71ad7ae4c0a0042aefa57605a93b4a712",
+    "logged_groups": 1,
+    "excluded_rows_remaining": 0,
+    "selection_stats": {
+      "infra_excluded_episodes": 2,
+      "infra_excluded_success_episodes": 2,
+      "infra_excluded_samples": 55,
+      "infra_excluded_groups": 1
+    }
+  },
+  "disk_free_GiB": 103017.5
+}

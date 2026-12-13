@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:light_blue_carpet",
+ "success": true,
+ "steps": 105,
+ "env_start_sec": 56.2,
+ "loop_sec": 12.3,
+ "model_calls": 27,
+ "model_sec": 5.9
+}

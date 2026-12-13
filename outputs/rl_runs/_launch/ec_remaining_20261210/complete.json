@@ -1,0 +1,10 @@
+{
+  "phase": "ecL_eor_complete",
+  "utc": "2026-12-12T21:00:02.267581+00:00",
+  "ecL_update": 250,
+  "eor_update": 150,
+  "new_training_slots": 16000,
+  "diagnostic_slots": 960,
+  "report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_remaining_20261210/final/report.md",
+  "next": "Other benchmarks not started by this queue"
+}

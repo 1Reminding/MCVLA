@@ -1,0 +1,248 @@
+{
+  "status": "plan_only_no_archive_or_upload",
+  "snapshot_utc": "2026-12-13T18:36:01.922283+00:00",
+  "validation_utc": "2026-12-13T18:54:45.070739+00:00",
+  "units": "bytes, decimal GB=10^9, TB=10^12",
+  "total": {
+    "source_files": 3951872,
+    "source_bytes": 2324195321423,
+    "hf_files": 27995,
+    "estimated_upload_bytes": 2327438987073
+  },
+  "repositories": {
+    "workspace": {
+      "source_files": 3949185,
+      "source_bytes": 183095222136,
+      "hf_files": 25308,
+      "estimated_upload_bytes": 186338887786
+    },
+    "ckpts": {
+      "source_files": 2687,
+      "source_bytes": 2141100099287,
+      "hf_files": 2687,
+      "estimated_upload_bytes": 2141100099287
+    }
+  },
+  "groups": {
+    "HF 研究模型（含 ecL）": {
+      "source_files": 931,
+      "source_bytes": 780156798531,
+      "hf_files": 931,
+      "estimated_upload_bytes": 780156798531
+    },
+    "FSDP 完整状态（含 ecL）": {
+      "source_files": 387,
+      "source_bytes": 547447513636,
+      "hf_files": 387,
+      "estimated_upload_bytes": 547447513636
+    },
+    "FSDP 仅模型，同一步无 HF": {
+      "source_files": 873,
+      "source_bytes": 514662575414,
+      "hf_files": 873,
+      "estimated_upload_bytes": 514662575414
+    },
+    "FSDP 仅模型，同一步另有 HF": {
+      "source_files": 478,
+      "source_bytes": 282234309219,
+      "hf_files": 478,
+      "estimated_upload_bytes": 282234309219
+    },
+    "CrossAgent 本地基座": {
+      "source_files": 18,
+      "source_bytes": 16598902487,
+      "hf_files": 18,
+      "estimated_upload_bytes": 16598902487
+    },
+    "项目代码、文档与 GROW 工作树": {
+      "source_files": 4286,
+      "source_bytes": 254464108,
+      "hf_files": 262,
+      "estimated_upload_bytes": 259574463
+    },
+    "训练、评测、分析、日志及清理记录": {
+      "source_files": 210486,
+      "source_bytes": 18991390407,
+      "hf_files": 24861,
+      "estimated_upload_bytes": 19136118322
+    },
+    "SFT 输入与摘要": {
+      "source_files": 43,
+      "source_bytes": 3829427041,
+      "hf_files": 43,
+      "estimated_upload_bytes": 3829427041
+    },
+    "训练与诊断帧（14 个目录）": {
+      "source_files": 3472816,
+      "source_bytes": 97848301566,
+      "hf_files": 35,
+      "estimated_upload_bytes": 100629913600
+    },
+    "旧探针记录（含失败记录）": {
+      "source_files": 83903,
+      "source_bytes": 30792533910,
+      "hf_files": 10,
+      "estimated_upload_bytes": 30858813440
+    },
+    "运行环境、绘图环境和外部源码": {
+      "source_files": 177571,
+      "source_bytes": 31298650424,
+      "hf_files": 17,
+      "estimated_upload_bytes": 31544586240
+    },
+    "清单、报告、索引和链接表": {
+      "source_files": 80,
+      "source_bytes": 80454680,
+      "hf_files": 80,
+      "estimated_upload_bytes": 80454680
+    }
+  },
+  "by_category": {
+    "code_docs": {
+      "source_files": 261,
+      "source_bytes": 5571263,
+      "hf_files": 261,
+      "estimated_upload_bytes": 5571263
+    },
+    "results": {
+      "source_files": 20986,
+      "source_bytes": 13169940954,
+      "hf_files": 20986,
+      "estimated_upload_bytes": 13169940954
+    },
+    "historical_metadata": {
+      "source_files": 482,
+      "source_bytes": 403011256,
+      "hf_files": 482,
+      "estimated_upload_bytes": 403011256
+    },
+    "ckpt_trackers": {
+      "source_files": 31,
+      "source_bytes": 71,
+      "hf_files": 31,
+      "estimated_upload_bytes": 71
+    },
+    "FSDP_model_unique": {
+      "source_files": 873,
+      "source_bytes": 514662575414,
+      "hf_files": 873,
+      "estimated_upload_bytes": 514662575414
+    },
+    "FSDP_model_exported": {
+      "source_files": 478,
+      "source_bytes": 282234309219,
+      "hf_files": 478,
+      "estimated_upload_bytes": 282234309219
+    },
+    "HF_research": {
+      "source_files": 763,
+      "source_bytes": 647362842427,
+      "hf_files": 763,
+      "estimated_upload_bytes": 647362842427
+    },
+    "FSDP_resume": {
+      "source_files": 107,
+      "source_bytes": 149303877492,
+      "hf_files": 107,
+      "estimated_upload_bytes": 149303877492
+    },
+    "FSDP_ecL": {
+      "source_files": 280,
+      "source_bytes": 398143636144,
+      "hf_files": 280,
+      "estimated_upload_bytes": 398143636144
+    },
+    "HF_ecL": {
+      "source_files": 168,
+      "source_bytes": 132793956104,
+      "hf_files": 168,
+      "estimated_upload_bytes": 132793956104
+    },
+    "SFT_inputs": {
+      "source_files": 43,
+      "source_bytes": 3829427041,
+      "hf_files": 43,
+      "estimated_upload_bytes": 3829427041
+    },
+    "hydra_logs": {
+      "source_files": 3360,
+      "source_bytes": 18677081,
+      "hf_files": 3360,
+      "estimated_upload_bytes": 18677081
+    },
+    "CrossAgent": {
+      "source_files": 18,
+      "source_bytes": 16598902487,
+      "hf_files": 18,
+      "estimated_upload_bytes": 16598902487
+    },
+    "frame_archive": {
+      "source_files": 3472816,
+      "source_bytes": 97848301566,
+      "hf_files": 35,
+      "estimated_upload_bytes": 100629913600
+    },
+    "probe_archive": {
+      "source_files": 83903,
+      "source_bytes": 30792533910,
+      "hf_files": 10,
+      "estimated_upload_bytes": 30858813440
+    },
+    "vendor_source": {
+      "source_files": 4025,
+      "source_bytes": 248892845,
+      "hf_files": 1,
+      "estimated_upload_bytes": 254003200
+    },
+    "runtime": {
+      "source_files": 6838,
+      "source_bytes": 1404629653,
+      "hf_files": 4,
+      "estimated_upload_bytes": 1411246080
+    },
+    "external_runtime": {
+      "source_files": 121694,
+      "source_bytes": 18030975856,
+      "hf_files": 7,
+      "estimated_upload_bytes": 18199388160
+    },
+    "plot_env": {
+      "source_files": 44298,
+      "source_bytes": 11633205391,
+      "hf_files": 4,
+      "estimated_upload_bytes": 11699097600
+    },
+    "external_editable_source": {
+      "source_files": 4741,
+      "source_bytes": 229839524,
+      "hf_files": 2,
+      "estimated_upload_bytes": 234854400
+    },
+    "historical_engine_logs": {
+      "source_files": 185627,
+      "source_bytes": 5399761045,
+      "hf_files": 2,
+      "estimated_upload_bytes": 5544488960
+    },
+    "manifest": {
+      "source_files": 80,
+      "source_bytes": 80454680,
+      "hf_files": 80,
+      "estimated_upload_bytes": 80454680
+    }
+  },
+  "control": {
+    "source_files": 80,
+    "source_bytes": 80454680,
+    "hf_files": 80,
+    "estimated_upload_bytes": 80454680
+  },
+  "pinned_download_bytes": 49796691127,
+  "restored_logical_bytes_with_pinned_models": 2373992012550,
+  "deferred": [
+    "eor and combined results",
+    "ec_robust, hard, benchmark audits and new outputs after snapshot",
+    "shared OpenHA logs since eor, Xvfb and transient engine files"
+  ],
+  "scope": "Only direct and control paths in hf_upload_list.tsv, plus the listed planned tar parts. SHA-256 is partial. Empty cells require verification when materializing. Direct and control source paths equal remote_path relative to parent of MCVLA. No symlink dereferencing."
+}

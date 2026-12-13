@@ -1,0 +1,9 @@
+{
+ "task": "mine_block:bricks",
+ "success": false,
+ "steps": 600,
+ "env_start_sec": 57.4,
+ "loop_sec": 93.8,
+ "model_calls": 150,
+ "model_sec": 45.7
+}

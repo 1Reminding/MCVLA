@@ -1,0 +1,1075 @@
+{
+  "checked_utc": "2026-12-04T07:26:49.861579+00:00",
+  "client_time": "2026-12-03T23:26:49.861579-08:00",
+  "phase": "sft_ec4",
+  "global_updates": 100,
+  "stage": "ec0s4",
+  "stage_updates": 25,
+  "stage_target": 25,
+  "total_target": 150,
+  "consolidations_completed": 3,
+  "post_sft_validations_completed": 3,
+  "latest_metrics": {
+    "arm": "ec0",
+    "experiment": "ec0s4",
+    "global_step": 100,
+    "local_step": 25,
+    "source_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s4/train.log",
+    "source_line": 359704,
+    "train_success_rate": 0.797,
+    "entropy_token_mean": 0.5,
+    "pg_loss": -0.468,
+    "grad_norm": 3.15,
+    "traj_positive_credit_fraction": 0.744,
+    "real_rollout_rows": 4301,
+    "real_actor_rows": 4096,
+    "actor_padding_rows": 0,
+    "trajectory_count": 64,
+    "actor_sampling_seed": 100.0,
+    "actor_weight_mean": 1.003,
+    "row_positive_credit_fraction": 0.5,
+    "mean_episode_turns": 67.203,
+    "step_seconds": 791.174,
+    "infra_groups_excluded": 0.0,
+    "infra_groups_excluded_cumulative": 1.0,
+    "infra_excluded_rows": 0.0,
+    "infra_valid_rows": 4301.0
+  },
+  "metric_windows": {
+    "first5": {
+      "train_success_rate": 0.4532,
+      "entropy_token_mean": 0.5734,
+      "pg_loss": -0.5078,
+      "grad_norm": 4.633,
+      "step_seconds": 521.4567999999999
+    },
+    "last5": {
+      "train_success_rate": 0.6876,
+      "entropy_token_mean": 0.5028,
+      "pg_loss": -0.453,
+      "grad_norm": 3.2218,
+      "step_seconds": 564.2512
+    },
+    "all": {
+      "train_success_rate": 0.66379,
+      "entropy_token_mean": 0.54632,
+      "pg_loss": -0.44115,
+      "grad_norm": 3.45179,
+      "step_seconds": 500.96464
+    }
+  },
+  "e4_same_updates": {
+    "windows": {
+      "first5": {
+        "train_success_rate": 0.5342,
+        "entropy_token_mean": 0.578,
+        "pg_loss": -0.5056,
+        "grad_norm": 5.1290000000000004,
+        "step_seconds": 513.0556
+      },
+      "last5": {
+        "train_success_rate": 0.6063999999999999,
+        "entropy_token_mean": 0.4772,
+        "pg_loss": -0.422,
+        "grad_norm": 3.4692,
+        "step_seconds": 603.0126
+      },
+      "all": {
+        "train_success_rate": 0.63605,
+        "entropy_token_mean": 0.54199,
+        "pg_loss": -0.48303,
+        "grad_norm": 3.93947,
+        "step_seconds": 526.98706
+      }
+    },
+    "valid": 6392,
+    "wins": 4066
+  },
+  "metric_ranges": {
+    "train_success_rate": {
+      "min": 0.234,
+      "max": 0.938
+    },
+    "entropy_token_mean": {
+      "min": 0.449,
+      "max": 0.623
+    },
+    "pg_loss": {
+      "min": -0.836,
+      "max": -0.183
+    },
+    "grad_norm": {
+      "min": 2.146,
+      "max": 9.067
+    }
+  },
+  "training": {
+    "scheduled_completed": 6400,
+    "retained": 6392,
+    "wins": 4243,
+    "success_rate": 0.6637984981226533,
+    "excluded_groups": 1,
+    "excluded_episodes": 8,
+    "infra_error_episodes": 3,
+    "groups_completed": 800,
+    "exclusion_fraction_of_completed_groups": 0.00125,
+    "groups_plan": 1200,
+    "exclusion_fraction_of_planned_groups": 0.0008333333333333334,
+    "unique_tasks": 506,
+    "requested_init_pairs_checked": 6400,
+    "requested_init_mismatches": 0,
+    "retained_action_rows": 523102,
+    "retained_frame_files_checked": 529494,
+    "frame_verification_source": {
+      "event": "frames_accepted",
+      "utc": "2026-12-04T07:02:39.716905+00:00",
+      "client_time": "2026-12-03T23:02:39.716925-08:00",
+      "disk_free_GiB": 115156.3,
+      "retained_episodes": 6392,
+      "excluded_episodes": 8,
+      "through_round": 100
+    }
+  },
+  "validation": [
+    {
+      "experiment": "ec0s1",
+      "call": 1,
+      "slots": 64,
+      "valid": 64,
+      "wins": 29,
+      "invalid": 0
+    },
+    {
+      "experiment": "ec0s1",
+      "call": 2,
+      "slots": 64,
+      "valid": 64,
+      "wins": 36,
+      "invalid": 0
+    },
+    {
+      "experiment": "ec0s2",
+      "call": 1,
+      "slots": 64,
+      "valid": 64,
+      "wins": 40,
+      "invalid": 0
+    },
+    {
+      "experiment": "ec0s2",
+      "call": 2,
+      "slots": 64,
+      "valid": 64,
+      "wins": 37,
+      "invalid": 0
+    },
+    {
+      "experiment": "ec0s3",
+      "call": 1,
+      "slots": 64,
+      "valid": 64,
+      "wins": 39,
+      "invalid": 0
+    },
+    {
+      "experiment": "ec0s3",
+      "call": 2,
+      "slots": 64,
+      "valid": 64,
+      "wins": 39,
+      "invalid": 0
+    },
+    {
+      "experiment": "ec0s4",
+      "call": 1,
+      "slots": 64,
+      "valid": 64,
+      "wins": 45,
+      "invalid": 0
+    },
+    {
+      "experiment": "ec0s4",
+      "call": 2,
+      "slots": 64,
+      "valid": 64,
+      "wins": 46,
+      "invalid": 0
+    }
+  ],
+  "health": {
+    "stage3_first5": {
+      "stage": 3,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.4894194006919861,
+          "train_success_rate": 0.703125
+        },
+        {
+          "step": 2,
+          "entropy": 0.5443439483642578,
+          "train_success_rate": 0.6875
+        },
+        {
+          "step": 3,
+          "entropy": 0.5326809287071228,
+          "train_success_rate": 0.71875
+        },
+        {
+          "step": 4,
+          "entropy": 0.5303412079811096,
+          "train_success_rate": 0.703125
+        },
+        {
+          "step": 5,
+          "entropy": 0.5424172282218933,
+          "train_success_rate": 0.671875
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.527840542793274,
+      "train_success_mean": 0.696875,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-03T23:38:05.868077+00:00",
+      "disk_free_GiB": 126611.25
+    },
+    "consolidation3": {
+      "consolidation": 3,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s3/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s4/episodes.jsonl",
+      "consecutive_large_drops": 0,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 39,
+        "success_rate": 0.609375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 39,
+      "paired_after_wins": 45,
+      "lost_wins": -6,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": false,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-04T03:24:38.547620+00:00",
+      "disk_free_GiB": 119850.359375
+    },
+    "stage1_initial": {
+      "stage": 1,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 29,
+        "success_rate": 0.453125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-03T14:38:08.988448+00:00",
+      "disk_free_GiB": 130184.2421875
+    },
+    "stage3_before_sft": {
+      "stage": 3,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 39,
+        "success_rate": 0.609375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-04T02:29:51.691987+00:00",
+      "disk_free_GiB": 116274.29296875
+    },
+    "stage1_first5": {
+      "stage": 1,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.5779517889022827,
+          "train_success_rate": 0.6875
+        },
+        {
+          "step": 2,
+          "entropy": 0.5754978060722351,
+          "train_success_rate": 0.46875
+        },
+        {
+          "step": 3,
+          "entropy": 0.5672253370285034,
+          "train_success_rate": 0.5
+        },
+        {
+          "step": 4,
+          "entropy": 0.544277012348175,
+          "train_success_rate": 0.375
+        },
+        {
+          "step": 5,
+          "entropy": 0.6028631329536438,
+          "train_success_rate": 0.234375
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.573563015460968,
+      "train_success_mean": 0.453125,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-03T15:22:10.927471+00:00",
+      "disk_free_GiB": 126950.078125
+    },
+    "stage2_first5": {
+      "stage": 2,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.6151878833770752,
+          "train_success_rate": 0.65625
+        },
+        {
+          "step": 2,
+          "entropy": 0.5485466122627258,
+          "train_success_rate": 0.734375
+        },
+        {
+          "step": 3,
+          "entropy": 0.5640357732772827,
+          "train_success_rate": 0.6875
+        },
+        {
+          "step": 4,
+          "entropy": 0.5448030233383179,
+          "train_success_rate": 0.59375
+        },
+        {
+          "step": 5,
+          "entropy": 0.5672968029975891,
+          "train_success_rate": 0.59375
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.5679740190505982,
+      "train_success_mean": 0.653125,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-03T19:27:51.894246+00:00",
+      "disk_free_GiB": 142381.09765625
+    },
+    "consolidation2": {
+      "consolidation": 2,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s2/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s3/episodes.jsonl",
+      "consecutive_large_drops": 0,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 37,
+        "success_rate": 0.578125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 39,
+        "success_rate": 0.609375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 37,
+      "paired_after_wins": 39,
+      "lost_wins": -2,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": false,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-03T22:58:42.064121+00:00",
+      "disk_free_GiB": 128638.98828125
+    },
+    "stage3_initial": {
+      "stage": 3,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 39,
+        "success_rate": 0.609375,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-03T22:58:41.981664+00:00",
+      "disk_free_GiB": 128638.9921875
+    },
+    "stage4_before_sft": {
+      "stage": 4,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 46,
+        "success_rate": 0.71875,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-04T06:55:49.133196+00:00",
+      "disk_free_GiB": 116253.62890625
+    },
+    "stage2_before_sft": {
+      "stage": 2,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 37,
+        "success_rate": 0.578125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-03T22:18:14.336155+00:00",
+      "disk_free_GiB": 130878.01953125
+    },
+    "stage2_initial": {
+      "stage": 2,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 40,
+        "success_rate": 0.625,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-03T18:47:14.464459+00:00",
+      "disk_free_GiB": 144405.421875
+    },
+    "stage4_first5": {
+      "stage": 4,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.4569731056690216,
+          "train_success_rate": 0.9375
+        },
+        {
+          "step": 2,
+          "entropy": 0.5437498092651367,
+          "train_success_rate": 0.59375
+        },
+        {
+          "step": 3,
+          "entropy": 0.5493783950805664,
+          "train_success_rate": 0.734375
+        },
+        {
+          "step": 4,
+          "entropy": 0.5574030876159668,
+          "train_success_rate": 0.671875
+        },
+        {
+          "step": 5,
+          "entropy": 0.5055638551712036,
+          "train_success_rate": 0.703125
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.522613650560379,
+      "train_success_mean": 0.728125,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-04T04:04:56.735506+00:00",
+      "disk_free_GiB": 112419.0390625
+    },
+    "stage1_before_sft": {
+      "stage": 1,
+      "validation": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 36,
+        "success_rate": 0.5625,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-03T18:20:28.713756+00:00",
+      "disk_free_GiB": 145394.4609375
+    },
+    "consolidation1": {
+      "consolidation": 1,
+      "before_source": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s1/episodes.jsonl",
+      "after_source": "/mnt/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s2/episodes.jsonl",
+      "consecutive_large_drops": 0,
+      "paired_valid": 64,
+      "before": {
+        "call": 2,
+        "slots": 64,
+        "valid": 64,
+        "wins": 36,
+        "success_rate": 0.5625,
+        "invalid": 0,
+        "retries": 0
+      },
+      "after": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 40,
+        "success_rate": 0.625,
+        "invalid": 0,
+        "retries": 0
+      },
+      "paired_before_wins": 36,
+      "paired_after_wins": 40,
+      "lost_wins": -4,
+      "eligible_for_64_episode_guard": true,
+      "large_drop": false,
+      "note": "Invalid task/seed pairs removed on both sides; incomplete64-slot comparisons are inconclusive, not failures.",
+      "utc": "2026-12-03T18:47:14.544925+00:00",
+      "disk_free_GiB": 144405.421875
+    },
+    "stage4_initial": {
+      "stage": 4,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 45,
+        "success_rate": 0.703125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-04T03:24:38.471924+00:00",
+      "disk_free_GiB": 119850.359375
+    }
+  },
+  "infra_ledger": [
+    {
+      "group_id": 6,
+      "round": 7,
+      "train_seq": 0,
+      "task": "kill_entity:witch",
+      "seed": 700027,
+      "env_ids": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "reasons": [
+        {
+          "env_id": 48,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 245,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 51,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 261,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 54,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 399,
+          "steps_lower_bound": true
+        }
+      ],
+      "time": 1796312727.7437217
+    }
+  ],
+  "sources": [
+    {
+      "experiment": "e4",
+      "offset": 0,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/train.log",
+      "observed_steps": 150,
+      "expected_steps": 150,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    },
+    {
+      "experiment": "ec0s1",
+      "offset": 0,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s1/train.log",
+      "observed_steps": 25,
+      "expected_steps": 25,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    },
+    {
+      "experiment": "ec0s2",
+      "offset": 25,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s2/train.log",
+      "observed_steps": 25,
+      "expected_steps": 25,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    },
+    {
+      "experiment": "ec0s3",
+      "offset": 50,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s3/train.log",
+      "observed_steps": 25,
+      "expected_steps": 25,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    },
+    {
+      "experiment": "ec0s4",
+      "offset": 75,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s4/train.log",
+      "observed_steps": 25,
+      "expected_steps": 25,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    }
+  ],
+  "stop_flags": {
+    "ec_health/STOP.json": false,
+    "STOP_REQUESTED.json": false
+  },
+  "next_segment_end_eta_pst": null,
+  "eta_note": "Remaining iterations at recent mean +6min final validation; excludes merge/data checks/SFT and ignores partial current-step progress.",
+  "disk_free_TiB": 109.79984283447266,
+  "notes": [
+    "All completed training metrics are finite; task/seed, initialization, whole-group masks, row budgets and retained frame coverage passed.",
+    "Success curves rotate tasks and are not fixed-task evaluation.",
+    "Entropy is the legacy pre-update token-mean diagnostic, not the trajectory-weighted entropy objective.",
+    "Before the first consolidation, e4 and EC use the same recipe; differences are rollout/training stochasticity, not an EC effect.",
+    "Main unseen-task evaluation has not started."
+  ],
+  "segments": [
+    {
+      "stage": 1,
+      "ec0": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.58132,
+          "entropy_token_mean": 0.57656,
+          "pg_loss": -0.42856,
+          "grad_norm": 3.9896,
+          "step_seconds": 520.12032
+        },
+        "last5": {
+          "train_success_rate": 0.5968,
+          "entropy_token_mean": 0.5692,
+          "pg_loss": -0.436,
+          "grad_norm": 3.9214,
+          "step_seconds": 572.6376
+        },
+        "episodes": 1592,
+        "wins": 925,
+        "pooled_success_rate": 0.5810301507537688
+      },
+      "e4": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.5872,
+          "entropy_token_mean": 0.5788,
+          "pg_loss": -0.50876,
+          "grad_norm": 4.35552,
+          "step_seconds": 528.89924
+        },
+        "last5": {
+          "train_success_rate": 0.625,
+          "entropy_token_mean": 0.5666,
+          "pg_loss": -0.4062,
+          "grad_norm": 3.9648,
+          "step_seconds": 573.073
+        },
+        "episodes": 1592,
+        "wins": 935,
+        "pooled_success_rate": 0.5873115577889447
+      }
+    },
+    {
+      "stage": 2,
+      "ec0": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.68188,
+          "entropy_token_mean": 0.56068,
+          "pg_loss": -0.43807999999999997,
+          "grad_norm": 3.0678,
+          "step_seconds": 494.30216
+        },
+        "last5": {
+          "train_success_rate": 0.7032,
+          "entropy_token_mean": 0.5564,
+          "pg_loss": -0.47579999999999995,
+          "grad_norm": 2.8454,
+          "step_seconds": 534.2716
+        },
+        "episodes": 1600,
+        "wins": 1091,
+        "pooled_success_rate": 0.681875
+      },
+      "e4": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.65,
+          "entropy_token_mean": 0.55308,
+          "pg_loss": -0.48092,
+          "grad_norm": 3.55784,
+          "step_seconds": 519.1351999999999
+        },
+        "last5": {
+          "train_success_rate": 0.672,
+          "entropy_token_mean": 0.5494,
+          "pg_loss": -0.4548,
+          "grad_norm": 3.3226,
+          "step_seconds": 555.2686
+        },
+        "episodes": 1600,
+        "wins": 1040,
+        "pooled_success_rate": 0.65
+      }
+    },
+    {
+      "stage": 3,
+      "ec0": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.69756,
+          "entropy_token_mean": 0.5326,
+          "pg_loss": -0.44284,
+          "grad_norm": 3.1942,
+          "step_seconds": 494.72568
+        },
+        "last5": {
+          "train_success_rate": 0.7126,
+          "entropy_token_mean": 0.5406,
+          "pg_loss": -0.533,
+          "grad_norm": 4.0969999999999995,
+          "step_seconds": 576.199
+        },
+        "episodes": 1600,
+        "wins": 1116,
+        "pooled_success_rate": 0.6975
+      },
+      "e4": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.63692,
+          "entropy_token_mean": 0.53224,
+          "pg_loss": -0.49464,
+          "grad_norm": 4.3196,
+          "step_seconds": 531.34196
+        },
+        "last5": {
+          "train_success_rate": 0.6002,
+          "entropy_token_mean": 0.5372,
+          "pg_loss": -0.5392,
+          "grad_norm": 6.093,
+          "step_seconds": 586.301
+        },
+        "episodes": 1600,
+        "wins": 1019,
+        "pooled_success_rate": 0.636875
+      }
+    },
+    {
+      "stage": 4,
+      "ec0": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.6944,
+          "entropy_token_mean": 0.51544,
+          "pg_loss": -0.45512,
+          "grad_norm": 3.55556,
+          "step_seconds": 494.7104
+        },
+        "last5": {
+          "train_success_rate": 0.6876,
+          "entropy_token_mean": 0.5028,
+          "pg_loss": -0.453,
+          "grad_norm": 3.2218,
+          "step_seconds": 564.2512
+        },
+        "episodes": 1600,
+        "wins": 1111,
+        "pooled_success_rate": 0.694375
+      },
+      "e4": {
+        "updates": 25,
+        "metrics": {
+          "train_success_rate": 0.67008,
+          "entropy_token_mean": 0.5038400000000001,
+          "pg_loss": -0.4478,
+          "grad_norm": 3.52492,
+          "step_seconds": 528.57184
+        },
+        "last5": {
+          "train_success_rate": 0.6063999999999999,
+          "entropy_token_mean": 0.4772,
+          "pg_loss": -0.422,
+          "grad_norm": 3.4692,
+          "step_seconds": 603.0126
+        },
+        "episodes": 1600,
+        "wins": 1072,
+        "pooled_success_rate": 0.67
+      }
+    }
+  ],
+  "sft": [
+    {
+      "stage": 1,
+      "samples": 43197,
+      "tasks": 164,
+      "max_per_task": 600,
+      "through_round": 24,
+      "training": {
+        "samples": 43197,
+        "tasks": 164,
+        "success_episodes": 910,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "effective_batch_size": 64,
+        "gpu_count": 8,
+        "train_wall_seconds": 581.5222,
+        "train_gpu_hours": 1.2922715555555555,
+        "train_and_save_seconds": 641.7862870800309,
+        "metrics": {
+          "train_runtime": 581.5222,
+          "train_samples_per_second": 74.283,
+          "train_steps_per_second": 1.161,
+          "total_flos": 9.999639795959071e+17,
+          "train_loss": 0.5457657831686514,
+          "epoch": 1.0
+        },
+        "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1/sft_preflight.json"
+      },
+      "data_checks": {
+        "accepted": true,
+        "samples": 43197,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "prompt_token_ids_equal": true,
+        "pixels_equal": true,
+        "train_test_disjoint": true
+      },
+      "cost": {
+        "name": "sft_ec1",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s1",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ],
+        "returncode": 0,
+        "wall_seconds": 750.9330189950997,
+        "allocated_GPU_hours": 1.6687400422113328,
+        "completed_utc": "2026-12-03T18:38:20.690850+00:00",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec1.log"
+      }
+    },
+    {
+      "stage": 2,
+      "samples": 90589,
+      "tasks": 300,
+      "max_per_task": 600,
+      "through_round": 49,
+      "training": {
+        "samples": 90589,
+        "tasks": 300,
+        "success_episodes": 1953,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "effective_batch_size": 64,
+        "gpu_count": 8,
+        "train_wall_seconds": 1256.4098,
+        "train_gpu_hours": 2.7920217777777774,
+        "train_and_save_seconds": 1318.2150866619777,
+        "metrics": {
+          "train_runtime": 1256.4098,
+          "train_samples_per_second": 72.101,
+          "train_steps_per_second": 1.126,
+          "total_flos": 2.092674405325865e+18,
+          "train_loss": 0.5252885259082376,
+          "epoch": 0.9996467679265277
+        },
+        "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2/sft_preflight.json"
+      },
+      "data_checks": {
+        "accepted": true,
+        "samples": 90589,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "prompt_token_ids_equal": true,
+        "pixels_equal": true,
+        "train_test_disjoint": true
+      },
+      "cost": {
+        "name": "sft_ec2",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s2",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ],
+        "returncode": 0,
+        "wall_seconds": 1442.197411686997,
+        "allocated_GPU_hours": 3.2048831370822155,
+        "completed_utc": "2026-12-03T22:50:04.206813+00:00",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec2.log"
+      }
+    },
+    {
+      "stage": 3,
+      "samples": 138634,
+      "tasks": 407,
+      "max_per_task": 600,
+      "through_round": 74,
+      "training": {
+        "samples": 138634,
+        "tasks": 407,
+        "success_episodes": 2988,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "effective_batch_size": 64,
+        "gpu_count": 8,
+        "train_wall_seconds": 1944.6623,
+        "train_gpu_hours": 4.321471777777778,
+        "train_and_save_seconds": 2004.1264516119845,
+        "metrics": {
+          "train_runtime": 1944.6623,
+          "train_samples_per_second": 71.289,
+          "train_steps_per_second": 1.114,
+          "total_flos": 3.2011186776299274e+18,
+          "train_loss": 0.49999552871601954,
+          "epoch": 0.9997692130163859
+        },
+        "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3/sft_preflight.json"
+      },
+      "data_checks": {
+        "accepted": true,
+        "samples": 138634,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "prompt_token_ids_equal": true,
+        "pixels_equal": true,
+        "train_test_disjoint": true
+      },
+      "cost": {
+        "name": "sft_ec3",
+        "command": [
+          "bash",
+          "scripts/sft/run_rft.sh",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3_data.jsonl",
+          "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s3",
+          "--lr",
+          "3e-6",
+          "--epochs",
+          "1",
+          "--per-device-bs",
+          "4",
+          "--grad-accum",
+          "2",
+          "--max-len",
+          "1536",
+          "--seed",
+          "0"
+        ],
+        "returncode": 0,
+        "wall_seconds": 2162.8081536939135,
+        "allocated_GPU_hours": 4.80624034154203,
+        "completed_utc": "2026-12-04T03:15:53.644708+00:00",
+        "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/sft_ec3.log"
+      }
+    },
+    {
+      "stage": 4,
+      "samples": 175819,
+      "tasks": 458,
+      "max_per_task": 600,
+      "through_round": 99,
+      "data_checks": {
+        "accepted": true,
+        "samples": 175819,
+        "max_sequence_length": 512,
+        "truncated_samples": 0,
+        "prompt_token_ids_equal": true,
+        "pixels_equal": true,
+        "train_test_disjoint": true
+      }
+    }
+  ],
+  "paired_sft_validation_diagnostics": [
+    {
+      "stage": 1,
+      "delta_pp": 6.25,
+      "task_bootstrap_ci95_pp": [
+        -4.6875,
+        17.1875
+      ],
+      "note": "Exploratory snapshot on32 training-pool tasks; no sequential adjustment or checkpoint selection."
+    },
+    {
+      "stage": 2,
+      "delta_pp": 3.125,
+      "task_bootstrap_ci95_pp": [
+        -9.375,
+        15.625
+      ],
+      "note": "Exploratory snapshot on32 training-pool tasks; no sequential adjustment or checkpoint selection."
+    },
+    {
+      "stage": 3,
+      "delta_pp": 9.375,
+      "task_bootstrap_ci95_pp": [
+        -3.125,
+        21.875
+      ],
+      "note": "Exploratory snapshot on32 training-pool tasks; no sequential adjustment or checkpoint selection."
+    }
+  ],
+  "artifacts": {
+    "png": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261204T072649Z_ec/ec_health.png",
+    "pdf": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261204T072649Z_ec/ec_health.pdf",
+    "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261204T072649Z_ec/ec_steps.csv"
+  }
+}

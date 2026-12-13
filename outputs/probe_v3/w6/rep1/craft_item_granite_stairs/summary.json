@@ -1,0 +1,9 @@
+{
+ "task": "craft_item:granite_stairs",
+ "success": true,
+ "steps": 282,
+ "env_start_sec": 58.7,
+ "loop_sec": 35.3,
+ "model_calls": 71,
+ "model_sec": 14.3
+}

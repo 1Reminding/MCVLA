@@ -1,0 +1,17 @@
+[
+"kill_entity:dolphin",
+"kill_entity:ocelot",
+"kill_entity:skeleton_horse",
+"kill_entity:zombie",
+"mine_block:bell",
+"mine_block:chiseled_sandstone",
+"mine_block:cyan_bed",
+"mine_block:furnace",
+"mine_block:jungle_door",
+"mine_block:mossy_stone_bricks",
+"mine_block:orange_terracotta",
+"mine_block:rail",
+"mine_block:smooth_stone",
+"mine_block:stone_slab",
+"mine_block:white_carpet"
+]

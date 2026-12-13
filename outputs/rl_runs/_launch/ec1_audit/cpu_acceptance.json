@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "original_valid_fixture": true,
+  "rejected_cases": [
+    "wrong_seed",
+    "wrong_task",
+    "wrong_sequence",
+    "duplicate_and_missing_slot",
+    "short_budget",
+    "partial_error_group"
+  ],
+  "continuation_threshold_boundaries": true,
+  "actual_task_seed_slots": 9600,
+  "unique_tasks": 506,
+  "actual_scheduler_mismatches": 0,
+  "frozen_phase1_files": 1502,
+  "training_code_changed": false,
+  "shell_syntax_and_LF": true
+}

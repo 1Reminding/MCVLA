@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-12-09T04:26:42.585962-08:00",
+  "phase": "updated_step2_complete",
+  "development_audit": {
+    "e4b": {
+      "scheduled": 2392,
+      "invalid": 0,
+      "retries": 0,
+      "chunks": 38,
+      "requested_config_mismatches_vs_e4b": 0,
+      "observed_initial_state_hash_differences_vs_e4b": 0
+    },
+    "ebf": {
+      "scheduled": 2392,
+      "invalid": 0,
+      "retries": 0,
+      "chunks": 38,
+      "requested_config_mismatches_vs_e4b": 0,
+      "observed_initial_state_hash_differences_vs_e4b": 194
+    },
+    "ec1": {
+      "scheduled": 2392,
+      "invalid": 0,
+      "retries": 0,
+      "chunks": 38,
+      "requested_config_mismatches_vs_e4b": 0,
+      "observed_initial_state_hash_differences_vs_e4b": 205
+    }
+  },
+  "all_audit": {
+    "GROW": {
+      "scheduled": 2394,
+      "workers": 8,
+      "invalid": 1,
+      "retries": 1
+    },
+    "e4": {
+      "scheduled": 2394,
+      "workers": 8,
+      "invalid": 0,
+      "retries": 0
+    },
+    "ec0": {
+      "scheduled": 2394,
+      "workers": 8,
+      "invalid": 0,
+      "retries": 0
+    },
+    "ec1": {
+      "scheduled": 2394,
+      "workers": 8,
+      "invalid": 0,
+      "retries": 0
+    },
+    "e4b": {
+      "scheduled": 2394,
+      "workers": 8,
+      "invalid": 0,
+      "retries": 0
+    }
+  },
+  "all_common_mask": {
+    "rule": "union_of_final_invalid_trial_ids",
+    "union_trials": 1,
+    "by_model": {
+      "GROW": 1,
+      "e4": 0,
+      "ec0": 0,
+      "ec1": 0,
+      "e4b": 0
+    },
+    "trial_ids": [
+      "openha606efc6_0047_r0"
+    ]
+  },
+  "all_terminal_records_rechecked": 11970,
+  "all_result_worker_hashes_checked": 40,
+  "free_TiB": 97.75706481933594,
+  "next_planned_stage": "e4 full-state continuation: compute-matched e4c then e4L250; not started",
+  "e4bF_development_completed": "2026-12-09T05:40:52.771255+00:00",
+  "e4b_All_completed": "2026-12-09T08:10:12.273871+00:00"
+}

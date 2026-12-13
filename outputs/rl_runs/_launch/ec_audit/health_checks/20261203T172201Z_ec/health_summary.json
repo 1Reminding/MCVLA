@@ -1,0 +1,267 @@
+{
+  "checked_utc": "2026-12-03T17:22:01.975606+00:00",
+  "client_time": "2026-12-03T09:22:01.975606-08:00",
+  "phase": "train_ec0s1",
+  "global_updates": 18,
+  "stage": "ec0s1",
+  "stage_updates": 18,
+  "stage_target": 25,
+  "total_target": 150,
+  "consolidations_completed": 0,
+  "latest_metrics": {
+    "arm": "ec0",
+    "experiment": "ec0s1",
+    "global_step": 18,
+    "local_step": 18,
+    "source_log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s1/train.log",
+    "source_line": 278860,
+    "train_success_rate": 0.438,
+    "entropy_token_mean": 0.623,
+    "pg_loss": -0.296,
+    "grad_norm": 5.419,
+    "traj_positive_credit_fraction": 0.791,
+    "real_rollout_rows": 6860,
+    "real_actor_rows": 4096,
+    "actor_padding_rows": 0,
+    "trajectory_count": 64,
+    "actor_sampling_seed": 18.0,
+    "actor_weight_mean": 1.004,
+    "row_positive_credit_fraction": 0.5,
+    "mean_episode_turns": 107.188,
+    "step_seconds": 520.821,
+    "infra_groups_excluded": 0.0,
+    "infra_groups_excluded_cumulative": 1.0,
+    "infra_excluded_rows": 0.0,
+    "infra_valid_rows": 6860.0
+  },
+  "metric_windows": {
+    "first5": {
+      "train_success_rate": 0.4532,
+      "entropy_token_mean": 0.5734,
+      "pg_loss": -0.5078,
+      "grad_norm": 4.633,
+      "step_seconds": 521.4567999999999
+    },
+    "last5": {
+      "train_success_rate": 0.6064,
+      "entropy_token_mean": 0.6018,
+      "pg_loss": -0.4088,
+      "grad_norm": 4.2312,
+      "step_seconds": 499.28180000000003
+    },
+    "all": {
+      "train_success_rate": 0.5669444444444445,
+      "entropy_token_mean": 0.5812777777777778,
+      "pg_loss": -0.435,
+      "grad_norm": 4.0995,
+      "step_seconds": 511.1887777777778
+    }
+  },
+  "e4_same_updates": {
+    "windows": {
+      "first5": {
+        "train_success_rate": 0.5342,
+        "entropy_token_mean": 0.578,
+        "pg_loss": -0.5056,
+        "grad_norm": 5.1290000000000004,
+        "step_seconds": 513.0556
+      },
+      "last5": {
+        "train_success_rate": 0.5904,
+        "entropy_token_mean": 0.602,
+        "pg_loss": -0.5569999999999999,
+        "grad_norm": 4.6056,
+        "step_seconds": 515.6248
+      },
+      "all": {
+        "train_success_rate": 0.5655555555555556,
+        "entropy_token_mean": 0.5850555555555556,
+        "pg_loss": -0.5471111111111111,
+        "grad_norm": 4.582111111111111,
+        "step_seconds": 521.6190555555555
+      }
+    },
+    "valid": 1144,
+    "wins": 647
+  },
+  "metric_ranges": {
+    "train_success_rate": {
+      "min": 0.234,
+      "max": 0.812
+    },
+    "entropy_token_mean": {
+      "min": 0.544,
+      "max": 0.623
+    },
+    "pg_loss": {
+      "min": -0.736,
+      "max": -0.273
+    },
+    "grad_norm": {
+      "min": 2.593,
+      "max": 6.765
+    }
+  },
+  "training": {
+    "scheduled_completed": 1152,
+    "retained": 1144,
+    "wins": 648,
+    "success_rate": 0.5664335664335665,
+    "excluded_groups": 1,
+    "excluded_episodes": 8,
+    "infra_error_episodes": 3,
+    "groups_completed": 144,
+    "exclusion_fraction_of_completed_groups": 0.006944444444444444,
+    "groups_plan": 1200,
+    "exclusion_fraction_of_planned_groups": 0.0008333333333333334,
+    "unique_tasks": 135,
+    "requested_init_pairs_checked": 1152,
+    "requested_init_mismatches": 0,
+    "retained_action_rows": 105296,
+    "retained_frame_files_checked": 106440
+  },
+  "validation": [
+    {
+      "experiment": "ec0s1",
+      "call": 1,
+      "slots": 64,
+      "valid": 64,
+      "wins": 29,
+      "invalid": 0
+    }
+  ],
+  "health": {
+    "stage1_initial": {
+      "stage": 1,
+      "validation": {
+        "call": 1,
+        "slots": 64,
+        "valid": 64,
+        "wins": 29,
+        "success_rate": 0.453125,
+        "invalid": 0,
+        "retries": 0
+      },
+      "utc": "2026-12-03T14:38:08.988448+00:00",
+      "disk_free_GiB": 130184.2421875
+    },
+    "stage1_first5": {
+      "stage": 1,
+      "updates": [
+        {
+          "step": 1,
+          "entropy": 0.5779517889022827,
+          "train_success_rate": 0.6875
+        },
+        {
+          "step": 2,
+          "entropy": 0.5754978060722351,
+          "train_success_rate": 0.46875
+        },
+        {
+          "step": 3,
+          "entropy": 0.5672253370285034,
+          "train_success_rate": 0.5
+        },
+        {
+          "step": 4,
+          "entropy": 0.544277012348175,
+          "train_success_rate": 0.375
+        },
+        {
+          "step": 5,
+          "entropy": 0.6028631329536438,
+          "train_success_rate": 0.234375
+        }
+      ],
+      "complete": true,
+      "entropy_mean": 0.573563015460968,
+      "train_success_mean": 0.453125,
+      "entropy_definition": "actor/entropy_loss: pre-update token-mean logger diagnostic, including framework padding",
+      "utc": "2026-12-03T15:22:10.927471+00:00",
+      "disk_free_GiB": 126950.078125
+    }
+  },
+  "infra_ledger": [
+    {
+      "group_id": 6,
+      "round": 7,
+      "train_seq": 0,
+      "task": "kill_entity:witch",
+      "seed": 700027,
+      "env_ids": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "reasons": [
+        {
+          "env_id": 48,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 245,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 51,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 261,
+          "steps_lower_bound": true
+        },
+        {
+          "env_id": 54,
+          "error_reason": "Environment step raised TypeError: Cannot convert np.dtype into a dtype.",
+          "error_kind": "environment_exception",
+          "steps": 399,
+          "steps_lower_bound": true
+        }
+      ],
+      "time": 1796312727.7437217
+    }
+  ],
+  "sources": [
+    {
+      "experiment": "e4",
+      "offset": 0,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/train.log",
+      "observed_steps": 150,
+      "expected_steps": 150,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    },
+    {
+      "experiment": "ec0s1",
+      "offset": 0,
+      "log": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/ec0s1/train.log",
+      "observed_steps": 18,
+      "expected_steps": 25,
+      "identical_duplicate_lines": 0,
+      "all_logged_metrics_finite": true
+    }
+  ],
+  "stop_flags": {
+    "ec_health/STOP.json": "False",
+    "STOP_REQUESTED.json": "False"
+  },
+  "next_segment_end_eta_pst": "2026-12-03T10:26:16.948206-08:00",
+  "eta_note": "Remaining iterations at recent mean +6min final validation; excludes merge/data checks/SFT and ignores partial current-step progress.",
+  "disk_free_TiB": 118.35978698730469,
+  "notes": [
+    "All completed training metrics are finite; task/seed, initialization, whole-group masks, row budgets and retained frame coverage passed.",
+    "Success curves rotate tasks and are not fixed-task evaluation.",
+    "Entropy is the legacy pre-update token-mean diagnostic, not the trajectory-weighted entropy objective.",
+    "Before the first consolidation, e4 and EC use the same recipe; differences are rollout/training stochasticity, not an EC effect.",
+    "Main unseen-task evaluation has not started."
+  ],
+  "artifacts": {
+    "png": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T172201Z_ec/ec_health.png",
+    "pdf": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T172201Z_ec/ec_health.pdf",
+    "csv": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_audit/health_checks/20261203T172201Z_ec/ec_steps.csv"
+  }
+}

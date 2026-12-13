@@ -1,0 +1,20 @@
+{"id": "a000", "label": "NO_CHANGE", "confidence": null, "reason": "walking in grass field, crosshair not on any grass being broken"}
+{"id": "a001", "label": "NO_CHANGE", "confidence": null, "reason": "dark cave, no bat visible"}
+{"id": "a002", "label": "PROGRESS", "confidence": null, "reason": "opened the crafting table GUI"}
+{"id": "a003", "label": "REGRESS", "confidence": null, "reason": "trapdoor recipe was complete with result shown, grid emptied by END"}
+{"id": "a004", "label": "NO_CHANGE", "confidence": null, "reason": "swimming, turtle not visible"}
+{"id": "a005", "label": "REGRESS", "confidence": null, "reason": "approached pillager but END looks away at a pig, target out of view"}
+{"id": "a006", "label": "NO_CHANGE", "confidence": null, "reason": "grid empty throughout, only hovering recipe book"}
+{"id": "a007", "label": "PROGRESS", "confidence": null, "reason": "approached slime and damage particles visible at END"}
+{"id": "a008", "label": "PROGRESS", "confidence": null, "reason": "pillager close with crosshair on it, damage particles"}
+{"id": "a009", "label": "REGRESS", "confidence": null, "reason": "burning in lava, health dropping, no bat"}
+{"id": "a010", "label": "PROGRESS", "confidence": null, "reason": "opened a crafting table GUI"}
+{"id": "a011", "label": "NO_CHANGE", "confidence": null, "reason": "grid empty throughout"}
+{"id": "a012", "label": "REGRESS", "confidence": null, "reason": "smelting task but in crafting table, filled grid with coal"}
+{"id": "a013", "label": "NO_CHANGE", "confidence": null, "reason": "close to turtle mid-segment, lost it at END; no visible damage"}
+{"id": "a014", "label": "PROGRESS", "confidence": null, "reason": "fuel (coal) placed into furnace with chicken in input"}
+{"id": "a015", "label": "REGRESS", "confidence": null, "reason": "fell into lava, health dropping"}
+{"id": "a016", "label": "NO_CHANGE", "confidence": null, "reason": "grid unchanged with wrong items, opened recipe book"}
+{"id": "a017", "label": "NO_CHANGE", "confidence": null, "reason": "no fox visible, turned toward trees"}
+{"id": "a018", "label": "NO_CHANGE", "confidence": null, "reason": "broke a regular oak log, not a stripped one"}
+{"id": "a019", "label": "NO_CHANGE", "confidence": null, "reason": "recipe complete at START and END, result not taken"}

@@ -1,0 +1,10 @@
+{
+  "data_sha256": "10ef39569997d48651b34a9dbbbea0eb2ff28cbd4496fcbab9ebe1dda820e00e",
+  "processor_sha256": "63fa73a5ed3cf329c621f38efe4924fec07130c6c3a9726103acdf8545d0047e",
+  "max_len_limit": 480,
+  "history": false,
+  "audit_version": 1,
+  "accepted": false,
+  "error": "ValueError('Refusing truncation: row 0 has 492 tokens > 480')",
+  "scan_seconds": 0.15959544607903808
+}

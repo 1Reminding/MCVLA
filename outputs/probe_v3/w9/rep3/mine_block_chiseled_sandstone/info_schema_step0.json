@@ -1,0 +1,569 @@
+{
+ "type": "dict",
+ "n_keys": 19,
+ "fields": {
+  "isGuiOpen": {
+   "type": "bool",
+   "value": false
+  },
+  "location_stats": {
+   "type": "dict",
+   "n_keys": 14,
+   "fields": {
+    "biome_id": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "int64"
+    },
+    "biome_rainfall": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "biome_temperature": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "can_see_sky": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "bool"
+    },
+    "is_raining": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "bool"
+    },
+    "light_level": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "int64"
+    },
+    "pitch": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "sea_level": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "int64"
+    },
+    "sky_light_level": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "sun_brightness": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "xpos": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "yaw": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "ypos": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    },
+    "zpos": {
+     "type": "ndarray",
+     "shape": [],
+     "dtype": "float64"
+    }
+   }
+  },
+  "voxels": {
+   "type": "list",
+   "len": 1697,
+   "head": [
+    {
+     "x": -8,
+     "y": -4,
+     "z": -8,
+     "type": "minecraft:stone"
+    },
+    {
+     "x": -8,
+     "y": -4,
+     "z": -7,
+     "type": "minecraft:stone"
+    },
+    {
+     "x": -8,
+     "y": -4,
+     "z": -6,
+     "type": "minecraft:stone"
+    }
+   ]
+  },
+  "mobs": {
+   "type": "list",
+   "len": 0,
+   "head": []
+  },
+  "health": {
+   "type": "float",
+   "value": 20.0
+  },
+  "food_level": {
+   "type": "int",
+   "value": 20
+  },
+  "pov": {
+   "type": "ndarray",
+   "shape": [
+    360,
+    640,
+    3
+   ],
+   "dtype": "uint8"
+  },
+  "inventory": {
+   "type": "dict",
+   "n_keys": 36,
+   "fields": {
+    "0": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "1": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "2": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "3": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "4": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "5": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "6": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "7": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "8": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "9": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "10": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "11": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "12": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "13": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "14": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "15": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "16": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "17": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "18": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "19": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "20": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "21": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "22": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "23": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "24": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "25": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "26": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "27": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "28": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "29": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "30": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "31": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "32": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "33": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "34": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    },
+    "35": {
+     "type": "dict",
+     "n_keys": 2,
+     "keys_head": [
+      "type",
+      "quantity"
+     ]
+    }
+   }
+  },
+  "equipped_items": {
+   "type": "dict",
+   "n_keys": 6,
+   "fields": {
+    "chest": {
+     "type": "dict",
+     "n_keys": 3,
+     "keys_head": [
+      "damage",
+      "maxDamage",
+      "type"
+     ]
+    },
+    "feet": {
+     "type": "dict",
+     "n_keys": 3,
+     "keys_head": [
+      "damage",
+      "maxDamage",
+      "type"
+     ]
+    },
+    "head": {
+     "type": "dict",
+     "n_keys": 3,
+     "keys_head": [
+      "damage",
+      "maxDamage",
+      "type"
+     ]
+    },
+    "legs": {
+     "type": "dict",
+     "n_keys": 3,
+     "keys_head": [
+      "damage",
+      "maxDamage",
+      "type"
+     ]
+    },
+    "mainhand": {
+     "type": "dict",
+     "n_keys": 3,
+     "keys_head": [
+      "damage",
+      "maxDamage",
+      "type"
+     ]
+    },
+    "offhand": {
+     "type": "dict",
+     "n_keys": 3,
+     "keys_head": [
+      "damage",
+      "maxDamage",
+      "type"
+     ]
+    }
+   }
+  },
+  "use_item": {
+   "type": "dict",
+   "n_keys": 0,
+   "fields": {}
+  },
+  "pickup": {
+   "type": "dict",
+   "n_keys": 0,
+   "fields": {}
+  },
+  "break_item": {
+   "type": "dict",
+   "n_keys": 0,
+   "fields": {}
+  },
+  "craft_item": {
+   "type": "dict",
+   "n_keys": 0,
+   "fields": {}
+  },
+  "mine_block": {
+   "type": "dict",
+   "n_keys": 0,
+   "fields": {}
+  },
+  "damage_dealt": {
+   "type": "dict",
+   "n_keys": 0,
+   "fields": {}
+  },
+  "custom": {
+   "type": "dict",
+   "n_keys": 3,
+   "fields": {
+    "time_since_rest": {
+     "type": "int",
+     "value": 83
+    },
+    "play_one_minute": {
+     "type": "int",
+     "value": 83
+    },
+    "time_since_death": {
+     "type": "int",
+     "value": 83
+    }
+   }
+  },
+  "kill_entity": {
+   "type": "dict",
+   "n_keys": 0,
+   "fields": {}
+  },
+  "player_pos": {
+   "type": "dict",
+   "n_keys": 5,
+   "fields": {
+    "x": {
+     "type": "float",
+     "value": -356.3
+    },
+    "y": {
+     "type": "float",
+     "value": 53.0
+    },
+    "z": {
+     "type": "float",
+     "value": -340.3
+    },
+    "pitch": {
+     "type": "float",
+     "value": 0.0
+    },
+    "yaw": {
+     "type": "float",
+     "value": 0.0
+    }
+   }
+  },
+  "is_gui_open": {
+   "type": "bool",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+  "client_time": "2026-12-07T02:28:49.330347-08:00",
+  "model": "ec0",
+  "completed": 1072,
+  "planned": 2394,
+  "percentage": 44.778613199665834,
+  "GROW_complete": true,
+  "e4_complete": true,
+  "invalid": 0,
+  "retries": 0,
+  "workers": [
+    {
+      "rank": 0,
+      "completed": 128,
+      "new_requests_bytes_since_snapshot": 4791950,
+      "latest_request_age_seconds": 0.19013619422912598
+    },
+    {
+      "rank": 1,
+      "completed": 144,
+      "new_requests_bytes_since_snapshot": 2288023,
+      "latest_request_age_seconds": 18.756437301635742
+    },
+    {
+      "rank": 2,
+      "completed": 136,
+      "new_requests_bytes_since_snapshot": 3697064,
+      "latest_request_age_seconds": 2.642803430557251
+    },
+    {
+      "rank": 3,
+      "completed": 128,
+      "new_requests_bytes_since_snapshot": 3800698,
+      "latest_request_age_seconds": 0.45920753479003906
+    },
+    {
+      "rank": 4,
+      "completed": 136,
+      "new_requests_bytes_since_snapshot": 3514604,
+      "latest_request_age_seconds": 0.3354325294494629
+    },
+    {
+      "rank": 5,
+      "completed": 128,
+      "new_requests_bytes_since_snapshot": 3008110,
+      "latest_request_age_seconds": 88.99134516716003
+    },
+    {
+      "rank": 6,
+      "completed": 128,
+      "new_requests_bytes_since_snapshot": 3885000,
+      "latest_request_age_seconds": 0.19283533096313477
+    },
+    {
+      "rank": 7,
+      "completed": 144,
+      "new_requests_bytes_since_snapshot": 2648760,
+      "latest_request_age_seconds": 59.19397044181824
+    }
+  ],
+  "disk_free_TiB": 135.20878219604492
+}
