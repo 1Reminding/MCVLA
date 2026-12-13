@@ -1,0 +1,543 @@
+{
+  "utc": "2026-12-13T19:05:33.346257+00:00",
+  "verified_sha256": true,
+  "models": {
+    "GROW": {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+      "receipt_sha256": "2d9cbd417e51ca30899049d224620d33828e015fd76ffc2d309697bb530e25ad",
+      "files": {
+        "added_tokens.json": [
+          11017,
+          1794676060859757372,
+          "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+        ],
+        "chat_template.json": [
+          1049,
+          1794676060844665874,
+          "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+        ],
+        "config.json": [
+          1162,
+          1794676061765096279,
+          "2a8687f2213dfc6e50bccde5636a24af3ce007717970c75f0ba997a57836e18e"
+        ],
+        "generation_config.json": [
+          220,
+          1794676061765242976,
+          "5c3b7bb04a37501744cb298e079bc8239638f883e55e38955335a326f82cc0ff"
+        ],
+        "merges.txt": [
+          1671839,
+          1794676062107930980,
+          "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        ],
+        "model-00001-of-00004.safetensors": [
+          4949745256,
+          1794676554951092807,
+          "f0c82a7c0c2eb3554b12ec6f0fb1e26b8753f61d271c12e9c6a336cc891449e6"
+        ],
+        "model-00002-of-00004.safetensors": [
+          4991370256,
+          1794676115344183013,
+          "9a9c6d5fa282b6e037a579d04d663460fedf837266ef59ed25c3c4b3bb473c3a"
+        ],
+        "model-00003-of-00004.safetensors": [
+          4928255120,
+          1794676108994295214,
+          "cddc9dce31078c11e05aa40870060060b3d68ab7d885dd7556437acb723bc80a"
+        ],
+        "model-00004-of-00004.safetensors": [
+          1713460464,
+          1794676104985402267,
+          "f845a2335bbb2c5a299c1859ebd1d17f4f0fb54ce8c50d2c365b53bf4188fd77"
+        ],
+        "model.safetensors.index.json": [
+          56470,
+          1794676106264990015,
+          "8e5041cbce8dcfc0b284eb465527e8cb2f9f57219c8e24e820b3dbcb851f61b8"
+        ],
+        "preprocessor_config.json": [
+          570,
+          1794676107222607442,
+          "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+        ],
+        "special_tokens_map.json": [
+          9448,
+          1794676108363330311,
+          "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+        ],
+        "tokenizer.json": [
+          11471909,
+          1794676124025717643,
+          "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+        ],
+        "tokenizer_config.json": [
+          62190,
+          1794676111640692727,
+          "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+        ],
+        "vocab.json": [
+          2776833,
+          1794676112993331660,
+          "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        ]
+      },
+      "weights": "dd592b4e558af891a8ca632df7bf469b42991111402ba4cb890b716b9ecc984a"
+    },
+    "e4": {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4/hf/step_150",
+      "receipt_sha256": "4d1dc462b150001a8ea62e6f8d881b677772c342cc637c1021e7f80bc21b20fe",
+      "files": {
+        "added_tokens.json": [
+          11017,
+          1796308157184105973,
+          "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+        ],
+        "chat_template.json": [
+          1049,
+          1796308157180105968,
+          "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+        ],
+        "config.json": [
+          1343,
+          1796308145119090722,
+          "faa623f251b4c53826cec37a0ec4ba642c58defc1dcccf4c5e545a2a51ef5b6f"
+        ],
+        "generation_config.json": [
+          215,
+          1796308145120090723,
+          "8fed41176f915e3074aaddfa8e6eed505d9001f3edd5dd6c6ce2caaa94170b38"
+        ],
+        "merges.txt": [
+          1671853,
+          1796308157225106024,
+          "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        ],
+        "model-00001-of-00004.safetensors": [
+          4980094776,
+          1796308147043093154,
+          "a021306ab488536a01c852edb8593eaf3f4194b90f6fd6f7e7c4a7ead17bb5b9"
+        ],
+        "model-00002-of-00004.safetensors": [
+          4920475968,
+          1796308150103097022,
+          "2a8e980ee81d2fcd58b04b8fe559bbef5a02ef14124c0cc654eaded277d59e62"
+        ],
+        "model-00003-of-00004.safetensors": [
+          4946821696,
+          1796308153055100754,
+          "bd1cfa1c8d09b8d9234b470993e70eff8be1a98e6774042b51149d66712d37c8"
+        ],
+        "model-00004-of-00004.safetensors": [
+          1735438744,
+          1796308154885103067,
+          "26e04ca83fa901a6308be29051359455f0157c7f0e57ca87f7ed55bad73fa9e1"
+        ],
+        "model.safetensors.index.json": [
+          56470,
+          1796308155780104198,
+          "8658c808ab5ab315f096cacdd4b79a5a35376731d411c4b74f163a4972da3e69"
+        ],
+        "preprocessor_config.json": [
+          570,
+          1796308156776105457,
+          "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+        ],
+        "special_tokens_map.json": [
+          9448,
+          1796308157183105971,
+          "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+        ],
+        "tokenizer.json": [
+          11471909,
+          1796308157286106102,
+          "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+        ],
+        "tokenizer_config.json": [
+          62190,
+          1796308157182105970,
+          "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+        ],
+        "vocab.json": [
+          2776833,
+          1796308157199105992,
+          "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        ]
+      },
+      "weights": "c9ddd395af6a2aeb67d32fe0f21298ec18da6f1f1030d649115138d809fb9a4c"
+    },
+    "e4b": {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/hf/step_150",
+      "receipt_sha256": "cb2c5e63e789fff6f4e3da21a4895595ad91f71d50779ae5276e81ab13a87da4",
+      "files": {
+        "added_tokens.json": [
+          11017,
+          1796749219195859995,
+          "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+        ],
+        "chat_template.json": [
+          1049,
+          1796749219190859988,
+          "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+        ],
+        "config.json": [
+          1343,
+          1796749195200828432,
+          "faa623f251b4c53826cec37a0ec4ba642c58defc1dcccf4c5e545a2a51ef5b6f"
+        ],
+        "generation_config.json": [
+          215,
+          1796749195201828434,
+          "8fed41176f915e3074aaddfa8e6eed505d9001f3edd5dd6c6ce2caaa94170b38"
+        ],
+        "merges.txt": [
+          1671853,
+          1796749219239860053,
+          "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        ],
+        "model-00001-of-00004.safetensors": [
+          4980094776,
+          1796749197272831158,
+          "dc32781f3b0810d7de8bc0e9b707b69a9f08153e6058e96754ef867ba776e392"
+        ],
+        "model-00002-of-00004.safetensors": [
+          4920475968,
+          1796749200245835068,
+          "e000b75cca3aa228e083fbeb2c196fe08de88f0bf4c1ec5ba5ebd1e53d2085bb"
+        ],
+        "model-00003-of-00004.safetensors": [
+          4946821696,
+          1796749214677854052,
+          "5ba221a4482211c5f7ff18bd5c77ff2f9cb50841317c2c94740cb2eb593ea3b3"
+        ],
+        "model-00004-of-00004.safetensors": [
+          1735438744,
+          1796749216548856513,
+          "6b55ea6297834167cec4874c40c24a0d1f5df51590c0bb81642b4c26db93839a"
+        ],
+        "model.safetensors.index.json": [
+          56470,
+          1796749217434857678,
+          "8658c808ab5ab315f096cacdd4b79a5a35376731d411c4b74f163a4972da3e69"
+        ],
+        "preprocessor_config.json": [
+          570,
+          1796749218779859447,
+          "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+        ],
+        "special_tokens_map.json": [
+          9448,
+          1796749219193859992,
+          "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+        ],
+        "tokenizer.json": [
+          11471909,
+          1796749219303860137,
+          "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+        ],
+        "tokenizer_config.json": [
+          62190,
+          1796749219193859992,
+          "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+        ],
+        "vocab.json": [
+          2776833,
+          1796749219211860016,
+          "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        ]
+      },
+      "weights": "218dac7221ea8458520bbb94396401384d118fce45a7b24536356857585d5d72"
+    },
+    "ec0": {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6",
+      "receipt_sha256": "3ca64d4bb12852263b1506a39f8adb4e2f597db4085c5981c27fdb7e54d4fa70",
+      "files": {
+        "added_tokens.json": [
+          11017,
+          1796405872266192175,
+          "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+        ],
+        "chat_template.json": [
+          1049,
+          1796405872764192770,
+          "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+        ],
+        "config.json": [
+          1344,
+          1796405860755178412,
+          "520de72cbaedf15c155bc162dadeb4cb16eb4002401968de37ad96d1702ac44f"
+        ],
+        "generation_config.json": [
+          261,
+          1796405860756178413,
+          "398c1a92c241072f95c3be25ff03fb96cdd197af6125813de3729208b7a62e15"
+        ],
+        "merges.txt": [
+          1671853,
+          1796405872318192237,
+          "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        ],
+        "model-00001-of-00004.safetensors": [
+          4966659944,
+          1796405862951181037,
+          "e9822e0e25256c2a7e047f4a204f0d8ef6b712b9892e55a825b53d05b81ba117"
+        ],
+        "model-00002-of-00004.safetensors": [
+          4991495816,
+          1796405866063184758,
+          "b9412c2578d77072456ca79d2fd007e746dd5befbbdcdd77934536867add7fd1"
+        ],
+        "model-00003-of-00004.safetensors": [
+          4932751040,
+          1796405869320188652,
+          "a359171725ae932eb828c36c0390d778e298ba1a262129a4474bbec06a77d70a"
+        ],
+        "model-00004-of-00004.safetensors": [
+          1691924384,
+          1796405871157190849,
+          "abd408861d6094318f6465f5abbbb6c0657315acc248aef1341c5a918557e162"
+        ],
+        "model.safetensors.index.json": [
+          56470,
+          1796405872002191859,
+          "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a"
+        ],
+        "preprocessor_config.json": [
+          570,
+          1796405872260192168,
+          "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+        ],
+        "rft_args.json": [
+          471,
+          1796405872775192783,
+          "3fc435919591b4ac726b3c427ee330be5c1c76009fd408c34125f4170ce84794"
+        ],
+        "sft_preflight.json": [
+          3164,
+          1796402726235554084,
+          "f66e4efaabf09b94a11ea4c7b8c4e8147c170d5ec06b3d9e5fc4cc4f52adfa3b"
+        ],
+        "sft_report.json": [
+          625,
+          1796405872778192787,
+          "a68be7cea2318eb77d91f09b3c0cf6530d2ec13a6f1baab0a7cdbb42692e29dc"
+        ],
+        "special_tokens_map.json": [
+          9448,
+          1796405872265192174,
+          "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+        ],
+        "tokenizer.json": [
+          11471909,
+          1796405872380192311,
+          "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+        ],
+        "tokenizer_config.json": [
+          62190,
+          1796405872263192171,
+          "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+        ],
+        "vocab.json": [
+          2776833,
+          1796405872288192201,
+          "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        ]
+      },
+      "weights": "f2b44dc6085fd23009cfd5009ee1557479424b10a3e008ad297054ca801d1722"
+    },
+    "ec1": {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec1_s6",
+      "receipt_sha256": "f3911b90eeef654d0deebbc6c38fb3ad07e98f73b49a7a964e3287ea6a409172",
+      "files": {
+        "added_tokens.json": [
+          11017,
+          1796558506122853040,
+          "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+        ],
+        "chat_template.json": [
+          1049,
+          1796558506602853662,
+          "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+        ],
+        "config.json": [
+          1344,
+          1796558494950838577,
+          "520de72cbaedf15c155bc162dadeb4cb16eb4002401968de37ad96d1702ac44f"
+        ],
+        "generation_config.json": [
+          261,
+          1796558494951838579,
+          "398c1a92c241072f95c3be25ff03fb96cdd197af6125813de3729208b7a62e15"
+        ],
+        "merges.txt": [
+          1671853,
+          1796558506198853139,
+          "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        ],
+        "model-00001-of-00004.safetensors": [
+          4966659944,
+          1796558496966841187,
+          "057c26c3c6fa6eaad4a13efda37a4e6e6f866449219a19ea0ba45797e6f52629"
+        ],
+        "model-00002-of-00004.safetensors": [
+          4991495816,
+          1796558500401845634,
+          "18c475d48769d6c3e8be7ab3344f5dd4840a275da0f4b59f46479f8b08825191"
+        ],
+        "model-00003-of-00004.safetensors": [
+          4932751040,
+          1796558503468849604,
+          "640277ca1304d6037fa5b91b4257c8f8586908ce3b398c54571711e03d0d0f13"
+        ],
+        "model-00004-of-00004.safetensors": [
+          1691924384,
+          1796558505172851810,
+          "a61f4651a5149d7a4185b3216eab633e84a465c1fbaec95e26c0e1658546ede5"
+        ],
+        "model.safetensors.index.json": [
+          56470,
+          1796558506026852916,
+          "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a"
+        ],
+        "preprocessor_config.json": [
+          570,
+          1796558506087852995,
+          "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+        ],
+        "rft_args.json": [
+          471,
+          1796558506618853682,
+          "3748caf858b029a4c4446eec5c0a86d24ad43044a718979d158059c747216062"
+        ],
+        "sft_preflight.json": [
+          3165,
+          1796555238737692778,
+          "62e552e52baaf32ac44e243a9feb61841866866adf8271d092d9b453fa042d4b"
+        ],
+        "sft_report.json": [
+          634,
+          1796558506620853685,
+          "6ab14c1df4e4a7e75b2f29a6a5660676c41f1baf74eb17bd57eb1142a488ed60"
+        ],
+        "special_tokens_map.json": [
+          9448,
+          1796558506121853039,
+          "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+        ],
+        "tokenizer.json": [
+          11471909,
+          1796558506264853224,
+          "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+        ],
+        "tokenizer_config.json": [
+          62190,
+          1796558506120853038,
+          "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+        ],
+        "vocab.json": [
+          2776833,
+          1796558506167853098,
+          "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        ]
+      },
+      "weights": "bc75c1965b53229b5741e53e8f1266cefab9f0e6b36b66b87daa3719ca1ae086"
+    },
+    "ecL": {
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+      "receipt_sha256": "4c063ab4fa10f5e5fa1c1fe6094367f51a3b402b7720206b68e041396f7a6075",
+      "files": {
+        "added_tokens.json": [
+          11017,
+          1796992988260680394,
+          "88af94e91384fe208fede24f2f9ef3df211d4467fbcc4d7ce9fce390f6a8b0e4"
+        ],
+        "chat_template.json": [
+          1049,
+          1796992988682680918,
+          "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+        ],
+        "config.json": [
+          1344,
+          1796992976936666328,
+          "520de72cbaedf15c155bc162dadeb4cb16eb4002401968de37ad96d1702ac44f"
+        ],
+        "generation_config.json": [
+          261,
+          1796992976937666329,
+          "398c1a92c241072f95c3be25ff03fb96cdd197af6125813de3729208b7a62e15"
+        ],
+        "merges.txt": [
+          1671853,
+          1796992988311680457,
+          "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        ],
+        "model-00001-of-00004.safetensors": [
+          4966659944,
+          1796992979182669118,
+          "aedb41bbec0efd6ac3b14e558601513137f0028345cfb88f619319ea9457305e"
+        ],
+        "model-00002-of-00004.safetensors": [
+          4991495816,
+          1796992982459673188,
+          "bbc12e6840ed3f6f7fdc679f0b46e8715ab19c58a9a9f926f5ef77128fe35a7c"
+        ],
+        "model-00003-of-00004.safetensors": [
+          4932751040,
+          1796992985340676767,
+          "2af5b081e2f5c16432774f5e909de40b76a83103dfcfca18b6e42252ec128837"
+        ],
+        "model-00004-of-00004.safetensors": [
+          1691924384,
+          1796992987206679084,
+          "b02d6be0696fcbd915eea9f0f2857c1f0d463a95cf9359383e274803d1e5cadb"
+        ],
+        "model.safetensors.index.json": [
+          56470,
+          1796992988047680129,
+          "cfba9f087a2a64f2b3fa6303766f6bccd9b4c4ee109509d220e99f8146211b3a"
+        ],
+        "preprocessor_config.json": [
+          570,
+          1796992988254680386,
+          "c4639faf7a592a3a2e691db03e8cc1fb2f9d7eb59e20ee9ee4496ad963d3532e"
+        ],
+        "rft_args.json": [
+          474,
+          1796992988703680944,
+          "24c1fa52eacfa43f5f2695ff700685c6481b3d774eb5a3134065883a7e26c6a4"
+        ],
+        "sft_preflight.json": [
+          3168,
+          1796989204433976801,
+          "87137f94250e578cfbbc430b5085f50a64d04b3bcd9f1fc1ac0da526d223d498"
+        ],
+        "sft_report.json": [
+          638,
+          1796992988704680945,
+          "34b31e905b3a3556e2272e8d7088a449aea9a8d3409e54c16d76d01e560d8751"
+        ],
+        "special_tokens_map.json": [
+          9448,
+          1796992988259680392,
+          "c71d36aa8f4f6147d38ac9f49a408a4ea12fec8392cd7b83df978766d79be5e7"
+        ],
+        "tokenizer.json": [
+          11471909,
+          1796992988375680536,
+          "9e4deb9a0299a6a49a36e08167f575407294df2b80a759bc867addd019d2d76e"
+        ],
+        "tokenizer_config.json": [
+          62190,
+          1796992988258680391,
+          "eea2eeb346b7e50164b696a0f3849a2d09d0ed8d296858e3dead4efc7a894e63"
+        ],
+        "vocab.json": [
+          2776833,
+          1796992988281680420,
+          "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        ]
+      },
+      "weights": "5d49579e19c7de3346d7f242a9fd4d009aabd690515113a903c6ac96a6caf45a"
+    }
+  }
+}
