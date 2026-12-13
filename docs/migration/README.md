@@ -1,6 +1,6 @@
 # MCVLA 换机恢复与实验复核
 
-本次公开归档以 2026-12-13 18:50:28 至 18:51:00 UTC 采集的工作树与结果为主，另于 2026-12-13T19:09:51+00:00 补入新代码、迁移清单、[Mini 基准核对](../../outputs/analysis/ec_benchmark_audit_20261213/README.md) 和 hard 的运行进度。这里的“归档”指这个 Git 版本。其他服务器及 Hugging Face 的迁移计划仍以各自的验收结果为准。
+本次公开归档以 2026-12-13 18:50:28 至 18:51:00 UTC 采集的工作树与结果为主，另于 2026-12-13T19:09:51+00:00 补入新代码、迁移清单、[Mini 基准核对](../../outputs/analysis/ec_benchmark_audit_20261213/README.md)。这里的“归档”指这个 Git 版本。其他服务器及 Hugging Face 的迁移计划仍以各自的验收结果为准。
 
 ## 先复核已经完成的实验
 
@@ -29,9 +29,9 @@ python3 tools/verify_openha_all.py
 | EC 各阶段与数据构造 | [第一阶段](../ec_phase1_analysis_20261205.md)、[第二阶段复核](../codex_ec_phase2_review_20261205.md)、[训练数据审计](../ec_training_data_audit_20261205.md) |
 | 两次序列及延长训练 | [All 六模型表](../../outputs/eval/ec_phase2_all/extensions/ecL/table.md)、[延长训练与优化器消融](../../outputs/rl_runs/_launch/ec_remaining_20261210/final/report.md)、[eor 配对差值](../../outputs/analysis/eor_final_20261213T060816Z/paired_differences.csv) |
 | 评测协议 | [任务清单](../../configs/ec_openha_all_manifest.json)、[统计口径](../paper_metrics_20261205.md)、[扩展评测协议](../ec_robust_launch_20261213.md) |
-| hard 评测 | [试跑与决策](../../outputs/eval/ec_robust_20261213/pilot/table.md)、[快照状态](../../outputs/eval/ec_robust_20261213/status.json)、[阶段分析](../../outputs/analysis/ec_hard_progress_20261213T1830Z/) |
+| hard 评测 | [已完成的试跑](../../outputs/eval/ec_robust_20261213/pilot/table.md)、[归档的模型和有效局数](../../outputs/eval/ec_robust_20261213/archived_models.json) |
 
-**hard 是运行中的分时快照。** GROW、e4、e4b、ec0 各有 2,394 条终局记录。采集时 ec1 仍在写入，状态文件显示 1,608 局，工作进程的结果文件合计有 1,608 条。不同文件采集时刻有差异。不能把它写成完整的 6 模型结果，也不要用旧 PID 或旧控制器状态直接续跑。
+**hard 仅保留已完成的模型批次。** GROW、e4、e4b、ec0 各有 2,394 条终局记录，均已核对模型和工作进程完成标记。缺少未完成的批次，不能据此报告完整的六模型对比。请勿沿用历史 PID 或直接重启旧控制器。
 
 ## 还原较大的记录
 
@@ -44,7 +44,7 @@ python3 tools/restore_snapshot.py
 python3 tools/restore_snapshot.py --records
 ```
 
-[清单](compressed.json) 每行依次记录原路径、展开字节数、展开 SHA-256、压缩字节数，元数据包另带成员数。共 2,490 个压缩文件，含 2,443 份独立记录和 47 个分组包，可还原 43,758 份逐局元数据。工具不覆盖内容不同的已有文件，完整性校验以公开副本为准。历史脚本中的旧哈希可能指向原始私有日志。
+[清单](compressed.json) 每行依次记录原路径、展开字节数、展开 SHA-256、压缩字节数，元数据包另带成员数。共 2,474 个压缩文件，含 2,427 份独立记录和 47 个分组包，可还原 43,758 份逐局元数据。工具不覆盖内容不同的已有文件，完整性校验以公开副本为准。历史脚本中的旧哈希可能指向原始私有日志。
 
 ## 补齐源码与运行环境
 

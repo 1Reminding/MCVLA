@@ -1,0 +1,37 @@
+{
+  "scope": "Completed model runs only. This is not the final six-model comparison.",
+  "models": {
+    "GROW": {
+      "total": 2394,
+      "status": {
+        "complete": 2393,
+        "invalid": 1
+      },
+      "completion_file": "hard/GROW/complete.json"
+    },
+    "e4": {
+      "total": 2394,
+      "status": {
+        "complete": 2392,
+        "invalid": 2
+      },
+      "completion_file": "hard/e4/complete.json"
+    },
+    "e4b": {
+      "total": 2394,
+      "status": {
+        "complete": 2392,
+        "invalid": 2
+      },
+      "completion_file": "hard/e4b/complete.json"
+    },
+    "ec0": {
+      "total": 2394,
+      "status": {
+        "complete": 2393,
+        "invalid": 1
+      },
+      "completion_file": "hard/ec0/complete.json"
+    }
+  }
+}
