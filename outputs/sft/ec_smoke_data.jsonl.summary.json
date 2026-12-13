@@ -1,0 +1,32 @@
+{
+  "stats": {
+    "episodes": 16,
+    "episodes_plain": 16,
+    "success_plain": 2,
+    "capped_rows": 0,
+    "selected_success_episodes": 2,
+    "success_episodes_without_selected_rows": 0
+  },
+  "samples": 38,
+  "tasks": 1,
+  "by_family": {
+    "craft": 38
+  },
+  "by_source": {
+    "plain": 38
+  },
+  "selection": "newest_episode_first",
+  "max_per_task": 600,
+  "seed": 0,
+  "through_round": 0,
+  "train_only": true,
+  "strict": true,
+  "candidate_samples": 38,
+  "per_task": {
+    "craft_item:crafting_table": {
+      "candidate_rows": 38,
+      "selected_rows": 38,
+      "successful_episodes": 2
+    }
+  }
+}

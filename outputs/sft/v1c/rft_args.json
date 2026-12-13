@@ -1,0 +1,13 @@
+{
+ "data": "outputs/sft/rft_clean_data.jsonl",
+ "model": "/mnt/liyang/xingqinghua/MCVLA/assets/models/GROW-b7d0a0b886b8",
+ "out": "outputs/sft/v1c",
+ "lr": 3e-06,
+ "epochs": 1.0,
+ "per_device_bs": 4,
+ "grad_accum": 2,
+ "max_len": 1536,
+ "max_steps": -1,
+ "save_steps": 0,
+ "local_rank": 0
+}

@@ -1,0 +1,2375 @@
+{
+  "stats": {
+    "episodes": 9576,
+    "episodes_plain": 9576,
+    "success_plain": 6481,
+    "infra_excluded_episodes": 18,
+    "infra_excluded_success_episodes": 11,
+    "infra_excluded_samples": 267,
+    "no_meta": 6,
+    "partially_selected_episodes": 207,
+    "capped_tasks": 217,
+    "capped_rows": 73577,
+    "selected_success_episodes": 5324,
+    "success_episodes_without_selected_rows": 1157,
+    "infra_excluded_groups": 3
+  },
+  "samples": 213194,
+  "tasks": 463,
+  "by_family": {
+    "mine": 34395,
+    "craft": 161563,
+    "kill": 8565,
+    "smelt": 8671
+  },
+  "by_source": {
+    "plain": 213194
+  },
+  "selection": "newest_episode_first",
+  "max_per_task": 600,
+  "seed": 0,
+  "through_round": 149,
+  "train_only": true,
+  "strict": true,
+  "candidate_samples": 286771,
+  "per_task": {
+    "craft_item:acacia_button": {
+      "candidate_rows": 1391,
+      "selected_rows": 600,
+      "successful_episodes": 31
+    },
+    "craft_item:acacia_fence_gate": {
+      "candidate_rows": 987,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:acacia_planks": {
+      "candidate_rows": 628,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:acacia_pressure_plate": {
+      "candidate_rows": 1415,
+      "selected_rows": 600,
+      "successful_episodes": 19
+    },
+    "craft_item:acacia_sign": {
+      "candidate_rows": 803,
+      "selected_rows": 600,
+      "successful_episodes": 10
+    },
+    "craft_item:acacia_trapdoor": {
+      "candidate_rows": 123,
+      "selected_rows": 123,
+      "successful_episodes": 4
+    },
+    "craft_item:acacia_wood": {
+      "candidate_rows": 598,
+      "selected_rows": 598,
+      "successful_episodes": 19
+    },
+    "craft_item:andesite": {
+      "candidate_rows": 651,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:andesite_wall": {
+      "candidate_rows": 727,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "craft_item:arrow": {
+      "candidate_rows": 788,
+      "selected_rows": 600,
+      "successful_episodes": 10
+    },
+    "craft_item:beacon": {
+      "candidate_rows": 629,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:beehive": {
+      "candidate_rows": 654,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:birch_button": {
+      "candidate_rows": 1126,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:birch_door": {
+      "candidate_rows": 603,
+      "selected_rows": 600,
+      "successful_episodes": 10
+    },
+    "craft_item:birch_fence_gate": {
+      "candidate_rows": 382,
+      "selected_rows": 382,
+      "successful_episodes": 10
+    },
+    "craft_item:birch_fence": {
+      "candidate_rows": 555,
+      "selected_rows": 555,
+      "successful_episodes": 10
+    },
+    "craft_item:birch_pressure_plate": {
+      "candidate_rows": 773,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:birch_slab": {
+      "candidate_rows": 1098,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "craft_item:birch_stairs": {
+      "candidate_rows": 453,
+      "selected_rows": 453,
+      "successful_episodes": 15
+    },
+    "craft_item:birch_trapdoor": {
+      "candidate_rows": 539,
+      "selected_rows": 539,
+      "successful_episodes": 16
+    },
+    "craft_item:birch_wood": {
+      "candidate_rows": 773,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:black_banner": {
+      "candidate_rows": 682,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:black_carpet": {
+      "candidate_rows": 615,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:black_concrete_powder": {
+      "candidate_rows": 692,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:black_stained_glass_pane": {
+      "candidate_rows": 553,
+      "selected_rows": 553,
+      "successful_episodes": 14
+    },
+    "craft_item:black_stained_glass": {
+      "candidate_rows": 1141,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:black_wool": {
+      "candidate_rows": 356,
+      "selected_rows": 356,
+      "successful_episodes": 5
+    },
+    "craft_item:blackstone_stairs": {
+      "candidate_rows": 379,
+      "selected_rows": 379,
+      "successful_episodes": 17
+    },
+    "craft_item:blast_furnace": {
+      "candidate_rows": 449,
+      "selected_rows": 449,
+      "successful_episodes": 7
+    },
+    "craft_item:blaze_powder": {
+      "candidate_rows": 512,
+      "selected_rows": 512,
+      "successful_episodes": 12
+    },
+    "craft_item:blue_bed": {
+      "candidate_rows": 328,
+      "selected_rows": 328,
+      "successful_episodes": 16
+    },
+    "craft_item:blue_carpet": {
+      "candidate_rows": 630,
+      "selected_rows": 600,
+      "successful_episodes": 9
+    },
+    "craft_item:blue_concrete_powder": {
+      "candidate_rows": 200,
+      "selected_rows": 200,
+      "successful_episodes": 3
+    },
+    "craft_item:blue_glazed_terracotta": {
+      "candidate_rows": 226,
+      "selected_rows": 226,
+      "successful_episodes": 2
+    },
+    "craft_item:blue_stained_glass_pane": {
+      "candidate_rows": 970,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:blue_stained_glass": {
+      "candidate_rows": 397,
+      "selected_rows": 397,
+      "successful_episodes": 5
+    },
+    "craft_item:blue_terracotta": {
+      "candidate_rows": 717,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:blue_wool": {
+      "candidate_rows": 492,
+      "selected_rows": 492,
+      "successful_episodes": 6
+    },
+    "craft_item:bone_meal": {
+      "candidate_rows": 737,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:bookshelf": {
+      "candidate_rows": 387,
+      "selected_rows": 387,
+      "successful_episodes": 16
+    },
+    "craft_item:bow": {
+      "candidate_rows": 272,
+      "selected_rows": 272,
+      "successful_episodes": 8
+    },
+    "craft_item:brewing_stand": {
+      "candidate_rows": 163,
+      "selected_rows": 163,
+      "successful_episodes": 7
+    },
+    "craft_item:brick_slab": {
+      "candidate_rows": 358,
+      "selected_rows": 358,
+      "successful_episodes": 8
+    },
+    "craft_item:bricks": {
+      "candidate_rows": 222,
+      "selected_rows": 222,
+      "successful_episodes": 7
+    },
+    "craft_item:brown_concrete_powder": {
+      "candidate_rows": 690,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:brown_glazed_terracotta": {
+      "candidate_rows": 1082,
+      "selected_rows": 600,
+      "successful_episodes": 10
+    },
+    "craft_item:brown_stained_glass": {
+      "candidate_rows": 1191,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "craft_item:brown_terracotta": {
+      "candidate_rows": 415,
+      "selected_rows": 415,
+      "successful_episodes": 8
+    },
+    "craft_item:bucket": {
+      "candidate_rows": 1052,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:campfire": {
+      "candidate_rows": 849,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:cartography_table": {
+      "candidate_rows": 1173,
+      "selected_rows": 600,
+      "successful_episodes": 29
+    },
+    "craft_item:charcoal": {
+      "candidate_rows": 909,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:chest_minecart": {
+      "candidate_rows": 1041,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:chiseled_nether_bricks": {
+      "candidate_rows": 55,
+      "selected_rows": 55,
+      "successful_episodes": 1
+    },
+    "craft_item:chiseled_sandstone": {
+      "candidate_rows": 336,
+      "selected_rows": 336,
+      "successful_episodes": 8
+    },
+    "craft_item:clay": {
+      "candidate_rows": 121,
+      "selected_rows": 121,
+      "successful_episodes": 4
+    },
+    "craft_item:clock": {
+      "candidate_rows": 290,
+      "selected_rows": 290,
+      "successful_episodes": 3
+    },
+    "craft_item:coal_block": {
+      "candidate_rows": 138,
+      "selected_rows": 138,
+      "successful_episodes": 7
+    },
+    "craft_item:cobblestone_slab": {
+      "candidate_rows": 916,
+      "selected_rows": 600,
+      "successful_episodes": 24
+    },
+    "craft_item:cobblestone_stairs": {
+      "candidate_rows": 479,
+      "selected_rows": 479,
+      "successful_episodes": 23
+    },
+    "craft_item:cobblestone_wall": {
+      "candidate_rows": 368,
+      "selected_rows": 368,
+      "successful_episodes": 12
+    },
+    "craft_item:compass": {
+      "candidate_rows": 387,
+      "selected_rows": 387,
+      "successful_episodes": 7
+    },
+    "craft_item:composter": {
+      "candidate_rows": 270,
+      "selected_rows": 270,
+      "successful_episodes": 16
+    },
+    "craft_item:cooked_chicken": {
+      "candidate_rows": 722,
+      "selected_rows": 600,
+      "successful_episodes": 7
+    },
+    "craft_item:cooked_rabbit": {
+      "candidate_rows": 1542,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:cooked_salmon": {
+      "candidate_rows": 956,
+      "selected_rows": 600,
+      "successful_episodes": 10
+    },
+    "craft_item:cookie": {
+      "candidate_rows": 450,
+      "selected_rows": 450,
+      "successful_episodes": 7
+    },
+    "craft_item:cracked_polished_blackstone_bricks": {
+      "candidate_rows": 858,
+      "selected_rows": 600,
+      "successful_episodes": 7
+    },
+    "craft_item:crafting_table": {
+      "candidate_rows": 422,
+      "selected_rows": 422,
+      "successful_episodes": 14
+    },
+    "craft_item:creeper_banner_pattern": {
+      "candidate_rows": 1062,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:crimson_door": {
+      "candidate_rows": 350,
+      "selected_rows": 350,
+      "successful_episodes": 5
+    },
+    "craft_item:crimson_fence": {
+      "candidate_rows": 1258,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:crimson_hyphae": {
+      "candidate_rows": 218,
+      "selected_rows": 218,
+      "successful_episodes": 7
+    },
+    "craft_item:crimson_sign": {
+      "candidate_rows": 841,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "craft_item:crimson_slab": {
+      "candidate_rows": 930,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:crimson_stairs": {
+      "candidate_rows": 541,
+      "selected_rows": 541,
+      "successful_episodes": 16
+    },
+    "craft_item:crimson_trapdoor": {
+      "candidate_rows": 756,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:cut_red_sandstone": {
+      "candidate_rows": 1063,
+      "selected_rows": 600,
+      "successful_episodes": 25
+    },
+    "craft_item:cut_red_sandstone_slab": {
+      "candidate_rows": 611,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:cut_sandstone": {
+      "candidate_rows": 955,
+      "selected_rows": 600,
+      "successful_episodes": 27
+    },
+    "craft_item:cyan_banner": {
+      "candidate_rows": 494,
+      "selected_rows": 494,
+      "successful_episodes": 14
+    },
+    "craft_item:cyan_carpet": {
+      "candidate_rows": 775,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:cyan_concrete_powder": {
+      "candidate_rows": 761,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:cyan_dye": {
+      "candidate_rows": 293,
+      "selected_rows": 293,
+      "successful_episodes": 7
+    },
+    "craft_item:cyan_stained_glass": {
+      "candidate_rows": 1538,
+      "selected_rows": 600,
+      "successful_episodes": 27
+    },
+    "craft_item:cyan_wool": {
+      "candidate_rows": 232,
+      "selected_rows": 232,
+      "successful_episodes": 4
+    },
+    "craft_item:dark_oak_door": {
+      "candidate_rows": 567,
+      "selected_rows": 567,
+      "successful_episodes": 12
+    },
+    "craft_item:dark_oak_fence_gate": {
+      "candidate_rows": 688,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "craft_item:dark_oak_planks": {
+      "candidate_rows": 714,
+      "selected_rows": 600,
+      "successful_episodes": 30
+    },
+    "craft_item:dark_oak_sign": {
+      "candidate_rows": 885,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:dark_oak_slab": {
+      "candidate_rows": 1172,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:dark_oak_trapdoor": {
+      "candidate_rows": 826,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:dark_oak_wood": {
+      "candidate_rows": 89,
+      "selected_rows": 89,
+      "successful_episodes": 4
+    },
+    "craft_item:dark_prismarine": {
+      "candidate_rows": 230,
+      "selected_rows": 230,
+      "successful_episodes": 2
+    },
+    "craft_item:dark_prismarine_slab": {
+      "candidate_rows": 225,
+      "selected_rows": 225,
+      "successful_episodes": 8
+    },
+    "craft_item:daylight_detector": {
+      "candidate_rows": 1673,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:diamond_block": {
+      "candidate_rows": 745,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:diamond_boots": {
+      "candidate_rows": 626,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:diamond_leggings": {
+      "candidate_rows": 408,
+      "selected_rows": 408,
+      "successful_episodes": 16
+    },
+    "craft_item:diamond_sword": {
+      "candidate_rows": 1281,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:diorite": {
+      "candidate_rows": 385,
+      "selected_rows": 385,
+      "successful_episodes": 10
+    },
+    "craft_item:diorite_slab": {
+      "candidate_rows": 1113,
+      "selected_rows": 600,
+      "successful_episodes": 30
+    },
+    "craft_item:diorite_stairs": {
+      "candidate_rows": 726,
+      "selected_rows": 600,
+      "successful_episodes": 30
+    },
+    "craft_item:diorite_wall": {
+      "candidate_rows": 893,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:dispenser": {
+      "candidate_rows": 424,
+      "selected_rows": 424,
+      "successful_episodes": 13
+    },
+    "craft_item:dried_kelp_block": {
+      "candidate_rows": 336,
+      "selected_rows": 336,
+      "successful_episodes": 16
+    },
+    "craft_item:dried_kelp": {
+      "candidate_rows": 424,
+      "selected_rows": 424,
+      "successful_episodes": 13
+    },
+    "craft_item:dropper": {
+      "candidate_rows": 513,
+      "selected_rows": 513,
+      "successful_episodes": 17
+    },
+    "craft_item:emerald_block": {
+      "candidate_rows": 191,
+      "selected_rows": 191,
+      "successful_episodes": 8
+    },
+    "craft_item:emerald": {
+      "candidate_rows": 647,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:enchanting_table": {
+      "candidate_rows": 1411,
+      "selected_rows": 600,
+      "successful_episodes": 27
+    },
+    "craft_item:end_stone_brick_slab": {
+      "candidate_rows": 499,
+      "selected_rows": 499,
+      "successful_episodes": 15
+    },
+    "craft_item:end_stone_brick_wall": {
+      "candidate_rows": 951,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:ender_chest": {
+      "candidate_rows": 397,
+      "selected_rows": 397,
+      "successful_episodes": 14
+    },
+    "craft_item:ender_eye": {
+      "candidate_rows": 687,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:fermented_spider_eye": {
+      "candidate_rows": 283,
+      "selected_rows": 283,
+      "successful_episodes": 7
+    },
+    "craft_item:fishing_rod": {
+      "candidate_rows": 388,
+      "selected_rows": 388,
+      "successful_episodes": 16
+    },
+    "craft_item:fletching_table": {
+      "candidate_rows": 697,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:flint_and_steel": {
+      "candidate_rows": 480,
+      "selected_rows": 480,
+      "successful_episodes": 10
+    },
+    "craft_item:flower_banner_pattern": {
+      "candidate_rows": 733,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:furnace": {
+      "candidate_rows": 839,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "craft_item:glass_bottle": {
+      "candidate_rows": 234,
+      "selected_rows": 234,
+      "successful_episodes": 8
+    },
+    "craft_item:glass_pane": {
+      "candidate_rows": 1071,
+      "selected_rows": 600,
+      "successful_episodes": 31
+    },
+    "craft_item:glistering_melon_slice": {
+      "candidate_rows": 164,
+      "selected_rows": 164,
+      "successful_episodes": 8
+    },
+    "craft_item:gold_ingot": {
+      "candidate_rows": 454,
+      "selected_rows": 454,
+      "successful_episodes": 16
+    },
+    "craft_item:golden_axe": {
+      "candidate_rows": 273,
+      "selected_rows": 273,
+      "successful_episodes": 8
+    },
+    "craft_item:golden_chestplate": {
+      "candidate_rows": 753,
+      "selected_rows": 600,
+      "successful_episodes": 27
+    },
+    "craft_item:golden_helmet": {
+      "candidate_rows": 824,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:golden_hoe": {
+      "candidate_rows": 282,
+      "selected_rows": 282,
+      "successful_episodes": 8
+    },
+    "craft_item:golden_pickaxe": {
+      "candidate_rows": 180,
+      "selected_rows": 180,
+      "successful_episodes": 8
+    },
+    "craft_item:golden_shovel": {
+      "candidate_rows": 606,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "craft_item:granite_stairs": {
+      "candidate_rows": 427,
+      "selected_rows": 427,
+      "successful_episodes": 16
+    },
+    "craft_item:granite_wall": {
+      "candidate_rows": 864,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:gray_banner": {
+      "candidate_rows": 1275,
+      "selected_rows": 600,
+      "successful_episodes": 29
+    },
+    "craft_item:gray_bed": {
+      "candidate_rows": 653,
+      "selected_rows": 600,
+      "successful_episodes": 9
+    },
+    "craft_item:gray_carpet": {
+      "candidate_rows": 1182,
+      "selected_rows": 600,
+      "successful_episodes": 29
+    },
+    "craft_item:gray_concrete_powder": {
+      "candidate_rows": 767,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:gray_dye": {
+      "candidate_rows": 723,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:gray_stained_glass_pane": {
+      "candidate_rows": 1188,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:gray_stained_glass": {
+      "candidate_rows": 747,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:gray_terracotta": {
+      "candidate_rows": 1499,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:green_banner": {
+      "candidate_rows": 889,
+      "selected_rows": 600,
+      "successful_episodes": 29
+    },
+    "craft_item:green_bed": {
+      "candidate_rows": 693,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:green_carpet": {
+      "candidate_rows": 1275,
+      "selected_rows": 600,
+      "successful_episodes": 25
+    },
+    "craft_item:green_concrete_powder": {
+      "candidate_rows": 933,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:green_glazed_terracotta": {
+      "candidate_rows": 435,
+      "selected_rows": 435,
+      "successful_episodes": 4
+    },
+    "craft_item:green_wool": {
+      "candidate_rows": 1207,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:grindstone": {
+      "candidate_rows": 191,
+      "selected_rows": 191,
+      "successful_episodes": 5
+    },
+    "craft_item:hay_block": {
+      "candidate_rows": 272,
+      "selected_rows": 272,
+      "successful_episodes": 15
+    },
+    "craft_item:heavy_weighted_pressure_plate": {
+      "candidate_rows": 1803,
+      "selected_rows": 600,
+      "successful_episodes": 24
+    },
+    "craft_item:hopper_minecart": {
+      "candidate_rows": 296,
+      "selected_rows": 296,
+      "successful_episodes": 8
+    },
+    "craft_item:iron_axe": {
+      "candidate_rows": 231,
+      "selected_rows": 231,
+      "successful_episodes": 8
+    },
+    "craft_item:iron_bars": {
+      "candidate_rows": 428,
+      "selected_rows": 428,
+      "successful_episodes": 13
+    },
+    "craft_item:iron_block": {
+      "candidate_rows": 790,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:iron_boots": {
+      "candidate_rows": 683,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:iron_door": {
+      "candidate_rows": 212,
+      "selected_rows": 212,
+      "successful_episodes": 3
+    },
+    "craft_item:iron_helmet": {
+      "candidate_rows": 790,
+      "selected_rows": 600,
+      "successful_episodes": 8
+    },
+    "craft_item:iron_hoe": {
+      "candidate_rows": 647,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:iron_sword": {
+      "candidate_rows": 37,
+      "selected_rows": 37,
+      "successful_episodes": 1
+    },
+    "craft_item:iron_trapdoor": {
+      "candidate_rows": 883,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:jukebox": {
+      "candidate_rows": 460,
+      "selected_rows": 460,
+      "successful_episodes": 16
+    },
+    "craft_item:jungle_button": {
+      "candidate_rows": 811,
+      "selected_rows": 600,
+      "successful_episodes": 19
+    },
+    "craft_item:jungle_door": {
+      "candidate_rows": 450,
+      "selected_rows": 450,
+      "successful_episodes": 7
+    },
+    "craft_item:jungle_fence_gate": {
+      "candidate_rows": 350,
+      "selected_rows": 350,
+      "successful_episodes": 11
+    },
+    "craft_item:jungle_fence": {
+      "candidate_rows": 783,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:jungle_planks": {
+      "candidate_rows": 409,
+      "selected_rows": 409,
+      "successful_episodes": 16
+    },
+    "craft_item:jungle_pressure_plate": {
+      "candidate_rows": 313,
+      "selected_rows": 313,
+      "successful_episodes": 4
+    },
+    "craft_item:jungle_sign": {
+      "candidate_rows": 357,
+      "selected_rows": 357,
+      "successful_episodes": 6
+    },
+    "craft_item:jungle_slab": {
+      "candidate_rows": 783,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "craft_item:jungle_stairs": {
+      "candidate_rows": 296,
+      "selected_rows": 296,
+      "successful_episodes": 10
+    },
+    "craft_item:jungle_trapdoor": {
+      "candidate_rows": 825,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:ladder": {
+      "candidate_rows": 215,
+      "selected_rows": 215,
+      "successful_episodes": 8
+    },
+    "craft_item:lantern": {
+      "candidate_rows": 589,
+      "selected_rows": 589,
+      "successful_episodes": 15
+    },
+    "craft_item:leather_boots": {
+      "candidate_rows": 800,
+      "selected_rows": 600,
+      "successful_episodes": 24
+    },
+    "craft_item:leather_chestplate": {
+      "candidate_rows": 716,
+      "selected_rows": 600,
+      "successful_episodes": 24
+    },
+    "craft_item:leather_helmet": {
+      "candidate_rows": 544,
+      "selected_rows": 544,
+      "successful_episodes": 11
+    },
+    "craft_item:leather_horse_armor": {
+      "candidate_rows": 29,
+      "selected_rows": 29,
+      "successful_episodes": 1
+    },
+    "craft_item:leather": {
+      "candidate_rows": 981,
+      "selected_rows": 600,
+      "successful_episodes": 24
+    },
+    "craft_item:lever": {
+      "candidate_rows": 910,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:light_blue_banner": {
+      "candidate_rows": 348,
+      "selected_rows": 348,
+      "successful_episodes": 15
+    },
+    "craft_item:light_blue_bed": {
+      "candidate_rows": 350,
+      "selected_rows": 350,
+      "successful_episodes": 14
+    },
+    "craft_item:light_blue_carpet": {
+      "candidate_rows": 265,
+      "selected_rows": 265,
+      "successful_episodes": 6
+    },
+    "craft_item:light_blue_concrete_powder": {
+      "candidate_rows": 999,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:light_blue_dye": {
+      "candidate_rows": 415,
+      "selected_rows": 415,
+      "successful_episodes": 7
+    },
+    "craft_item:light_blue_glazed_terracotta": {
+      "candidate_rows": 412,
+      "selected_rows": 412,
+      "successful_episodes": 4
+    },
+    "craft_item:light_blue_stained_glass_pane": {
+      "candidate_rows": 1773,
+      "selected_rows": 600,
+      "successful_episodes": 26
+    },
+    "craft_item:light_blue_stained_glass": {
+      "candidate_rows": 873,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:light_blue_terracotta": {
+      "candidate_rows": 683,
+      "selected_rows": 600,
+      "successful_episodes": 9
+    },
+    "craft_item:light_gray_carpet": {
+      "candidate_rows": 281,
+      "selected_rows": 281,
+      "successful_episodes": 6
+    },
+    "craft_item:light_gray_concrete_powder": {
+      "candidate_rows": 1457,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:light_gray_stained_glass_pane": {
+      "candidate_rows": 914,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:light_gray_stained_glass": {
+      "candidate_rows": 1055,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "craft_item:light_gray_terracotta": {
+      "candidate_rows": 657,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:light_gray_wool": {
+      "candidate_rows": 271,
+      "selected_rows": 271,
+      "successful_episodes": 3
+    },
+    "craft_item:light_weighted_pressure_plate": {
+      "candidate_rows": 1237,
+      "selected_rows": 600,
+      "successful_episodes": 26
+    },
+    "craft_item:lime_carpet": {
+      "candidate_rows": 1570,
+      "selected_rows": 600,
+      "successful_episodes": 29
+    },
+    "craft_item:lime_stained_glass": {
+      "candidate_rows": 1456,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:lime_terracotta": {
+      "candidate_rows": 1085,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:lime_wool": {
+      "candidate_rows": 1247,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "craft_item:lodestone": {
+      "candidate_rows": 1075,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "craft_item:magenta_banner": {
+      "candidate_rows": 165,
+      "selected_rows": 165,
+      "successful_episodes": 7
+    },
+    "craft_item:magenta_bed": {
+      "candidate_rows": 1779,
+      "selected_rows": 600,
+      "successful_episodes": 28
+    },
+    "craft_item:magenta_carpet": {
+      "candidate_rows": 1407,
+      "selected_rows": 600,
+      "successful_episodes": 28
+    },
+    "craft_item:magenta_concrete_powder": {
+      "candidate_rows": 1294,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:magenta_dye": {
+      "candidate_rows": 178,
+      "selected_rows": 178,
+      "successful_episodes": 6
+    },
+    "craft_item:magenta_glazed_terracotta": {
+      "candidate_rows": 434,
+      "selected_rows": 434,
+      "successful_episodes": 5
+    },
+    "craft_item:magenta_stained_glass_pane": {
+      "candidate_rows": 1026,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:magenta_stained_glass": {
+      "candidate_rows": 539,
+      "selected_rows": 539,
+      "successful_episodes": 8
+    },
+    "craft_item:magenta_terracotta": {
+      "candidate_rows": 387,
+      "selected_rows": 387,
+      "successful_episodes": 8
+    },
+    "craft_item:magenta_wool": {
+      "candidate_rows": 844,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:magma_block": {
+      "candidate_rows": 683,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:melon": {
+      "candidate_rows": 343,
+      "selected_rows": 343,
+      "successful_episodes": 16
+    },
+    "craft_item:mossy_cobblestone_slab": {
+      "candidate_rows": 296,
+      "selected_rows": 296,
+      "successful_episodes": 8
+    },
+    "craft_item:mossy_cobblestone_wall": {
+      "candidate_rows": 668,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:mossy_stone_brick_slab": {
+      "candidate_rows": 446,
+      "selected_rows": 446,
+      "successful_episodes": 16
+    },
+    "craft_item:mossy_stone_brick_wall": {
+      "candidate_rows": 491,
+      "selected_rows": 491,
+      "successful_episodes": 9
+    },
+    "craft_item:mushroom_stew": {
+      "candidate_rows": 379,
+      "selected_rows": 379,
+      "successful_episodes": 10
+    },
+    "craft_item:nether_brick_fence": {
+      "candidate_rows": 397,
+      "selected_rows": 397,
+      "successful_episodes": 5
+    },
+    "craft_item:nether_brick": {
+      "candidate_rows": 458,
+      "selected_rows": 458,
+      "successful_episodes": 4
+    },
+    "craft_item:nether_brick_wall": {
+      "candidate_rows": 173,
+      "selected_rows": 173,
+      "successful_episodes": 4
+    },
+    "craft_item:netherite_block": {
+      "candidate_rows": 399,
+      "selected_rows": 399,
+      "successful_episodes": 15
+    },
+    "craft_item:netherite_ingot": {
+      "candidate_rows": 365,
+      "selected_rows": 365,
+      "successful_episodes": 9
+    },
+    "craft_item:oak_button": {
+      "candidate_rows": 882,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:oak_door": {
+      "candidate_rows": 330,
+      "selected_rows": 330,
+      "successful_episodes": 4
+    },
+    "craft_item:oak_fence_gate": {
+      "candidate_rows": 159,
+      "selected_rows": 159,
+      "successful_episodes": 3
+    },
+    "craft_item:oak_sign": {
+      "candidate_rows": 323,
+      "selected_rows": 323,
+      "successful_episodes": 5
+    },
+    "craft_item:oak_slab": {
+      "candidate_rows": 1075,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:observer": {
+      "candidate_rows": 175,
+      "selected_rows": 175,
+      "successful_episodes": 4
+    },
+    "craft_item:orange_carpet": {
+      "candidate_rows": 700,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "craft_item:orange_concrete_powder": {
+      "candidate_rows": 670,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:orange_glazed_terracotta": {
+      "candidate_rows": 760,
+      "selected_rows": 600,
+      "successful_episodes": 8
+    },
+    "craft_item:orange_terracotta": {
+      "candidate_rows": 907,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:orange_wool": {
+      "candidate_rows": 1069,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:painting": {
+      "candidate_rows": 813,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:pink_banner": {
+      "candidate_rows": 543,
+      "selected_rows": 543,
+      "successful_episodes": 15
+    },
+    "craft_item:pink_bed": {
+      "candidate_rows": 1000,
+      "selected_rows": 600,
+      "successful_episodes": 28
+    },
+    "craft_item:pink_carpet": {
+      "candidate_rows": 533,
+      "selected_rows": 533,
+      "successful_episodes": 7
+    },
+    "craft_item:pink_concrete_powder": {
+      "candidate_rows": 597,
+      "selected_rows": 597,
+      "successful_episodes": 8
+    },
+    "craft_item:pink_stained_glass": {
+      "candidate_rows": 1160,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "craft_item:pink_terracotta": {
+      "candidate_rows": 1552,
+      "selected_rows": 600,
+      "successful_episodes": 25
+    },
+    "craft_item:pink_wool": {
+      "candidate_rows": 1140,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:piston": {
+      "candidate_rows": 68,
+      "selected_rows": 68,
+      "successful_episodes": 1
+    },
+    "craft_item:polished_basalt": {
+      "candidate_rows": 651,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:polished_blackstone_brick_slab": {
+      "candidate_rows": 689,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:polished_blackstone_brick_wall": {
+      "candidate_rows": 94,
+      "selected_rows": 94,
+      "successful_episodes": 6
+    },
+    "craft_item:polished_blackstone_pressure_plate": {
+      "candidate_rows": 492,
+      "selected_rows": 492,
+      "successful_episodes": 13
+    },
+    "craft_item:polished_blackstone": {
+      "candidate_rows": 674,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:polished_blackstone_stairs": {
+      "candidate_rows": 520,
+      "selected_rows": 520,
+      "successful_episodes": 18
+    },
+    "craft_item:polished_blackstone_wall": {
+      "candidate_rows": 1293,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:polished_diorite_slab": {
+      "candidate_rows": 156,
+      "selected_rows": 156,
+      "successful_episodes": 8
+    },
+    "craft_item:polished_granite": {
+      "candidate_rows": 863,
+      "selected_rows": 600,
+      "successful_episodes": 21
+    },
+    "craft_item:polished_granite_slab": {
+      "candidate_rows": 643,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:popped_chorus_fruit": {
+      "candidate_rows": 167,
+      "selected_rows": 167,
+      "successful_episodes": 2
+    },
+    "craft_item:prismarine_bricks": {
+      "candidate_rows": 410,
+      "selected_rows": 410,
+      "successful_episodes": 24
+    },
+    "craft_item:prismarine": {
+      "candidate_rows": 993,
+      "selected_rows": 600,
+      "successful_episodes": 23
+    },
+    "craft_item:prismarine_slab": {
+      "candidate_rows": 649,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:prismarine_wall": {
+      "candidate_rows": 615,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:pumpkin_pie": {
+      "candidate_rows": 626,
+      "selected_rows": 600,
+      "successful_episodes": 19
+    },
+    "craft_item:purple_banner": {
+      "candidate_rows": 632,
+      "selected_rows": 600,
+      "successful_episodes": 24
+    },
+    "craft_item:purple_carpet": {
+      "candidate_rows": 278,
+      "selected_rows": 278,
+      "successful_episodes": 8
+    },
+    "craft_item:purple_concrete_powder": {
+      "candidate_rows": 300,
+      "selected_rows": 300,
+      "successful_episodes": 5
+    },
+    "craft_item:purple_dye": {
+      "candidate_rows": 890,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:purple_glazed_terracotta": {
+      "candidate_rows": 437,
+      "selected_rows": 437,
+      "successful_episodes": 4
+    },
+    "craft_item:purple_stained_glass": {
+      "candidate_rows": 908,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "craft_item:purple_wool": {
+      "candidate_rows": 878,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:purpur_block": {
+      "candidate_rows": 442,
+      "selected_rows": 442,
+      "successful_episodes": 10
+    },
+    "craft_item:quartz_block": {
+      "candidate_rows": 476,
+      "selected_rows": 476,
+      "successful_episodes": 16
+    },
+    "craft_item:quartz_bricks": {
+      "candidate_rows": 436,
+      "selected_rows": 436,
+      "successful_episodes": 16
+    },
+    "craft_item:quartz": {
+      "candidate_rows": 1810,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:rabbit_stew": {
+      "candidate_rows": 542,
+      "selected_rows": 542,
+      "successful_episodes": 12
+    },
+    "craft_item:red_banner": {
+      "candidate_rows": 494,
+      "selected_rows": 494,
+      "successful_episodes": 16
+    },
+    "craft_item:red_bed": {
+      "candidate_rows": 1098,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "craft_item:red_carpet": {
+      "candidate_rows": 917,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:red_concrete_powder": {
+      "candidate_rows": 35,
+      "selected_rows": 35,
+      "successful_episodes": 1
+    },
+    "craft_item:red_nether_brick_slab": {
+      "candidate_rows": 238,
+      "selected_rows": 238,
+      "successful_episodes": 8
+    },
+    "craft_item:red_nether_brick_wall": {
+      "candidate_rows": 603,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "craft_item:red_nether_bricks": {
+      "candidate_rows": 536,
+      "selected_rows": 536,
+      "successful_episodes": 10
+    },
+    "craft_item:red_sandstone": {
+      "candidate_rows": 1139,
+      "selected_rows": 600,
+      "successful_episodes": 28
+    },
+    "craft_item:red_sandstone_stairs": {
+      "candidate_rows": 260,
+      "selected_rows": 260,
+      "successful_episodes": 15
+    },
+    "craft_item:red_sandstone_wall": {
+      "candidate_rows": 585,
+      "selected_rows": 585,
+      "successful_episodes": 10
+    },
+    "craft_item:red_stained_glass_pane": {
+      "candidate_rows": 1109,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "craft_item:red_stained_glass": {
+      "candidate_rows": 696,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:red_terracotta": {
+      "candidate_rows": 853,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:red_wool": {
+      "candidate_rows": 232,
+      "selected_rows": 232,
+      "successful_episodes": 4
+    },
+    "craft_item:redstone": {
+      "candidate_rows": 174,
+      "selected_rows": 174,
+      "successful_episodes": 7
+    },
+    "craft_item:redstone_torch": {
+      "candidate_rows": 661,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:respawn_anchor": {
+      "candidate_rows": 491,
+      "selected_rows": 491,
+      "successful_episodes": 23
+    },
+    "craft_item:sandstone": {
+      "candidate_rows": 710,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:sandstone_stairs": {
+      "candidate_rows": 1007,
+      "selected_rows": 600,
+      "successful_episodes": 27
+    },
+    "craft_item:sandstone_wall": {
+      "candidate_rows": 518,
+      "selected_rows": 518,
+      "successful_episodes": 19
+    },
+    "craft_item:scaffolding": {
+      "candidate_rows": 409,
+      "selected_rows": 409,
+      "successful_episodes": 16
+    },
+    "craft_item:sea_lantern": {
+      "candidate_rows": 210,
+      "selected_rows": 210,
+      "successful_episodes": 7
+    },
+    "craft_item:shears": {
+      "candidate_rows": 295,
+      "selected_rows": 295,
+      "successful_episodes": 7
+    },
+    "craft_item:shield": {
+      "candidate_rows": 488,
+      "selected_rows": 488,
+      "successful_episodes": 14
+    },
+    "craft_item:shulker_box": {
+      "candidate_rows": 146,
+      "selected_rows": 146,
+      "successful_episodes": 8
+    },
+    "craft_item:slime_ball": {
+      "candidate_rows": 432,
+      "selected_rows": 432,
+      "successful_episodes": 16
+    },
+    "craft_item:slime_block": {
+      "candidate_rows": 378,
+      "selected_rows": 378,
+      "successful_episodes": 16
+    },
+    "craft_item:smooth_quartz_slab": {
+      "candidate_rows": 794,
+      "selected_rows": 600,
+      "successful_episodes": 31
+    },
+    "craft_item:smooth_quartz_stairs": {
+      "candidate_rows": 531,
+      "selected_rows": 531,
+      "successful_episodes": 14
+    },
+    "craft_item:smooth_red_sandstone": {
+      "candidate_rows": 102,
+      "selected_rows": 102,
+      "successful_episodes": 1
+    },
+    "craft_item:smooth_red_sandstone_stairs": {
+      "candidate_rows": 806,
+      "selected_rows": 600,
+      "successful_episodes": 31
+    },
+    "craft_item:smooth_sandstone_stairs": {
+      "candidate_rows": 576,
+      "selected_rows": 576,
+      "successful_episodes": 14
+    },
+    "craft_item:smooth_stone": {
+      "candidate_rows": 1578,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:soul_torch": {
+      "candidate_rows": 871,
+      "selected_rows": 600,
+      "successful_episodes": 19
+    },
+    "craft_item:spectral_arrow": {
+      "candidate_rows": 749,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:spruce_button": {
+      "candidate_rows": 678,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:spruce_door": {
+      "candidate_rows": 512,
+      "selected_rows": 512,
+      "successful_episodes": 9
+    },
+    "craft_item:spruce_fence_gate": {
+      "candidate_rows": 401,
+      "selected_rows": 401,
+      "successful_episodes": 12
+    },
+    "craft_item:spruce_fence": {
+      "candidate_rows": 385,
+      "selected_rows": 385,
+      "successful_episodes": 10
+    },
+    "craft_item:spruce_pressure_plate": {
+      "candidate_rows": 722,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "craft_item:spruce_sign": {
+      "candidate_rows": 335,
+      "selected_rows": 335,
+      "successful_episodes": 5
+    },
+    "craft_item:spruce_slab": {
+      "candidate_rows": 260,
+      "selected_rows": 260,
+      "successful_episodes": 6
+    },
+    "craft_item:spruce_wood": {
+      "candidate_rows": 742,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:sticky_piston": {
+      "candidate_rows": 359,
+      "selected_rows": 359,
+      "successful_episodes": 15
+    },
+    "craft_item:stone_axe": {
+      "candidate_rows": 247,
+      "selected_rows": 247,
+      "successful_episodes": 16
+    },
+    "craft_item:stone_bricks": {
+      "candidate_rows": 621,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:stone_pressure_plate": {
+      "candidate_rows": 219,
+      "selected_rows": 219,
+      "successful_episodes": 3
+    },
+    "craft_item:stone_shovel": {
+      "candidate_rows": 229,
+      "selected_rows": 229,
+      "successful_episodes": 8
+    },
+    "craft_item:stone_stairs": {
+      "candidate_rows": 306,
+      "selected_rows": 306,
+      "successful_episodes": 8
+    },
+    "craft_item:stone_sword": {
+      "candidate_rows": 499,
+      "selected_rows": 499,
+      "successful_episodes": 16
+    },
+    "craft_item:stonecutter": {
+      "candidate_rows": 963,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "craft_item:stripped_acacia_wood": {
+      "candidate_rows": 713,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:stripped_dark_oak_wood": {
+      "candidate_rows": 1019,
+      "selected_rows": 600,
+      "successful_episodes": 19
+    },
+    "craft_item:stripped_jungle_wood": {
+      "candidate_rows": 1117,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "craft_item:stripped_oak_wood": {
+      "candidate_rows": 527,
+      "selected_rows": 527,
+      "successful_episodes": 11
+    },
+    "craft_item:sugar": {
+      "candidate_rows": 533,
+      "selected_rows": 533,
+      "successful_episodes": 13
+    },
+    "craft_item:target": {
+      "candidate_rows": 368,
+      "selected_rows": 368,
+      "successful_episodes": 6
+    },
+    "craft_item:tnt_minecart": {
+      "candidate_rows": 1046,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:tnt": {
+      "candidate_rows": 560,
+      "selected_rows": 560,
+      "successful_episodes": 14
+    },
+    "craft_item:torch": {
+      "candidate_rows": 24,
+      "selected_rows": 24,
+      "successful_episodes": 1
+    },
+    "craft_item:trapped_chest": {
+      "candidate_rows": 164,
+      "selected_rows": 164,
+      "successful_episodes": 6
+    },
+    "craft_item:warped_button": {
+      "candidate_rows": 863,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:warped_fence": {
+      "candidate_rows": 479,
+      "selected_rows": 479,
+      "successful_episodes": 9
+    },
+    "craft_item:warped_hyphae": {
+      "candidate_rows": 732,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "craft_item:warped_pressure_plate": {
+      "candidate_rows": 565,
+      "selected_rows": 565,
+      "successful_episodes": 7
+    },
+    "craft_item:warped_slab": {
+      "candidate_rows": 330,
+      "selected_rows": 330,
+      "successful_episodes": 5
+    },
+    "craft_item:warped_stairs": {
+      "candidate_rows": 648,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "craft_item:white_banner": {
+      "candidate_rows": 394,
+      "selected_rows": 394,
+      "successful_episodes": 15
+    },
+    "craft_item:white_bed": {
+      "candidate_rows": 372,
+      "selected_rows": 372,
+      "successful_episodes": 16
+    },
+    "craft_item:white_carpet": {
+      "candidate_rows": 424,
+      "selected_rows": 424,
+      "successful_episodes": 7
+    },
+    "craft_item:white_concrete_powder": {
+      "candidate_rows": 209,
+      "selected_rows": 209,
+      "successful_episodes": 4
+    },
+    "craft_item:white_glazed_terracotta": {
+      "candidate_rows": 1075,
+      "selected_rows": 600,
+      "successful_episodes": 10
+    },
+    "craft_item:white_stained_glass_pane": {
+      "candidate_rows": 205,
+      "selected_rows": 205,
+      "successful_episodes": 8
+    },
+    "craft_item:white_terracotta": {
+      "candidate_rows": 605,
+      "selected_rows": 600,
+      "successful_episodes": 10
+    },
+    "craft_item:white_wool": {
+      "candidate_rows": 517,
+      "selected_rows": 517,
+      "successful_episodes": 13
+    },
+    "craft_item:wooden_axe": {
+      "candidate_rows": 345,
+      "selected_rows": 345,
+      "successful_episodes": 16
+    },
+    "craft_item:wooden_hoe": {
+      "candidate_rows": 293,
+      "selected_rows": 293,
+      "successful_episodes": 16
+    },
+    "craft_item:wooden_sword": {
+      "candidate_rows": 560,
+      "selected_rows": 560,
+      "successful_episodes": 16
+    },
+    "craft_item:writable_book": {
+      "candidate_rows": 838,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "craft_item:yellow_banner": {
+      "candidate_rows": 325,
+      "selected_rows": 325,
+      "successful_episodes": 8
+    },
+    "craft_item:yellow_carpet": {
+      "candidate_rows": 927,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "craft_item:yellow_concrete_powder": {
+      "candidate_rows": 560,
+      "selected_rows": 560,
+      "successful_episodes": 12
+    },
+    "craft_item:yellow_dye": {
+      "candidate_rows": 649,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "craft_item:yellow_stained_glass": {
+      "candidate_rows": 1522,
+      "selected_rows": 600,
+      "successful_episodes": 24
+    },
+    "craft_item:yellow_terracotta": {
+      "candidate_rows": 1240,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "craft_item:yellow_wool": {
+      "candidate_rows": 558,
+      "selected_rows": 558,
+      "successful_episodes": 8
+    },
+    "kill_entity:bat": {
+      "candidate_rows": 75,
+      "selected_rows": 75,
+      "successful_episodes": 8
+    },
+    "kill_entity:bee": {
+      "candidate_rows": 669,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "kill_entity:cod": {
+      "candidate_rows": 643,
+      "selected_rows": 600,
+      "successful_episodes": 29
+    },
+    "kill_entity:dolphin": {
+      "candidate_rows": 141,
+      "selected_rows": 141,
+      "successful_episodes": 3
+    },
+    "kill_entity:ghast": {
+      "candidate_rows": 162,
+      "selected_rows": 162,
+      "successful_episodes": 5
+    },
+    "kill_entity:horse": {
+      "candidate_rows": 1249,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "kill_entity:husk": {
+      "candidate_rows": 941,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "kill_entity:mooshroom": {
+      "candidate_rows": 506,
+      "selected_rows": 506,
+      "successful_episodes": 11
+    },
+    "kill_entity:parrot": {
+      "candidate_rows": 142,
+      "selected_rows": 142,
+      "successful_episodes": 7
+    },
+    "kill_entity:pillager": {
+      "candidate_rows": 1367,
+      "selected_rows": 600,
+      "successful_episodes": 26
+    },
+    "kill_entity:pufferfish": {
+      "candidate_rows": 215,
+      "selected_rows": 215,
+      "successful_episodes": 5
+    },
+    "kill_entity:rabbit": {
+      "candidate_rows": 156,
+      "selected_rows": 156,
+      "successful_episodes": 19
+    },
+    "kill_entity:salmon": {
+      "candidate_rows": 180,
+      "selected_rows": 180,
+      "successful_episodes": 19
+    },
+    "kill_entity:sheep": {
+      "candidate_rows": 347,
+      "selected_rows": 347,
+      "successful_episodes": 16
+    },
+    "kill_entity:silverfish": {
+      "candidate_rows": 440,
+      "selected_rows": 440,
+      "successful_episodes": 9
+    },
+    "kill_entity:skeleton": {
+      "candidate_rows": 429,
+      "selected_rows": 429,
+      "successful_episodes": 7
+    },
+    "kill_entity:stray": {
+      "candidate_rows": 153,
+      "selected_rows": 153,
+      "successful_episodes": 6
+    },
+    "kill_entity:turtle": {
+      "candidate_rows": 292,
+      "selected_rows": 292,
+      "successful_episodes": 4
+    },
+    "kill_entity:villager": {
+      "candidate_rows": 1163,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "kill_entity:witch": {
+      "candidate_rows": 889,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "kill_entity:wolf": {
+      "candidate_rows": 527,
+      "selected_rows": 527,
+      "successful_episodes": 18
+    },
+    "kill_entity:zombie_villager": {
+      "candidate_rows": 1336,
+      "selected_rows": 600,
+      "successful_episodes": 28
+    },
+    "mine_block:acacia_door": {
+      "candidate_rows": 103,
+      "selected_rows": 103,
+      "successful_episodes": 16
+    },
+    "mine_block:acacia_leaves": {
+      "candidate_rows": 506,
+      "selected_rows": 506,
+      "successful_episodes": 9
+    },
+    "mine_block:acacia_pressure_plate": {
+      "candidate_rows": 57,
+      "selected_rows": 57,
+      "successful_episodes": 3
+    },
+    "mine_block:acacia_slab": {
+      "candidate_rows": 1036,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "mine_block:allium": {
+      "candidate_rows": 1169,
+      "selected_rows": 600,
+      "successful_episodes": 32
+    },
+    "mine_block:andesite": {
+      "candidate_rows": 220,
+      "selected_rows": 220,
+      "successful_episodes": 6
+    },
+    "mine_block:azure_bluet": {
+      "candidate_rows": 122,
+      "selected_rows": 122,
+      "successful_episodes": 16
+    },
+    "mine_block:bee_nest": {
+      "candidate_rows": 1006,
+      "selected_rows": 600,
+      "successful_episodes": 25
+    },
+    "mine_block:bell": {
+      "candidate_rows": 357,
+      "selected_rows": 357,
+      "successful_episodes": 18
+    },
+    "mine_block:blue_orchid": {
+      "candidate_rows": 454,
+      "selected_rows": 454,
+      "successful_episodes": 15
+    },
+    "mine_block:campfire": {
+      "candidate_rows": 1421,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "mine_block:carrots": {
+      "candidate_rows": 659,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "mine_block:clay": {
+      "candidate_rows": 171,
+      "selected_rows": 171,
+      "successful_episodes": 21
+    },
+    "mine_block:coal_ore": {
+      "candidate_rows": 459,
+      "selected_rows": 459,
+      "successful_episodes": 14
+    },
+    "mine_block:cocoa": {
+      "candidate_rows": 330,
+      "selected_rows": 330,
+      "successful_episodes": 16
+    },
+    "mine_block:cracked_stone_bricks": {
+      "candidate_rows": 777,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "mine_block:crafting_table": {
+      "candidate_rows": 173,
+      "selected_rows": 173,
+      "successful_episodes": 8
+    },
+    "mine_block:crying_obsidian": {
+      "candidate_rows": 79,
+      "selected_rows": 79,
+      "successful_episodes": 1
+    },
+    "mine_block:cyan_bed": {
+      "candidate_rows": 492,
+      "selected_rows": 492,
+      "successful_episodes": 10
+    },
+    "mine_block:dark_oak_leaves": {
+      "candidate_rows": 1277,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "mine_block:dark_oak_slab": {
+      "candidate_rows": 722,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "mine_block:dark_oak_stairs": {
+      "candidate_rows": 127,
+      "selected_rows": 127,
+      "successful_episodes": 6
+    },
+    "mine_block:dead_bush": {
+      "candidate_rows": 315,
+      "selected_rows": 315,
+      "successful_episodes": 16
+    },
+    "mine_block:diamond_ore": {
+      "candidate_rows": 175,
+      "selected_rows": 175,
+      "successful_episodes": 31
+    },
+    "mine_block:diorite": {
+      "candidate_rows": 988,
+      "selected_rows": 600,
+      "successful_episodes": 27
+    },
+    "mine_block:dirt": {
+      "candidate_rows": 434,
+      "selected_rows": 434,
+      "successful_episodes": 8
+    },
+    "mine_block:farmland": {
+      "candidate_rows": 428,
+      "selected_rows": 428,
+      "successful_episodes": 23
+    },
+    "mine_block:flower_pot": {
+      "candidate_rows": 108,
+      "selected_rows": 108,
+      "successful_episodes": 1
+    },
+    "mine_block:gold_block": {
+      "candidate_rows": 534,
+      "selected_rows": 534,
+      "successful_episodes": 7
+    },
+    "mine_block:hay_block": {
+      "candidate_rows": 421,
+      "selected_rows": 421,
+      "successful_episodes": 23
+    },
+    "mine_block:iron_ore": {
+      "candidate_rows": 1185,
+      "selected_rows": 600,
+      "successful_episodes": 28
+    },
+    "mine_block:jungle_door": {
+      "candidate_rows": 490,
+      "selected_rows": 490,
+      "successful_episodes": 6
+    },
+    "mine_block:kelp_plant": {
+      "candidate_rows": 649,
+      "selected_rows": 600,
+      "successful_episodes": 19
+    },
+    "mine_block:kelp": {
+      "candidate_rows": 289,
+      "selected_rows": 289,
+      "successful_episodes": 3
+    },
+    "mine_block:large_fern": {
+      "candidate_rows": 508,
+      "selected_rows": 508,
+      "successful_episodes": 8
+    },
+    "mine_block:lily_of_the_valley": {
+      "candidate_rows": 291,
+      "selected_rows": 291,
+      "successful_episodes": 7
+    },
+    "mine_block:lime_bed": {
+      "candidate_rows": 562,
+      "selected_rows": 562,
+      "successful_episodes": 32
+    },
+    "mine_block:mossy_stone_bricks": {
+      "candidate_rows": 670,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "mine_block:netherrack": {
+      "candidate_rows": 88,
+      "selected_rows": 88,
+      "successful_episodes": 16
+    },
+    "mine_block:oak_door": {
+      "candidate_rows": 754,
+      "selected_rows": 600,
+      "successful_episodes": 22
+    },
+    "mine_block:oak_fence": {
+      "candidate_rows": 1234,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "mine_block:oak_slab": {
+      "candidate_rows": 83,
+      "selected_rows": 83,
+      "successful_episodes": 2
+    },
+    "mine_block:oak_stairs": {
+      "candidate_rows": 748,
+      "selected_rows": 600,
+      "successful_episodes": 16
+    },
+    "mine_block:oak_trapdoor": {
+      "candidate_rows": 882,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    },
+    "mine_block:obsidian": {
+      "candidate_rows": 1456,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "mine_block:orange_bed": {
+      "candidate_rows": 134,
+      "selected_rows": 134,
+      "successful_episodes": 16
+    },
+    "mine_block:orange_terracotta": {
+      "candidate_rows": 73,
+      "selected_rows": 73,
+      "successful_episodes": 5
+    },
+    "mine_block:oxeye_daisy": {
+      "candidate_rows": 502,
+      "selected_rows": 502,
+      "successful_episodes": 16
+    },
+    "mine_block:pink_tulip": {
+      "candidate_rows": 153,
+      "selected_rows": 153,
+      "successful_episodes": 23
+    },
+    "mine_block:poppy": {
+      "candidate_rows": 289,
+      "selected_rows": 289,
+      "successful_episodes": 24
+    },
+    "mine_block:potted_cactus": {
+      "candidate_rows": 374,
+      "selected_rows": 374,
+      "successful_episodes": 9
+    },
+    "mine_block:potted_dead_bush": {
+      "candidate_rows": 547,
+      "selected_rows": 547,
+      "successful_episodes": 15
+    },
+    "mine_block:prismarine_bricks": {
+      "candidate_rows": 1107,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "mine_block:pumpkin": {
+      "candidate_rows": 144,
+      "selected_rows": 144,
+      "successful_episodes": 16
+    },
+    "mine_block:rail": {
+      "candidate_rows": 604,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "mine_block:red_carpet": {
+      "candidate_rows": 578,
+      "selected_rows": 578,
+      "successful_episodes": 14
+    },
+    "mine_block:red_mushroom_block": {
+      "candidate_rows": 281,
+      "selected_rows": 281,
+      "successful_episodes": 4
+    },
+    "mine_block:red_tulip": {
+      "candidate_rows": 1104,
+      "selected_rows": 600,
+      "successful_episodes": 13
+    },
+    "mine_block:sandstone_stairs": {
+      "candidate_rows": 132,
+      "selected_rows": 132,
+      "successful_episodes": 1
+    },
+    "mine_block:sea_pickle": {
+      "candidate_rows": 456,
+      "selected_rows": 456,
+      "successful_episodes": 17
+    },
+    "mine_block:smoker": {
+      "candidate_rows": 345,
+      "selected_rows": 345,
+      "successful_episodes": 9
+    },
+    "mine_block:smooth_stone": {
+      "candidate_rows": 801,
+      "selected_rows": 600,
+      "successful_episodes": 18
+    },
+    "mine_block:snow": {
+      "candidate_rows": 78,
+      "selected_rows": 78,
+      "successful_episodes": 16
+    },
+    "mine_block:spruce_door": {
+      "candidate_rows": 1293,
+      "selected_rows": 600,
+      "successful_episodes": 17
+    },
+    "mine_block:spruce_fence": {
+      "candidate_rows": 258,
+      "selected_rows": 258,
+      "successful_episodes": 3
+    },
+    "mine_block:spruce_leaves": {
+      "candidate_rows": 105,
+      "selected_rows": 105,
+      "successful_episodes": 15
+    },
+    "mine_block:spruce_log": {
+      "candidate_rows": 163,
+      "selected_rows": 163,
+      "successful_episodes": 16
+    },
+    "mine_block:spruce_pressure_plate": {
+      "candidate_rows": 356,
+      "selected_rows": 356,
+      "successful_episodes": 13
+    },
+    "mine_block:spruce_stairs": {
+      "candidate_rows": 528,
+      "selected_rows": 528,
+      "successful_episodes": 8
+    },
+    "mine_block:spruce_trapdoor": {
+      "candidate_rows": 790,
+      "selected_rows": 600,
+      "successful_episodes": 12
+    },
+    "mine_block:stone_brick_stairs": {
+      "candidate_rows": 589,
+      "selected_rows": 589,
+      "successful_episodes": 11
+    },
+    "mine_block:stone_pressure_plate": {
+      "candidate_rows": 142,
+      "selected_rows": 142,
+      "successful_episodes": 2
+    },
+    "mine_block:stone_slab": {
+      "candidate_rows": 1054,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "mine_block:stripped_oak_log": {
+      "candidate_rows": 492,
+      "selected_rows": 492,
+      "successful_episodes": 9
+    },
+    "mine_block:stripped_oak_wood": {
+      "candidate_rows": 37,
+      "selected_rows": 37,
+      "successful_episodes": 2
+    },
+    "mine_block:sugar_cane": {
+      "candidate_rows": 94,
+      "selected_rows": 94,
+      "successful_episodes": 16
+    },
+    "mine_block:tall_grass": {
+      "candidate_rows": 832,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "mine_block:terracotta": {
+      "candidate_rows": 742,
+      "selected_rows": 600,
+      "successful_episodes": 15
+    },
+    "mine_block:torch": {
+      "candidate_rows": 1089,
+      "selected_rows": 600,
+      "successful_episodes": 20
+    },
+    "mine_block:wall_torch": {
+      "candidate_rows": 574,
+      "selected_rows": 574,
+      "successful_episodes": 22
+    },
+    "mine_block:white_carpet": {
+      "candidate_rows": 619,
+      "selected_rows": 600,
+      "successful_episodes": 11
+    },
+    "mine_block:white_glazed_terracotta": {
+      "candidate_rows": 445,
+      "selected_rows": 445,
+      "successful_episodes": 17
+    },
+    "mine_block:white_stained_glass_pane": {
+      "candidate_rows": 405,
+      "selected_rows": 405,
+      "successful_episodes": 23
+    },
+    "mine_block:white_wool": {
+      "candidate_rows": 345,
+      "selected_rows": 345,
+      "successful_episodes": 5
+    },
+    "mine_block:yellow_wool": {
+      "candidate_rows": 795,
+      "selected_rows": 600,
+      "successful_episodes": 14
+    }
+  },
+  "excluded_groups": {
+    "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/_launch/ec_followup_20261207/e4b_infra_groups.jsonl",
+    "sha256": "72761266e2f0b430618fea5f6edfeef7591d213dd60a90d0f1ade2d4fd855144",
+    "logged_groups": 3,
+    "applicable_logged_groups": 3,
+    "encountered_groups": [
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        1,
+        64,
+        3
+      ],
+      [
+        1,
+        95,
+        2
+      ]
+    ]
+  }
+}

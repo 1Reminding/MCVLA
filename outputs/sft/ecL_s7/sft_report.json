@@ -1,0 +1,21 @@
+{
+  "samples": 232899,
+  "tasks": 462,
+  "success_episodes": 5814,
+  "max_sequence_length": 511,
+  "truncated_samples": 0,
+  "effective_batch_size": 64,
+  "gpu_count": 8,
+  "train_wall_seconds": 3352.2765,
+  "train_gpu_hours": 7.449503333333333,
+  "train_and_save_seconds": 3404.2019151900895,
+  "metrics": {
+    "train_runtime": 3352.2765,
+    "train_samples_per_second": 69.475,
+    "train_steps_per_second": 1.086,
+    "total_flos": 5.37234917565032e+18,
+    "train_loss": 0.3644252836327528,
+    "epoch": 0.999862618491551
+  },
+  "preflight_report": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s7/sft_preflight.json"
+}
