@@ -1,0 +1,581 @@
+{
+  "utc": "2026-12-14T14:41:03.243142+00:00",
+  "checks": [
+    {
+      "gpu": 0,
+      "task": "combat_husk_desert_leather_armors_iron_sword_shield",
+      "id": "combat_husk_desert_leather_armors_iron_sword_shield.trial-002",
+      "prompt": "f5732336a256313b289c528efecd2dc06d43db93935385b2286feed04130e9e1",
+      "rgb_std": 41.393717323265875,
+      "seed": 2030000531,
+      "configuration": "22d11ad7493b426b606b1a8ebf5a454dbd4c3506aa118dcac43ba64f58369c25"
+    },
+    {
+      "gpu": 0,
+      "task": "combat_cow_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_cow_extreme_hills_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "4764397f41fac99818bd5ad070ab3d9038a557eb7f0a4e9872583625aa0aa056",
+      "rgb_std": 56.946790441764776,
+      "seed": 2030000539,
+      "configuration": "52312f61b548d1aec2db521f0251aac33f24650a6c49f4f58ce1ebcce03279b4"
+    },
+    {
+      "gpu": 0,
+      "task": "combat_pig_forest_iron_armors_diamond_sword_shield",
+      "id": "combat_pig_forest_iron_armors_diamond_sword_shield.trial-000",
+      "prompt": "3bd0160d2851b57aa7b1b75baeeabca399a0afc1c841b6236a25357502b0712b",
+      "rgb_std": 46.86892262588099,
+      "seed": 2030000547,
+      "configuration": "1116c85f8a54a97222d4c57dee3f8f7df5a17e13769181fd963d5e61ad0777c9"
+    },
+    {
+      "gpu": 0,
+      "task": "combat_husk_desert_iron_armors_wooden_sword_shield",
+      "id": "combat_husk_desert_iron_armors_wooden_sword_shield.trial-002",
+      "prompt": "aa9823376e837f850a75d48f0114fceec7e7fb41e515051bc4f79eeb08b1b28a",
+      "rgb_std": 42.96989128715296,
+      "seed": 2030000555,
+      "configuration": "64f461625ff5c8543a3ca164697e6649c7b3b191694669212cbb1d0e1851b8bf"
+    },
+    {
+      "gpu": 0,
+      "task": "combat_creeper_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_creeper_forest_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "4eb28d2c572e6cb6fc31630829855be5dce9429e535a61cd4461a2353a405fa6",
+      "rgb_std": 47.729229192381105,
+      "seed": 2030000563,
+      "configuration": "edeadb3b8a9fc4211d960848b785152eea0cfaab424d3c7649456fd18c300841"
+    },
+    {
+      "gpu": 0,
+      "task": "combat_llama_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_llama_extreme_hills_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "882efa2dfa85572c5aa80323deb4147949d26a3ec5d1203d4901c0efa3223470",
+      "rgb_std": 26.502698681506825,
+      "seed": 2030000571,
+      "configuration": "f3f0758ef45b30973d495f0426601134d749991e35a251668dc28d3942ada042"
+    },
+    {
+      "gpu": 0,
+      "task": "combat_donkey_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_donkey_plains_diamond_armors_diamond_sword_shield.trial-002",
+      "prompt": "17ab28b4e94804d0b8f68366404a7a2700d4d6a0195ee41a1a3a1207d14092d0",
+      "rgb_std": 43.57032321012365,
+      "seed": 2030000579,
+      "configuration": "ff1ce0ffe1438a7a21ee878d4aa3499bdb2e19e7bd7ac22c8aef494afabeeee4"
+    },
+    {
+      "gpu": 0,
+      "task": "combat_witch_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_witch_forest_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "22e6a822f41e9dbbaf71518f7f30bb86b6857f04e239b8695dc7bd52f0f714df",
+      "rgb_std": 44.24158981959927,
+      "seed": 2030000587,
+      "configuration": "57f792f7b9a38ff08539ae18e98e7212aa8f66199cb3d22003aa2c83025e7b1f"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_slime_swamp_iron_armors_diamond_sword_shield",
+      "id": "combat_slime_swamp_iron_armors_diamond_sword_shield.trial-002",
+      "prompt": "b9a18e1ddc9857dbed2e5292141aa6403543201d4c924a96dba863cab584f03f",
+      "rgb_std": 53.20692678375211,
+      "seed": 2030000468,
+      "configuration": "c5178b310d89bae59129dc8713e14a00fad1201fa3dd389899befc01151e54c8"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_horse_plains_iron_armors_iron_sword_shield",
+      "id": "combat_horse_plains_iron_armors_iron_sword_shield.trial-001",
+      "prompt": "af161b9b8adc076ca733736de123317516036f4e3cf5e6680149b16c277a17a9",
+      "rgb_std": 38.87319752960572,
+      "seed": 2030000476,
+      "configuration": "85e26f112c9d9ac3b32212b91ef24897b2b0d060c7893a27408452b3233d1150"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_mooshroom_mushroom_island_iron_armors_diamond_sword_shield",
+      "id": "combat_mooshroom_mushroom_island_iron_armors_diamond_sword_shield.trial-000",
+      "prompt": "e2acfb0a82b379f529fb3ff6d15124528caf7a414d90c55ce7753d01d6d7af16",
+      "rgb_std": 32.798633353660186,
+      "seed": 2030000484,
+      "configuration": "eb3f7cb5f92c98ec98998f7dd879569eebedf098b02893c276999308eba68264"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_husk_desert_leather_armors_diamond_sword_shield",
+      "id": "combat_husk_desert_leather_armors_diamond_sword_shield.trial-002",
+      "prompt": "4f5ea8a9120deccdb9254d802f0ec0c2d9f269c4224ed9478600a6148843ad75",
+      "rgb_std": 64.9565813761544,
+      "seed": 2030000492,
+      "configuration": "122c25d43631541d6b6dbd5491f4ff4a0ed68b4f9a6415d740a3d13139f9bc71"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_skeleton_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_skeleton_forest_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "538c2e8b13eeceeb9fb4bbea4d8a3978d366e2cde6d69b2eda58bb60d85e4184",
+      "rgb_std": 66.03862138512713,
+      "seed": 2030000500,
+      "configuration": "b1679eb9c39ba225a1faafe34436a07cdc299fac04dd6bc30b19bf282d7d832c"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_husk_desert_iron_armors_iron_sword_shield",
+      "id": "combat_husk_desert_iron_armors_iron_sword_shield.trial-000",
+      "prompt": "ac2e95cfcc15f14fefb4c25fe7a77e526ace58e754ec54cf0c95908943f79b75",
+      "rgb_std": 47.72589343790817,
+      "seed": 2030000508,
+      "configuration": "5db6ec5253868d0c96842e01b3aab8efa9b83e9046342e3f823b1fa972edab6a"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_skeleton_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_skeleton_plains_diamond_armors_diamond_sword_shield.trial-002",
+      "prompt": "f07426cb564747aecfbea72f70eddc8aff25dcdb408c376d5fe0ac17503d0606",
+      "rgb_std": 26.59146524203855,
+      "seed": 2030000516,
+      "configuration": "f5d3a160b508b1e45487b1b48de3219d13fbab29c36b9f4980658ed9b1d3278b"
+    },
+    {
+      "gpu": 1,
+      "task": "combat_pig_forest_diamond_armors_iron_sword_shield",
+      "id": "combat_pig_forest_diamond_armors_iron_sword_shield.trial-001",
+      "prompt": "2a4ca618a2840ed42c26993650fecc8a5553525e194833346dacb57cbe392f17",
+      "rgb_std": 41.28022446866549,
+      "seed": 2030000524,
+      "configuration": "b000841374b0018baf33c79d9d80f727a97aaf748b5e8a212ad29580a9d33134"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_skeleton_plains_iron_armors_diamond_sword_shield",
+      "id": "combat_skeleton_plains_iron_armors_diamond_sword_shield.trial-001",
+      "prompt": "085ad47a771cf17d77e4a75167503ec1db4a06558d15b54474f0e17e935fca7f",
+      "rgb_std": 49.4800353124388,
+      "seed": 2030000533,
+      "configuration": "3377bc44325ac6388db888c596c7c21a324ff793302cbcfe10d93046d0c50e83"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_sheep_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_sheep_forest_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "43422ddedf1d990b35b4d2cabe1644e8ca447cea127e2d436475cfc9c3071b43",
+      "rgb_std": 59.58607650880695,
+      "seed": 2030000541,
+      "configuration": "294f5aef06034c8e91722eed007b14df78b06209ec75f1c54847f2c035a54693"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_pig_forest_iron_armors_diamond_sword_shield",
+      "id": "combat_pig_forest_iron_armors_diamond_sword_shield.trial-002",
+      "prompt": "3bd0160d2851b57aa7b1b75baeeabca399a0afc1c841b6236a25357502b0712b",
+      "rgb_std": 42.146189013388486,
+      "seed": 2030000549,
+      "configuration": "93ab71b9876994a35824e9e99baa8755bbeb2efdf5fa54b28fd1003719674e79"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_skeleton_forest_iron_armors_iron_sword_shield",
+      "id": "combat_skeleton_forest_iron_armors_iron_sword_shield.trial-001",
+      "prompt": "dce28721abd04ebaab9238e98de173f55b01a93284cc2ec06267c24d8303f246",
+      "rgb_std": 44.71333679043301,
+      "seed": 2030000557,
+      "configuration": "4c70d9a819494a893d09f3e949a0c57e6d0ac628e411029371dfa4fde6a54724"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_creeper_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_creeper_plains_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "c720332fc85857bffd9808c4a1ba32af1f7e863a576a57bb952f2bb5278aa2c1",
+      "rgb_std": 47.22252962840723,
+      "seed": 2030000565,
+      "configuration": "002b93450a11b577469f0e970c0120c8f875c4060fb5ced3da751d57c3a02c7d"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_llama_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_llama_extreme_hills_diamond_armors_diamond_sword_shield.trial-002",
+      "prompt": "882efa2dfa85572c5aa80323deb4147949d26a3ec5d1203d4901c0efa3223470",
+      "rgb_std": 46.70935717163524,
+      "seed": 2030000573,
+      "configuration": "1bc1a5aeb5ecc69641e822eb0d07280901c4052985721c0295649367f7505619"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_rabbit_desert_iron_armors_iron_sword_shield",
+      "id": "combat_rabbit_desert_iron_armors_iron_sword_shield.trial-001",
+      "prompt": "a0a20961524c686bce4416951a22ee94a63caf14d8bd4f5d97b928790e28af20",
+      "rgb_std": 58.8393449489561,
+      "seed": 2030000581,
+      "configuration": "942939cee2544f1bc3ea8bb51597898bbaebd224c7f2cc00e84d7ccf879a97c0"
+    },
+    {
+      "gpu": 2,
+      "task": "combat_creeper_forest_diamond_armors_iron_sword_shield",
+      "id": "combat_creeper_forest_diamond_armors_iron_sword_shield.trial-000",
+      "prompt": "6cef086620e4d6a7e3713da0bec59aa272cc9dc67f6a5e40486bf059b007a9ab",
+      "rgb_std": 33.41325269114384,
+      "seed": 2030000589,
+      "configuration": "d98a89c5b3423d1a9a5aaf4d5a864006fbd47461854af2b2f8052aa50db2819c"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_skeleton_plains_iron_armors_diamond_sword_shield",
+      "id": "combat_skeleton_plains_iron_armors_diamond_sword_shield.trial-002",
+      "prompt": "085ad47a771cf17d77e4a75167503ec1db4a06558d15b54474f0e17e935fca7f",
+      "rgb_std": 38.855662824683925,
+      "seed": 2030000534,
+      "configuration": "4c3a906451d0ed33b32403b31887e4effe9ec07d1feb52c8f2d1592bd463ecb9"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_sheep_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_sheep_forest_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "43422ddedf1d990b35b4d2cabe1644e8ca447cea127e2d436475cfc9c3071b43",
+      "rgb_std": 28.959116533322916,
+      "seed": 2030000542,
+      "configuration": "1b3ecab06e0a5fc93455254814fef167df429af19c929db6020b49e46d3355b4"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_slime_swamp_leather_armors_iron_sword_shield",
+      "id": "combat_slime_swamp_leather_armors_iron_sword_shield.trial-000",
+      "prompt": "9ed5435ad1c887e30fe0b182a9507841bb3c2b04a7c1fe14b7b1d90f9fa9aeff",
+      "rgb_std": 59.07421427233794,
+      "seed": 2030000550,
+      "configuration": "e8749a9d8a9ff7cc048120b1c1c5871f13d7d6fc30bd1420d437dbc4298f603d"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_skeleton_forest_iron_armors_iron_sword_shield",
+      "id": "combat_skeleton_forest_iron_armors_iron_sword_shield.trial-002",
+      "prompt": "dce28721abd04ebaab9238e98de173f55b01a93284cc2ec06267c24d8303f246",
+      "rgb_std": 29.1386461290244,
+      "seed": 2030000558,
+      "configuration": "d156a4134fb2d48e2c1d2dbeae836947081accc79066c607c26261d9121d794e"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_creeper_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_creeper_plains_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "c720332fc85857bffd9808c4a1ba32af1f7e863a576a57bb952f2bb5278aa2c1",
+      "rgb_std": 46.6826702799924,
+      "seed": 2030000566,
+      "configuration": "b192fe6447eceda5692ee2cc25e7285a7ac085572bb0d7bc03d6897644dc4766"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_llama_extreme_hills_iron_armors_diamond_sword_shield",
+      "id": "combat_llama_extreme_hills_iron_armors_diamond_sword_shield.trial-000",
+      "prompt": "912fff85bfe69a531aada4a799f872fa1f6c2b01c37875bb7caba7fd248feec2",
+      "rgb_std": 61.421852386757124,
+      "seed": 2030000574,
+      "configuration": "a6e2038ea1cc81d24397339a9452fa0cd627f46d990e5da7f76fa34057530d1a"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_rabbit_desert_iron_armors_iron_sword_shield",
+      "id": "combat_rabbit_desert_iron_armors_iron_sword_shield.trial-002",
+      "prompt": "a0a20961524c686bce4416951a22ee94a63caf14d8bd4f5d97b928790e28af20",
+      "rgb_std": 62.049384188223875,
+      "seed": 2030000582,
+      "configuration": "ea5e56b8f68577c217cc55442c596dcafe14c31eaf2214a6c11c656c8de40bca"
+    },
+    {
+      "gpu": 3,
+      "task": "combat_creeper_forest_diamond_armors_iron_sword_shield",
+      "id": "combat_creeper_forest_diamond_armors_iron_sword_shield.trial-001",
+      "prompt": "6cef086620e4d6a7e3713da0bec59aa272cc9dc67f6a5e40486bf059b007a9ab",
+      "rgb_std": 47.821849245001594,
+      "seed": 2030000590,
+      "configuration": "6ea89733505c89191e6aac11fb894238f2d5c8949277684112f4b6ad85927234"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_husk_desert_iron_armors_diamond_sword_shield",
+      "id": "combat_husk_desert_iron_armors_diamond_sword_shield.trial-002",
+      "prompt": "ff47b33d5eec0e2306d8324f9ca29a69a462a3a6ad00a74f565888fce46580e5",
+      "rgb_std": 34.83171876699714,
+      "seed": 2030000471,
+      "configuration": "b7b047b07df72814874c521e39539ce5605ed2e790824f36325c8c98aef45f70"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_donkey_plains_leather_armors_wooden_sword_shield",
+      "id": "combat_donkey_plains_leather_armors_wooden_sword_shield.trial-001",
+      "prompt": "bea0b84e5ece04c830aae8eb89b8e18bde4b5b84b85c3b6b38544bd4adce812e",
+      "rgb_std": 47.010500203314095,
+      "seed": 2030000479,
+      "configuration": "926ec484e869bb074f6a26524ce20ba436b059de53f674f5e6156c9923a27647"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_slime_swamp_leather_armors_diamond_sword_shield",
+      "id": "combat_slime_swamp_leather_armors_diamond_sword_shield.trial-000",
+      "prompt": "3cb351eaa266e8aa6f194716d979c99c8a2c167e115fcd56b12f31bbd7c7ab8d",
+      "rgb_std": 25.774867321005964,
+      "seed": 2030000487,
+      "configuration": "498a18a90aef4db50c1f76cea2a4263a6bee01cdc62db115d48b91cabb2cce85"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_wolf_taiga_iron_armors_wooden_sword_shield",
+      "id": "combat_wolf_taiga_iron_armors_wooden_sword_shield.trial-002",
+      "prompt": "3a77477f9f2f6465fc014c822a075113f67399463334d66d0ab2e6deba213dd6",
+      "rgb_std": 39.52486816338866,
+      "seed": 2030000495,
+      "configuration": "2db278fa3b792b4a528be9aa5e0d95023f25aaf681167e2146c5c93b680fef42"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_mooshroom_mushroom_island_leather_armors_diamond_sword_shield",
+      "id": "combat_mooshroom_mushroom_island_leather_armors_diamond_sword_shield.trial-001",
+      "prompt": "91e78bc440f15cc27bbb362e58f17e0c622aa22df17b76cd8b0b70596a8e7e34",
+      "rgb_std": 65.73899559644815,
+      "seed": 2030000503,
+      "configuration": "8d39076e7289a4d4e7c995b1b74b2cb28d2c4f7291f95b5d6d67b765ecfd7aa5"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_wolf_taiga_leather_armors_wooden_sword_shield",
+      "id": "combat_wolf_taiga_leather_armors_wooden_sword_shield.trial-000",
+      "prompt": "a805403db277e60999df4d3f6196118eb0f65db111f85992af89c3871bed7637",
+      "rgb_std": 31.81151613046287,
+      "seed": 2030000511,
+      "configuration": "da7366c9f91da93343bfdae61dd3328b728ed34456a9de4dcf3528b214c15576"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_bat_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_bat_forest_diamond_armors_diamond_sword_shield.trial-002",
+      "prompt": "1a986ee9482a943e08b618c1675488dab03fc746e4db62c90d78b4ee97189993",
+      "rgb_std": 73.33823968614188,
+      "seed": 2030000519,
+      "configuration": "600ed4004718fc3d60c525bcf467f13d69b4151e885a54329473ffd4b22630fa"
+    },
+    {
+      "gpu": 4,
+      "task": "combat_slime_swamp_iron_armors_iron_sword_shield",
+      "id": "combat_slime_swamp_iron_armors_iron_sword_shield.trial-001",
+      "prompt": "987ef1ac1d071babaf378c54eb9d9e6538ee46953426884744ea5949effcb200",
+      "rgb_std": 48.338549362734554,
+      "seed": 2030000527,
+      "configuration": "e5efe8ab2e5eec278170637e1cb8f054067ebe3a50dac8ba42cdda0ab474df48"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_bat_extreme_hills_iron_armors_diamond_sword_shield",
+      "id": "combat_bat_extreme_hills_iron_armors_diamond_sword_shield.trial-001",
+      "prompt": "657a3e89cda565967deb2385e3bb9ce249644ec127d13c7bc0c5acfb31c8d0d7",
+      "rgb_std": 34.24255891450198,
+      "seed": 2030000536,
+      "configuration": "0010f2836962f4dafdee59d347a8927cad061262ec7dfe9736108d8bad5729be"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_spider_extreme_hills_diamond_armors_iron_sword_shield",
+      "id": "combat_spider_extreme_hills_diamond_armors_iron_sword_shield.trial-000",
+      "prompt": "4ea74522a27bb1c5ccb2b96ac17fb3e003cf8fb0b11fc1e1ccddd2945f305b50",
+      "rgb_std": 54.71331484171239,
+      "seed": 2030000544,
+      "configuration": "fa9fa3260d7c8dfeeaa782f4fe795a5c874fce13aad608c61ca56684efdb5436"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_slime_swamp_leather_armors_iron_sword_shield",
+      "id": "combat_slime_swamp_leather_armors_iron_sword_shield.trial-002",
+      "prompt": "9ed5435ad1c887e30fe0b182a9507841bb3c2b04a7c1fe14b7b1d90f9fa9aeff",
+      "rgb_std": 60.28543773818498,
+      "seed": 2030000552,
+      "configuration": "0d9d11eac50c3baf8dd88c3e25e97112601b5b1a040e4b162c2848c9e3a88932"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_creeper_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_creeper_extreme_hills_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "a496c26cf9eed8bff60132a8e42402c363f0503fbb1ee3b3f96dd3a6ee5ccd94",
+      "rgb_std": 25.958460883455626,
+      "seed": 2030000560,
+      "configuration": "999351474c42bed6807e2be36c90bc820ca14e0383086cc999f97d40a51edb69"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_enderman_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_enderman_extreme_hills_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "399762667b01d63a5617def501265906d0229c5cfa6957f8bb7b819cbd385a25",
+      "rgb_std": 38.03448916126944,
+      "seed": 2030000568,
+      "configuration": "1e2ac4d5792d670529a4edc1bdb33e6dc19e03941b74a9bbb28232a33627cd3c"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_llama_extreme_hills_iron_armors_diamond_sword_shield",
+      "id": "combat_llama_extreme_hills_iron_armors_diamond_sword_shield.trial-002",
+      "prompt": "912fff85bfe69a531aada4a799f872fa1f6c2b01c37875bb7caba7fd248feec2",
+      "rgb_std": 64.08196973315518,
+      "seed": 2030000576,
+      "configuration": "18527c1dedb71b939e6b8c0e908b1a115dff85475b31deff6ccaa21b9708a8e3"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_llama_extreme_hills_iron_armors_iron_sword_shield",
+      "id": "combat_llama_extreme_hills_iron_armors_iron_sword_shield.trial-001",
+      "prompt": "62f9f5097ea37c42667a1bc4ca0ee9ed82646f2c1f5bb92cc34afc1f73658295",
+      "rgb_std": 32.811580700851295,
+      "seed": 2030000584,
+      "configuration": "bade81cead6761d028436308d67c2482c57f5e6d566766e1d5eb68be04d33510"
+    },
+    {
+      "gpu": 5,
+      "task": "combat_horse_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_horse_plains_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "a383bdaa90cf85b6b099b31e896b4d804c6d74bca49f3c917333ab73ed65e2e3",
+      "rgb_std": 65.54940933304312,
+      "seed": 2030000592,
+      "configuration": "1e9dfa1d4fac1a03e492eeecc74ac9f915b443d5bd9a68a98812561ce09be0a3"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_bat_extreme_hills_iron_armors_diamond_sword_shield",
+      "id": "combat_bat_extreme_hills_iron_armors_diamond_sword_shield.trial-002",
+      "prompt": "657a3e89cda565967deb2385e3bb9ce249644ec127d13c7bc0c5acfb31c8d0d7",
+      "rgb_std": 37.12484094107287,
+      "seed": 2030000537,
+      "configuration": "7f4d6da0adb09c74a2f51b8d80ee15b4bf749e43da3f7a5d2c1ab4cb56d9476d"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_spider_extreme_hills_diamond_armors_iron_sword_shield",
+      "id": "combat_spider_extreme_hills_diamond_armors_iron_sword_shield.trial-001",
+      "prompt": "4ea74522a27bb1c5ccb2b96ac17fb3e003cf8fb0b11fc1e1ccddd2945f305b50",
+      "rgb_std": 31.05470263299369,
+      "seed": 2030000545,
+      "configuration": "b45a5f5aa63db58af0dde4de26b1ddc7c927fdaf146fbd159a50da2ad8b798a0"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_husk_desert_iron_armors_wooden_sword_shield",
+      "id": "combat_husk_desert_iron_armors_wooden_sword_shield.trial-000",
+      "prompt": "aa9823376e837f850a75d48f0114fceec7e7fb41e515051bc4f79eeb08b1b28a",
+      "rgb_std": 52.432861234647376,
+      "seed": 2030000553,
+      "configuration": "a2afda699b791d9e4fe12ffeb5af6ed962766ca2080816b972500abf65e6bc70"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_creeper_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_creeper_extreme_hills_diamond_armors_diamond_sword_shield.trial-002",
+      "prompt": "a496c26cf9eed8bff60132a8e42402c363f0503fbb1ee3b3f96dd3a6ee5ccd94",
+      "rgb_std": 68.76023628200069,
+      "seed": 2030000561,
+      "configuration": "99537145cccc7ad7676b80aadd84378f18a7aa391185242f3a6af8b8dbd6c583"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_enderman_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_enderman_extreme_hills_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "399762667b01d63a5617def501265906d0229c5cfa6957f8bb7b819cbd385a25",
+      "rgb_std": 40.18306913938985,
+      "seed": 2030000569,
+      "configuration": "77d855b2b9af588c7287f32386d69d00cb02f33548c9b532797d243563e12d8c"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_donkey_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_donkey_plains_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "17ab28b4e94804d0b8f68366404a7a2700d4d6a0195ee41a1a3a1207d14092d0",
+      "rgb_std": 41.19850838338163,
+      "seed": 2030000577,
+      "configuration": "14d1dc441f8dc3469bc84cc443d6a94cc400080359ee60f4d824bc3d9a4e6afa"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_llama_extreme_hills_iron_armors_iron_sword_shield",
+      "id": "combat_llama_extreme_hills_iron_armors_iron_sword_shield.trial-002",
+      "prompt": "62f9f5097ea37c42667a1bc4ca0ee9ed82646f2c1f5bb92cc34afc1f73658295",
+      "rgb_std": 64.23202650413212,
+      "seed": 2030000585,
+      "configuration": "7053c951e9b71ea7de802a5b92ce4a0f4a630547964ce86006177062a8c45879"
+    },
+    {
+      "gpu": 6,
+      "task": "combat_horse_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_horse_plains_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "a383bdaa90cf85b6b099b31e896b4d804c6d74bca49f3c917333ab73ed65e2e3",
+      "rgb_std": 27.967218771772682,
+      "seed": 2030000593,
+      "configuration": "bec0e4236306a75572bf2476db153c877d9791421f95085e71b68576938bb38d"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_cow_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_cow_extreme_hills_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "4764397f41fac99818bd5ad070ab3d9038a557eb7f0a4e9872583625aa0aa056",
+      "rgb_std": 33.536661603679434,
+      "seed": 2030000538,
+      "configuration": "b51e47d0b39d8ecfd7408ae3a1b42b951a37b86336b8340163eacb180ad16406"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_spider_extreme_hills_diamond_armors_iron_sword_shield",
+      "id": "combat_spider_extreme_hills_diamond_armors_iron_sword_shield.trial-002",
+      "prompt": "4ea74522a27bb1c5ccb2b96ac17fb3e003cf8fb0b11fc1e1ccddd2945f305b50",
+      "rgb_std": 63.25726932703515,
+      "seed": 2030000546,
+      "configuration": "41c2f77f2b1eca0bf7880660ef1c39764f7fbeeb91dcaa796de905a830a1d874"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_husk_desert_iron_armors_wooden_sword_shield",
+      "id": "combat_husk_desert_iron_armors_wooden_sword_shield.trial-001",
+      "prompt": "aa9823376e837f850a75d48f0114fceec7e7fb41e515051bc4f79eeb08b1b28a",
+      "rgb_std": 46.988205464802455,
+      "seed": 2030000554,
+      "configuration": "0a64c98af9ce1f113765b879e5872b09dae0ce98fd08157bf96a4baa01079b21"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_creeper_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_creeper_forest_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "4eb28d2c572e6cb6fc31630829855be5dce9429e535a61cd4461a2353a405fa6",
+      "rgb_std": 60.604739125768276,
+      "seed": 2030000562,
+      "configuration": "ddea803811ff786c405674dfe1a51cff9f237fc8a06bb88ea94b442b34a7a39e"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_enderman_extreme_hills_diamond_armors_diamond_sword_shield",
+      "id": "combat_enderman_extreme_hills_diamond_armors_diamond_sword_shield.trial-002",
+      "prompt": "399762667b01d63a5617def501265906d0229c5cfa6957f8bb7b819cbd385a25",
+      "rgb_std": 65.35696312005302,
+      "seed": 2030000570,
+      "configuration": "e399808b0ad33bae25e161737a4110dc1ca0478b7c47e5cc54632d4d66148c45"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_donkey_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_donkey_plains_diamond_armors_diamond_sword_shield.trial-001",
+      "prompt": "17ab28b4e94804d0b8f68366404a7a2700d4d6a0195ee41a1a3a1207d14092d0",
+      "rgb_std": 25.38638447978655,
+      "seed": 2030000578,
+      "configuration": "da1a6bfc596b69a9f04c6a640fcd98447ba0744abbeffbc2484e58ce8b6ed02f"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_witch_forest_diamond_armors_diamond_sword_shield",
+      "id": "combat_witch_forest_diamond_armors_diamond_sword_shield.trial-000",
+      "prompt": "22e6a822f41e9dbbaf71518f7f30bb86b6857f04e239b8695dc7bd52f0f714df",
+      "rgb_std": 26.271604125229246,
+      "seed": 2030000586,
+      "configuration": "b0d2eb27e49b60dd843b6afc899c715adf050d5a46eb923036160892bcb15141"
+    },
+    {
+      "gpu": 7,
+      "task": "combat_horse_plains_diamond_armors_diamond_sword_shield",
+      "id": "combat_horse_plains_diamond_armors_diamond_sword_shield.trial-002",
+      "prompt": "a383bdaa90cf85b6b099b31e896b4d804c6d74bca49f3c917333ab73ed65e2e3",
+      "rgb_std": 46.08760610297232,
+      "seed": 2030000594,
+      "configuration": "547c90a8d08dcdc9e801d2b9e7da76b96d9c8fcb54b957a2225aa0c15533a36c"
+    }
+  ]
+}

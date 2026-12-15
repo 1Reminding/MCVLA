@@ -1,0 +1,62 @@
+{
+  "checkpoints": {
+    "GROW": {
+      "finished": "2026-12-14T15:20:46.304974+00:00",
+      "requested_episodes": 900,
+      "successful": 298,
+      "calls": 162978,
+      "invalid_actions": 0,
+      "retries": 0,
+      "outcomes": {
+        "environment_end": 52,
+        "success": 298,
+        "time_limit": 550
+      },
+      "ticks": 651286
+    },
+    "ec1": {
+      "finished": "2026-12-14T16:45:45.253992+00:00",
+      "requested_episodes": 900,
+      "successful": 350,
+      "calls": 154160,
+      "invalid_actions": 0,
+      "retries": 0,
+      "outcomes": {
+        "success": 350,
+        "time_limit": 512,
+        "environment_end": 38
+      },
+      "ticks": 615946
+    },
+    "ecL": {
+      "finished": "2026-12-14T18:10:59.852741+00:00",
+      "requested_episodes": 900,
+      "successful": 352,
+      "calls": 151633,
+      "invalid_actions": 0,
+      "retries": 0,
+      "outcomes": {
+        "success": 352,
+        "time_limit": 512,
+        "environment_end": 36
+      },
+      "ticks": 605755
+    }
+  },
+  "matched_initial_fields": {
+    "inventory_match": 900,
+    "player_pos_match": 895,
+    "equipped_items_match": 900,
+    "kill_entity_match": 900,
+    "health_match": 900,
+    "full_match": 895
+  },
+  "formal": 2700,
+  "verified": 2700,
+  "common_valid": 900,
+  "predecessor_retained": 496,
+  "recovered": 404,
+  "interrupted": 40,
+  "analysis_sha256": "9f0eceb2f924be5a2257e1d5b9dd6a51e0f678fa43167ce36302090ee3908bd0",
+  "plan_sha256": "0759425003259626109146ef0fea0175d1e7dd84ada36d54678e784e9ea57e7b"
+}

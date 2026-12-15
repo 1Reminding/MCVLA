@@ -1,0 +1,13 @@
+{
+  "pid": 2830481,
+  "proc_start_ticks": "160018819",
+  "utc": "2026-12-13T19:11:55.775821+00:00",
+  "models": [
+    "GROW",
+    "ec1",
+    "ecL"
+  ],
+  "formal": 900,
+  "predecessor": 389630,
+  "receipt": "cefab6f6b31a9e9f87657c191fe89d9dfa3dafc623fc08160090aced00fa472c"
+}

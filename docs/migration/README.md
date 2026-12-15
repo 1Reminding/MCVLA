@@ -1,6 +1,8 @@
 # MCVLA 换机恢复与实验复核
 
-本次公开归档以 2026-12-13 18:50:28 至 18:51:00 UTC 采集的工作树与结果为主，另于 2026-12-13T19:09:51+00:00 补入新代码、迁移清单、[Mini 基准核对](../../outputs/analysis/ec_benchmark_audit_20261213/README.md)。这里的“归档”指这个 Git 版本。其他服务器及 Hugging Face 的迁移计划仍以各自的验收结果为准。
+初始公开归档以 2026-12-13 18:50:28 至 18:51:00 UTC 采集的工作树与结果为主，另于 2026-12-13T19:09:51+00:00 补入新代码、迁移清单、[Mini 基准核对](../../outputs/analysis/ec_benchmark_audit_20261213/README.md)。这里的“归档”指这个 Git 版本。其他服务器及 Hugging Face 的迁移计划仍以各自的验收结果为准。
+
+2026 年 12 月 14 日补齐 Hard 六模型、MCU Mini 三模型与 MineDojo-300 首轮三模型，包含报告、任务与逐局记录、请求日志、评测脚本及恢复凭据。本文日期按洛杉矶时间，实验目录保留原有 UTC 编号。
 
 ## 先复核已经完成的实验
 
@@ -12,6 +14,7 @@ cd MCVLA
 git rev-parse HEAD
 sha256sum --quiet -c docs/migration/SHA256SUMS
 python3 tools/verify_openha_all.py
+python3 tools/verify_extended_evals.py
 ```
 
 [逐局复核脚本](../../tools/verify_openha_all.py) 读取 6 个模型各 8 个工作进程的终局记录。每个模型有 798 条任务记录、2,394 局。对齐任务与种子，按 6 个模型的共同无效掩码排除 1 局，先算每条任务记录的成功率，再按采集、GUI、战斗三组等权计算宏平均。脚本同时和 [六模型原始报告](../../outputs/eval/ec_phase2_all/extensions/ecL/analysis.json) 比对。
@@ -29,13 +32,17 @@ python3 tools/verify_openha_all.py
 | EC 各阶段与数据构造 | [第一阶段](../ec_phase1_analysis_20261205.md)、[第二阶段复核](../codex_ec_phase2_review_20261205.md)、[训练数据审计](../ec_training_data_audit_20261205.md) |
 | 两次序列及延长训练 | [All 六模型表](../../outputs/eval/ec_phase2_all/extensions/ecL/table.md)、[延长训练与优化器消融](../../outputs/rl_runs/_launch/ec_remaining_20261210/final/report.md)、[eor 配对差值](../../outputs/analysis/eor_final_20261213T060816Z/paired_differences.csv) |
 | 评测协议 | [任务清单](../../configs/ec_openha_all_manifest.json)、[统计口径](../paper_metrics_20261205.md)、[扩展评测协议](../ec_robust_launch_20261213.md) |
-| hard 评测 | [已完成的试跑](../../outputs/eval/ec_robust_20261213/pilot/table.md)、[归档的模型和有效局数](../../outputs/eval/ec_robust_20261213/archived_models.json) |
+| MCU All hard | [试跑](../../outputs/eval/ec_robust_20261213/pilot/table.md) · [正式六模型状态](../../outputs/eval/ec_robust_20261213/archived_models.json) · [主表](../../outputs/eval/ec_robust_20261213/hard/table.md) |
+| MCU Mini | [三模型主表](../../outputs/eval/ec_mcu_mini_20261213/mini/table.md) · [Hard 与 Mini 复核](../../outputs/analysis/ec_eval_review_20261214T1431Z/README.md) |
+| MineDojo-300 首轮 | [协议](../ec_mcu_queue_20261213.md) · [三模型主表](../../outputs/eval/ec_minedojo300_20261214r1/minedojo300/table.md) · [逐任务对比与曲线](../../outputs/analysis/ec_minedojo_final_20261215T0323Z/README.md) |
 
-**hard 仅保留已完成的模型批次。** GROW、e4、e4b、ec0 各有 2,394 条终局记录，均已核对模型和工作进程完成标记。缺少未完成的批次，不能据此报告完整的六模型对比。请勿沿用历史 PID 或直接重启旧控制器。
+[扩展评测复核脚本](../../tools/verify_extended_evals.py)直接校对 3 份试次清单和 96 个 worker 的终局文件、初始化摘要及完成标记。Hard 从每个模型的 2,394 局中剔除共同无效的 3 个试次，按记录和类别两级平均，300 局试跑单列。Mini 每模型 30 项各 10 局。MineDojo-300 每模型 300 项各 3 局。后两项按任务等权，三模型都没有无效局。脚本复算成功率，区间和预算曲线的计算见各报告所列分析脚本。
+
+**MineDojo-300 只计合并后的终局表。** 原目录 [ec_minedojo300_20261213](../../outputs/eval/ec_minedojo300_20261213/) 的失败标记记录共享盘中断。恢复目录中的 [recovery.json](../../outputs/eval/ec_minedojo300_20261214r1/recovery.json) 记录保留与重跑范围。GROW 已保留的 496 局和恢复执行的 404 局合计 900 局，40 个未完整提交的试次包含在后者中。脚本逐 worker 核对合并文件，防止重复计分。ec1 和 ecL 各 900 局。请勿重启历史控制器或沿用旧 PID。
 
 ## 还原较大的记录
 
-大部分报告、代码、参数和逐局结果可直接打开。日志、SFT 索引、逐请求记录、早期轨迹等压缩为同目录的 `.zst` 文件。每个 `*_frames` 目录的 `metadata-*.tar.zst` 包含该实验按原相对路径保存的 `meta.json`。训练截图另存。机器需提供系统 libzstd（Ubuntu 软件包 `libzstd1`）。建议在新克隆中操作，展开预留至少 40 GB。
+大部分报告、代码、参数和逐局结果可直接打开。日志、SFT 索引、逐请求记录、早期轨迹等压缩为同目录的 `.zst` 文件。每个 `*_frames` 目录的 `metadata-*.tar.zst` 包含该实验按原相对路径保存的 `meta.json`。训练截图另存。机器需提供系统 libzstd（Ubuntu 软件包 `libzstd1`）。建议在新克隆中操作，展开时建议额外预留至少 50 GB。
 
 ```bash
 # 仅读取和校验，保持压缩状态
@@ -44,7 +51,7 @@ python3 tools/restore_snapshot.py
 python3 tools/restore_snapshot.py --records
 ```
 
-[清单](compressed.json) 每行依次记录原路径、展开字节数、展开 SHA-256、压缩字节数，元数据包另带成员数。共 2,474 个压缩文件，含 2,427 份独立记录和 47 个分组包，可还原 43,758 份逐局元数据。工具不覆盖内容不同的已有文件，完整性校验以公开副本为准。历史脚本中的旧哈希可能指向原始私有日志。
+[清单](compressed.json) 每行依次记录原路径、展开字节数、展开 SHA-256、压缩字节数，元数据包另带成员数。共 2,626 个压缩文件，含 2,579 份独立记录和 47 个分组包，可还原 43,758 份逐局元数据。工具不覆盖内容不同的已有文件，完整性校验以公开副本为准。历史脚本中的旧哈希可能指向原始私有日志。
 
 ## 补齐源码与运行环境
 
@@ -61,6 +68,8 @@ python3 tools/restore_snapshot.py --dependencies --bundles /path/to/private-migr
 ```
 
 离线目录里应有 `GROW.bundle`、`OpenHA.bundle` 和 `SAM2.bundle`。另存的 `MCVLA.bundle` 保留迁移前的 SHA-1 Git 历史，只覆盖当时已提交的内容。完整公开归档可通过另存的 `MCVLA-github.bundle` 克隆。第三方代码分别遵循 [OpenHA 许可](../../third_party/GROW/third_party/OpenHA/LICENSE)、[MTRL 许可](../../third_party/GROW/third_party/OpenHA/CrossAgent/MTRL/LICENSE) 和各自上游的条款。
+
+MineDojo-300 另用 [TencentARC/Player-1 固定版本](https://github.com/TencentARC/Player-1/tree/be3ee399bb351d5a1b05ed8ad6af1dd727f57ff9)。[来源清单](../../outputs/eval/ec_minedojo300_20261213/preparation/source_hashes.json)列出的 40 个文件已按原路径放在 [runtime/ec_minedojo300/upstream](../../runtime/ec_minedojo300/upstream/)，附[上游许可证](../../runtime/ec_minedojo300/upstream/LICENSE)。Mini 使用的 [STRL 任务表](../../third_party/GROW/third_party/OpenHA/CrossAgent/STRL/data_processor/utils/task_list.json)一并收录。独立适配的 MineStudio 引擎 `runtime/ec_minedojo300/minecraft/engine/build/libs/mcprec-6.13.jar` 需另行迁移或参考[上游构建脚本](../../runtime/ec_minedojo300/upstream/scripts/evaluation/build_minecraft_engine.sh)在独立运行副本重建。原引擎的 SHA-256 见[验收清单](../../outputs/eval/ec_minedojo300_20261213/preparation/acceptance.json)。离线分数复核不用此文件。
 
 真正重跑时还需要以下资产和设置。
 

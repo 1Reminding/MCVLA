@@ -1,0 +1,9 @@
+{
+  "model_id": "ec1",
+  "worker": 5,
+  "episodes": 299,
+  "utc": "2026-12-13T19:51:37.477828+00:00",
+  "results_sha256": "e0997089de4c56a0030c4854c67b81fcc9f3cd18a1ffa6f2fb02250750206f0c",
+  "plan_sha256": "55b9c3aebb8b7a1ae8f4b596c14f6d1ce1ffcaac73b1a45c9fcf24aa2ce2dc85",
+  "init_sha256": "4697063b7aaa2b5229fbe68ad377a4c365c8f24c158fa2a7aa002f03273875e4"
+}

@@ -1,0 +1,24 @@
+{
+  "phase": "model_complete",
+  "utc": "2026-12-13T22:54:27.331562+00:00",
+  "suite": "mini",
+  "model": "GROW",
+  "scheduled": 300,
+  "children": {
+    "3482269": 0,
+    "3482270": 0,
+    "3482271": 0,
+    "3482272": 0,
+    "3482273": 0,
+    "3482274": 0,
+    "3482275": 0,
+    "3482276": 0
+  },
+  "completed": 300,
+  "engines": 8,
+  "wall_seconds": 1374.4092811110895,
+  "accepted_first_batch": true,
+  "invalid": 0,
+  "retries": 0,
+  "reserved_GPU_hours": 3.054242846913532
+}

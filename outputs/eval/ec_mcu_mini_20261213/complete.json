@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-13T23:41:46.816765+00:00",
+  "phase": "mini_complete",
+  "models": [
+    "GROW",
+    "ec1",
+    "ecL"
+  ],
+  "formal": 900,
+  "analysis_sha256": "8b9d4d6bd33285d0252c101237637353cddd20c63ec85626c8a0dd6bc19f311d",
+  "wall_seconds": 4214.1783086890355,
+  "reserved_GPU_hours": 9.364840685975635
+}

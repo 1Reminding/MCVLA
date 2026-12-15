@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-14T18:11:00.101005+00:00",
+  "phase": "minedojo300_complete",
+  "models": [
+    "GROW",
+    "ec1",
+    "ecL"
+  ],
+  "formal": 2700,
+  "analysis_sha256": "9f0eceb2f924be5a2257e1d5b9dd6a51e0f678fa43167ce36302090ee3908bd0",
+  "wall_seconds": 12951.990700725932,
+  "reserved_GPU_hours": 28.782201557168737,
+  "elapsed_excludes_predecessor": true,
+  "retained": 496,
+  "restarted_partial": 40,
+  "predecessor": "ec_minedojo300_20261213"
+}

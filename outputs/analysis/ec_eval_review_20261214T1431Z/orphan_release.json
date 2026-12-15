@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-14T14:32:37.359534+00:00",
+  "gpu_orphans": [
+    {
+      "pid": 3700644,
+      "rank": 0,
+      "start_ticks": 161643070,
+      "original_parent": 3699032
+    },
+    {
+      "pid": 3700662,
+      "rank": 1,
+      "start_ticks": 161643142,
+      "original_parent": 3699033
+    },
+    {
+      "pid": 3700556,
+      "rank": 2,
+      "start_ticks": 161642907,
+      "original_parent": 3699034
+    },
+    {
+      "pid": 3700674,
+      "rank": 3,
+      "start_ticks": 161643152,
+      "original_parent": 3699035
+    },
+    {
+      "pid": 3700666,
+      "rank": 4,
+      "start_ticks": 161643146,
+      "original_parent": 3699036
+    },
+    {
+      "pid": 3700670,
+      "rank": 5,
+      "start_ticks": 161643150,
+      "original_parent": 3699037
+    },
+    {
+      "pid": 3700661,
+      "rank": 6,
+      "start_ticks": 161643142,
+      "original_parent": 3699038
+    },
+    {
+      "pid": 3700552,
+      "rank": 7,
+      "start_ticks": 161642901,
+      "original_parent": 3699039
+    }
+  ]
+}

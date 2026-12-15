@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-14T14:43:14.872641+00:00",
+  "is_test": true,
+  "retained": 496,
+  "synthetic_placeholders": 404,
+  "total_keys": 900,
+  "verified_original_requests": 89840,
+  "uncommitted_old_requests_included": 0
+}

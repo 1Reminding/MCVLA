@@ -1,0 +1,26 @@
+{
+  "phase": "model_complete",
+  "suite": "minedojo300",
+  "model": "GROW",
+  "utc": "2026-12-14T15:20:46.304974+00:00",
+  "scheduled": 900,
+  "children": {
+    "1332849": 0,
+    "1332850": 0,
+    "1332851": 0,
+    "1332852": 0,
+    "1332853": 0,
+    "1332854": 0,
+    "1332855": 0,
+    "1332856": 0
+  },
+  "retained": 496,
+  "completed": 900,
+  "completed_after_restart": 404,
+  "engines": 8,
+  "wall_seconds": 2737.446336104069,
+  "accepted_first_batch": true,
+  "invalid": 0,
+  "retries": 0,
+  "reserved_GPU_hours": 6.083214080231264
+}

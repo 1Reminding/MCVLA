@@ -1,0 +1,86 @@
+{
+  "verified": true,
+  "short_or_exceptional_counts": {
+    "4": 1754,
+    "3": 9
+  },
+  "cases": [
+    {
+      "model": "ecL",
+      "id": "harvest_1_carrot.trial-002",
+      "inference_calls": 251,
+      "actions_predicted": 1003,
+      "decoded_lengths": {
+        "4": 250,
+        "3": 1
+      },
+      "ticks": 1000
+    },
+    {
+      "model": "ecL",
+      "id": "harvest_1_coal_with_iron_pickaxe.trial-002",
+      "inference_calls": 251,
+      "actions_predicted": 1003,
+      "decoded_lengths": {
+        "4": 250,
+        "3": 1
+      },
+      "ticks": 1000
+    },
+    {
+      "model": "ec1",
+      "id": "combat_guardian_ocean_iron_armors_wooden_sword_shield.trial-000",
+      "inference_calls": 251,
+      "actions_predicted": 1003,
+      "decoded_lengths": {
+        "4": 250,
+        "3": 1
+      },
+      "ticks": 1000
+    },
+    {
+      "model": "ecL",
+      "id": "harvest_8_log_forest.trial-001",
+      "inference_calls": 251,
+      "actions_predicted": 1002,
+      "decoded_lengths": {
+        "4": 249,
+        "3": 2
+      },
+      "ticks": 1000
+    },
+    {
+      "model": "ecL",
+      "id": "harvest_1_beetroot_soup.trial-002",
+      "inference_calls": 251,
+      "actions_predicted": 1003,
+      "decoded_lengths": {
+        "4": 250,
+        "3": 1
+      },
+      "ticks": 1000
+    },
+    {
+      "model": "ecL",
+      "id": "harvest_milk_extreme_hills.trial-002",
+      "inference_calls": 251,
+      "actions_predicted": 1003,
+      "decoded_lengths": {
+        "4": 250,
+        "3": 1
+      },
+      "ticks": 1000
+    },
+    {
+      "model": "ecL",
+      "id": "harvest_8_dirt.trial-001",
+      "inference_calls": 251,
+      "actions_predicted": 1003,
+      "decoded_lengths": {
+        "4": 250,
+        "3": 1
+      },
+      "ticks": 1000
+    }
+  ]
+}

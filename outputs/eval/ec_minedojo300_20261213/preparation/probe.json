@@ -1,0 +1,524 @@
+{
+  "utc": "2026-12-13T19:20:59.531088+00:00",
+  "non_scoring": true,
+  "models_loaded": 0,
+  "recorded_action_chunks": 3,
+  "ticks": 1000,
+  "script": "25ff35c10d852f8eb70b324ae5a43d01cbdf24bb619de9a6bbe6707e12ca1251",
+  "sim": "06bdcdd69eb3474f9fa6e90ae0fdb02218304acda36479d8c9b0352d1516851f",
+  "engine": "afe716b3d562765fbd6440b8f426f5186b2879b688198f6907f884f21fd3896a",
+  "rows": [
+    {
+      "trial_id": "combat_chicken_plains_barehand.trial-007",
+      "trial_index": 0,
+      "record_id": "combat_chicken_plains_barehand",
+      "task": "combat_chicken_plains_barehand",
+      "report_group": "combat",
+      "repeat_index": 7,
+      "world_seed": 1669154958,
+      "reset_seed": 295149143,
+      "inference_seed": 2040000019,
+      "status": "complete",
+      "success": false,
+      "environment_action_steps": 1000,
+      "inference_calls": 250,
+      "attempt_count": 1,
+      "invalid_action_calls": 0,
+      "batch_wall_seconds": 118.75389895797707,
+      "final_info": {
+        "step_count": 1000,
+        "won": false,
+        "terminated": false,
+        "truncated": false,
+        "evaluation": {
+          "task_id": "combat_chicken_plains_barehand",
+          "category": "combat",
+          "success": false,
+          "newly_successful": false,
+          "shaping_reward": 0.0,
+          "elapsed_steps": 1000,
+          "criteria": [
+            {
+              "event": "stat_delta",
+              "objects": [
+                "chicken"
+              ],
+              "aggregation": "sum",
+              "value": 0.0,
+              "threshold": 1.0,
+              "passed": false
+            }
+          ],
+          "progress": {
+            "chicken": 0.0
+          },
+          "protocol": "minedojo_programmatic_success_1_11_2_on_minestudio_1_16_5_v1"
+        },
+        "initial": {
+          "rollout_id": "combat_chicken_plains_barehand.trial-007",
+          "task_id": "combat_chicken_plains_barehand",
+          "world_seed": 1669154958,
+          "task_rng_seed": 295149143,
+          "plan_sha256": "59ad61b80b7efd932dae45494b8cf31c5f8231a71f78cd29e028b695b5e6a00e",
+          "initial_state": {
+            "inventory": {
+              "0": {
+                "type": "none",
+                "quantity": 0
+              },
+              "1": {
+                "type": "none",
+                "quantity": 0
+              },
+              "2": {
+                "type": "none",
+                "quantity": 0
+              },
+              "3": {
+                "type": "none",
+                "quantity": 0
+              },
+              "4": {
+                "type": "none",
+                "quantity": 0
+              },
+              "5": {
+                "type": "none",
+                "quantity": 0
+              },
+              "6": {
+                "type": "none",
+                "quantity": 0
+              },
+              "7": {
+                "type": "none",
+                "quantity": 0
+              },
+              "8": {
+                "type": "none",
+                "quantity": 0
+              },
+              "9": {
+                "type": "none",
+                "quantity": 0
+              },
+              "10": {
+                "type": "none",
+                "quantity": 0
+              },
+              "11": {
+                "type": "none",
+                "quantity": 0
+              },
+              "12": {
+                "type": "none",
+                "quantity": 0
+              },
+              "13": {
+                "type": "none",
+                "quantity": 0
+              },
+              "14": {
+                "type": "none",
+                "quantity": 0
+              },
+              "15": {
+                "type": "none",
+                "quantity": 0
+              },
+              "16": {
+                "type": "none",
+                "quantity": 0
+              },
+              "17": {
+                "type": "none",
+                "quantity": 0
+              },
+              "18": {
+                "type": "none",
+                "quantity": 0
+              },
+              "19": {
+                "type": "none",
+                "quantity": 0
+              },
+              "20": {
+                "type": "none",
+                "quantity": 0
+              },
+              "21": {
+                "type": "none",
+                "quantity": 0
+              },
+              "22": {
+                "type": "none",
+                "quantity": 0
+              },
+              "23": {
+                "type": "none",
+                "quantity": 0
+              },
+              "24": {
+                "type": "none",
+                "quantity": 0
+              },
+              "25": {
+                "type": "none",
+                "quantity": 0
+              },
+              "26": {
+                "type": "none",
+                "quantity": 0
+              },
+              "27": {
+                "type": "none",
+                "quantity": 0
+              },
+              "28": {
+                "type": "none",
+                "quantity": 0
+              },
+              "29": {
+                "type": "none",
+                "quantity": 0
+              },
+              "30": {
+                "type": "none",
+                "quantity": 0
+              },
+              "31": {
+                "type": "none",
+                "quantity": 0
+              },
+              "32": {
+                "type": "none",
+                "quantity": 0
+              },
+              "33": {
+                "type": "none",
+                "quantity": 0
+              },
+              "34": {
+                "type": "none",
+                "quantity": 0
+              },
+              "35": {
+                "type": "none",
+                "quantity": 0
+              }
+            },
+            "kill_entity": {},
+            "player_pos": {
+              "x": -157.5,
+              "y": 70.0,
+              "z": -5125.5,
+              "pitch": 0.0,
+              "yaw": 0.0
+            },
+            "health": 20.0,
+            "equipped_items": {
+              "chest": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "feet": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "head": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "legs": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "mainhand": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "offhand": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              }
+            }
+          },
+          "initial_state_sha256": "45d22a47ab17e014060009646849b6086da6b58ac3391656cd3a33ca287d4f5c",
+          "reused": false,
+          "initial_success": false,
+          "initial_tick": 0,
+          "rgb_std": 39.88429121857914,
+          "image_size": [
+            864,
+            480
+          ],
+          "eval_retry_count": 0
+        },
+        "terminal_reason": "time_limit",
+        "eval_retry_count": 0
+      }
+    },
+    {
+      "trial_id": "harvest_1_cobblestone_with_wooden_pickaxe.trial-007",
+      "trial_index": 1,
+      "record_id": "harvest_1_cobblestone_with_wooden_pickaxe",
+      "task": "harvest_1_cobblestone_with_wooden_pickaxe",
+      "report_group": "harvest",
+      "repeat_index": 7,
+      "world_seed": 461444257,
+      "reset_seed": 363694278,
+      "inference_seed": 2040000020,
+      "status": "complete",
+      "success": false,
+      "environment_action_steps": 1000,
+      "inference_calls": 250,
+      "attempt_count": 1,
+      "invalid_action_calls": 0,
+      "batch_wall_seconds": 118.75397347589023,
+      "final_info": {
+        "step_count": 1000,
+        "won": false,
+        "terminated": false,
+        "truncated": false,
+        "evaluation": {
+          "task_id": "harvest_1_cobblestone_with_wooden_pickaxe",
+          "category": "harvest",
+          "success": false,
+          "newly_successful": false,
+          "shaping_reward": 0.0,
+          "elapsed_steps": 1000,
+          "criteria": [
+            {
+              "event": "inventory_delta",
+              "objects": [
+                "cobblestone"
+              ],
+              "aggregation": "sum",
+              "value": 0.0,
+              "threshold": 1.0,
+              "passed": false
+            }
+          ],
+          "progress": {
+            "cobblestone": 0.0
+          },
+          "protocol": "minedojo_programmatic_success_1_11_2_on_minestudio_1_16_5_v1"
+        },
+        "initial": {
+          "rollout_id": "harvest_1_cobblestone_with_wooden_pickaxe.trial-007",
+          "task_id": "harvest_1_cobblestone_with_wooden_pickaxe",
+          "world_seed": 461444257,
+          "task_rng_seed": 363694278,
+          "plan_sha256": "37b8428bdec61ce439c2a2f1919be42af4a3a4db79ee0e4ec0f025e0d8df6202",
+          "initial_state": {
+            "inventory": {
+              "0": {
+                "type": "wooden_pickaxe",
+                "quantity": 1
+              },
+              "1": {
+                "type": "none",
+                "quantity": 0
+              },
+              "2": {
+                "type": "none",
+                "quantity": 0
+              },
+              "3": {
+                "type": "none",
+                "quantity": 0
+              },
+              "4": {
+                "type": "none",
+                "quantity": 0
+              },
+              "5": {
+                "type": "none",
+                "quantity": 0
+              },
+              "6": {
+                "type": "none",
+                "quantity": 0
+              },
+              "7": {
+                "type": "none",
+                "quantity": 0
+              },
+              "8": {
+                "type": "none",
+                "quantity": 0
+              },
+              "9": {
+                "type": "none",
+                "quantity": 0
+              },
+              "10": {
+                "type": "none",
+                "quantity": 0
+              },
+              "11": {
+                "type": "none",
+                "quantity": 0
+              },
+              "12": {
+                "type": "none",
+                "quantity": 0
+              },
+              "13": {
+                "type": "none",
+                "quantity": 0
+              },
+              "14": {
+                "type": "none",
+                "quantity": 0
+              },
+              "15": {
+                "type": "none",
+                "quantity": 0
+              },
+              "16": {
+                "type": "none",
+                "quantity": 0
+              },
+              "17": {
+                "type": "none",
+                "quantity": 0
+              },
+              "18": {
+                "type": "none",
+                "quantity": 0
+              },
+              "19": {
+                "type": "none",
+                "quantity": 0
+              },
+              "20": {
+                "type": "none",
+                "quantity": 0
+              },
+              "21": {
+                "type": "none",
+                "quantity": 0
+              },
+              "22": {
+                "type": "none",
+                "quantity": 0
+              },
+              "23": {
+                "type": "none",
+                "quantity": 0
+              },
+              "24": {
+                "type": "none",
+                "quantity": 0
+              },
+              "25": {
+                "type": "none",
+                "quantity": 0
+              },
+              "26": {
+                "type": "none",
+                "quantity": 0
+              },
+              "27": {
+                "type": "none",
+                "quantity": 0
+              },
+              "28": {
+                "type": "none",
+                "quantity": 0
+              },
+              "29": {
+                "type": "none",
+                "quantity": 0
+              },
+              "30": {
+                "type": "none",
+                "quantity": 0
+              },
+              "31": {
+                "type": "none",
+                "quantity": 0
+              },
+              "32": {
+                "type": "none",
+                "quantity": 0
+              },
+              "33": {
+                "type": "none",
+                "quantity": 0
+              },
+              "34": {
+                "type": "none",
+                "quantity": 0
+              },
+              "35": {
+                "type": "none",
+                "quantity": 0
+              }
+            },
+            "kill_entity": {},
+            "player_pos": {
+              "x": -2333.5,
+              "y": 68.0,
+              "z": 4858.5,
+              "pitch": 0.0,
+              "yaw": 0.0
+            },
+            "health": 20.0,
+            "equipped_items": {
+              "chest": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "feet": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "head": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "legs": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              },
+              "mainhand": {
+                "damage": 0,
+                "maxDamage": 59,
+                "type": "wooden_pickaxe"
+              },
+              "offhand": {
+                "damage": 0,
+                "maxDamage": 0,
+                "type": "air"
+              }
+            }
+          },
+          "initial_state_sha256": "1add3adefe90fcadda6436d0c6ce5c8ba35a506cd303fe4b8a6ba9e1d493afe1",
+          "reused": false,
+          "initial_success": false,
+          "initial_tick": 0,
+          "rgb_std": 25.784336750070423,
+          "image_size": [
+            864,
+            480
+          ],
+          "eval_retry_count": 0
+        },
+        "terminal_reason": "time_limit",
+        "eval_retry_count": 0
+      }
+    }
+  ]
+}

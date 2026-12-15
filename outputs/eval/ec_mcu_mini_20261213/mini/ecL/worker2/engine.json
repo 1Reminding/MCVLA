@@ -1,0 +1,18 @@
+{
+  "model": "ecL",
+  "gpu": 2,
+  "utc": "2026-12-13T23:18:12.996537+00:00",
+  "options": {
+    "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ecL_s10",
+    "tensor_parallel_size": 1,
+    "trust_remote_code": true,
+    "gpu_memory_utilization": 0.8,
+    "max_model_len": 32768,
+    "enable_prefix_caching": false,
+    "limit_mm_per_prompt": {
+      "image": 1
+    },
+    "enforce_eager": true
+  },
+  "plan_sha256": "cf6232f10118378d23aa18943fae0f33152a72042a83e03bd441a0b1953e8fb9"
+}

@@ -1,0 +1,24 @@
+{
+  "phase": "model_complete",
+  "utc": "2026-12-13T23:17:01.753965+00:00",
+  "suite": "mini",
+  "model": "ec1",
+  "scheduled": 300,
+  "children": {
+    "3553335": 0,
+    "3553336": 0,
+    "3553337": 0,
+    "3553338": 0,
+    "3553339": 0,
+    "3553340": 0,
+    "3553341": 0,
+    "3553342": 0
+  },
+  "completed": 300,
+  "engines": 8,
+  "wall_seconds": 1353.9893579571508,
+  "accepted_first_batch": true,
+  "invalid": 0,
+  "retries": 0,
+  "reserved_GPU_hours": 3.0088652399047797
+}

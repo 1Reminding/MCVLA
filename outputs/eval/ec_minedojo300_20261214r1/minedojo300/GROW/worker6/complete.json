@@ -1,0 +1,11 @@
+{
+  "worker": 6,
+  "model": "GROW",
+  "plan_sha256": "0759425003259626109146ef0fea0175d1e7dd84ada36d54678e784e9ea57e7b",
+  "retained": 64,
+  "utc": "2026-12-14T15:20:50.261586+00:00",
+  "episodes": 112,
+  "results_sha256": "400ab414dafdc3956a26055e2ad1607e030634c505218769012a00758abe0976",
+  "init_sha256": "0dc4c93fd2db09a279ad0b786df38f00c46f5cbac94d4196cfc0a0dbfc318c65",
+  "requests_sha256": "cb9356ae550dbad38f4bad9952b2e7d255b5516eefc1b62c6eafadde1a04c639"
+}

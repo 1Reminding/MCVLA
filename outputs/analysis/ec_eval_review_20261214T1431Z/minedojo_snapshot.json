@@ -1,0 +1,128 @@
+{
+  "utc": "2026-12-14T14:45:24.899211+00:00",
+  "workers": [
+    {
+      "gpu": 0,
+      "prefix": 64,
+      "new": 8,
+      "observed_starts": 16,
+      "last_request_mtime_age_s": 0.9
+    },
+    {
+      "gpu": 1,
+      "prefix": 56,
+      "new": 8,
+      "observed_starts": 16,
+      "last_request_mtime_age_s": 0.0
+    },
+    {
+      "gpu": 2,
+      "prefix": 64,
+      "new": 8,
+      "observed_starts": 16,
+      "last_request_mtime_age_s": 1.1
+    },
+    {
+      "gpu": 3,
+      "prefix": 64,
+      "new": 8,
+      "observed_starts": 16,
+      "last_request_mtime_age_s": 0.8
+    },
+    {
+      "gpu": 4,
+      "prefix": 56,
+      "new": 8,
+      "observed_starts": 8,
+      "last_request_mtime_age_s": 12.9
+    },
+    {
+      "gpu": 5,
+      "prefix": 64,
+      "new": 8,
+      "observed_starts": 8,
+      "last_request_mtime_age_s": 18.2
+    },
+    {
+      "gpu": 6,
+      "prefix": 64,
+      "new": 8,
+      "observed_starts": 16,
+      "last_request_mtime_age_s": 1.2
+    },
+    {
+      "gpu": 7,
+      "prefix": 64,
+      "new": 8,
+      "observed_starts": 16,
+      "last_request_mtime_age_s": 0.9
+    }
+  ],
+  "errors": 0,
+  "status": {
+    "phase": "running",
+    "suite": "minedojo300",
+    "model": "GROW",
+    "utc": "2026-12-14T14:45:21.272432+00:00",
+    "scheduled": 900,
+    "children": {
+      "1332849": null,
+      "1332850": null,
+      "1332851": null,
+      "1332852": null,
+      "1332853": null,
+      "1332854": null,
+      "1332855": null,
+      "1332856": null
+    },
+    "retained": 496,
+    "completed": 560,
+    "completed_after_restart": 64,
+    "engines": 8,
+    "wall_seconds": 612.4138032260817,
+    "accepted_first_batch": true
+  },
+  "results": {
+    "all": {
+      "rows": 560,
+      "valid": 560,
+      "hits": 200,
+      "raw": 35.714,
+      "tasks": 192,
+      "tasks_with_three": 176,
+      "all_three_pct": 35.227,
+      "steps": 253.2,
+      "invalid_actions": 0,
+      "calls": 99665,
+      "retries": 0
+    },
+    "combat": {
+      "rows": 320,
+      "valid": 320,
+      "hits": 169,
+      "raw": 52.812,
+      "tasks": 112,
+      "tasks_with_three": 96,
+      "all_three_pct": 53.819,
+      "steps": 222.8,
+      "invalid_actions": 0,
+      "calls": 45240,
+      "retries": 0
+    },
+    "harvest": {
+      "rows": 240,
+      "valid": 240,
+      "hits": 31,
+      "raw": 12.917,
+      "tasks": 80,
+      "tasks_with_three": 80,
+      "all_three_pct": 12.917,
+      "steps": 418.8,
+      "invalid_actions": 0,
+      "calls": 54425,
+      "retries": 0
+    }
+  },
+  "interrupted_restarted_separate": 40,
+  "partial_requests_separate": 3843
+}

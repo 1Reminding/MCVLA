@@ -1,0 +1,9 @@
+{
+  "worker": 7,
+  "model": "ec1",
+  "utc": "2026-12-13T23:15:43.137014+00:00",
+  "episodes": 37,
+  "plan_sha256": "cf6232f10118378d23aa18943fae0f33152a72042a83e03bd441a0b1953e8fb9",
+  "results_sha256": "d80341b473a1742764837e33b50f8da27bbb629292938db48bd8ada168aa59db",
+  "init_sha256": "1d01853d42988d44c0127e64a1058826a176b35d01a27a0c6ececeb748450cd0"
+}

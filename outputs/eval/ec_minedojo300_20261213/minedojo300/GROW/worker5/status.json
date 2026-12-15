@@ -1,0 +1,7 @@
+{
+  "worker": 5,
+  "model": "GROW",
+  "completed": 64,
+  "scheduled": 112,
+  "utc": "2026-12-14T00:29:06.718789+00:00"
+}

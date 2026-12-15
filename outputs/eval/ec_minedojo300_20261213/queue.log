@@ -1,0 +1,17 @@
+2026-12-13T19:21:24.522301+00:00 awaiting mini 2830481 ['GROW', 'ec1', 'ecL']
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py", line 403, in <module>
+    queue()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py", line 383, in queue
+    data={m:run_model(m) for m in NAMES}
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py", line 383, in <dictcomp>
+    data={m:run_model(m) for m in NAMES}
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py", line 300, in run_model
+    completed=sum(read(f)['completed'] for f in folder.glob('worker*/status.json')),
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py", line 300, in <genexpr>
+    completed=sum(read(f)['completed'] for f in folder.glob('worker*/status.json')),
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_robust_plan.py", line 25, in read
+    return json.loads(path.read_text())
+  File "/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/pathlib.py", line 1135, in read_text
+    return f.read()
+OSError: [Errno 116] Stale file handle

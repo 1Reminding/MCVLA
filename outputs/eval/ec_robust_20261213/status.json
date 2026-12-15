@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-13T22:31:23.440364+00:00",
+  "phase": "robustness_complete",
+  "level": "hard",
+  "wall_seconds": 58025.745135717094,
+  "reserved_GPU_hours": 128.94610030159353,
+  "planned": 14664,
+  "pilot": 300,
+  "formal": 14364,
+  "models": [
+    "GROW",
+    "e4",
+    "e4b",
+    "ec0",
+    "ec1",
+    "ecL"
+  ],
+  "other_suites": {
+    "Mini": "skipped",
+    "Bench": "pending_configs"
+  }
+}

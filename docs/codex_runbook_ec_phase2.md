@@ -11,7 +11,7 @@
 
 **执行方式**：严格按下面的顺序（8 卡独占），每一步结束后汇报再进入下一步；任何验收失败就停下。
 
-## 2026-12-13 扩展评测修订（当前执行依据）
+## 2026-12-13 扩展评测修订（首轮已完成）
 
 本次用户授权在 hard 完成后自动接续 MCU Mini，再做 MineDojo-300。第 8 节取代 12 月 5 日旧顺序和 12 月 10 日说明第 3 节的扩展评测安排。训练与已有评测按实际凭据保留，ecL 为 250 次更新，eor 已完成，e4r 已取消。以下旧训练安排仅供追溯，当前没有新增训练。旧 hard 控制器里的 Mini skipped 只描述该控制器的职责。
 
@@ -110,14 +110,16 @@
 
 ### 8. MCU 与 MineDojo-300
 
+本节保留三模型首轮的任务安排。见[启动与验收记录](ec_mcu_queue_20261213.md)、[Hard 和 Mini 复核](../outputs/analysis/ec_eval_review_20261214T1431Z/README.md)及[MineDojo-300 首轮终局复核](../outputs/analysis/ec_minedojo_final_20261215T0323Z/README.md)。
+
 原 All 和 hard 保持六模型，e4/e4b 与 ec0/ec1 分别取 150 步两次训练均值，ecL 单列。按用户最后指定，新增 Mini 和 MineDojo-300 只依次跑 GROW、ec1（序列 1，150 步，第 6 次巩固后）、ecL（从 ec0 延续的序列 0，250 步，第 10 次巩固后）。e4、e4b、ec0 不在新增自动队列中。各模型共享每套评测的任务、种子和判分。八卡独占，按局数完成，不设总运行时限。
 
 | 顺序 | 评测 | 每模型规模 | 本阶段合计 | 处理 |
 |---|---|---:|---:|---|
 | 已完成 | MCU All，OpenHA 606efc6 兼容版 zero | 798 × 3 | 14,364 | 沿用原始结果，788 个名称，保留 10 条同名记录，排除 13 个 interact_block。没有另加一套 All |
-| 当前 | 同范围 hard | 798 × 3 | 14,364 | 试跑另计，保留既有控制器和决策。完成凭据、六模型结果及汇总有效，释放八卡后自动接续 |
-| 下一项 | MCU Mini | 30 × 10 | 900 | [GameWAM 发布清单](https://github.com/yunncheng/GameWAM/blob/e3a3d29a1eef4bc1f51ec161652bcc158f908321/experiments/minecraft/utils/task_sets.py)，采集、GUI、战斗各 10，zero，600 原生步。独立重测 10 局，不拼入旧 All 结果 |
-| 随后 | MineDojo-300 | 300 × 3 | 2,700 | [Player-1 任务集](https://github.com/TencentARC/Player-1/blob/be3ee399bb351d5a1b05ed8ad6af1dd727f57ff9/player1/evaluation/minestudio/minedojo_ported/data/minedojo_300.json)，前 3 个试次，战斗 200、采集 100。隔离环境，先核验两类真实初始化、动作、超时和成功判定，联调单列 |
+| 已完成 | 同范围 hard | 798 × 3 | 14,364 | 试跑另计，保留既有控制器和决策。完成凭据、六模型结果及汇总有效，释放八卡后自动接续 |
+| 已完成 | MCU Mini | 30 × 10 | 900 | [GameWAM 发布清单](https://github.com/yunncheng/GameWAM/blob/e3a3d29a1eef4bc1f51ec161652bcc158f908321/experiments/minecraft/utils/task_sets.py)，采集、GUI、战斗各 10，zero，600 原生步。独立重测 10 局，不拼入旧 All 结果 |
+| 已完成 | MineDojo-300 首轮 | 300 × 3 | 2,700 | [Player-1 任务集](https://github.com/TencentARC/Player-1/blob/be3ee399bb351d5a1b05ed8ad6af1dd727f57ff9/player1/evaluation/minestudio/minedojo_ported/data/minedojo_300.json)，前 3 个试次，战斗 200、采集 100。隔离环境，先核验两类真实初始化、动作、超时和成功判定，联调单列 |
 | 延后 | HiSTEVE MineStudio Bench | 20 × 3 | 0 排队 | 继续寻找原配置。获得后先核对 2 项，不自选任务替代。LongBench 暂不执行 |
 
 新增两表按预先指定的三个检查点分别报告，注明 ec1、ecL 是已查看 All 后选定的代表检查点。不在不同基准逐项选最好分，不把跨序列差值当成延长训练的因果效果。相对于同预算 RL 的证据来自原六模型表。

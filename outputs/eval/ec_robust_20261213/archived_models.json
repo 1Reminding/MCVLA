@@ -1,5 +1,13 @@
 {
-  "scope": "Completed model runs only. This is not the final six-model comparison.",
+  "scope": "Six completed Hard runs. The 300 pilot episodes are excluded.",
+  "formal_episodes": 14364,
+  "retained_per_model": 2391,
+  "common_exclusions": [
+    "openha606efc6_0020_r0",
+    "openha606efc6_0109_r1",
+    "openha606efc6_0141_r1"
+  ],
+  "report": "hard/analysis.json",
   "models": {
     "GROW": {
       "total": 2394,
@@ -32,6 +40,22 @@
         "invalid": 1
       },
       "completion_file": "hard/ec0/complete.json"
+    },
+    "ec1": {
+      "total": 2394,
+      "status": {
+        "complete": 2393,
+        "invalid": 1
+      },
+      "completion_file": "hard/ec1/complete.json"
+    },
+    "ecL": {
+      "total": 2394,
+      "status": {
+        "complete": 2393,
+        "invalid": 1
+      },
+      "completion_file": "hard/ecL/complete.json"
     }
   }
 }

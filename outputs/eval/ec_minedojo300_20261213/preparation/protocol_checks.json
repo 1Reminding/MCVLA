@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-13T19:20:06.935056+00:00",
+  "passed": true,
+  "checks": [
+    "native event thresholds for all 900 trials",
+    "first tick success, one reset retry, two failures invalidate",
+    "seed ranges",
+    "1000 step horizon"
+  ]
+}

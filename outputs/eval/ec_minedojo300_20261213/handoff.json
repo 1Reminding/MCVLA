@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-13T23:41:53.970516+00:00",
+  "previous": {
+    "completed": "2026-12-13T23:41:46.816765+00:00",
+    "analysis_sha256": "8b9d4d6bd33285d0252c101237637353cddd20c63ec85626c8a0dd6bc19f311d",
+    "models": [
+      "GROW",
+      "ec1",
+      "ecL"
+    ]
+  },
+  "models": [
+    "GROW",
+    "ec1",
+    "ecL"
+  ]
+}

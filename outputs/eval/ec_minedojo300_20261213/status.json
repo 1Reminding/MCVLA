@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-14T00:31:03.719530+00:00",
+  "phase": "stopped",
+  "error": "Traceback (most recent call last):\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py\", line 383, in queue\n    data={m:run_model(m) for m in NAMES}\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py\", line 383, in <dictcomp>\n    data={m:run_model(m) for m in NAMES}\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py\", line 300, in run_model\n    completed=sum(read(f)['completed'] for f in folder.glob('worker*/status.json')),\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py\", line 300, in <genexpr>\n    completed=sum(read(f)['completed'] for f in folder.glob('worker*/status.json')),\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_robust_plan.py\", line 25, in read\n    return json.loads(path.read_text())\n  File \"/mnt/liyang/xingqinghua/V2A/.conda/envs/v2a-openha/lib/python3.10/pathlib.py\", line 1135, in read_text\n    return f.read()\nOSError: [Errno 116] Stale file handle\n",
+  "last": {
+    "phase": "running",
+    "utc": "2026-12-14T00:30:53.318965+00:00",
+    "suite": "minedojo300",
+    "model": "GROW",
+    "scheduled": 900,
+    "children": {
+      "3699032": null,
+      "3699033": null,
+      "3699034": null,
+      "3699035": null,
+      "3699036": null,
+      "3699037": null,
+      "3699038": null,
+      "3699039": null
+    },
+    "completed": 488,
+    "engines": 8,
+    "wall_seconds": 2938.5987904670183,
+    "accepted_first_batch": true
+  }
+}

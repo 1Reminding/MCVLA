@@ -1,0 +1,14 @@
+{
+  "pid": 1332836,
+  "proc_start_ticks": "166998057",
+  "utc": "2026-12-14T14:35:08.109128+00:00",
+  "models": [
+    "GROW",
+    "ec1",
+    "ecL"
+  ],
+  "formal": 2700,
+  "remaining": 2204,
+  "receipt": "994fce6c6c6b77e0e685620b1277f19ff7fa4585936a8f22d1f5b3883e6badf8",
+  "original_receipt": "b2d2030954d7d85e21fa8ee5a5c8435263e94d4f55aafa11f18571155f6ddfcd"
+}
