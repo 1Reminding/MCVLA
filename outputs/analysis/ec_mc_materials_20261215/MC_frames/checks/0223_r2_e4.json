@@ -1,0 +1,42 @@
+{
+  "source": "MCU All zero / logged actions replayed in MineStudio on CPU",
+  "trial_id": "openha606efc6_0223_r2",
+  "task": "craft_item:baked_potato",
+  "model": "e4",
+  "results": "outputs/eval/ec_phase2_all/e4/worker7/results.jsonl",
+  "requests": "outputs/eval/ec_phase2_all/e4/worker7/requests.jsonl",
+  "reset": 1200000690,
+  "inference": 2000000690,
+  "seen": false,
+  "calls": 150,
+  "steps": 600,
+  "won": false,
+  "observed_steps": 600,
+  "observed_won": false,
+  "cfg": "aaa63c3f001f31b0d782fc956c9cb0122b870cb51143e3167e81f0f70d96008d",
+  "init": "4e4e749ea0d561dcf433b5e693632e9fe266cf2ff6a7b4909cc1e93eac01ac1f",
+  "action_list_sha256": "e1ab9eeb79780792e56cd19e1f3eb6cbf2d5df22b078a87808aeef4451e816df",
+  "check": {
+    "task_config_sha256": true,
+    "initial_state_sha256": true,
+    "effective_reset_seed": true,
+    "won": true,
+    "step_count": true,
+    "terminal_reason": true,
+    "phase_traj": false,
+    "ms_traj": false,
+    "stage": true,
+    "phi_traj": false,
+    "calls": true,
+    "done": true,
+    "dumps": true,
+    "actions": true,
+    "gui_states": true
+  },
+  "different_ms": [
+    107,
+    108,
+    109
+  ],
+  "elapsed": 71.54
+}

@@ -1,0 +1,99 @@
+{
+  "utc": "2026-12-15T11:02:45.411334+00:00",
+  "checked": 5400,
+  "common_valid": 900,
+  "task_count": 300,
+  "models": {
+    "GROW": {
+      "utc": "2026-12-14T15:20:46.304974+00:00",
+      "terminal": {
+        "environment_end": 52,
+        "success": 298,
+        "time_limit": 550
+      },
+      "retries": 0,
+      "total_ticks": 651286,
+      "total_requests": 162978,
+      "invalid_calls": 0,
+      "full_1000": 550
+    },
+    "e4": {
+      "utc": "2026-12-15T05:05:21.305359+00:00",
+      "terminal": {
+        "success": 330,
+        "time_limit": 506,
+        "environment_end": 64
+      },
+      "retries": 0,
+      "total_ticks": 627383,
+      "total_requests": 157039,
+      "invalid_calls": 0,
+      "full_1000": 506
+    },
+    "e4b": {
+      "utc": "2026-12-15T06:32:09.263263+00:00",
+      "terminal": {
+        "success": 313,
+        "time_limit": 532,
+        "environment_end": 55
+      },
+      "retries": 0,
+      "total_ticks": 647118,
+      "total_requests": 161943,
+      "invalid_calls": 0,
+      "full_1000": 532
+    },
+    "ec0": {
+      "utc": "2026-12-15T07:58:44.048044+00:00",
+      "terminal": {
+        "success": 361,
+        "time_limit": 491,
+        "environment_end": 48
+      },
+      "retries": 0,
+      "total_ticks": 601556,
+      "total_requests": 150575,
+      "invalid_calls": 0,
+      "full_1000": 491
+    },
+    "ec1": {
+      "utc": "2026-12-14T16:45:45.253992+00:00",
+      "terminal": {
+        "success": 350,
+        "time_limit": 512,
+        "environment_end": 38
+      },
+      "retries": 0,
+      "total_ticks": 615946,
+      "total_requests": 154160,
+      "invalid_calls": 0,
+      "full_1000": 512
+    },
+    "ecL": {
+      "utc": "2026-12-14T18:10:59.852741+00:00",
+      "terminal": {
+        "success": 352,
+        "time_limit": 512,
+        "environment_end": 36
+      },
+      "retries": 0,
+      "total_ticks": 605755,
+      "total_requests": 151633,
+      "invalid_calls": 0,
+      "full_1000": 512
+    }
+  },
+  "initial_matches": {
+    "inventory_matches": 900,
+    "equipped_items_matches": 900,
+    "player_pos_matches": 895,
+    "health_matches": 900,
+    "kill_entity_matches": 900,
+    "full_match": 895
+  },
+  "maximum_initial_distance": 0.17627990179476566,
+  "plan_hash": "4d33e3f8a4c016369427dcb9d17aa20bea79b9eed2429d1c6756a7c5d80c845c",
+  "trial_hash": "3046cfc9cb5c87699673df5e4f2c23fd60340cc2686f9c898497c59a50b77564",
+  "official_result_hash": "0fe8d40f05a91b9de3b0cc884e9269499bbe2b5eb780c3cbbadc0c71ff771df2",
+  "official_recomputed": true
+}

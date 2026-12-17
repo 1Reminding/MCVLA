@@ -1,5 +1,6 @@
 outputs/analysis/ec_eval_review_20261214T1431Z/orphan_release.json
 outputs/audit_v3/RUN_LOG.md
+outputs/eval/ec_minedojo300_extra_20261215/orphan_cleanup.json
 outputs/eval/ec_phase2_all/_attempts/startup_20261207T040305Z/control/startup_failure_diagnosis.json
 outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4.try1.log
 outputs/rl_runs/_attempts/ec_phase1/20261202T113445Z/e4/train.log

@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-16T17:50:12.564424+00:00",
+  "command": [
+    "scripts/eval/ec_mini_extra.py",
+    "mini",
+    "run"
+  ],
+  "scheduled": 900
+}

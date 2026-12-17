@@ -1,0 +1,690 @@
+{
+  "summary": {
+    "model": "e4",
+    "utc": "2026-12-15T03:44:20.916536+00:00",
+    "references": [
+      "GROW",
+      "ec1",
+      "ecL"
+    ],
+    "engine_options_matched": 8,
+    "first_inputs": 64,
+    "reference_comparisons": 192,
+    "matched_trials_sha256": "3046cfc9cb5c87699673df5e4f2c23fd60340cc2686f9c898497c59a50b77564",
+    "min_rgb_std": 23.860852821640876,
+    "max_position_difference": 0.0,
+    "differences": {
+      "GROW": {
+        "inventory": 0,
+        "equipped_items": 0,
+        "health": 0,
+        "kill_entity": 0,
+        "player_pos": 0
+      },
+      "ec1": {
+        "inventory": 0,
+        "equipped_items": 0,
+        "health": 0,
+        "kill_entity": 0,
+        "player_pos": 0
+      },
+      "ecL": {
+        "inventory": 0,
+        "equipped_items": 0,
+        "health": 0,
+        "kill_entity": 0,
+        "player_pos": 0
+      }
+    },
+    "terminal_rows": 0,
+    "valid": 0,
+    "counted_calls": 0,
+    "invalid_actions": 0,
+    "retries": 0,
+    "successes": 0,
+    "by_group": {},
+    "first_batch_accepted": false
+  },
+  "records": [
+    {
+      "id": "combat_chicken_plains_barehand.trial-000",
+      "rank": 0,
+      "world": 685205537,
+      "reset": 1932288047,
+      "inference": 2030000019,
+      "input_sha256": "fd089835634271cee9f9a8deacf056a329b9e64dcca4e0d9919a28a7729bf940",
+      "rgb_std": 47.70494562274775,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_sheep_forest_diamond_armors_iron_sword_shield.trial-002",
+      "rank": 0,
+      "world": 576014461,
+      "reset": 884081322,
+      "inference": 2030000027,
+      "input_sha256": "11323661fb8979b80797f384e2647806f8ee89ed5d349938e3c35613a98b0b53",
+      "rgb_std": 63.12217899165825,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_husk_desert_diamond_armors_iron_sword_shield.trial-001",
+      "rank": 0,
+      "world": 1217547227,
+      "reset": 1134332856,
+      "inference": 2030000035,
+      "input_sha256": "0e8fc26558a352414d8191e728c19731c3399b74d838018171d8cd2705b22d19",
+      "rgb_std": 62.61813991935054,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_cow_plains_iron_armors_wooden_sword_shield.trial-000",
+      "rank": 0,
+      "world": 585975696,
+      "reset": 1220481107,
+      "inference": 2030000043,
+      "input_sha256": "c04e1c5a01b4137511ae03ce65dd5602293be4e686dbdf06162d905fd7272301",
+      "rgb_std": 63.96228606457495,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_skeleton_plains_diamond_armors_iron_sword_shield.trial-002",
+      "rank": 0,
+      "world": 1858794805,
+      "reset": 921838200,
+      "inference": 2030000051,
+      "input_sha256": "fc2c60bfeae85a316f480b0eb39854c85a294bebcc4906b077d4194494662c06",
+      "rgb_std": 35.96374874553389,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_spider_forest_diamond_armors_diamond_sword_shield.trial-001",
+      "rank": 0,
+      "world": 1724947283,
+      "reset": 1133234954,
+      "inference": 2030000059,
+      "input_sha256": "8b5cb860152c7249d999fc48ad2079f9c8b4acda3bc2ed970f5a62b72d9fabf8",
+      "rgb_std": 66.7298916482015,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_rabbit_desert_diamond_armors_iron_sword_shield.trial-000",
+      "rank": 0,
+      "world": 76120443,
+      "reset": 1419328956,
+      "inference": 2030000067,
+      "input_sha256": "f0a80780e5f408aa3475ee430e0068e0990d60f249615a9c6c41896eeb42f25d",
+      "rgb_std": 33.69446860259451,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_log_with_diamond_axe.trial-002",
+      "rank": 0,
+      "world": 1696071042,
+      "reset": 338809209,
+      "inference": 2030000075,
+      "input_sha256": "c48d3c1a73a121c240f114cde85481b83bee2caceedd7bed73750c7b5b4a5e3f",
+      "rgb_std": 24.211362697493964,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_chicken_plains_barehand.trial-001",
+      "rank": 1,
+      "world": 64325274,
+      "reset": 227762805,
+      "inference": 2030000020,
+      "input_sha256": "fd089835634271cee9f9a8deacf056a329b9e64dcca4e0d9919a28a7729bf940",
+      "rgb_std": 43.701712800418505,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_iron_ore_with_stone_pickaxe.trial-000",
+      "rank": 1,
+      "world": 165430992,
+      "reset": 1415035255,
+      "inference": 2030000028,
+      "input_sha256": "482e7b410105c3c9c7bee07f2ea0d9bcf69f11b627a6e32275e038d22537d1b5",
+      "rgb_std": 37.989015443613596,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_husk_desert_diamond_armors_iron_sword_shield.trial-002",
+      "rank": 1,
+      "world": 2027286803,
+      "reset": 1604497201,
+      "inference": 2030000036,
+      "input_sha256": "0e8fc26558a352414d8191e728c19731c3399b74d838018171d8cd2705b22d19",
+      "rgb_std": 35.2346317444029,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_cow_plains_iron_armors_wooden_sword_shield.trial-001",
+      "rank": 1,
+      "world": 1903907608,
+      "reset": 1371188425,
+      "inference": 2030000044,
+      "input_sha256": "c04e1c5a01b4137511ae03ce65dd5602293be4e686dbdf06162d905fd7272301",
+      "rgb_std": 29.001976041634954,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_log.trial-000",
+      "rank": 1,
+      "world": 1648740191,
+      "reset": 1425664893,
+      "inference": 2030000052,
+      "input_sha256": "1895b652a2f844cd8d580854fec0e0576cb9c5aedfad8a04c5e348fdd5afb14b",
+      "rgb_std": 32.18056046667104,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_spider_forest_diamond_armors_diamond_sword_shield.trial-002",
+      "rank": 1,
+      "world": 1420937648,
+      "reset": 836677328,
+      "inference": 2030000060,
+      "input_sha256": "8b5cb860152c7249d999fc48ad2079f9c8b4acda3bc2ed970f5a62b72d9fabf8",
+      "rgb_std": 53.384458495211554,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_rabbit_desert_diamond_armors_iron_sword_shield.trial-001",
+      "rank": 1,
+      "world": 342047141,
+      "reset": 299295956,
+      "inference": 2030000068,
+      "input_sha256": "f0a80780e5f408aa3475ee430e0068e0990d60f249615a9c6c41896eeb42f25d",
+      "rgb_std": 46.967839002870875,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_sheep_extreme_hills_barehand.trial-000",
+      "rank": 1,
+      "world": 425094017,
+      "reset": 632488027,
+      "inference": 2030000076,
+      "input_sha256": "05ced29c689d6b61f090f3fb1604fcdeff5f6aa5d931ec39fedfed39444f89e7",
+      "rgb_std": 43.93834890011913,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_chicken_plains_barehand.trial-002",
+      "rank": 2,
+      "world": 2034655853,
+      "reset": 1533716765,
+      "inference": 2030000021,
+      "input_sha256": "fd089835634271cee9f9a8deacf056a329b9e64dcca4e0d9919a28a7729bf940",
+      "rgb_std": 61.42147985768623,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_iron_ore_with_stone_pickaxe.trial-001",
+      "rank": 2,
+      "world": 938093859,
+      "reset": 1259294968,
+      "inference": 2030000029,
+      "input_sha256": "482e7b410105c3c9c7bee07f2ea0d9bcf69f11b627a6e32275e038d22537d1b5",
+      "rgb_std": 34.47986513693963,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_zombie_plains_diamond_armors_diamond_sword_shield.trial-000",
+      "rank": 2,
+      "world": 664761786,
+      "reset": 584402533,
+      "inference": 2030000037,
+      "input_sha256": "20cb98bc19b3ea3a5b66b6b37522816fbf35e8389fb9c48bf186aba2eeb5929a",
+      "rgb_std": 53.63320063711306,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_cow_plains_iron_armors_wooden_sword_shield.trial-002",
+      "rank": 2,
+      "world": 456055774,
+      "reset": 827638560,
+      "inference": 2030000045,
+      "input_sha256": "c04e1c5a01b4137511ae03ce65dd5602293be4e686dbdf06162d905fd7272301",
+      "rgb_std": 30.586720147055335,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_log.trial-001",
+      "rank": 2,
+      "world": 535282456,
+      "reset": 1574581434,
+      "inference": 2030000053,
+      "input_sha256": "1895b652a2f844cd8d580854fec0e0576cb9c5aedfad8a04c5e348fdd5afb14b",
+      "rgb_std": 64.76828508298203,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_pumpkin_seeds.trial-000",
+      "rank": 2,
+      "world": 765005902,
+      "reset": 1243295923,
+      "inference": 2030000061,
+      "input_sha256": "29ceac30fcf97d7563bc1b6672fef917d8ca5194dff1760042604100b6c8643c",
+      "rgb_std": 30.5263388910786,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_rabbit_desert_diamond_armors_iron_sword_shield.trial-002",
+      "rank": 2,
+      "world": 1467741144,
+      "reset": 1589291561,
+      "inference": 2030000069,
+      "input_sha256": "f0a80780e5f408aa3475ee430e0068e0990d60f249615a9c6c41896eeb42f25d",
+      "rgb_std": 32.35944379379136,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_sheep_extreme_hills_barehand.trial-001",
+      "rank": 2,
+      "world": 768163873,
+      "reset": 1398840634,
+      "inference": 2030000077,
+      "input_sha256": "05ced29c689d6b61f090f3fb1604fcdeff5f6aa5d931ec39fedfed39444f89e7",
+      "rgb_std": 58.169407566577405,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_cobblestone_with_wooden_pickaxe.trial-000",
+      "rank": 3,
+      "world": 1875553717,
+      "reset": 1773841127,
+      "inference": 2030000022,
+      "input_sha256": "170394d6bad69e6a322284a757a43b002801157155f0fa8ef67298d5960baaa9",
+      "rgb_std": 61.20923215928517,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_iron_ore_with_stone_pickaxe.trial-002",
+      "rank": 3,
+      "world": 105714368,
+      "reset": 906334042,
+      "inference": 2030000030,
+      "input_sha256": "482e7b410105c3c9c7bee07f2ea0d9bcf69f11b627a6e32275e038d22537d1b5",
+      "rgb_std": 33.130972750163714,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_zombie_plains_diamond_armors_diamond_sword_shield.trial-001",
+      "rank": 3,
+      "world": 1075903151,
+      "reset": 869689803,
+      "inference": 2030000038,
+      "input_sha256": "20cb98bc19b3ea3a5b66b6b37522816fbf35e8389fb9c48bf186aba2eeb5929a",
+      "rgb_std": 45.40298778376333,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_baked_potato_with_furnace_and_fuel.trial-000",
+      "rank": 3,
+      "world": 97310610,
+      "reset": 1169048650,
+      "inference": 2030000046,
+      "input_sha256": "46b20f11c93a6f6d8bee6ff1f9c616983cc88021d8261659c3d053522132998a",
+      "rgb_std": 42.30371553643791,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_log.trial-002",
+      "rank": 3,
+      "world": 408382961,
+      "reset": 290188409,
+      "inference": 2030000054,
+      "input_sha256": "1895b652a2f844cd8d580854fec0e0576cb9c5aedfad8a04c5e348fdd5afb14b",
+      "rgb_std": 24.579514947777326,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_pumpkin_seeds.trial-001",
+      "rank": 3,
+      "world": 174446888,
+      "reset": 711841887,
+      "inference": 2030000062,
+      "input_sha256": "29ceac30fcf97d7563bc1b6672fef917d8ca5194dff1760042604100b6c8643c",
+      "rgb_std": 29.13917205691648,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_mooshroom_mushroom_island_diamond_armors_diamond_sword_shield.trial-000",
+      "rank": 3,
+      "world": 1768455672,
+      "reset": 1870549442,
+      "inference": 2030000070,
+      "input_sha256": "48bcb329b03aafbfbf307f56be2d7ec0836a98c94024a483cae626da72aedcaa",
+      "rgb_std": 53.068316625260785,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_sheep_extreme_hills_barehand.trial-002",
+      "rank": 3,
+      "world": 796887608,
+      "reset": 606211086,
+      "inference": 2030000078,
+      "input_sha256": "05ced29c689d6b61f090f3fb1604fcdeff5f6aa5d931ec39fedfed39444f89e7",
+      "rgb_std": 39.655865403843116,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_cobblestone_with_wooden_pickaxe.trial-001",
+      "rank": 4,
+      "world": 578455241,
+      "reset": 831212295,
+      "inference": 2030000023,
+      "input_sha256": "170394d6bad69e6a322284a757a43b002801157155f0fa8ef67298d5960baaa9",
+      "rgb_std": 61.29994569417414,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_cow_forest_diamond_armors_wooden_sword_shield.trial-000",
+      "rank": 4,
+      "world": 1458551329,
+      "reset": 552910012,
+      "inference": 2030000031,
+      "input_sha256": "7a9b16168c65a42c28615a599fc3d29b934e603be01987aba183e70e1e28bda5",
+      "rgb_std": 68.28002394466625,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_zombie_plains_diamond_armors_diamond_sword_shield.trial-002",
+      "rank": 4,
+      "world": 789583146,
+      "reset": 1170067139,
+      "inference": 2030000039,
+      "input_sha256": "20cb98bc19b3ea3a5b66b6b37522816fbf35e8389fb9c48bf186aba2eeb5929a",
+      "rgb_std": 59.53742624131572,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_baked_potato_with_furnace_and_fuel.trial-001",
+      "rank": 4,
+      "world": 1202861180,
+      "reset": 1926623133,
+      "inference": 2030000047,
+      "input_sha256": "46b20f11c93a6f6d8bee6ff1f9c616983cc88021d8261659c3d053522132998a",
+      "rgb_std": 45.58509601178161,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_spider_forest_diamond_armors_iron_sword_shield.trial-000",
+      "rank": 4,
+      "world": 1297335507,
+      "reset": 951176589,
+      "inference": 2030000055,
+      "input_sha256": "6e46e7463b547c9d0e0554de3d12ffd1820aa345fdb32bc6ce94ea3ec1024a8c",
+      "rgb_std": 63.263421049459005,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_pumpkin_seeds.trial-002",
+      "rank": 4,
+      "world": 989273629,
+      "reset": 467796645,
+      "inference": 2030000063,
+      "input_sha256": "29ceac30fcf97d7563bc1b6672fef917d8ca5194dff1760042604100b6c8643c",
+      "rgb_std": 59.314911591000325,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_mooshroom_mushroom_island_diamond_armors_diamond_sword_shield.trial-001",
+      "rank": 4,
+      "world": 2079402388,
+      "reset": 1103341534,
+      "inference": 2030000071,
+      "input_sha256": "48bcb329b03aafbfbf307f56be2d7ec0836a98c94024a483cae626da72aedcaa",
+      "rgb_std": 61.28808245110859,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_stick_jungle.trial-000",
+      "rank": 4,
+      "world": 1879803014,
+      "reset": 468315673,
+      "inference": 2030000079,
+      "input_sha256": "59649aee8576ebd06b9dc3647fb1c7fda353e3971a0480b84359be3c9636e33c",
+      "rgb_std": 48.92511089135731,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_cobblestone_with_wooden_pickaxe.trial-002",
+      "rank": 5,
+      "world": 633977356,
+      "reset": 751118501,
+      "inference": 2030000024,
+      "input_sha256": "170394d6bad69e6a322284a757a43b002801157155f0fa8ef67298d5960baaa9",
+      "rgb_std": 23.860852821640876,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_cow_forest_diamond_armors_wooden_sword_shield.trial-001",
+      "rank": 5,
+      "world": 685012104,
+      "reset": 678332104,
+      "inference": 2030000032,
+      "input_sha256": "7a9b16168c65a42c28615a599fc3d29b934e603be01987aba183e70e1e28bda5",
+      "rgb_std": 34.13007867210664,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_red_mushroom.trial-000",
+      "rank": 5,
+      "world": 416792615,
+      "reset": 2085159931,
+      "inference": 2030000040,
+      "input_sha256": "f5d4a5a791aa99721c211b2caf13d408c2f43c7828fe5ba407a95370646d2670",
+      "rgb_std": 58.91042473754422,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_baked_potato_with_furnace_and_fuel.trial-002",
+      "rank": 5,
+      "world": 1400134643,
+      "reset": 346313233,
+      "inference": 2030000048,
+      "input_sha256": "46b20f11c93a6f6d8bee6ff1f9c616983cc88021d8261659c3d053522132998a",
+      "rgb_std": 55.01681935997063,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_spider_forest_diamond_armors_iron_sword_shield.trial-001",
+      "rank": 5,
+      "world": 60726335,
+      "reset": 385052456,
+      "inference": 2030000056,
+      "input_sha256": "6e46e7463b547c9d0e0554de3d12ffd1820aa345fdb32bc6ce94ea3ec1024a8c",
+      "rgb_std": 62.490234768259725,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_brick_taiga_with_furnace_and_fuel.trial-000",
+      "rank": 5,
+      "world": 1028427081,
+      "reset": 310757311,
+      "inference": 2030000064,
+      "input_sha256": "47377105aeb9edd758b0f03466b65ae6dcaa52cba98a9fd02a8db30a65fbe769",
+      "rgb_std": 57.067690958354746,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_mooshroom_mushroom_island_diamond_armors_diamond_sword_shield.trial-002",
+      "rank": 5,
+      "world": 1165094323,
+      "reset": 805028608,
+      "inference": 2030000072,
+      "input_sha256": "48bcb329b03aafbfbf307f56be2d7ec0836a98c94024a483cae626da72aedcaa",
+      "rgb_std": 30.360941027908115,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_stick_jungle.trial-001",
+      "rank": 5,
+      "world": 2084956073,
+      "reset": 862652668,
+      "inference": 2030000080,
+      "input_sha256": "59649aee8576ebd06b9dc3647fb1c7fda353e3971a0480b84359be3c9636e33c",
+      "rgb_std": 24.642522534598594,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_sheep_forest_diamond_armors_iron_sword_shield.trial-000",
+      "rank": 6,
+      "world": 1924917284,
+      "reset": 1087324926,
+      "inference": 2030000025,
+      "input_sha256": "11323661fb8979b80797f384e2647806f8ee89ed5d349938e3c35613a98b0b53",
+      "rgb_std": 36.141784812803095,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_cow_forest_diamond_armors_wooden_sword_shield.trial-002",
+      "rank": 6,
+      "world": 397189026,
+      "reset": 1099193999,
+      "inference": 2030000033,
+      "input_sha256": "7a9b16168c65a42c28615a599fc3d29b934e603be01987aba183e70e1e28bda5",
+      "rgb_std": 34.81883534389764,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_red_mushroom.trial-001",
+      "rank": 6,
+      "world": 1724117098,
+      "reset": 852573623,
+      "inference": 2030000041,
+      "input_sha256": "f5d4a5a791aa99721c211b2caf13d408c2f43c7828fe5ba407a95370646d2670",
+      "rgb_std": 58.03049132853381,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_skeleton_plains_diamond_armors_iron_sword_shield.trial-000",
+      "rank": 6,
+      "world": 1397792846,
+      "reset": 82869521,
+      "inference": 2030000049,
+      "input_sha256": "fc2c60bfeae85a316f480b0eb39854c85a294bebcc4906b077d4194494662c06",
+      "rgb_std": 37.82108045580147,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_spider_forest_diamond_armors_iron_sword_shield.trial-002",
+      "rank": 6,
+      "world": 1230178154,
+      "reset": 640946996,
+      "inference": 2030000057,
+      "input_sha256": "6e46e7463b547c9d0e0554de3d12ffd1820aa345fdb32bc6ce94ea3ec1024a8c",
+      "rgb_std": 47.084676788710915,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_brick_taiga_with_furnace_and_fuel.trial-001",
+      "rank": 6,
+      "world": 1748581484,
+      "reset": 465811063,
+      "inference": 2030000065,
+      "input_sha256": "47377105aeb9edd758b0f03466b65ae6dcaa52cba98a9fd02a8db30a65fbe769",
+      "rgb_std": 40.494917540625835,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_log_with_diamond_axe.trial-000",
+      "rank": 6,
+      "world": 1422112170,
+      "reset": 1235360617,
+      "inference": 2030000073,
+      "input_sha256": "c48d3c1a73a121c240f114cde85481b83bee2caceedd7bed73750c7b5b4a5e3f",
+      "rgb_std": 37.43583750778169,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_stick_jungle.trial-002",
+      "rank": 6,
+      "world": 905233836,
+      "reset": 1016239862,
+      "inference": 2030000081,
+      "input_sha256": "59649aee8576ebd06b9dc3647fb1c7fda353e3971a0480b84359be3c9636e33c",
+      "rgb_std": 54.82097781470148,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_sheep_forest_diamond_armors_iron_sword_shield.trial-001",
+      "rank": 7,
+      "world": 1042892577,
+      "reset": 1281033542,
+      "inference": 2030000026,
+      "input_sha256": "11323661fb8979b80797f384e2647806f8ee89ed5d349938e3c35613a98b0b53",
+      "rgb_std": 43.11247067391217,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_husk_desert_diamond_armors_iron_sword_shield.trial-000",
+      "rank": 7,
+      "world": 1525189407,
+      "reset": 1660147744,
+      "inference": 2030000034,
+      "input_sha256": "0e8fc26558a352414d8191e728c19731c3399b74d838018171d8cd2705b22d19",
+      "rgb_std": 61.48292229412705,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_red_mushroom.trial-002",
+      "rank": 7,
+      "world": 1146058702,
+      "reset": 633989422,
+      "inference": 2030000042,
+      "input_sha256": "f5d4a5a791aa99721c211b2caf13d408c2f43c7828fe5ba407a95370646d2670",
+      "rgb_std": 61.24678407828064,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_skeleton_plains_diamond_armors_iron_sword_shield.trial-001",
+      "rank": 7,
+      "world": 422007641,
+      "reset": 1020724117,
+      "inference": 2030000050,
+      "input_sha256": "fc2c60bfeae85a316f480b0eb39854c85a294bebcc4906b077d4194494662c06",
+      "rgb_std": 29.19251619486747,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "combat_spider_forest_diamond_armors_diamond_sword_shield.trial-000",
+      "rank": 7,
+      "world": 681797864,
+      "reset": 417893499,
+      "inference": 2030000058,
+      "input_sha256": "8b5cb860152c7249d999fc48ad2079f9c8b4acda3bc2ed970f5a62b72d9fabf8",
+      "rgb_std": 65.64418686209207,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_brick_taiga_with_furnace_and_fuel.trial-002",
+      "rank": 7,
+      "world": 1087391356,
+      "reset": 1275382761,
+      "inference": 2030000066,
+      "input_sha256": "47377105aeb9edd758b0f03466b65ae6dcaa52cba98a9fd02a8db30a65fbe769",
+      "rgb_std": 38.91134440551644,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_log_with_diamond_axe.trial-001",
+      "rank": 7,
+      "world": 353989764,
+      "reset": 7771747,
+      "inference": 2030000074,
+      "input_sha256": "c48d3c1a73a121c240f114cde85481b83bee2caceedd7bed73750c7b5b4a5e3f",
+      "rgb_std": 57.67486928091712,
+      "initial_max_distance": 0.0
+    },
+    {
+      "id": "harvest_1_coal_with_iron_pickaxe.trial-000",
+      "rank": 7,
+      "world": 1965232725,
+      "reset": 1040111407,
+      "inference": 2030000082,
+      "input_sha256": "da46841661a4f7e7a76e173d295b9d967fd55977bc1e89167f61edb1cdf7ed94",
+      "rgb_std": 65.87697207381395,
+      "initial_max_distance": 0.0
+    }
+  ]
+}

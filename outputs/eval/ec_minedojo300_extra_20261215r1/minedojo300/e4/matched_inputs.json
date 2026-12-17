@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-15T03:44:06.713525+00:00",
+  "reference": "ec1",
+  "model": "e4",
+  "reset_checks": 64,
+  "prompt_token_seed_checks": 64,
+  "matched_engine_configs": 8,
+  "extra_probe_episodes": 0
+}

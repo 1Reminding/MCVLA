@@ -1,0 +1,10 @@
+suite,metric,records,RL,EC,delta_pp,lo,hi
+zero,asr_complete,797,65.0743,70.3602,5.2859,3.2875,7.2841
+zero,one_hit_component,797,27.2339,27.6859,0.4519,-0.313,1.2039
+zero,additional_hits_component,797,37.8404,42.6744,4.834,3.0826,6.5915
+hard,asr_complete,795,32.7304,35.7451,3.0146,1.1849,4.8225
+hard,one_hit_component,795,17.8479,18.9237,1.0758,0.0931,1.9922
+hard,additional_hits_component,795,14.8825,16.8214,1.9389,0.4889,3.3281
+MineDojo,asr_complete,300,35.7222,39.5,3.7778,1.5556,5.9444
+MineDojo,one_hit_component,300,18.5556,19.2778,0.7222,-0.2778,1.7222
+MineDojo,additional_hits_component,300,17.1667,20.2222,3.0556,1.2778,4.7778

@@ -1,0 +1,16 @@
+{
+  "model": "ec0",
+  "utc": "2026-12-15T06:32:10.235397+00:00",
+  "gpus": [
+    "0, 0, 0",
+    "1, 0, 0",
+    "2, 0, 0",
+    "3, 0, 0",
+    "4, 0, 0",
+    "5, 0, 0",
+    "6, 0, 0",
+    "7, 0, 0"
+  ],
+  "plan": "4d33e3f8a4c016369427dcb9d17aa20bea79b9eed2429d1c6756a7c5d80c845c",
+  "checkpoint": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6"
+}

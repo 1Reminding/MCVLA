@@ -1,0 +1,134 @@
+[
+  {
+    "models": [
+      "GROW",
+      "ec1"
+    ],
+    "n": 64,
+    "different_fields": {
+      "any": 14,
+      "inventory": 0,
+      "equipped_items": 0,
+      "health": 0,
+      "isGuiOpen": 0,
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "pitch": 0,
+      "yaw": 0,
+      "target_mobs": 0,
+      "mobs_query_available": 0
+    },
+    "max_position_delta_blocks": 0.8778130060982027
+  },
+  {
+    "models": [
+      "GROW",
+      "ecL"
+    ],
+    "n": 64,
+    "different_fields": {
+      "any": 9,
+      "inventory": 0,
+      "equipped_items": 0,
+      "health": 0,
+      "isGuiOpen": 0,
+      "x": 0,
+      "y": 9,
+      "z": 2,
+      "pitch": 0,
+      "yaw": 0,
+      "target_mobs": 0,
+      "mobs_query_available": 0
+    },
+    "max_position_delta_blocks": 0.8249579829755398
+  },
+  {
+    "models": [
+      "GROW",
+      "e4"
+    ],
+    "n": 64,
+    "different_fields": {
+      "any": 13,
+      "inventory": 0,
+      "equipped_items": 0,
+      "health": 0,
+      "isGuiOpen": 0,
+      "x": 0,
+      "y": 13,
+      "z": 0,
+      "pitch": 0,
+      "yaw": 0,
+      "target_mobs": 0,
+      "mobs_query_available": 0
+    },
+    "max_position_delta_blocks": 0.7684762024129839
+  },
+  {
+    "models": [
+      "ec1",
+      "ecL"
+    ],
+    "n": 64,
+    "different_fields": {
+      "any": 15,
+      "inventory": 0,
+      "equipped_items": 0,
+      "health": 0,
+      "isGuiOpen": 0,
+      "x": 1,
+      "y": 15,
+      "z": 3,
+      "pitch": 0,
+      "yaw": 0,
+      "target_mobs": 0,
+      "mobs_query_available": 0
+    },
+    "max_position_delta_blocks": 0.8778130060982027
+  },
+  {
+    "models": [
+      "ec1",
+      "e4"
+    ],
+    "n": 64,
+    "different_fields": {
+      "any": 9,
+      "inventory": 0,
+      "equipped_items": 0,
+      "health": 0,
+      "isGuiOpen": 0,
+      "x": 1,
+      "y": 9,
+      "z": 1,
+      "pitch": 0,
+      "yaw": 0,
+      "target_mobs": 0,
+      "mobs_query_available": 0
+    },
+    "max_position_delta_blocks": 0.8778130060982027
+  },
+  {
+    "models": [
+      "ecL",
+      "e4"
+    ],
+    "n": 64,
+    "different_fields": {
+      "any": 14,
+      "inventory": 0,
+      "equipped_items": 0,
+      "health": 0,
+      "isGuiOpen": 0,
+      "x": 0,
+      "y": 14,
+      "z": 2,
+      "pitch": 0,
+      "yaw": 0,
+      "target_mobs": 0,
+      "mobs_query_available": 0
+    },
+    "max_position_delta_blocks": 0.8249579829755398
+  }
+]

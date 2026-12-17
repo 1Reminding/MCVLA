@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-17T03:16:07.076501+00:00",
+  "model": "ec0",
+  "reference_test": false,
+  "workers": 8,
+  "trials": 64,
+  "checkpoint": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/sft/ec0_s6",
+  "weights_sha": "f2b44dc6085fd23009cfd5009ee1557479424b10a3e008ad297054ca801d1722",
+  "plan_sha": "4ab31b15fde01073433a7ba51f8cfe6b62ab58daaffff62c8b262224d4000e2e",
+  "metrics": {
+    "checked_requests": 2854,
+    "valid": 64,
+    "retries": 0,
+    "invalid_actions": 0,
+    "successes": 56,
+    "engine_matches": 24,
+    "paired_inputs": 192,
+    "identical_initial_state": 145
+  },
+  "initial_field_differences": {
+    "player_pos": 47
+  },
+  "provisional": true
+}

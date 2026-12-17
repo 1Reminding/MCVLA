@@ -1,0 +1,13 @@
+{
+  "pid": 3204144,
+  "proc_start_ticks": "171681949",
+  "utc": "2026-12-15T03:35:48.306654+00:00",
+  "models": [
+    "e4",
+    "e4b",
+    "ec0"
+  ],
+  "formal": 2700,
+  "receipt": "c386fafb1aa92d7f456ce1feb772f87800d5c5b42f1ec53d235e4cbe10127000",
+  "previous": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_minedojo300_20261214r1"
+}

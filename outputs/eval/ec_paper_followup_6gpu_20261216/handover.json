@@ -1,0 +1,57 @@
+{
+  "previous": {
+    "utc": "2026-12-15T12:17:33.056941+00:00",
+    "pid": 651508,
+    "start_ticks": "174812585",
+    "steps": [
+      {
+        "name": "mini",
+        "episodes": 900,
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_mcu_mini_extra_20261215"
+      },
+      {
+        "name": "all_e4L",
+        "episodes": 2394,
+        "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_phase2_all/extensions/e4L"
+      }
+    ],
+    "sha256": {
+      "outputs/eval/ec_mcu_mini_extra_20261215/preparation/acceptance.json": "535f71477780691fef932c7507e1a462248da7400ae408267ebd03afd3ff0f4d",
+      "scripts/eval/ec_mini_extra.py": "5f7f2c0ef0da8f4f6f3c57c323d9137aa188ec559508321074f825b8ee43693a",
+      "outputs/eval/ec_phase2_all/extensions/e4L/acceptance.json": "40edfa0c687fa4a82844546f05a38256f8ec236defe08e0cb28a5d8b8032feb4",
+      "scripts/eval/ec_all_e4L.py": "c7964810e3513522d8af3bc7be32d8e35df938d0491014de795fe0e779ad9fe1"
+    }
+  },
+  "status": {
+    "utc": "2026-12-16T13:28:56.138274+00:00",
+    "phase": "waiting_for_8_idle_gpus",
+    "job": "mini",
+    "ready_checks": 0,
+    "external_compute_processes": 2,
+    "gpu_memory_MiB": [
+      33301,
+      33301,
+      33301,
+      33301,
+      33301,
+      33301,
+      70259,
+      70283
+    ],
+    "gpu_util_pct": [
+      35,
+      35,
+      35,
+      36,
+      35,
+      36,
+      84,
+      92
+    ],
+    "disk_free_GiB": 7727
+  },
+  "reason": "Requested six-GPU scheduling, replaced while waiting, no GPU trials started",
+  "recorded": "2026-12-16T13:29:07.225984+00:00",
+  "exited": "2026-12-16T13:29:21.193114+00:00",
+  "started_trials": 0
+}

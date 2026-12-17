@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-15T03:37:00.725668+00:00",
+  "phase": "stopped",
+  "error": "Traceback (most recent call last):\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_dojo_extra.py\", line 240, in queue\n    data[m]=q.run_model(m)\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py\", line 296, in run_model\n    require(all(c in (None,0) for c in codes.values()) and not list(folder.glob('failure*.json')),\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_all.py\", line 39, in require\n    raise RuntimeError(message)\nRuntimeError: Worker failed e4 {3204351: None, 3204352: None, 3204353: 1, 3204354: None, 3204355: None, 3204357: 1, 3204358: None, 3204363: None}\n",
+  "last": {
+    "phase": "running",
+    "utc": "2026-12-15T03:36:50.648030+00:00",
+    "suite": "minedojo300",
+    "model": "e4",
+    "scheduled": 900,
+    "children": {
+      "3204351": null,
+      "3204352": null,
+      "3204353": null,
+      "3204354": null,
+      "3204355": null,
+      "3204357": null,
+      "3204358": null,
+      "3204363": null
+    },
+    "completed": 0,
+    "engines": 0,
+    "wall_seconds": 60.17546889092773,
+    "accepted_first_batch": false
+  }
+}

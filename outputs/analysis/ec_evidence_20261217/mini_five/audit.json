@@ -1,0 +1,66 @@
+{
+  "utc": "2026-12-17T03:12:38.583221+00:00",
+  "models": {
+    "GROW": {
+      "episodes": 300,
+      "requests": 20005,
+      "invalid": 0,
+      "retries": 0,
+      "invalid_actions": 0
+    },
+    "e4": {
+      "episodes": 300,
+      "requests": 17536,
+      "invalid": 0,
+      "retries": 0,
+      "invalid_actions": 0
+    },
+    "e4b": {
+      "episodes": 300,
+      "requests": 16706,
+      "invalid": 0,
+      "retries": 0,
+      "invalid_actions": 0
+    },
+    "ec1": {
+      "episodes": 300,
+      "requests": 12360,
+      "invalid": 0,
+      "retries": 0,
+      "invalid_actions": 0
+    },
+    "ecL": {
+      "episodes": 300,
+      "requests": 16163,
+      "invalid": 0,
+      "retries": 0,
+      "invalid_actions": 0
+    }
+  },
+  "matched_input_trials": 300,
+  "invalid_mask": {
+    "rule": "union_of_final_invalid_trial_ids",
+    "union_trials": 0,
+    "by_model": {
+      "GROW": 0,
+      "ec1": 0,
+      "ecL": 0,
+      "e4": 0,
+      "e4b": 0
+    },
+    "trial_ids": []
+  },
+  "exact_initial_matches": 204,
+  "max_position_difference": 0.8778130060982027,
+  "initial_differences": {
+    "player_pos": 94,
+    "inventory": 0,
+    "equipped_items": 0,
+    "health": 0,
+    "isGuiOpen": 6,
+    "target_mobs": 0,
+    "mobs_query_available": 0
+  },
+  "planned": 1500,
+  "tasks": 30
+}

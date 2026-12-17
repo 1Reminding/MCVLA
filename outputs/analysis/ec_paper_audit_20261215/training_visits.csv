@@ -1,0 +1,5 @@
+suite,metric,records,RL,EC,delta_pp,lo,hi,diff_seq0,diff_seq1
+training_groups,initial,398,60.3643,59.2337,-1.1307,-3.0779,0.8377,-0.6281,-1.6332
+training_groups,prior_replay,1214,72.6524,78.4596,5.8072,4.3081,7.3846,7.0813,4.5248
+training_groups,first_stage_with_task,718,64.6762,66.1734,1.4972,-0.0517,3.0687,3.736,-0.7292
+training_groups,earlier_no_replay,66,4.7348,6.0606,1.3258,-2.1491,5.2734,0.0,2.6515

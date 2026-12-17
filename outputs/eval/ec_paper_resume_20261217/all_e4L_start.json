@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-17T03:31:11.782031+00:00",
+  "command": [
+    "scripts/eval/ec_all_e4L.py",
+    "--run"
+  ],
+  "scheduled": 2394
+}

@@ -1,0 +1,5 @@
+{
+  "utc": "2026-12-16T13:29:21.193114+00:00",
+  "replacement": "outputs/eval/ec_paper_followup_6gpu_20261216",
+  "reason": "Requested six-GPU scheduling, replaced while waiting, no GPU trials started"
+}

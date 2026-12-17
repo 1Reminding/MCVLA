@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCVLA · Minecraft 实验选片</title>
+<style>
+:root{--teal:#026955;--blue:#275584;--dim:#536876;--ink:#142e37;--line:#d1dedc;--light:#edf5f2;--warn:#a6391b}
+*{box-sizing:border-box}body{margin:0;background:#f5f8f7;color:var(--ink);font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+body:has(dialog[open]){overflow:hidden}button,input,select{font:inherit;color:inherit}button,select,a{cursor:pointer}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}button,select,input{border:1px solid #b6cac6;background:#fff;border-radius:7px;padding:7px 12px}
+button:hover,select:hover{border-color:var(--teal);color:var(--teal)}button[aria-pressed=true],.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #efa443;outline-offset:2px}
+main{max-width:1512px;padding:30px clamp(15px,4vw,70px) 45px;margin:auto}
+header,.bar,.strip,.row,.switcher,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}header{padding-bottom:20px;border-bottom:1px solid var(--line)}nav{gap:17px}nav a{font-size:14px}
+.word{letter-spacing:.095em;font-weight:730;font-size:13px;font-family:ui-monospace,monospace;display:flex;align-items:center;gap:13px}.word:before{content:"";background:var(--teal);width:11px;height:11px;box-shadow:13px 0 var(--blue);margin-right:13px}
+h1{font-size:clamp(25px,3.5vw,43px);margin:23px 0 4px;letter-spacing:-.035em}h2,h3,p{margin:0}h2{font-size:24px;line-height:1.35}h3{font-size:17px}.dim,small,.intro{color:var(--dim)}.intro{max-width:960px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 26px}.mini a{display:flex;align-items:center;gap:15px;background:#fff;border:1px solid var(--line);border-radius:9px;color:inherit;text-decoration:none;padding:12px 17px}.mini b,.id{font-family:ui-monospace,monospace;color:var(--teal);font-size:14px;letter-spacing:.04em}.mini small{font-size:13px;display:block}
+.bar{margin-bottom:16px}.bar input{min-width:180px;flex:1}#counter{font-size:13px;font-weight:700;color:var(--dim);min-width:64px}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px}
+article{background:#fff;padding:16px 16px 13px;border-radius:11px;border:1px solid var(--line);min-width:0;display:flex;flex-direction:column}
+article:hover{border-color:#769e95}article>button{padding:0;border:0;display:block;text-align:left;width:100%;background:none;color:var(--ink)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:11px 0}.snap{overflow:hidden;display:block;aspect-ratio:16/9;background:#15232a}
+.snap img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:contain;transform:scale(var(--mag,1))}
+.status{margin-top:6px;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:4px}
+.status b{color:var(--blue)}.status .ec{color:var(--teal)}.fail{color:var(--warn)}.pass{color:var(--teal)}
+.meta{font-size:12px;color:var(--dim);display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tag{color:#12644e;background:#e1f2eb;padding:2px 7px;border-radius:4px}
+article p{font-size:14px;line-height:1.65;margin:3px 0 16px;color:#324b57}
+.tail{font-size:13px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}.tail button{padding:3px 10px;font-size:13px}.tail a{margin-right:12px}
+dialog{max-width:min(1280px,97vw);width:100%;max-height:95dvh;padding:0;border:0;border-radius:13px;color:var(--ink);background:#fff;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(10,30,34,.78)}.inside{padding:19px clamp(13px,2vw,30px) 24px}#note{margin:7px 0 16px}#identifier{margin-top:7px;overflow-wrap:anywhere}.switcher{gap:7px;margin-bottom:12px}.switcher button{font-size:14px}.switcher label{margin-left:auto}.switcher input{accent-color:var(--teal)}
+#big{gap:13px}#big .status{font-size:15px}#big a.view{cursor:zoom-in}#big .snap img{transform:none}#big.zoom .snap img{transform:scale(var(--mag,1))}
+.strip{gap:6px;margin:6px 0 17px}.strip a{flex:0 0 87px;font-size:12px;text-align:center}.strip img{width:100%;aspect-ratio:16/9;display:block}.extras{padding-top:12px;border-top:1px solid var(--line);margin-top:18px}details summary{cursor:pointer;color:var(--teal);font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:17px;font-size:13px;color:var(--dim)}.mono{font:13px ui-monospace,monospace}#empty{padding:16px 0}
+@media(max-width:750px){.mini{grid-template-columns:1fr;gap:6px}.mini a{padding:8px 13px}.mini small{display:inline;margin-left:9px}#big{grid-template-columns:1fr}#big .status{font-size:13px}.bar select{max-width:100%;flex:1}nav{gap:12px}.switcher label{margin-left:0}#big .snap{max-height:29vh;margin:auto}.row h3{font-size:16px}dialog{max-width:97vw}.meta{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="word">MCVLA &nbsp; / &nbsp; MINECRAFT</div><nav><a href="pdf/Paper.pdf">论文拼图</a><a href="MC_comparisons.pdf">31 页对比图</a><a href="MC_comparisons.pptx">可编辑 PPT</a><a href="cases.csv">图注与索引</a><a href="frames.csv">逐帧来源</a><a href="README.md">选图说明</a></nav></header>
+<h1>同一开局，两条轨迹</h1>
+<p class="intro">27 组普通 RL 与 EC 对照。卡片展示同一步，图下写各自最终结果。4 组来自 MCU All 评测动作回放，23 组为训练时保存的截图。样例按画面差异挑选，整体结论请看独立评测。</p>
+<div class="mini">
+<a href="pdf/E01.pdf"><b>E01</b><span>四个回放任务<small>列出每个任务的三次评测</small></span></a>
+<a href="pdf/E02.pdf"><b>E02</b><span>成功是否稳定<small>烤马铃薯开发集与 MCU All</small></span></a>
+<a href="pdf/G01.pdf"><b>G01</b><span>熟鲑鱼的八次尝试<small>同一重置种子，保留全部终局</small></span></a>
+</div>
+<section class="bar" aria-label="素材筛选">
+<input id="q" type="search" aria-label="搜索" placeholder="任务、编号、看点或种子">
+<select id="family" aria-label="任务类型"><option value="">全部任务</option><option value="smelt">熔炼</option><option value="craft">合成</option><option value="mine">采集</option><option value="kill">战斗</option></select>
+<select id="source" aria-label="来源"><option value="">全部来源</option><option value="replay">MCU 评测动作回放</option><option value="training">训练原帧</option></select>
+<select id="outcome" aria-label="结局"><option value="">全部结局</option><option value="01">仅 EC 成功</option><option value="11">双方成功</option><option value="10">仅 RL 成功</option><option value="00">双方超时</option></select>
+<button id="reset">重置</button><span id="counter" aria-live="polite"></span>
+</section>
+<noscript>浏览选片页需开启 JavaScript，也可直接打开 <a href="MC_comparisons.pdf">PDF 对比图册</a>。</noscript>
+<section id="cards"></section><p hidden id="empty">没有匹配的案例，请调整筛选条件。</p>
+<footer>同一组匹配任务配置、重置种子与初态摘要，屏幕像素可能有差异。成功以任务判定器为准。所有单帧链接都指向未加标注的 640 × 360 JPEG。回放与原评测的<a href="replay_checks.csv">核验记录</a>、<a href="MCU_all_repeats.csv">四个任务的全部评测结果</a>和<a href="G01_salmon.csv">熟鲑鱼整组索引</a>可单独查阅。</footer>
+</main>
+<dialog id="show" aria-labelledby="what">
+<div class="inside"><div class="row"><h2 id="what"></h2><button id="close">关闭 ×</button></div>
+<div id="identifier" class="dim"></div><p id="note"></p>
+<div class="switcher" id="switcher"></div><div class="pair" id="big"></div>
+<div class="row"><small>左右键切换时点。点击画面可打开无标注全帧 JPEG。</small><nav id="links"></nav></div>
+<details class="extras" id="extras"><summary>更多原始尺寸关键帧</summary><div id="roll"></div></details>
+</div></dialog>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const $ = x=>document.getElementById(x);
+const db=JSON.parse($("data").textContent), types={smelt:"熔炼",craft:"合成",mine:"采集",kill:"战斗"};
+let active=null,at=3;
+const still=(arm,i)=>arm.frames.find(f=>f.panel===i);
+const stepFor=c=>["B01","S01","B05"].includes(c.id)?2:3;
+const src=c=>c.source==="training"?"训练原帧":"评测动作回放";
+const scale=c=>c.id==="R02"?1.95:c.family==="craft"?1.34:c.family==="smelt"?1.54:1;
+const chip=(a,long)=>'<div class="status"><b class="'+(a.side==="EC"?"ec":"")+'">'+a.side+(long?" · "+a.model:"")+'</b> <span class="'+(a.won?"pass":"fail")+'">'+(a.won?"成功":"超时")+' · '+a.steps+' 步</span></div>';
+const links=key=>'<a href="pdf/'+key+'.pdf" target="_blank" rel="noopener">单页 PDF</a><a href="preview/'+key+'.png" download>PNG</a>';
+function snap(c,a,f,lazy){return '<span class="snap" style="--mag:'+scale(c)+'"><img '+(lazy?'loading="lazy" ':'')+'src="'+f.file+'" width="640" height="360" alt="'+c.cn+' '+a.side+' 第 '+f.step+' 步"></span>'}
+function card(c){
+ const n=stepFor(c);
+ return '<article><div class="row"><h3><span class="id">'+c.id+'</span>　'+c.cn+'</h3><div class="meta">'+types[c.family]+' <span class="tag">'+src(c)+'</span></div></div>'+
+ '<button data-open="'+c.id+'" aria-label="对比'+c.cn+'"><span class="pair">'+c.arms.map(a=>'<span>'+snap(c,a,still(a,n),true)+chip(a,false)+'</span>').join("")+'</span></button>'+
+ '<div class="meta">第 '+c.aligned_steps[n-1]+' 步　 /　 '+c.use+'</div><p>'+c.note+'</p><div class="row tail"><span>'+links(c.id)+'</span><button data-open="'+c.id+'">逐帧对比 ↗</button></div></article>';
+}
+function filtered(query,family,source,outcome){
+ const q=query.trim().toLowerCase();
+ return db.filter(c=>(!family||c.family===family)&&(!source||c.source===source)&&(!outcome||c.outcome===outcome)&&(/^[rbscm]\d\d$/.test(q)?c.id.toLowerCase()===q:[c.id,c.key,c.cn,c.en,c.task,c.seed,c.note,c.use,c.title,types[c.family],src(c)].join(" ").toLowerCase().includes(q)));
+}
+function draw(){
+ const result=filtered(...["q","family","source","outcome"].map(id=>$(id).value));
+ $("cards").innerHTML=result.map(card).join("");
+ $("counter").textContent=result.length+" / "+db.length+" 组";
+ $("empty").hidden=result.length!==0;
+}
+function choose(n){
+ at=n;const c=active;
+ $("big").innerHTML=c.arms.map(a=>{const f=still(a,at);return '<div><a class="view" href="'+f.file+'" target="_blank" rel="noopener">'+snap(c,a,f,false)+'</a>'+chip(a,true)+'<div class="row"><small>图中为第 '+f.step+' 步 · t'+String(f.t).padStart(3,"0")+'</small><a download href="'+f.file+'">保存单帧</a></div></div>'}).join("");
+ document.querySelectorAll("[data-at]").forEach(b=>b.setAttribute("aria-pressed",Number(b.dataset.at)===at?"true":"false"));
+}
+function show(key){
+ const c=db.find(x=>x.id===key);if(!c)return;
+ active=c;
+ $("what").textContent=c.id+"　"+c.cn+"　/　"+c.en;
+ $("identifier").textContent=src(c)+"　·　"+c.task+"　·　重置种子 "+c.seed+"　·　"+(c.source==="replay"?c.trial+"　·　第 150 次更新":"训练轮次 "+c.round+"　·　环境 "+c.env+"　·　已巩固 "+c.n_prior+" 次");
+ $("note").textContent=c.note;
+ $("switcher").innerHTML=c.aligned_steps.map((s,i)=>'<button data-at="'+(i+1)+'">第 '+s+' 步</button>').join("")+'<button data-at="4">各自终局</button>'+(scale(c)>1?'<label><input id="zoom" type="checkbox" checked> 放大界面</label>':'');
+ $("big").classList.toggle("zoom",scale(c)>1);
+ if($("zoom"))$("zoom").onchange=e=>$("big").classList.toggle("zoom",e.target.checked);
+ $("links").innerHTML=links(c.id);
+ $("extras").open=false;
+ $("roll").innerHTML=c.arms.map(a=>'<b>'+a.side+'</b><div class="strip">'+a.frames.map(f=>'<a target="_blank" rel="noopener" href="'+f.file+'"><img alt="'+a.side+' '+f.step+'" loading="lazy" src="'+f.file+'">'+f.step+' 步</a>').join("")+'</div>').join("");
+ choose(stepFor(c));$("show").showModal();$("show").scrollTop=0;
+}
+$("cards").onclick=e=>{const b=e.target.closest("[data-open]");if(b)show(b.dataset.open)};
+$("switcher").onclick=e=>{const b=e.target.closest("[data-at]");if(b)choose(Number(b.dataset.at))};
+$("close").onclick=()=>$("show").close();
+$("show").onkeydown=e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();choose(Math.max(1,Math.min(4,at+(e.key==="ArrowRight"?1:-1))))}};
+$("q").oninput=draw;
+for (const k of ["family","source","outcome"])$(k).onchange=draw;
+$("reset").onclick=()=>{for(const k of ["q","family","source","outcome"])$(k).value="";draw()};
+draw();
+if(location.hash.length===4)show(location.hash.slice(1));
+</script>
+</body></html>

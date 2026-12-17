@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-17T03:08:13.807458+00:00",
+  "pid": 3510142,
+  "proc_start_ticks": "188796557",
+  "new": [
+    "ec0"
+  ],
+  "retained": [
+    "e4",
+    "e4b"
+  ],
+  "controller": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_paper_resume_20261217",
+  "archived_error": "a062cd2e260aae7b640189be4530ad53cb11d6294773baac97de62f64bba728c",
+  "plan_sha": "4ab31b15fde01073433a7ba51f8cfe6b62ab58daaffff62c8b262224d4000e2e"
+}

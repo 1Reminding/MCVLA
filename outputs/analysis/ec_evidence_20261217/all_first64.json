@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-17T03:39:10.860090+00:00",
+  "model": "e4L",
+  "peers": [
+    "e4",
+    "ec0",
+    "ecL"
+  ],
+  "workers": 8,
+  "expected": 64,
+  "first_requests_matched": 192,
+  "identical_initial_states": 146,
+  "field_mismatch": {
+    "player_pos": 46
+  },
+  "requests_checked": 4624,
+  "completed": 64,
+  "valid": 64,
+  "retries": 0,
+  "invalid_action_calls": 0,
+  "plan_sha256": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88"
+}

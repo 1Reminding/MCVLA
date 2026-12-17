@@ -1,0 +1,15 @@
+{
+  "phase": "minedojo300_extra_complete",
+  "utc": "2026-12-15T07:58:44.465238+00:00",
+  "models": [
+    "e4",
+    "e4b",
+    "ec0"
+  ],
+  "formal": 2700,
+  "combined": 5400,
+  "retained_per_model": 900,
+  "analysis_sha256": "0fe8d40f05a91b9de3b0cc884e9269499bbe2b5eb780c3cbbadc0c71ff771df2",
+  "wall_seconds": 15551.877679669065,
+  "reserved_GPU_hours": 34.559728177042366
+}

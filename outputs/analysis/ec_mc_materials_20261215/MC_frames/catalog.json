@@ -1,0 +1,4016 @@
+[
+  {
+    "id": "R02",
+    "key": "0223_r1",
+    "cn": "烤马铃薯",
+    "en": "Baked potato",
+    "task": "craft_item:baked_potato",
+    "family": "smelt",
+    "title": "The last step is collecting the potato",
+    "desc": "At timeout, RL still has a potato in the output slot. EC has moved it to the hotbar by step 286.",
+    "note": "第 120 步普通 RL 只加了燃料，EC 炉火已亮。第 280 步下排出现烤马铃薯提示。对照最后一列上排的输出格与下排快捷栏右端。",
+    "use": "主图 · 池外目标",
+    "source": "replay",
+    "seed": 1200000689,
+    "world": 1,
+    "round": null,
+    "env": 0,
+    "n_prior": null,
+    "cfg": "2ed23d6817a3e425fd45f2b645beee394ee3305202f5cd2be16e8db63d6919f7",
+    "initial": "88d16ed59e8f0cabcee0bfec4c37f12c037e44015e67cf1d98b5752f13aa73fb",
+    "aligned_steps": [
+      0,
+      120,
+      280
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R02/R02_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 7,
+            "step": 28,
+            "file": "frames/R02/R02_RL_e4b_t007_s028.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/R02/R02_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 30,
+            "step": 120,
+            "file": "frames/R02/R02_RL_e4b_t030_s120.jpg",
+            "panel": 2
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/R02/R02_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/R02/R02_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 70,
+            "step": 280,
+            "file": "frames/R02/R02_RL_e4b_t070_s280.jpg",
+            "panel": 3
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/R02/R02_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 92,
+            "step": 368,
+            "file": "frames/R02/R02_RL_e4b_t092_s368.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/R02/R02_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 143,
+            "step": 572,
+            "file": "frames/R02/R02_RL_e4b_t143_s572.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/R02/R02_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/R02/R02_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0223_r1/e4b",
+        "results": "outputs/eval/ec_phase2_all/e4b/worker6/results.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 286,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R02/R02_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/R02/R02_EC_ec1_t009_s036.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/R02/R02_EC_ec1_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/R02/R02_EC_ec1_t020_s080.jpg",
+            "panel": 0
+          },
+          {
+            "t": 30,
+            "step": 120,
+            "file": "frames/R02/R02_EC_ec1_t030_s120.jpg",
+            "panel": 2
+          },
+          {
+            "t": 42,
+            "step": 168,
+            "file": "frames/R02/R02_EC_ec1_t042_s168.jpg",
+            "panel": 0
+          },
+          {
+            "t": 56,
+            "step": 224,
+            "file": "frames/R02/R02_EC_ec1_t056_s224.jpg",
+            "panel": 0
+          },
+          {
+            "t": 68,
+            "step": 272,
+            "file": "frames/R02/R02_EC_ec1_t068_s272.jpg",
+            "panel": 0
+          },
+          {
+            "t": 70,
+            "step": 280,
+            "file": "frames/R02/R02_EC_ec1_t070_s280.jpg",
+            "panel": 3
+          },
+          {
+            "t": 71,
+            "step": 284,
+            "file": "frames/R02/R02_EC_ec1_t071_s284.jpg",
+            "panel": 0
+          },
+          {
+            "t": 72,
+            "step": 286,
+            "file": "frames/R02/R02_EC_ec1_t072_s286.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0223_r1/ec1",
+        "results": "outputs/eval/ec_phase2_all/ec1/worker6/results.jsonl"
+      }
+    ],
+    "trial": "openha606efc6_0223_r1",
+    "inference": 2000000689,
+    "pool": false
+  },
+  {
+    "id": "R01",
+    "key": "0602_r0",
+    "cn": "附魔台",
+    "en": "Enchanting table",
+    "task": "craft_item:enchanting_table",
+    "family": "craft",
+    "title": "Competing diamond recipes",
+    "desc": "The upper grid previews armor. EC assembles an enchanting table and finishes at step 161.",
+    "note": "第 152 步，对照上排钻石胸甲形状和下排附魔台配方。终局判定分别为超时与成功。",
+    "use": "主图 · 正式评测动作回放",
+    "source": "replay",
+    "seed": 1200001825,
+    "world": 1,
+    "round": null,
+    "env": 0,
+    "n_prior": null,
+    "cfg": "8fca6acd11027d0633d27a05e84c41b1c941595261ffd556b072bbc231967c46",
+    "initial": "03f4a29de73086755fc1e43ae0381c7afb710d83d02e617ef692c3661890bca9",
+    "aligned_steps": [
+      0,
+      96,
+      152
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R01/R01_RL_e4_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 10,
+            "step": 40,
+            "file": "frames/R01/R01_RL_e4_t010_s040.jpg",
+            "panel": 0
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/R01/R01_RL_e4_t017_s068.jpg",
+            "panel": 0
+          },
+          {
+            "t": 24,
+            "step": 96,
+            "file": "frames/R01/R01_RL_e4_t024_s096.jpg",
+            "panel": 2
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/R01/R01_RL_e4_t032_s128.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/R01/R01_RL_e4_t038_s152.jpg",
+            "panel": 3
+          },
+          {
+            "t": 39,
+            "step": 156,
+            "file": "frames/R01/R01_RL_e4_t039_s156.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/R01/R01_RL_e4_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/R01/R01_RL_e4_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/R01/R01_RL_e4_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/R01/R01_RL_e4_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0602_r0/e4",
+        "results": "outputs/eval/ec_phase2_all/e4/worker6/results.jsonl"
+      },
+      {
+        "model": "ec0",
+        "side": "EC",
+        "won": true,
+        "steps": 161,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R01/R01_EC_ec0_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 5,
+            "step": 20,
+            "file": "frames/R01/R01_EC_ec0_t005_s020.jpg",
+            "panel": 0
+          },
+          {
+            "t": 10,
+            "step": 40,
+            "file": "frames/R01/R01_EC_ec0_t010_s040.jpg",
+            "panel": 0
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/R01/R01_EC_ec0_t017_s068.jpg",
+            "panel": 0
+          },
+          {
+            "t": 24,
+            "step": 96,
+            "file": "frames/R01/R01_EC_ec0_t024_s096.jpg",
+            "panel": 2
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/R01/R01_EC_ec0_t032_s128.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/R01/R01_EC_ec0_t038_s152.jpg",
+            "panel": 3
+          },
+          {
+            "t": 39,
+            "step": 156,
+            "file": "frames/R01/R01_EC_ec0_t039_s156.jpg",
+            "panel": 0
+          },
+          {
+            "t": 40,
+            "step": 160,
+            "file": "frames/R01/R01_EC_ec0_t040_s160.jpg",
+            "panel": 0
+          },
+          {
+            "t": 41,
+            "step": 161,
+            "file": "frames/R01/R01_EC_ec0_t041_s161.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0602_r0/ec0",
+        "results": "outputs/eval/ec_phase2_all/ec0/worker6/results.jsonl"
+      }
+    ],
+    "trial": "openha606efc6_0602_r0",
+    "inference": 2000001825,
+    "pool": true
+  },
+  {
+    "id": "R03",
+    "key": "0204_r1",
+    "cn": "白色带釉陶瓦",
+    "en": "White glazed terracotta",
+    "task": "craft_item:white_glazed_terracotta",
+    "family": "smelt",
+    "title": "One furnace stays unlit",
+    "desc": "RL has input but an empty fuel slot. The EC furnace is lit and produces a white tile.",
+    "note": "第 252 步上排原料已放入，燃料格空着，煤仍在背包里。第 392 步下排产物有英文提示。",
+    "use": "主图 · 操作顺序",
+    "source": "replay",
+    "seed": 1200000632,
+    "world": 1,
+    "round": null,
+    "env": 0,
+    "n_prior": null,
+    "cfg": "7a6a2f3e71c2e7e55d438c51cec0878b86819c2d920c05850ab88b525b65e8c9",
+    "initial": "69752c1df667943b315703ed28e76dde3c8f086121b7892c9c212645dca2ac3f",
+    "aligned_steps": [
+      0,
+      252,
+      392
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R03/R03_RL_e4_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/R03/R03_RL_e4_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/R03/R03_RL_e4_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/R03/R03_RL_e4_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/R03/R03_RL_e4_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 98,
+            "step": 392,
+            "file": "frames/R03/R03_RL_e4_t098_s392.jpg",
+            "panel": 3
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/R03/R03_RL_e4_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/R03/R03_RL_e4_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/R03/R03_RL_e4_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0204_r1/e4",
+        "results": "outputs/eval/ec_phase2_all/e4/worker5/results.jsonl"
+      },
+      {
+        "model": "ec0",
+        "side": "EC",
+        "won": true,
+        "steps": 399,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R03/R03_EC_ec0_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/R03/R03_EC_ec0_t012_s048.jpg",
+            "panel": 0
+          },
+          {
+            "t": 25,
+            "step": 100,
+            "file": "frames/R03/R03_EC_ec0_t025_s100.jpg",
+            "panel": 0
+          },
+          {
+            "t": 42,
+            "step": 168,
+            "file": "frames/R03/R03_EC_ec0_t042_s168.jpg",
+            "panel": 0
+          },
+          {
+            "t": 58,
+            "step": 232,
+            "file": "frames/R03/R03_EC_ec0_t058_s232.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/R03/R03_EC_ec0_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 78,
+            "step": 312,
+            "file": "frames/R03/R03_EC_ec0_t078_s312.jpg",
+            "panel": 0
+          },
+          {
+            "t": 98,
+            "step": 392,
+            "file": "frames/R03/R03_EC_ec0_t098_s392.jpg",
+            "panel": 3
+          },
+          {
+            "t": 100,
+            "step": 399,
+            "file": "frames/R03/R03_EC_ec0_t100_s399.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0204_r1/ec0",
+        "results": "outputs/eval/ec_phase2_all/ec0/worker5/results.jsonl"
+      }
+    ],
+    "trial": "openha606efc6_0204_r1",
+    "inference": 2000000632,
+    "pool": true
+  },
+  {
+    "id": "R04",
+    "key": "0709_r0",
+    "cn": "工作台",
+    "en": "Crafting table",
+    "task": "craft_item:crafting_table",
+    "family": "craft",
+    "title": "From a menu to a finished table",
+    "desc": "Both open recipes. The EC grid shows four planks and a crafting table in the output slot.",
+    "note": "第 128 步对照配方书与右侧 2×2 木板图案。下排的输出格已显示工作台名称。",
+    "use": "配方 · 工作台",
+    "source": "replay",
+    "seed": 1200002146,
+    "world": 1,
+    "round": null,
+    "env": 0,
+    "n_prior": null,
+    "cfg": "e35ea041a3553f698906ccab47281798f3180f24b9e8a147eb54632937fae7d6",
+    "initial": "3dc768026a79e86d21623ee6ff6f617009b8773244588765563fbc63158e301a",
+    "aligned_steps": [
+      0,
+      72,
+      128
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R04/R04_RL_e4_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 4,
+            "step": 16,
+            "file": "frames/R04/R04_RL_e4_t004_s016.jpg",
+            "panel": 0
+          },
+          {
+            "t": 8,
+            "step": 32,
+            "file": "frames/R04/R04_RL_e4_t008_s032.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/R04/R04_RL_e4_t018_s072.jpg",
+            "panel": 2
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/R04/R04_RL_e4_t032_s128.jpg",
+            "panel": 3
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/R04/R04_RL_e4_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/R04/R04_RL_e4_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/R04/R04_RL_e4_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/R04/R04_RL_e4_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/R04/R04_RL_e4_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/R04/R04_RL_e4_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0709_r0/e4",
+        "results": "outputs/eval/ec_phase2_all/e4/worker7/results.jsonl"
+      },
+      {
+        "model": "ec0",
+        "side": "EC",
+        "won": true,
+        "steps": 135,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/R04/R04_EC_ec0_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 4,
+            "step": 16,
+            "file": "frames/R04/R04_EC_ec0_t004_s016.jpg",
+            "panel": 0
+          },
+          {
+            "t": 8,
+            "step": 32,
+            "file": "frames/R04/R04_EC_ec0_t008_s032.jpg",
+            "panel": 0
+          },
+          {
+            "t": 14,
+            "step": 56,
+            "file": "frames/R04/R04_EC_ec0_t014_s056.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/R04/R04_EC_ec0_t018_s072.jpg",
+            "panel": 2
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/R04/R04_EC_ec0_t020_s080.jpg",
+            "panel": 0
+          },
+          {
+            "t": 27,
+            "step": 108,
+            "file": "frames/R04/R04_EC_ec0_t027_s108.jpg",
+            "panel": 0
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/R04/R04_EC_ec0_t032_s128.jpg",
+            "panel": 3
+          },
+          {
+            "t": 34,
+            "step": 135,
+            "file": "frames/R04/R04_EC_ec0_t034_s135.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/analysis/ec_mc_materials_20261215/work/replay/0709_r0/ec0",
+        "results": "outputs/eval/ec_phase2_all/ec0/worker7/results.jsonl"
+      }
+    ],
+    "trial": "openha606efc6_0709_r0",
+    "inference": 2000002146,
+    "pool": true
+  },
+  {
+    "id": "S01",
+    "key": "124-15",
+    "cn": "浅蓝色带釉陶瓦",
+    "en": "Light blue glazed terracotta",
+    "task": "craft_item:light_blue_glazed_terracotta",
+    "family": "smelt",
+    "title": "From furnace to crafting table",
+    "desc": "RL opens the inventory, then the crafting table. EC stays at the furnace until the blue tile appears.",
+    "note": "第 152 步，普通 RL 进了背包的 2×2 合成栏，EC 的炉火已亮。第 284 步，对照上排营火配方与下排浅蓝成品。",
+    "use": "主图 · 工作站切换",
+    "source": "training",
+    "seed": 13400376,
+    "world": 1,
+    "round": 124,
+    "env": 15,
+    "n_prior": 4,
+    "cfg": "ad9c5be657a3bc51fa2f9fca5a5d19e75e38b627b1eed4cbd0df60acca5e59ed",
+    "initial": "f59ee0854e42d3c3199663bcc8cdb040aa35bf96497e33f6f37799a7ef8faade",
+    "aligned_steps": [
+      0,
+      152,
+      284
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S01/S01_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 30,
+            "step": 120,
+            "file": "frames/S01/S01_RL_e4b_t030_s120.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/S01/S01_RL_e4b_t038_s152.jpg",
+            "panel": 2
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/S01/S01_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 71,
+            "step": 284,
+            "file": "frames/S01/S01_RL_e4b_t071_s284.jpg",
+            "panel": 3
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/S01/S01_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/S01/S01_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/S01/S01_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__light_blue_glazed_terracotta_r0124_e0015_s13400376",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 289,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S01/S01_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/S01/S01_EC_ec1_t009_s036.jpg",
+            "panel": 0
+          },
+          {
+            "t": 27,
+            "step": 108,
+            "file": "frames/S01/S01_EC_ec1_t027_s108.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/S01/S01_EC_ec1_t038_s152.jpg",
+            "panel": 2
+          },
+          {
+            "t": 42,
+            "step": 168,
+            "file": "frames/S01/S01_EC_ec1_t042_s168.jpg",
+            "panel": 0
+          },
+          {
+            "t": 62,
+            "step": 248,
+            "file": "frames/S01/S01_EC_ec1_t062_s248.jpg",
+            "panel": 0
+          },
+          {
+            "t": 71,
+            "step": 284,
+            "file": "frames/S01/S01_EC_ec1_t071_s284.jpg",
+            "panel": 3
+          },
+          {
+            "t": 73,
+            "step": 289,
+            "file": "frames/S01/S01_EC_ec1_t073_s289.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__light_blue_glazed_terracotta_r0124_e0015_s13400376",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "key": "126-16",
+    "cn": "下界石英",
+    "en": "Nether quartz",
+    "task": "craft_item:quartz",
+    "family": "smelt",
+    "title": "The same output, 329 steps apart",
+    "desc": "Both finish with quartz. At the second snapshot, only the EC furnace is burning.",
+    "note": "第 144 步比较两个输入槽和火焰。第 232 步 EC 已能看到石英，普通 RL 后来也完成了。",
+    "use": "效率 · 同为成功",
+    "source": "training",
+    "seed": 13600383,
+    "world": 1,
+    "round": 126,
+    "env": 16,
+    "n_prior": 5,
+    "cfg": "56bcdb3af6dcab7ac6c4e770470d82cfbe6e725b431e1e14388465a9f2cc6acf",
+    "initial": "b4aa7e8781bda9c68ca9e27a387f9a1689b29c524476be34092358354a6298c9",
+    "aligned_steps": [
+      0,
+      144,
+      232
+    ],
+    "outcome": "11",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 568,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S02/S02_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/S02/S02_RL_e4b_t017_s068.jpg",
+            "panel": 0
+          },
+          {
+            "t": 36,
+            "step": 144,
+            "file": "frames/S02/S02_RL_e4b_t036_s144.jpg",
+            "panel": 2
+          },
+          {
+            "t": 58,
+            "step": 232,
+            "file": "frames/S02/S02_RL_e4b_t058_s232.jpg",
+            "panel": 3
+          },
+          {
+            "t": 60,
+            "step": 240,
+            "file": "frames/S02/S02_RL_e4b_t060_s240.jpg",
+            "panel": 0
+          },
+          {
+            "t": 82,
+            "step": 328,
+            "file": "frames/S02/S02_RL_e4b_t082_s328.jpg",
+            "panel": 0
+          },
+          {
+            "t": 140,
+            "step": 560,
+            "file": "frames/S02/S02_RL_e4b_t140_s560.jpg",
+            "panel": 0
+          },
+          {
+            "t": 142,
+            "step": 568,
+            "file": "frames/S02/S02_RL_e4b_t142_s568.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__quartz_r0126_e0016_s13600383",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 239,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S02/S02_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 7,
+            "step": 28,
+            "file": "frames/S02/S02_EC_ec1_t007_s028.jpg",
+            "panel": 0
+          },
+          {
+            "t": 15,
+            "step": 60,
+            "file": "frames/S02/S02_EC_ec1_t015_s060.jpg",
+            "panel": 0
+          },
+          {
+            "t": 36,
+            "step": 144,
+            "file": "frames/S02/S02_EC_ec1_t036_s144.jpg",
+            "panel": 2
+          },
+          {
+            "t": 47,
+            "step": 188,
+            "file": "frames/S02/S02_EC_ec1_t047_s188.jpg",
+            "panel": 0
+          },
+          {
+            "t": 58,
+            "step": 232,
+            "file": "frames/S02/S02_EC_ec1_t058_s232.jpg",
+            "panel": 3
+          },
+          {
+            "t": 60,
+            "step": 239,
+            "file": "frames/S02/S02_EC_ec1_t060_s239.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__quartz_r0126_e0016_s13600383",
+        "results": "outputs/rl_runs/ec1s6/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "key": "110-53",
+    "cn": "熟鲑鱼",
+    "en": "Cooked salmon",
+    "task": "craft_item:cooked_salmon",
+    "family": "smelt",
+    "title": "A campfire recipe or a cooked fish",
+    "desc": "The crafting grid shows a campfire recipe while the furnace produces cooked salmon.",
+    "note": "对照第 372 步的营火配方与熟鲑鱼提示。与 S04 来自同一批 8 次采样。",
+    "use": "主图 · 关联整组结果",
+    "source": "training",
+    "seed": 12000339,
+    "world": 1,
+    "round": 110,
+    "env": 53,
+    "n_prior": 4,
+    "cfg": "73de98e5979481dbc294b50b0a2291d8196833acc877f382173e9245bff528c5",
+    "initial": "e52956068b00526ed828bcaf7b38251aca8443b91e8bab63bd26d7f9de874345",
+    "aligned_steps": [
+      0,
+      220,
+      372
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S03/S03_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/S03/S03_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 55,
+            "step": 220,
+            "file": "frames/S03/S03_RL_e4b_t055_s220.jpg",
+            "panel": 2
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/S03/S03_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/S03/S03_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 93,
+            "step": 372,
+            "file": "frames/S03/S03_RL_e4b_t093_s372.jpg",
+            "panel": 3
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/S03/S03_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/S03/S03_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__cooked_salmon_r0110_e0053_s12000339",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 379,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S03/S03_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 11,
+            "step": 44,
+            "file": "frames/S03/S03_EC_ec1_t011_s044.jpg",
+            "panel": 0
+          },
+          {
+            "t": 40,
+            "step": 160,
+            "file": "frames/S03/S03_EC_ec1_t040_s160.jpg",
+            "panel": 0
+          },
+          {
+            "t": 55,
+            "step": 220,
+            "file": "frames/S03/S03_EC_ec1_t055_s220.jpg",
+            "panel": 2
+          },
+          {
+            "t": 74,
+            "step": 296,
+            "file": "frames/S03/S03_EC_ec1_t074_s296.jpg",
+            "panel": 0
+          },
+          {
+            "t": 93,
+            "step": 372,
+            "file": "frames/S03/S03_EC_ec1_t093_s372.jpg",
+            "panel": 3
+          },
+          {
+            "t": 95,
+            "step": 379,
+            "file": "frames/S03/S03_EC_ec1_t095_s379.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__cooked_salmon_r0110_e0053_s12000339",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "key": "110-52",
+    "cn": "熟鲑鱼",
+    "en": "Cooked salmon",
+    "task": "craft_item:cooked_salmon",
+    "family": "smelt",
+    "title": "Two paths to cooked salmon",
+    "desc": "Both finish. EC has an output while RL is still handling the ingredients.",
+    "note": "第 280 步右下方已出现熟鲑鱼提示。两边最终都成功，可与 S03 对看同一批普通 RL 的不同结局。",
+    "use": "效率 · 同组另一局",
+    "source": "training",
+    "seed": 12000339,
+    "world": 1,
+    "round": 110,
+    "env": 52,
+    "n_prior": 4,
+    "cfg": "73de98e5979481dbc294b50b0a2291d8196833acc877f382173e9245bff528c5",
+    "initial": "e52956068b00526ed828bcaf7b38251aca8443b91e8bab63bd26d7f9de874345",
+    "aligned_steps": [
+      0,
+      168,
+      280
+    ],
+    "outcome": "11",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 584,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S04/S04_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 42,
+            "step": 168,
+            "file": "frames/S04/S04_RL_e4b_t042_s168.jpg",
+            "panel": 2
+          },
+          {
+            "t": 70,
+            "step": 280,
+            "file": "frames/S04/S04_RL_e4b_t070_s280.jpg",
+            "panel": 3
+          },
+          {
+            "t": 77,
+            "step": 308,
+            "file": "frames/S04/S04_RL_e4b_t077_s308.jpg",
+            "panel": 0
+          },
+          {
+            "t": 114,
+            "step": 456,
+            "file": "frames/S04/S04_RL_e4b_t114_s456.jpg",
+            "panel": 0
+          },
+          {
+            "t": 144,
+            "step": 576,
+            "file": "frames/S04/S04_RL_e4b_t144_s576.jpg",
+            "panel": 0
+          },
+          {
+            "t": 146,
+            "step": 584,
+            "file": "frames/S04/S04_RL_e4b_t146_s584.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__cooked_salmon_r0110_e0052_s12000339",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 285,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S04/S04_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/S04/S04_EC_ec1_t009_s036.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/S04/S04_EC_ec1_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 42,
+            "step": 168,
+            "file": "frames/S04/S04_EC_ec1_t042_s168.jpg",
+            "panel": 2
+          },
+          {
+            "t": 56,
+            "step": 224,
+            "file": "frames/S04/S04_EC_ec1_t056_s224.jpg",
+            "panel": 0
+          },
+          {
+            "t": 70,
+            "step": 280,
+            "file": "frames/S04/S04_EC_ec1_t070_s280.jpg",
+            "panel": 3
+          },
+          {
+            "t": 72,
+            "step": 285,
+            "file": "frames/S04/S04_EC_ec1_t072_s285.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__cooked_salmon_r0110_e0052_s12000339",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "key": "078-27",
+    "cn": "品红色带釉陶瓦",
+    "en": "Magenta glazed terracotta",
+    "task": "craft_item:magenta_glazed_terracotta",
+    "family": "smelt",
+    "title": "A visible result in the furnace",
+    "desc": "RL is in the recipe book when the magenta tile appears in the EC output slot.",
+    "note": "第 308 步上排显示营火预览，下排出现品红陶瓦提示。末帧还可看下排快捷栏。",
+    "use": "迁移示意 · 不同釉色",
+    "source": "training",
+    "seed": 8800240,
+    "world": 1,
+    "round": 78,
+    "env": 27,
+    "n_prior": 3,
+    "cfg": "8230f204f2f35e48a95337b70f5640398f1b637c8154ca043c15a1548dbcb6c9",
+    "initial": "92880b538cc4a93142ce6bffb058635b62da009d2f64e43cc11ed8cd9b720090",
+    "aligned_steps": [
+      0,
+      152,
+      308
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S05/S05_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/S05/S05_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/S05/S05_RL_e4b_t038_s152.jpg",
+            "panel": 2
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/S05/S05_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 77,
+            "step": 308,
+            "file": "frames/S05/S05_RL_e4b_t077_s308.jpg",
+            "panel": 3
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/S05/S05_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/S05/S05_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__magenta_glazed_terracotta_r0078_e0027_s8800240",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 315,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S05/S05_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 13,
+            "step": 52,
+            "file": "frames/S05/S05_EC_ec1_t013_s052.jpg",
+            "panel": 0
+          },
+          {
+            "t": 33,
+            "step": 132,
+            "file": "frames/S05/S05_EC_ec1_t033_s132.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/S05/S05_EC_ec1_t038_s152.jpg",
+            "panel": 2
+          },
+          {
+            "t": 62,
+            "step": 248,
+            "file": "frames/S05/S05_EC_ec1_t062_s248.jpg",
+            "panel": 0
+          },
+          {
+            "t": 77,
+            "step": 308,
+            "file": "frames/S05/S05_EC_ec1_t077_s308.jpg",
+            "panel": 3
+          },
+          {
+            "t": 79,
+            "step": 315,
+            "file": "frames/S05/S05_EC_ec1_t079_s315.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__magenta_glazed_terracotta_r0078_e0027_s8800240",
+        "results": "outputs/rl_runs/ec1s4/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "key": "080-42",
+    "cn": "平滑石头",
+    "en": "Smooth stone",
+    "task": "craft_item:smooth_stone",
+    "family": "smelt",
+    "title": "Two stations, one stone target",
+    "desc": "The upper interface shows a crafting grid. The lower interface shows smooth stone in the furnace.",
+    "note": "第 392 步上排处于工作台配方页，下排能直接读出平滑石头的英文名。",
+    "use": "流程 · 石材",
+    "source": "training",
+    "seed": 9000248,
+    "world": 1,
+    "round": 80,
+    "env": 42,
+    "n_prior": 3,
+    "cfg": "75fbed50d7a4acbfcc5c0d283b7da1b00525e09c0e4cfa8a5dc2c4d3f237d0fe",
+    "initial": "e8266fdebb9e27c30a51a568027a87677a02668023bd72945d5cf0c0496b5c3a",
+    "aligned_steps": [
+      0,
+      252,
+      392
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S06/S06_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/S06/S06_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/S06/S06_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/S06/S06_RL_e4b_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/S06/S06_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 98,
+            "step": 392,
+            "file": "frames/S06/S06_RL_e4b_t098_s392.jpg",
+            "panel": 3
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/S06/S06_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/S06/S06_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__smooth_stone_r0080_e0042_s9000248",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 504,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S06/S06_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 15,
+            "step": 60,
+            "file": "frames/S06/S06_EC_ec1_t015_s060.jpg",
+            "panel": 0
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/S06/S06_EC_ec1_t032_s128.jpg",
+            "panel": 0
+          },
+          {
+            "t": 53,
+            "step": 212,
+            "file": "frames/S06/S06_EC_ec1_t053_s212.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/S06/S06_EC_ec1_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 98,
+            "step": 392,
+            "file": "frames/S06/S06_EC_ec1_t098_s392.jpg",
+            "panel": 3
+          },
+          {
+            "t": 124,
+            "step": 496,
+            "file": "frames/S06/S06_EC_ec1_t124_s496.jpg",
+            "panel": 0
+          },
+          {
+            "t": 126,
+            "step": 504,
+            "file": "frames/S06/S06_EC_ec1_t126_s504.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__smooth_stone_r0080_e0042_s9000248",
+        "results": "outputs/rl_runs/ec1s4/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "S07",
+    "key": "078-02",
+    "cn": "熟鸡肉",
+    "en": "Cooked chicken",
+    "task": "craft_item:cooked_chicken",
+    "family": "smelt",
+    "title": "When EC leaves the furnace",
+    "desc": "Here the direction reverses. RL produces cooked chicken, while EC switches to a crafting interface.",
+    "note": "反例。普通 RL 留在炉前完成烤鸡，EC 切到工作台并超时。与 S03 并列能说明这类错误依然存在。",
+    "use": "反例 · 普通 RL 成功",
+    "source": "training",
+    "seed": 8800237,
+    "world": 1,
+    "round": 78,
+    "env": 2,
+    "n_prior": 3,
+    "cfg": "b4863da142be667ae2828807f136daaac95b5862de69486b24b89b0980919d70",
+    "initial": "5b919b1b124db879bf8419fcaa72a08ac6842e104bc5cf56903d53d2edac2661",
+    "aligned_steps": [
+      0,
+      252,
+      376
+    ],
+    "outcome": "10",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 382,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S07/S07_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/S07/S07_RL_e4b_t012_s048.jpg",
+            "panel": 0
+          },
+          {
+            "t": 24,
+            "step": 96,
+            "file": "frames/S07/S07_RL_e4b_t024_s096.jpg",
+            "panel": 0
+          },
+          {
+            "t": 40,
+            "step": 160,
+            "file": "frames/S07/S07_RL_e4b_t040_s160.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/S07/S07_RL_e4b_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 75,
+            "step": 300,
+            "file": "frames/S07/S07_RL_e4b_t075_s300.jpg",
+            "panel": 0
+          },
+          {
+            "t": 94,
+            "step": 376,
+            "file": "frames/S07/S07_RL_e4b_t094_s376.jpg",
+            "panel": 3
+          },
+          {
+            "t": 96,
+            "step": 382,
+            "file": "frames/S07/S07_RL_e4b_t096_s382.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__cooked_chicken_r0078_e0002_s8800237",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S07/S07_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/S07/S07_EC_ec1_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/S07/S07_EC_ec1_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/S07/S07_EC_ec1_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 94,
+            "step": 376,
+            "file": "frames/S07/S07_EC_ec1_t094_s376.jpg",
+            "panel": 3
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/S07/S07_EC_ec1_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/S07/S07_EC_ec1_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/S07/S07_EC_ec1_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__cooked_chicken_r0078_e0002_s8800237",
+        "results": "outputs/rl_runs/ec1s4/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "S08",
+    "key": "131-53",
+    "cn": "木炭",
+    "en": "Charcoal",
+    "task": "craft_item:charcoal",
+    "family": "smelt",
+    "title": "Charcoal appears at different times",
+    "desc": "EC shows charcoal in the output slot while RL is still smelting. Both finish within budget.",
+    "note": "比较第 144 步炉火和第 288 步输出格。两边都在上限内完成，适合作为 S02 的备选。",
+    "use": "效率 · 木炭",
+    "source": "training",
+    "seed": 14100402,
+    "world": 1,
+    "round": 131,
+    "env": 53,
+    "n_prior": 5,
+    "cfg": "981ac72c5120654c901fd7e04ebf410e03ba4c146683c6f9bb54a117cf2b00ae",
+    "initial": "418f2e3e1ba6fe77f60cf7ca58b02e68c79d4a05599093e43c2f9530acf115f4",
+    "aligned_steps": [
+      0,
+      144,
+      288
+    ],
+    "outcome": "11",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 568,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S08/S08_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/S08/S08_RL_e4b_t017_s068.jpg",
+            "panel": 0
+          },
+          {
+            "t": 36,
+            "step": 144,
+            "file": "frames/S08/S08_RL_e4b_t036_s144.jpg",
+            "panel": 2
+          },
+          {
+            "t": 60,
+            "step": 240,
+            "file": "frames/S08/S08_RL_e4b_t060_s240.jpg",
+            "panel": 0
+          },
+          {
+            "t": 72,
+            "step": 288,
+            "file": "frames/S08/S08_RL_e4b_t072_s288.jpg",
+            "panel": 3
+          },
+          {
+            "t": 82,
+            "step": 328,
+            "file": "frames/S08/S08_RL_e4b_t082_s328.jpg",
+            "panel": 0
+          },
+          {
+            "t": 140,
+            "step": 560,
+            "file": "frames/S08/S08_RL_e4b_t140_s560.jpg",
+            "panel": 0
+          },
+          {
+            "t": 142,
+            "step": 568,
+            "file": "frames/S08/S08_RL_e4b_t142_s568.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__charcoal_r0131_e0053_s14100402",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 295,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/S08/S08_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/S08/S08_EC_ec1_t009_s036.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/S08/S08_EC_ec1_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 31,
+            "step": 124,
+            "file": "frames/S08/S08_EC_ec1_t031_s124.jpg",
+            "panel": 0
+          },
+          {
+            "t": 36,
+            "step": 144,
+            "file": "frames/S08/S08_EC_ec1_t036_s144.jpg",
+            "panel": 2
+          },
+          {
+            "t": 58,
+            "step": 232,
+            "file": "frames/S08/S08_EC_ec1_t058_s232.jpg",
+            "panel": 0
+          },
+          {
+            "t": 72,
+            "step": 288,
+            "file": "frames/S08/S08_EC_ec1_t072_s288.jpg",
+            "panel": 3
+          },
+          {
+            "t": 74,
+            "step": 295,
+            "file": "frames/S08/S08_EC_ec1_t074_s295.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__charcoal_r0131_e0053_s14100402",
+        "results": "outputs/rl_runs/ec1s6/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "C01",
+    "key": "118-44",
+    "cn": "黏性活塞",
+    "en": "Sticky piston",
+    "task": "craft_item:sticky_piston",
+    "family": "craft",
+    "title": "Leaving the workbench",
+    "desc": "The RL view shifts to a wall and later to snow. EC selects the sticky piston recipe.",
+    "note": "第 28 步到第 56 步观察界面差异。普通 RL 的最后一帧已经到了雪地，EC 完成黏性活塞。",
+    "use": "主图 · 离开操作场景",
+    "source": "training",
+    "seed": 12800362,
+    "world": 1,
+    "round": 118,
+    "env": 44,
+    "n_prior": 4,
+    "cfg": "7eaf91538ebbb7551716d0afdef6a1c77212ed938380315dee38afcd5fd80e43",
+    "initial": "45bcedbe6b85c1e8c7d06c5602ce96c465287161b8b5909b0778dc9d04b27a37",
+    "aligned_steps": [
+      0,
+      28,
+      56
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C01/C01_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 7,
+            "step": 28,
+            "file": "frames/C01/C01_RL_e4b_t007_s028.jpg",
+            "panel": 2
+          },
+          {
+            "t": 14,
+            "step": 56,
+            "file": "frames/C01/C01_RL_e4b_t014_s056.jpg",
+            "panel": 3
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/C01/C01_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/C01/C01_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/C01/C01_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/C01/C01_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/C01/C01_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__sticky_piston_r0118_e0044_s12800362",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 62,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C01/C01_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 2,
+            "step": 8,
+            "file": "frames/C01/C01_EC_ec1_t002_s008.jpg",
+            "panel": 0
+          },
+          {
+            "t": 4,
+            "step": 16,
+            "file": "frames/C01/C01_EC_ec1_t004_s016.jpg",
+            "panel": 0
+          },
+          {
+            "t": 7,
+            "step": 28,
+            "file": "frames/C01/C01_EC_ec1_t007_s028.jpg",
+            "panel": 2
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/C01/C01_EC_ec1_t009_s036.jpg",
+            "panel": 0
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/C01/C01_EC_ec1_t012_s048.jpg",
+            "panel": 0
+          },
+          {
+            "t": 14,
+            "step": 56,
+            "file": "frames/C01/C01_EC_ec1_t014_s056.jpg",
+            "panel": 3
+          },
+          {
+            "t": 16,
+            "step": 62,
+            "file": "frames/C01/C01_EC_ec1_t016_s062.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__sticky_piston_r0118_e0044_s12800362",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "key": "076-46",
+    "cn": "绯红木门",
+    "en": "Crimson door",
+    "task": "craft_item:crimson_door",
+    "family": "craft",
+    "title": "Same planks, different recipes",
+    "desc": "The output previews differ. RL browses other wooden items while EC selects a door.",
+    "note": "第 88 步可以看到木棍和门的不同配方，普通 RL 末帧停在台阶配方。不要把配方预览当作已经合成。",
+    "use": "主图 · 配方形状",
+    "source": "training",
+    "seed": 8600236,
+    "world": 1,
+    "round": 76,
+    "env": 46,
+    "n_prior": 3,
+    "cfg": "d4cddcfc8e52836e4f850e6c77f4a6a6555790ce2a18315e53cc0b1b89aba6a1",
+    "initial": "d3031b200981a7eea596b802a9563f147bdb3abf4544001b6bf0e89c21fd7911",
+    "aligned_steps": [
+      0,
+      72,
+      88
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C02/C02_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/C02/C02_RL_e4b_t018_s072.jpg",
+            "panel": 2
+          },
+          {
+            "t": 22,
+            "step": 88,
+            "file": "frames/C02/C02_RL_e4b_t022_s088.jpg",
+            "panel": 3
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/C02/C02_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/C02/C02_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/C02/C02_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/C02/C02_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/C02/C02_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__crimson_door_r0076_e0046_s8600236",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 95,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C02/C02_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 3,
+            "step": 12,
+            "file": "frames/C02/C02_EC_ec1_t003_s012.jpg",
+            "panel": 0
+          },
+          {
+            "t": 6,
+            "step": 24,
+            "file": "frames/C02/C02_EC_ec1_t006_s024.jpg",
+            "panel": 0
+          },
+          {
+            "t": 14,
+            "step": 56,
+            "file": "frames/C02/C02_EC_ec1_t014_s056.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/C02/C02_EC_ec1_t018_s072.jpg",
+            "panel": 2
+          },
+          {
+            "t": 19,
+            "step": 76,
+            "file": "frames/C02/C02_EC_ec1_t019_s076.jpg",
+            "panel": 0
+          },
+          {
+            "t": 22,
+            "step": 88,
+            "file": "frames/C02/C02_EC_ec1_t022_s088.jpg",
+            "panel": 3
+          },
+          {
+            "t": 24,
+            "step": 95,
+            "file": "frames/C02/C02_EC_ec1_t024_s095.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__crimson_door_r0076_e0046_s8600236",
+        "results": "outputs/rl_runs/ec1s4/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "key": "116-08",
+    "cn": "附魔台",
+    "en": "Enchanting table",
+    "task": "craft_item:enchanting_table",
+    "family": "craft",
+    "title": "Choosing a recipe among diamond items",
+    "desc": "The recipe list contains several diamond items. Only EC completes the enchanting table in this pair.",
+    "note": "第 52 步下排能读到附魔台。普通 RL 末帧还能看到其他钻石制品。可对照正式回放，不能混作同一次运行。",
+    "use": "配方 · 材料相同",
+    "source": "training",
+    "seed": 12600352,
+    "world": 1,
+    "round": 116,
+    "env": 8,
+    "n_prior": 4,
+    "cfg": "1d49aad7a4330696458ec5a820f22b2818f074d19794f67150bdb81d88156879",
+    "initial": "e9b2694bff8e408d04c569cee62dcef6c112f7c5a6f64f7092e9be0708845b30",
+    "aligned_steps": [
+      0,
+      36,
+      52
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C03/C03_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/C03/C03_RL_e4b_t009_s036.jpg",
+            "panel": 2
+          },
+          {
+            "t": 13,
+            "step": 52,
+            "file": "frames/C03/C03_RL_e4b_t013_s052.jpg",
+            "panel": 3
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/C03/C03_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/C03/C03_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/C03/C03_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/C03/C03_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/C03/C03_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__enchanting_table_r0116_e0008_s12600352",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 57,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C03/C03_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 4,
+            "step": 16,
+            "file": "frames/C03/C03_EC_ec1_t004_s016.jpg",
+            "panel": 0
+          },
+          {
+            "t": 6,
+            "step": 24,
+            "file": "frames/C03/C03_EC_ec1_t006_s024.jpg",
+            "panel": 0
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/C03/C03_EC_ec1_t009_s036.jpg",
+            "panel": 2
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/C03/C03_EC_ec1_t012_s048.jpg",
+            "panel": 0
+          },
+          {
+            "t": 13,
+            "step": 52,
+            "file": "frames/C03/C03_EC_ec1_t013_s052.jpg",
+            "panel": 3
+          },
+          {
+            "t": 15,
+            "step": 57,
+            "file": "frames/C03/C03_EC_ec1_t015_s057.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__enchanting_table_r0116_e0008_s12600352",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "key": "128-56",
+    "cn": "玻璃板",
+    "en": "Glass pane",
+    "task": "craft_item:glass_pane",
+    "family": "craft",
+    "title": "Both make glass panes",
+    "desc": "The EC recipe fills two rows early. RL also reaches the pane recipe later in the episode.",
+    "note": "玻璃板配方的两行玻璃很清楚。这里只展示速度差距较大的一局，不能代表平均节省的步数。",
+    "use": "效率 · 玻璃板",
+    "source": "training",
+    "seed": 13800394,
+    "world": 1,
+    "round": 128,
+    "env": 56,
+    "n_prior": 5,
+    "cfg": "d589a0c24c638cbf40dcfa7a5f786802de87220e0fbb5734a44b0cf78a661c96",
+    "initial": "2e80b78b21af3f758c28589c1473bb0681f722f02db727bc1a360a2b28105e95",
+    "aligned_steps": [
+      0,
+      20,
+      36
+    ],
+    "outcome": "11",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 588,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C04/C04_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 5,
+            "step": 20,
+            "file": "frames/C04/C04_RL_e4b_t005_s020.jpg",
+            "panel": 2
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/C04/C04_RL_e4b_t009_s036.jpg",
+            "panel": 3
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/C04/C04_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 37,
+            "step": 148,
+            "file": "frames/C04/C04_RL_e4b_t037_s148.jpg",
+            "panel": 0
+          },
+          {
+            "t": 85,
+            "step": 340,
+            "file": "frames/C04/C04_RL_e4b_t085_s340.jpg",
+            "panel": 0
+          },
+          {
+            "t": 145,
+            "step": 580,
+            "file": "frames/C04/C04_RL_e4b_t145_s580.jpg",
+            "panel": 0
+          },
+          {
+            "t": 147,
+            "step": 588,
+            "file": "frames/C04/C04_RL_e4b_t147_s588.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__glass_pane_r0128_e0056_s13800394",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 42,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C04/C04_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 2,
+            "step": 8,
+            "file": "frames/C04/C04_EC_ec1_t002_s008.jpg",
+            "panel": 0
+          },
+          {
+            "t": 3,
+            "step": 12,
+            "file": "frames/C04/C04_EC_ec1_t003_s012.jpg",
+            "panel": 0
+          },
+          {
+            "t": 5,
+            "step": 20,
+            "file": "frames/C04/C04_EC_ec1_t005_s020.jpg",
+            "panel": 2
+          },
+          {
+            "t": 6,
+            "step": 24,
+            "file": "frames/C04/C04_EC_ec1_t006_s024.jpg",
+            "panel": 0
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/C04/C04_EC_ec1_t009_s036.jpg",
+            "panel": 3
+          },
+          {
+            "t": 11,
+            "step": 42,
+            "file": "frames/C04/C04_EC_ec1_t011_s042.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__glass_pane_r0128_e0056_s13800394",
+        "results": "outputs/rl_runs/ec1s6/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "key": "120-58",
+    "cn": "淡蓝色床",
+    "en": "Light blue bed",
+    "task": "craft_item:light_blue_bed",
+    "family": "craft",
+    "title": "A complete bed pattern",
+    "desc": "The EC grid shows wool above planks. The RL grid remains incomplete in the matched views.",
+    "note": "第 80 步比较上排分散的羊毛与下排整齐的两行材料。合成床与采集床是两种任务。",
+    "use": "流程 · 合成",
+    "source": "training",
+    "seed": 13000370,
+    "world": 1,
+    "round": 120,
+    "env": 58,
+    "n_prior": 4,
+    "cfg": "df1e8a3d80a635de7ddb51aac6e6309325971bbe111df74239065137267f7ba4",
+    "initial": "60b012d9e25b200382fbfb34854927e39d308ba273b728a4e98e16b350f36380",
+    "aligned_steps": [
+      0,
+      52,
+      80
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C05/C05_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 13,
+            "step": 52,
+            "file": "frames/C05/C05_RL_e4b_t013_s052.jpg",
+            "panel": 2
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/C05/C05_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/C05/C05_RL_e4b_t020_s080.jpg",
+            "panel": 3
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/C05/C05_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/C05/C05_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/C05/C05_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/C05/C05_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/craft_item__light_blue_bed_r0120_e0058_s13000370",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 85,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/C05/C05_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 3,
+            "step": 12,
+            "file": "frames/C05/C05_EC_ec1_t003_s012.jpg",
+            "panel": 0
+          },
+          {
+            "t": 6,
+            "step": 24,
+            "file": "frames/C05/C05_EC_ec1_t006_s024.jpg",
+            "panel": 0
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/C05/C05_EC_ec1_t009_s036.jpg",
+            "panel": 0
+          },
+          {
+            "t": 13,
+            "step": 52,
+            "file": "frames/C05/C05_EC_ec1_t013_s052.jpg",
+            "panel": 2
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/C05/C05_EC_ec1_t017_s068.jpg",
+            "panel": 0
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/C05/C05_EC_ec1_t020_s080.jpg",
+            "panel": 3
+          },
+          {
+            "t": 22,
+            "step": 85,
+            "file": "frames/C05/C05_EC_ec1_t022_s085.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/craft_item__light_blue_bed_r0120_e0058_s13000370",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "key": "100-57",
+    "cn": "采集青色床",
+    "en": "Mine a cyan bed",
+    "task": "mine_block:cyan_bed",
+    "family": "mine",
+    "title": "Indoors or out in the village",
+    "desc": "At the same step, RL is outside and EC has the bed in view. Both eventually finish.",
+    "note": "第 68 步上排在村庄外景，下排是带裂纹的青色床。两边最终都完成。与 M02 目标相同，开局和装备不同。",
+    "use": "效率 · 室内外",
+    "source": "training",
+    "seed": 11000310,
+    "world": 2024,
+    "round": 100,
+    "env": 57,
+    "n_prior": 4,
+    "cfg": "aac12057d5d2d990d4b3523f2678a6461d06baf466cd130083e34b971251ee9b",
+    "initial": "a98beda571ae02ef06cf1900f8456547852012a3b9e09633cbcb9a5b64297fbe",
+    "aligned_steps": [
+      0,
+      44,
+      68
+    ],
+    "outcome": "11",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 569,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M01/M01_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 11,
+            "step": 44,
+            "file": "frames/M01/M01_RL_e4b_t011_s044.jpg",
+            "panel": 2
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/M01/M01_RL_e4b_t017_s068.jpg",
+            "panel": 3
+          },
+          {
+            "t": 36,
+            "step": 144,
+            "file": "frames/M01/M01_RL_e4b_t036_s144.jpg",
+            "panel": 0
+          },
+          {
+            "t": 60,
+            "step": 240,
+            "file": "frames/M01/M01_RL_e4b_t060_s240.jpg",
+            "panel": 0
+          },
+          {
+            "t": 112,
+            "step": 448,
+            "file": "frames/M01/M01_RL_e4b_t112_s448.jpg",
+            "panel": 0
+          },
+          {
+            "t": 141,
+            "step": 564,
+            "file": "frames/M01/M01_RL_e4b_t141_s564.jpg",
+            "panel": 0
+          },
+          {
+            "t": 143,
+            "step": 569,
+            "file": "frames/M01/M01_RL_e4b_t143_s569.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/mine_block__cyan_bed_r0100_e0057_s11000310",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 76,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M01/M01_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 2,
+            "step": 8,
+            "file": "frames/M01/M01_EC_ec1_t002_s008.jpg",
+            "panel": 0
+          },
+          {
+            "t": 5,
+            "step": 20,
+            "file": "frames/M01/M01_EC_ec1_t005_s020.jpg",
+            "panel": 0
+          },
+          {
+            "t": 8,
+            "step": 32,
+            "file": "frames/M01/M01_EC_ec1_t008_s032.jpg",
+            "panel": 0
+          },
+          {
+            "t": 11,
+            "step": 44,
+            "file": "frames/M01/M01_EC_ec1_t011_s044.jpg",
+            "panel": 2
+          },
+          {
+            "t": 15,
+            "step": 60,
+            "file": "frames/M01/M01_EC_ec1_t015_s060.jpg",
+            "panel": 0
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/M01/M01_EC_ec1_t017_s068.jpg",
+            "panel": 3
+          },
+          {
+            "t": 19,
+            "step": 76,
+            "file": "frames/M01/M01_EC_ec1_t019_s076.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/mine_block__cyan_bed_r0100_e0057_s11000310",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "key": "075-41",
+    "cn": "采集青色床",
+    "en": "Mine a cyan bed",
+    "task": "mine_block:cyan_bed",
+    "family": "mine",
+    "title": "A reversal in the desert village",
+    "desc": "RL reaches the cyan bed. EC turns toward the door and ends the episode in the desert.",
+    "note": "反例。第 44 步上排是床，下排是门口。末帧室内外差异明显。与 M01 并列，避免把个例外推成采集能力提升。",
+    "use": "主图 · 搜索反例",
+    "source": "training",
+    "seed": 8500233,
+    "world": 2024,
+    "round": 75,
+    "env": 41,
+    "n_prior": 3,
+    "cfg": "7a76529caa8496f390af46a85ba1f2cdbf220f4b01f46f299c682511db253675",
+    "initial": "35e7d25aa05d874473c59647af14334562d836c12da862a866ea6fdfcbcb23ff",
+    "aligned_steps": [
+      0,
+      32,
+      44
+    ],
+    "outcome": "10",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 51,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M02/M02_RL_e4b_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 3,
+            "step": 12,
+            "file": "frames/M02/M02_RL_e4b_t003_s012.jpg",
+            "panel": 0
+          },
+          {
+            "t": 5,
+            "step": 20,
+            "file": "frames/M02/M02_RL_e4b_t005_s020.jpg",
+            "panel": 0
+          },
+          {
+            "t": 8,
+            "step": 32,
+            "file": "frames/M02/M02_RL_e4b_t008_s032.jpg",
+            "panel": 2
+          },
+          {
+            "t": 10,
+            "step": 40,
+            "file": "frames/M02/M02_RL_e4b_t010_s040.jpg",
+            "panel": 0
+          },
+          {
+            "t": 11,
+            "step": 44,
+            "file": "frames/M02/M02_RL_e4b_t011_s044.jpg",
+            "panel": 3
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/M02/M02_RL_e4b_t012_s048.jpg",
+            "panel": 0
+          },
+          {
+            "t": 13,
+            "step": 51,
+            "file": "frames/M02/M02_RL_e4b_t013_s051.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/mine_block__cyan_bed_r0075_e0041_s8500233",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M02/M02_EC_ec1_t000_s000.jpg",
+            "panel": 1
+          },
+          {
+            "t": 8,
+            "step": 32,
+            "file": "frames/M02/M02_EC_ec1_t008_s032.jpg",
+            "panel": 2
+          },
+          {
+            "t": 11,
+            "step": 44,
+            "file": "frames/M02/M02_EC_ec1_t011_s044.jpg",
+            "panel": 3
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/M02/M02_EC_ec1_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/M02/M02_EC_ec1_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/M02/M02_EC_ec1_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/M02/M02_EC_ec1_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/M02/M02_EC_ec1_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/mine_block__cyan_bed_r0075_e0041_s8500233",
+        "results": "outputs/rl_runs/ec1s4/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "key": "132-58",
+    "cn": "采集黄色陶瓦",
+    "en": "Mine yellow terracotta",
+    "task": "mine_block:yellow_terracotta",
+    "family": "mine",
+    "title": "Similar colors, two timeouts",
+    "desc": "The views center on plain and patterned yellow surfaces. Neither episode meets the task criterion.",
+    "note": "两边分别对着纯黄墙面和带花纹的黄色方块。两边都超时，仅凭画面不能断言失败是颜色混淆造成的。",
+    "use": "边界 · 都失败",
+    "source": "training",
+    "seed": 14200406,
+    "world": 1997,
+    "round": 132,
+    "env": 58,
+    "n_prior": 5,
+    "cfg": "aede516bbc74e3ed6e5710993bd4ad18622b95c832e38058a1a8994e101aa57a",
+    "initial": "0c4f0ec7d30b8da3db00c3ef39f40ca393962129673f6fe46a2ae6a7588b3922",
+    "aligned_steps": [
+      72,
+      252,
+      468
+    ],
+    "outcome": "00",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M03/M03_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/M03/M03_RL_e4b_t018_s072.jpg",
+            "panel": 1
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/M03/M03_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/M03/M03_RL_e4b_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/M03/M03_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/M03/M03_RL_e4b_t117_s468.jpg",
+            "panel": 3
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/M03/M03_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/M03/M03_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/mine_block__yellow_terracotta_r0132_e0058_s14200406",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M03/M03_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/M03/M03_EC_ec1_t018_s072.jpg",
+            "panel": 1
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/M03/M03_EC_ec1_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/M03/M03_EC_ec1_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/M03/M03_EC_ec1_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/M03/M03_EC_ec1_t117_s468.jpg",
+            "panel": 3
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/M03/M03_EC_ec1_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/M03/M03_EC_ec1_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/mine_block__yellow_terracotta_r0132_e0058_s14200406",
+        "results": "outputs/rl_runs/ec1s6/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "key": "149-23",
+    "cn": "采集滨菊",
+    "en": "Mine an oxeye daisy",
+    "task": "mine_block:oxeye_daisy",
+    "family": "mine",
+    "title": "Across a field of flowers",
+    "desc": "Both collect the target. The two cameras show different patches of grass and shoreline.",
+    "note": "花丛、海岸和白色花朵清楚，可用于任务概览。是否采到目标按判定日志，不能按手里拿着的花判断。",
+    "use": "场景 · 采集",
+    "source": "training",
+    "seed": 15900452,
+    "world": 7972459931808049474,
+    "round": 149,
+    "env": 23,
+    "n_prior": 5,
+    "cfg": "7ddc82926ef990e3dfc1cddd289b81a07fcb01ae1343e4a33eb7195406ab0158",
+    "initial": "0f4655816819b15f39815df149a592980c3644013e747d8710214b3cd133c3ed",
+    "aligned_steps": [
+      56,
+      80,
+      128
+    ],
+    "outcome": "11",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 429,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M04/M04_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 14,
+            "step": 56,
+            "file": "frames/M04/M04_RL_e4b_t014_s056.jpg",
+            "panel": 1
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/M04/M04_RL_e4b_t020_s080.jpg",
+            "panel": 2
+          },
+          {
+            "t": 27,
+            "step": 108,
+            "file": "frames/M04/M04_RL_e4b_t027_s108.jpg",
+            "panel": 0
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/M04/M04_RL_e4b_t032_s128.jpg",
+            "panel": 3
+          },
+          {
+            "t": 45,
+            "step": 180,
+            "file": "frames/M04/M04_RL_e4b_t045_s180.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/M04/M04_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 106,
+            "step": 424,
+            "file": "frames/M04/M04_RL_e4b_t106_s424.jpg",
+            "panel": 0
+          },
+          {
+            "t": 108,
+            "step": 429,
+            "file": "frames/M04/M04_RL_e4b_t108_s429.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/mine_block__oxeye_daisy_r0149_e0023_s15900452",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 130,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M04/M04_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 14,
+            "step": 56,
+            "file": "frames/M04/M04_EC_ec1_t014_s056.jpg",
+            "panel": 1
+          },
+          {
+            "t": 19,
+            "step": 76,
+            "file": "frames/M04/M04_EC_ec1_t019_s076.jpg",
+            "panel": 0
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/M04/M04_EC_ec1_t020_s080.jpg",
+            "panel": 2
+          },
+          {
+            "t": 26,
+            "step": 104,
+            "file": "frames/M04/M04_EC_ec1_t026_s104.jpg",
+            "panel": 0
+          },
+          {
+            "t": 30,
+            "step": 120,
+            "file": "frames/M04/M04_EC_ec1_t030_s120.jpg",
+            "panel": 0
+          },
+          {
+            "t": 31,
+            "step": 124,
+            "file": "frames/M04/M04_EC_ec1_t031_s124.jpg",
+            "panel": 0
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/M04/M04_EC_ec1_t032_s128.jpg",
+            "panel": 3
+          },
+          {
+            "t": 33,
+            "step": 130,
+            "file": "frames/M04/M04_EC_ec1_t033_s130.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/mine_block__oxeye_daisy_r0149_e0023_s15900452",
+        "results": "outputs/rl_runs/ec1s6/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "key": "145-39",
+    "cn": "采集耕地",
+    "en": "Mine farmland",
+    "task": "mine_block:farmland",
+    "family": "mine",
+    "title": "The crop field falls out of view",
+    "desc": "The initial views show a farm. Neither rollout completes the requested farmland task.",
+    "note": "画面从农田转向村庄和室内，最后两边均超时。可与 M03 一起展示不同的失败场景。",
+    "use": "边界 · 场景变化",
+    "source": "training",
+    "seed": 15500442,
+    "world": 7972459931808049474,
+    "round": 145,
+    "env": 39,
+    "n_prior": 5,
+    "cfg": "110c5e17265f9df159dc42f02e4a31478048c668e8eebcee8d535a1299069437",
+    "initial": "f51f655d6b5417e97ab0892ddb58ec16b2bbcaae356bce4a68b35654c091e12c",
+    "aligned_steps": [
+      72,
+      252,
+      468
+    ],
+    "outcome": "00",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M05/M05_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/M05/M05_RL_e4b_t018_s072.jpg",
+            "panel": 1
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/M05/M05_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/M05/M05_RL_e4b_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/M05/M05_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/M05/M05_RL_e4b_t117_s468.jpg",
+            "panel": 3
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/M05/M05_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/M05/M05_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/mine_block__farmland_r0145_e0039_s15500442",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/M05/M05_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/M05/M05_EC_ec1_t018_s072.jpg",
+            "panel": 1
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/M05/M05_EC_ec1_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/M05/M05_EC_ec1_t063_s252.jpg",
+            "panel": 2
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/M05/M05_EC_ec1_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/M05/M05_EC_ec1_t117_s468.jpg",
+            "panel": 3
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/M05/M05_EC_ec1_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/M05/M05_EC_ec1_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/mine_block__farmland_r0145_e0039_s15500442",
+        "results": "outputs/rl_runs/ec1s6/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "B01",
+    "key": "121-20",
+    "cn": "哞菇",
+    "en": "Mooshroom",
+    "task": "kill_entity:mooshroom",
+    "family": "kill",
+    "title": "Red mushrooms and a mooshroom",
+    "desc": "The upper view centers on a giant mushroom. The lower view clearly shows the target entity.",
+    "note": "第 72 步最醒目。上排是红色巨型蘑菇，下排是红色哞菇。能看到画面分岔，不能据此断言模型认错了物体。",
+    "use": "主图 · 同色不同目标",
+    "source": "training",
+    "seed": 13100368,
+    "world": 3001859308298079279,
+    "round": 121,
+    "env": 20,
+    "n_prior": 4,
+    "cfg": "a42a63cbbf0e1098713abdac89cc410eab1a3e32e3f7343bcf794bf3c139f405",
+    "initial": "a55d15a7ac7f18c9c82cde37bfcd0d0bcc197d8b2927efba62c3f3ddb581ca7d",
+    "aligned_steps": [
+      48,
+      72,
+      108
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B01/B01_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/B01/B01_RL_e4b_t012_s048.jpg",
+            "panel": 1
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/B01/B01_RL_e4b_t018_s072.jpg",
+            "panel": 2
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/B01/B01_RL_e4b_t020_s080.jpg",
+            "panel": 0
+          },
+          {
+            "t": 27,
+            "step": 108,
+            "file": "frames/B01/B01_RL_e4b_t027_s108.jpg",
+            "panel": 3
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/B01/B01_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/B01/B01_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/B01/B01_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/B01/B01_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/kill_entity__mooshroom_r0121_e0020_s13100368",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 113,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B01/B01_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/B01/B01_EC_ec1_t012_s048.jpg",
+            "panel": 1
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/B01/B01_EC_ec1_t017_s068.jpg",
+            "panel": 0
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/B01/B01_EC_ec1_t018_s072.jpg",
+            "panel": 2
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/B01/B01_EC_ec1_t020_s080.jpg",
+            "panel": 0
+          },
+          {
+            "t": 23,
+            "step": 92,
+            "file": "frames/B01/B01_EC_ec1_t023_s092.jpg",
+            "panel": 0
+          },
+          {
+            "t": 26,
+            "step": 104,
+            "file": "frames/B01/B01_EC_ec1_t026_s104.jpg",
+            "panel": 0
+          },
+          {
+            "t": 27,
+            "step": 108,
+            "file": "frames/B01/B01_EC_ec1_t027_s108.jpg",
+            "panel": 3
+          },
+          {
+            "t": 29,
+            "step": 113,
+            "file": "frames/B01/B01_EC_ec1_t029_s113.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/kill_entity__mooshroom_r0121_e0020_s13100368",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "B02",
+    "key": "123-34",
+    "cn": "尸壳",
+    "en": "Husk",
+    "task": "kill_entity:husk",
+    "family": "kill",
+    "title": "A target against the sunset",
+    "desc": "The husk is visible earlier in the lower row. The top row ends at night without a recorded success.",
+    "note": "夕阳与夜景对比强。下面几帧目标很清楚，上排末帧虽出现实体，日志仍为超时。",
+    "use": "场景 · 黄昏",
+    "source": "training",
+    "seed": 13300376,
+    "world": 3001859308298079279,
+    "round": 123,
+    "env": 34,
+    "n_prior": 4,
+    "cfg": "9bf345f09ea4507b69b789143b683c52f11c6e6234f5434bb2d41f0d52f59373",
+    "initial": "59171804d4ac37976e0feb71da709571fd4b158838b1f76bc3e9dc4acf1f3ead",
+    "aligned_steps": [
+      40,
+      68,
+      152
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B02/B02_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 10,
+            "step": 40,
+            "file": "frames/B02/B02_RL_e4b_t010_s040.jpg",
+            "panel": 1
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/B02/B02_RL_e4b_t017_s068.jpg",
+            "panel": 2
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/B02/B02_RL_e4b_t038_s152.jpg",
+            "panel": 3
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/B02/B02_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/B02/B02_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/B02/B02_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 148,
+            "step": 592,
+            "file": "frames/B02/B02_RL_e4b_t148_s592.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/B02/B02_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/kill_entity__husk_r0123_e0034_s13300376",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 157,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B02/B02_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 10,
+            "step": 40,
+            "file": "frames/B02/B02_EC_ec1_t010_s040.jpg",
+            "panel": 1
+          },
+          {
+            "t": 12,
+            "step": 48,
+            "file": "frames/B02/B02_EC_ec1_t012_s048.jpg",
+            "panel": 0
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/B02/B02_EC_ec1_t017_s068.jpg",
+            "panel": 2
+          },
+          {
+            "t": 23,
+            "step": 92,
+            "file": "frames/B02/B02_EC_ec1_t023_s092.jpg",
+            "panel": 0
+          },
+          {
+            "t": 31,
+            "step": 124,
+            "file": "frames/B02/B02_EC_ec1_t031_s124.jpg",
+            "panel": 0
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/B02/B02_EC_ec1_t038_s152.jpg",
+            "panel": 3
+          },
+          {
+            "t": 40,
+            "step": 157,
+            "file": "frames/B02/B02_EC_ec1_t040_s157.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/kill_entity__husk_r0123_e0034_s13300376",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "B03",
+    "key": "082-56",
+    "cn": "女巫",
+    "en": "Witch",
+    "task": "kill_entity:witch",
+    "family": "kill",
+    "title": "Different distances in the swamp",
+    "desc": "At the third matched observation the witch fills more of the EC view. Only EC finishes here.",
+    "note": "第 156 步目标在画面中的大小差异很明显。保留最后一帧，成功与否依任务日志。",
+    "use": "场景 · 目标尺度",
+    "source": "training",
+    "seed": 9200256,
+    "world": 3001859308298079279,
+    "round": 82,
+    "env": 56,
+    "n_prior": 3,
+    "cfg": "6bb4c81888e87146b767f1960c138beea904a0a00681cd978bbc4c0c561667d6",
+    "initial": "689d0b47c694bf9a081be16e5aa9cce5da6d8d4deaea41c3c5f5e42afe0e8ac5",
+    "aligned_steps": [
+      68,
+      128,
+      156
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B03/B03_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/B03/B03_RL_e4b_t017_s068.jpg",
+            "panel": 1
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/B03/B03_RL_e4b_t032_s128.jpg",
+            "panel": 2
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/B03/B03_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 39,
+            "step": 156,
+            "file": "frames/B03/B03_RL_e4b_t039_s156.jpg",
+            "panel": 3
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/B03/B03_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/B03/B03_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 117,
+            "step": 468,
+            "file": "frames/B03/B03_RL_e4b_t117_s468.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/B03/B03_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/kill_entity__witch_r0082_e0056_s9200256",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 163,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B03/B03_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 17,
+            "step": 68,
+            "file": "frames/B03/B03_EC_ec1_t017_s068.jpg",
+            "panel": 1
+          },
+          {
+            "t": 24,
+            "step": 96,
+            "file": "frames/B03/B03_EC_ec1_t024_s096.jpg",
+            "panel": 0
+          },
+          {
+            "t": 31,
+            "step": 124,
+            "file": "frames/B03/B03_EC_ec1_t031_s124.jpg",
+            "panel": 0
+          },
+          {
+            "t": 32,
+            "step": 128,
+            "file": "frames/B03/B03_EC_ec1_t032_s128.jpg",
+            "panel": 2
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/B03/B03_EC_ec1_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 39,
+            "step": 156,
+            "file": "frames/B03/B03_EC_ec1_t039_s156.jpg",
+            "panel": 3
+          },
+          {
+            "t": 41,
+            "step": 163,
+            "file": "frames/B03/B03_EC_ec1_t041_s163.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/kill_entity__witch_r0082_e0056_s9200256",
+        "results": "outputs/rl_runs/ec1s4/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "B04",
+    "key": "122-58",
+    "cn": "蜜蜂",
+    "en": "Bee",
+    "task": "kill_entity:bee",
+    "family": "kill",
+    "title": "A small moving target",
+    "desc": "The bee is small against the sky in the top row and much closer to the center in the bottom row.",
+    "note": "同一时间点能看到蜜蜂在天空和地面背景上的差别。适合展示小目标任务。",
+    "use": "场景 · 小目标",
+    "source": "training",
+    "seed": 13200376,
+    "world": 3001859308298079279,
+    "round": 122,
+    "env": 58,
+    "n_prior": 4,
+    "cfg": "f48a9ec0c88068c9cbeed9d9f9c5cb347e1fd7f7247142153e76d4d066bc97df",
+    "initial": "2a8d60c9e7cb380d9e26b9dc793fa9557fc605d0880aa2cc0356dd91ce813aa7",
+    "aligned_steps": [
+      20,
+      64,
+      148
+    ],
+    "outcome": "01",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": false,
+        "steps": 600,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B04/B04_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 5,
+            "step": 20,
+            "file": "frames/B04/B04_RL_e4b_t005_s020.jpg",
+            "panel": 1
+          },
+          {
+            "t": 16,
+            "step": 64,
+            "file": "frames/B04/B04_RL_e4b_t016_s064.jpg",
+            "panel": 2
+          },
+          {
+            "t": 18,
+            "step": 72,
+            "file": "frames/B04/B04_RL_e4b_t018_s072.jpg",
+            "panel": 0
+          },
+          {
+            "t": 37,
+            "step": 148,
+            "file": "frames/B04/B04_RL_e4b_t037_s148.jpg",
+            "panel": 3
+          },
+          {
+            "t": 38,
+            "step": 152,
+            "file": "frames/B04/B04_RL_e4b_t038_s152.jpg",
+            "panel": 0
+          },
+          {
+            "t": 63,
+            "step": 252,
+            "file": "frames/B04/B04_RL_e4b_t063_s252.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 348,
+            "file": "frames/B04/B04_RL_e4b_t087_s348.jpg",
+            "panel": 0
+          },
+          {
+            "t": 150,
+            "step": 600,
+            "file": "frames/B04/B04_RL_e4b_t150_s600.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/kill_entity__bee_r0122_e0058_s13200376",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 153,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B04/B04_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 5,
+            "step": 20,
+            "file": "frames/B04/B04_EC_ec1_t005_s020.jpg",
+            "panel": 1
+          },
+          {
+            "t": 10,
+            "step": 40,
+            "file": "frames/B04/B04_EC_ec1_t010_s040.jpg",
+            "panel": 0
+          },
+          {
+            "t": 16,
+            "step": 64,
+            "file": "frames/B04/B04_EC_ec1_t016_s064.jpg",
+            "panel": 2
+          },
+          {
+            "t": 23,
+            "step": 92,
+            "file": "frames/B04/B04_EC_ec1_t023_s092.jpg",
+            "panel": 0
+          },
+          {
+            "t": 30,
+            "step": 120,
+            "file": "frames/B04/B04_EC_ec1_t030_s120.jpg",
+            "panel": 0
+          },
+          {
+            "t": 37,
+            "step": 148,
+            "file": "frames/B04/B04_EC_ec1_t037_s148.jpg",
+            "panel": 3
+          },
+          {
+            "t": 39,
+            "step": 153,
+            "file": "frames/B04/B04_EC_ec1_t039_s153.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/kill_entity__bee_r0122_e0058_s13200376",
+        "results": "outputs/rl_runs/ec1s5/episodes.jsonl"
+      }
+    ]
+  },
+  {
+    "id": "B05",
+    "key": "135-13",
+    "cn": "僵尸村民",
+    "en": "Zombie villager",
+    "task": "kill_entity:zombie_villager",
+    "family": "kill",
+    "title": "Two completions at dusk",
+    "desc": "The target is visible at different times in the two rows. Both episodes succeed.",
+    "note": "草地、晚霞和目标同时入镜。两边最终成功，属于同任务不同完成时刻的例子。",
+    "use": "效率 · 同为成功",
+    "source": "training",
+    "seed": 14500409,
+    "world": 3001859308298079279,
+    "round": 135,
+    "env": 13,
+    "n_prior": 5,
+    "cfg": "5031da9fe290081c2ad812f10b6721a0133e0e8c5fdbcfd8d113a93b62ad7efc",
+    "initial": "3573ba83d4b9ced3a45b8efd5f32bf634577f6d9bad2e2e3b208dd4cddc8fe37",
+    "aligned_steps": [
+      36,
+      80,
+      132
+    ],
+    "outcome": "11",
+    "arms": [
+      {
+        "model": "e4b",
+        "side": "RL",
+        "won": true,
+        "steps": 345,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B05/B05_RL_e4b_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/B05/B05_RL_e4b_t009_s036.jpg",
+            "panel": 1
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/B05/B05_RL_e4b_t020_s080.jpg",
+            "panel": 2
+          },
+          {
+            "t": 22,
+            "step": 88,
+            "file": "frames/B05/B05_RL_e4b_t022_s088.jpg",
+            "panel": 0
+          },
+          {
+            "t": 33,
+            "step": 132,
+            "file": "frames/B05/B05_RL_e4b_t033_s132.jpg",
+            "panel": 3
+          },
+          {
+            "t": 37,
+            "step": 148,
+            "file": "frames/B05/B05_RL_e4b_t037_s148.jpg",
+            "panel": 0
+          },
+          {
+            "t": 50,
+            "step": 200,
+            "file": "frames/B05/B05_RL_e4b_t050_s200.jpg",
+            "panel": 0
+          },
+          {
+            "t": 68,
+            "step": 272,
+            "file": "frames/B05/B05_RL_e4b_t068_s272.jpg",
+            "panel": 0
+          },
+          {
+            "t": 87,
+            "step": 345,
+            "file": "frames/B05/B05_RL_e4b_t087_s345.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/e4b_frames/kill_entity__zombie_villager_r0135_e0013_s14500409",
+        "results": "outputs/rl_runs/e4b/episodes.jsonl"
+      },
+      {
+        "model": "ec1",
+        "side": "EC",
+        "won": true,
+        "steps": 139,
+        "frames": [
+          {
+            "t": 0,
+            "step": 0,
+            "file": "frames/B05/B05_EC_ec1_t000_s000.jpg",
+            "panel": 0
+          },
+          {
+            "t": 4,
+            "step": 16,
+            "file": "frames/B05/B05_EC_ec1_t004_s016.jpg",
+            "panel": 0
+          },
+          {
+            "t": 9,
+            "step": 36,
+            "file": "frames/B05/B05_EC_ec1_t009_s036.jpg",
+            "panel": 1
+          },
+          {
+            "t": 15,
+            "step": 60,
+            "file": "frames/B05/B05_EC_ec1_t015_s060.jpg",
+            "panel": 0
+          },
+          {
+            "t": 20,
+            "step": 80,
+            "file": "frames/B05/B05_EC_ec1_t020_s080.jpg",
+            "panel": 2
+          },
+          {
+            "t": 27,
+            "step": 108,
+            "file": "frames/B05/B05_EC_ec1_t027_s108.jpg",
+            "panel": 0
+          },
+          {
+            "t": 33,
+            "step": 132,
+            "file": "frames/B05/B05_EC_ec1_t033_s132.jpg",
+            "panel": 3
+          },
+          {
+            "t": 35,
+            "step": 139,
+            "file": "frames/B05/B05_EC_ec1_t035_s139.jpg",
+            "panel": 4
+          }
+        ],
+        "dir": "outputs/rl_runs/ec1_frames/kill_entity__zombie_villager_r0135_e0013_s14500409",
+        "results": "outputs/rl_runs/ec1s6/episodes.jsonl"
+      }
+    ]
+  }
+]

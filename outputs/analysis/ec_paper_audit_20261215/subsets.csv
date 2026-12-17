@@ -1,0 +1,13 @@
+suite,metric,records,RL,EC,delta_pp,lo,hi,names,categories
+zero,all,798,65.1481,70.3765,5.2284,3.2728,7.2186,788,"{'collection': 153, 'combat': 49, 'gui': 596}"
+zero,pool,509,61.9822,67.4912,5.509,2.6286,8.4528,506,"{'collection': 102, 'combat': 26, 'gui': 381}"
+zero,outside_pool,289,71.2398,76.0801,4.8404,2.2947,7.5686,282,"{'collection': 51, 'combat': 23, 'gui': 215}"
+zero,outside_pool_and_dev,145,93.6794,94.9089,1.2295,-0.799,3.1239,144,"{'collection': 20, 'combat': 3, 'gui': 122}"
+zero,exclude_smelt,763,65.9302,70.4529,4.5227,2.563,6.4897,753,"{'collection': 153, 'combat': 49, 'gui': 561}"
+zero,exclude_GUI,202,61.0611,64.9187,3.8577,0.9863,6.7562,202,"{'collection': 153, 'combat': 49}"
+hard,all,798,32.6302,35.6332,3.003,1.1241,4.8374,788,"{'collection': 153, 'combat': 49, 'gui': 596}"
+hard,pool,509,28.473,31.4285,2.9555,0.6782,5.1883,506,"{'collection': 102, 'combat': 26, 'gui': 381}"
+hard,outside_pool,289,39.9949,42.5781,2.5832,-0.3019,5.4098,282,"{'collection': 51, 'combat': 23, 'gui': 215}"
+hard,outside_pool_and_dev,145,47.8112,59.6114,11.8002,3.0597,19.0453,144,"{'collection': 20, 'combat': 3, 'gui': 122}"
+hard,exclude_smelt,763,33.0957,36.1083,3.0127,1.1575,4.8119,753,"{'collection': 153, 'combat': 49, 'gui': 561}"
+hard,exclude_GUI,202,32.5163,33.2177,0.7014,-1.9043,3.2391,202,"{'collection': 153, 'combat': 49}"

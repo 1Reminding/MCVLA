@@ -1,0 +1,5 @@
+{
+  "utc": "2026-12-16T18:39:35.293568+00:00",
+  "phase": "stopped",
+  "error": "Traceback (most recent call last):\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_paper_followup.py\", line 216, in run\n    launch(name,workdir,cmd,total)\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_paper_followup.py\", line 175, in launch\n    require(p.returncode==0 and (workdir/'complete.json').exists(),f'{name} exit {p.returncode}')\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_paper_followup.py\", line 34, in require\n    raise RuntimeError(msg)\nRuntimeError: mini exit 1\n"
+}

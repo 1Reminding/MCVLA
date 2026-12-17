@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-15T03:40:57.089360+00:00",
+  "plan_fields_changed": [
+    "models"
+  ],
+  "matched_formal_baseline_episodes": 2700,
+  "full_replay": 900,
+  "count_by_rank": [
+    113,
+    113,
+    113,
+    113,
+    112,
+    112,
+    112,
+    112
+  ],
+  "unique_world_task_pairs": 900,
+  "category_trials": {
+    "combat": 600,
+    "harvest": 300
+  },
+  "models": [
+    "e4",
+    "e4b",
+    "ec0"
+  ],
+  "protocol_tests": true,
+  "comparison_mask_and_export_tests": true,
+  "extra_simulator_steps": 0,
+  "plan_sha256": "4d33e3f8a4c016369427dcb9d17aa20bea79b9eed2429d1c6756a7c5d80c845c",
+  "trial_sha256": "3046cfc9cb5c87699673df5e4f2c23fd60340cc2686f9c898497c59a50b77564"
+}

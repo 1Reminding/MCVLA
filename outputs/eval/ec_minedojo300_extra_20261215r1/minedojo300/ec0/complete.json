@@ -1,0 +1,24 @@
+{
+  "phase": "model_complete",
+  "utc": "2026-12-15T07:58:44.048044+00:00",
+  "suite": "minedojo300",
+  "model": "ec0",
+  "scheduled": 900,
+  "children": {
+    "3771544": 0,
+    "3771545": 0,
+    "3771546": 0,
+    "3771547": 0,
+    "3771548": 0,
+    "3771549": 0,
+    "3771550": 0,
+    "3771551": 0
+  },
+  "completed": 900,
+  "engines": 8,
+  "wall_seconds": 5193.815469259862,
+  "accepted_first_batch": true,
+  "invalid": 0,
+  "retries": 0,
+  "reserved_GPU_hours": 11.541812153910804
+}

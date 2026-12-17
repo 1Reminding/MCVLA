@@ -1,0 +1,9 @@
+{
+  "model": "e4",
+  "suite": "mini",
+  "utc": "2026-12-16T17:55:04.864080+00:00",
+  "gpus": 8,
+  "observed": 64,
+  "requests": 64,
+  "completed": 0
+}

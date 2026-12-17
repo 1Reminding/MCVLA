@@ -1,0 +1,8 @@
+{
+  "pid": 3537983,
+  "utc": "2026-12-17T03:31:53.786349+00:00",
+  "start_ticks": "188938669",
+  "sha256": "430b8fd84a6fb5ee90235fca82edc6f6a8a56541cb79ae42752af113f9a4d02b",
+  "output": "extension.md",
+  "until": "verified 2394-episode completion or controller exit"
+}

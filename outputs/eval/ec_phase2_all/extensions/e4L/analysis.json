@@ -1,0 +1,1634 @@
+{
+  "models": {
+    "e4": {
+      "groups": {
+        "collection": {
+          "records": 153,
+          "unique_task_names": 153,
+          "retained_episodes": 459,
+          "ASR": 0.6383442265795207,
+          "task_std": 0.3996143973232244,
+          "Steps_success_pooled": 119.55290102389078,
+          "Steps_success_task_equal": 132.12978142076503,
+          "Steps_failure_capped_record_equal": 293.30936819172115,
+          "FT_record": 0.7973856209150327,
+          "FT_distinct_task": 0.7973856209150327,
+          "success_by_budget": {
+            "100": 0.4161220043572985,
+            "200": 0.5163398692810458,
+            "300": 0.5599128540305011,
+            "400": 0.5969498910675382,
+            "600": 0.6383442265795207
+          },
+          "normalized_AUC_0_600": 0.5111510530137982,
+          "pass_at_k": {
+            "1": 0.6383442265795208,
+            "2": 0.7450980392156863,
+            "3": 0.7973856209150327
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "gui": {
+          "records": 596,
+          "unique_task_names": 586,
+          "retained_episodes": 1788,
+          "ASR": 0.7186800894854586,
+          "task_std": 0.3439279008934393,
+          "Steps_success_pooled": 178.84046692607004,
+          "Steps_success_task_equal": 194.71006289308178,
+          "Steps_failure_capped_record_equal": 297.32102908277403,
+          "FT_record": 0.889261744966443,
+          "FT_distinct_task": 0.8890784982935154,
+          "success_by_budget": {
+            "100": 0.23154362416107382,
+            "200": 0.5190156599552572,
+            "300": 0.5989932885906041,
+            "400": 0.6510067114093959,
+            "600": 0.7186800894854586
+          },
+          "normalized_AUC_0_600": 0.5044649515287098,
+          "pass_at_k": {
+            "1": 0.7186800894854587,
+            "2": 0.8445190156599554,
+            "3": 0.889261744966443
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "combat": {
+          "records": 49,
+          "unique_task_names": 49,
+          "retained_episodes": 147,
+          "ASR": 0.5578231292517006,
+          "task_std": 0.3650723228571085,
+          "Steps_success_pooled": 160.5,
+          "Steps_success_task_equal": 163.43162393162393,
+          "Steps_failure_capped_record_equal": 354.83673469387753,
+          "FT_record": 0.7959183673469388,
+          "FT_distinct_task": 0.7959183673469388,
+          "success_by_budget": {
+            "100": 0.21088435374149658,
+            "200": 0.3673469387755102,
+            "300": 0.4965986394557823,
+            "400": 0.5374149659863945,
+            "600": 0.5578231292517006
+          },
+          "normalized_AUC_0_600": 0.4086054421768708,
+          "pass_at_k": {
+            "1": 0.5578231292517007,
+            "2": 0.7278911564625852,
+            "3": 0.7959183673469388
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        }
+      },
+      "overall": {
+        "records": 798,
+        "unique_task_names": 788,
+        "retained_episodes": 2394,
+        "ASR": 0.6934001670843775,
+        "task_std": 0.3596285034991979,
+        "Steps_success_pooled": 167.46987951807228,
+        "Steps_success_task_equal": 181.8958031837916,
+        "Steps_failure_capped_record_equal": 300.0835421888054,
+        "FT_record": 0.8659147869674185,
+        "FT_distinct_task": 0.8654822335025381,
+        "success_by_budget": {
+          "100": 0.2656641604010025,
+          "200": 0.5091896407685882,
+          "300": 0.5852130325814536,
+          "400": 0.6336675020885547,
+          "600": 0.6934001670843775
+        },
+        "normalized_AUC_0_600": 0.4998607630186577,
+        "pass_at_k": {
+          "1": 0.6934001670843775,
+          "2": 0.818295739348371,
+          "3": 0.8659147869674185
+        },
+        "pass_at_8": null,
+        "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+      },
+      "macro_ASR": 0.6382824817722267,
+      "macro_by_budget": {
+        "100": 0.28618332741995633,
+        "200": 0.46756748933727105,
+        "300": 0.5518349273589624,
+        "400": 0.5951238561544429,
+        "600": 0.6382824817722267
+      }
+    },
+    "ec0": {
+      "groups": {
+        "collection": {
+          "records": 153,
+          "unique_task_names": 153,
+          "retained_episodes": 459,
+          "ASR": 0.6514161220043573,
+          "task_std": 0.40213639585715016,
+          "Steps_success_pooled": 106.96655518394648,
+          "Steps_success_task_equal": 116.01388888888889,
+          "Steps_failure_capped_record_equal": 278.83006535947715,
+          "FT_record": 0.7843137254901961,
+          "FT_distinct_task": 0.7843137254901961,
+          "success_by_budget": {
+            "100": 0.41612200435729846,
+            "200": 0.5577342047930282,
+            "300": 0.5904139433551197,
+            "400": 0.6318082788671023,
+            "600": 0.6514161220043573
+          },
+          "normalized_AUC_0_600": 0.5352832244008715,
+          "pass_at_k": {
+            "1": 0.6514161220043573,
+            "2": 0.7494553376906319,
+            "3": 0.7843137254901961
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "gui": {
+          "records": 596,
+          "unique_task_names": 586,
+          "retained_episodes": 1788,
+          "ASR": 0.8126398210290827,
+          "task_std": 0.29873678246956176,
+          "Steps_success_pooled": 173.72952512044046,
+          "Steps_success_task_equal": 182.6924924924925,
+          "Steps_failure_capped_record_equal": 253.59563758389262,
+          "FT_record": 0.9312080536912751,
+          "FT_distinct_task": 0.931740614334471,
+          "success_by_budget": {
+            "100": 0.33557046979865773,
+            "200": 0.5771812080536913,
+            "300": 0.668903803131991,
+            "400": 0.7354586129753915,
+            "600": 0.8126398210290827
+          },
+          "normalized_AUC_0_600": 0.5773406040268457,
+          "pass_at_k": {
+            "1": 0.8126398210290828,
+            "2": 0.9071588366890382,
+            "3": 0.9312080536912751
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "combat": {
+          "records": 49,
+          "unique_task_names": 49,
+          "retained_episodes": 147,
+          "ASR": 0.6054421768707483,
+          "task_std": 0.40782298741011874,
+          "Steps_success_pooled": 159.0,
+          "Steps_success_task_equal": 152.63963963963965,
+          "Steps_failure_capped_record_equal": 333.0,
+          "FT_record": 0.7551020408163265,
+          "FT_distinct_task": 0.7551020408163265,
+          "success_by_budget": {
+            "100": 0.19047619047619047,
+            "200": 0.42857142857142855,
+            "300": 0.5510204081632653,
+            "400": 0.564625850340136,
+            "600": 0.6054421768707483
+          },
+          "normalized_AUC_0_600": 0.445,
+          "pass_at_k": {
+            "1": 0.6054421768707483,
+            "2": 0.7142857142857143,
+            "3": 0.7551020408163265
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        }
+      },
+      "overall": {
+        "records": 798,
+        "unique_task_names": 788,
+        "retained_episodes": 2394,
+        "ASR": 0.7690058479532164,
+        "task_std": 0.3370264712890348,
+        "Steps_success_pooled": 162.1743617599131,
+        "Steps_success_task_equal": 169.8927902621723,
+        "Steps_failure_capped_record_equal": 263.3095238095238,
+        "FT_record": 0.8922305764411027,
+        "FT_distinct_task": 0.8921319796954315,
+        "success_by_budget": {
+          "100": 0.3421052631578947,
+          "200": 0.5643274853801169,
+          "300": 0.6466165413533834,
+          "400": 0.7050960735171262,
+          "600": 0.7690058479532164
+        },
+        "normalized_AUC_0_600": 0.5611507936507936,
+        "pass_at_k": {
+          "1": 0.7690058479532165,
+          "2": 0.8650793650793651,
+          "3": 0.8922305764411027
+        },
+        "pass_at_8": null,
+        "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+      },
+      "macro_ASR": 0.6898327066347295,
+      "macro_by_budget": {
+        "100": 0.3140562215440489,
+        "200": 0.521162280472716,
+        "300": 0.6034460515501253,
+        "400": 0.64396424739421,
+        "600": 0.6898327066347294
+      }
+    },
+    "e4L": {
+      "groups": {
+        "collection": {
+          "records": 153,
+          "unique_task_names": 153,
+          "retained_episodes": 459,
+          "ASR": 0.6492374727668846,
+          "task_std": 0.40294999639902024,
+          "Steps_success_pooled": 115.45302013422818,
+          "Steps_success_task_equal": 130.70555555555555,
+          "Steps_failure_capped_record_equal": 285.4139433551198,
+          "FT_record": 0.7843137254901961,
+          "FT_distinct_task": 0.7843137254901961,
+          "success_by_budget": {
+            "100": 0.4095860566448801,
+            "200": 0.5294117647058824,
+            "300": 0.5773420479302833,
+            "400": 0.6100217864923748,
+            "600": 0.6492374727668846
+          },
+          "normalized_AUC_0_600": 0.5243100944081336,
+          "pass_at_k": {
+            "1": 0.6492374727668846,
+            "2": 0.7472766884531591,
+            "3": 0.7843137254901961
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "gui": {
+          "records": 596,
+          "unique_task_names": 586,
+          "retained_episodes": 1788,
+          "ASR": 0.7348993288590604,
+          "task_std": 0.3429884797597023,
+          "Steps_success_pooled": 170.08599695585997,
+          "Steps_success_task_equal": 182.10408805031446,
+          "Steps_failure_capped_record_equal": 284.05648769574947,
+          "FT_record": 0.889261744966443,
+          "FT_distinct_task": 0.8890784982935154,
+          "success_by_budget": {
+            "100": 0.25223713646532436,
+            "200": 0.540268456375839,
+            "300": 0.6353467561521252,
+            "400": 0.6789709172259507,
+            "600": 0.7348993288590604
+          },
+          "normalized_AUC_0_600": 0.5265725205070841,
+          "pass_at_k": {
+            "1": 0.7348993288590604,
+            "2": 0.8506711409395973,
+            "3": 0.889261744966443
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "combat": {
+          "records": 49,
+          "unique_task_names": 49,
+          "retained_episodes": 147,
+          "ASR": 0.5714285714285714,
+          "task_std": 0.42056004125370705,
+          "Steps_success_pooled": 184.13095238095238,
+          "Steps_success_task_equal": 187.26851851851853,
+          "Steps_failure_capped_record_equal": 362.3605442176871,
+          "FT_record": 0.7346938775510204,
+          "FT_distinct_task": 0.7346938775510204,
+          "success_by_budget": {
+            "100": 0.18367346938775506,
+            "200": 0.3673469387755102,
+            "300": 0.47619047619047616,
+            "400": 0.5238095238095238,
+            "600": 0.5714285714285714
+          },
+          "normalized_AUC_0_600": 0.39606575963718815,
+          "pass_at_k": {
+            "1": 0.5714285714285714,
+            "2": 0.673469387755102,
+            "3": 0.7346938775510204
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        }
+      },
+      "overall": {
+        "records": 798,
+        "unique_task_names": 788,
+        "retained_episodes": 2394,
+        "ASR": 0.7084377610693399,
+        "task_std": 0.36359476305860366,
+        "Steps_success_pooled": 161.1821933962264,
+        "Steps_success_task_equal": 173.384110787172,
+        "Steps_failure_capped_record_equal": 289.124895572264,
+        "FT_record": 0.8596491228070176,
+        "FT_distinct_task": 0.8591370558375635,
+        "success_by_budget": {
+          "100": 0.2781954887218045,
+          "200": 0.5275689223057645,
+          "300": 0.6144527986633249,
+          "400": 0.6562238930659983,
+          "600": 0.7084377610693399
+        },
+        "normalized_AUC_0_600": 0.5181251740462266,
+        "pass_at_k": {
+          "1": 0.7084377610693401,
+          "2": 0.8199665831244779,
+          "3": 0.8596491228070176
+        },
+        "pass_at_8": null,
+        "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+      },
+      "macro_ASR": 0.6518551243515055,
+      "macro_by_budget": {
+        "100": 0.2818322208326532,
+        "200": 0.47900905328574384,
+        "300": 0.5629597600909616,
+        "400": 0.6042674091759498,
+        "600": 0.6518551243515055
+      }
+    },
+    "ecL": {
+      "groups": {
+        "collection": {
+          "records": 153,
+          "unique_task_names": 153,
+          "retained_episodes": 459,
+          "ASR": 0.6710239651416122,
+          "task_std": 0.3996856573583835,
+          "Steps_success_pooled": 113.3896103896104,
+          "Steps_success_task_equal": 126.57024793388432,
+          "Steps_failure_capped_record_equal": 273.47276688453155,
+          "FT_record": 0.7908496732026143,
+          "FT_distinct_task": 0.7908496732026143,
+          "success_by_budget": {
+            "100": 0.4400871459694989,
+            "200": 0.5490196078431373,
+            "300": 0.6100217864923747,
+            "400": 0.6339869281045751,
+            "600": 0.6710239651416122
+          },
+          "normalized_AUC_0_600": 0.5442120551924473,
+          "pass_at_k": {
+            "1": 0.6710239651416122,
+            "2": 0.7625272331154684,
+            "3": 0.7908496732026143
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "gui": {
+          "records": 596,
+          "unique_task_names": 586,
+          "retained_episodes": 1788,
+          "ASR": 0.8333333333333335,
+          "task_std": 0.2841185329936343,
+          "Steps_success_pooled": 165.38255033557047,
+          "Steps_success_task_equal": 173.59193357058126,
+          "Steps_failure_capped_record_equal": 237.81879194630872,
+          "FT_record": 0.9429530201342282,
+          "FT_distinct_task": 0.9436860068259386,
+          "success_by_budget": {
+            "100": 0.3389261744966443,
+            "200": 0.6219239373601789,
+            "300": 0.7108501118568232,
+            "400": 0.7706935123042505,
+            "600": 0.8333333333333335
+          },
+          "normalized_AUC_0_600": 0.603635346756152,
+          "pass_at_k": {
+            "1": 0.8333333333333335,
+            "2": 0.9205816554809845,
+            "3": 0.9429530201342282
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "combat": {
+          "records": 49,
+          "unique_task_names": 49,
+          "retained_episodes": 147,
+          "ASR": 0.5986394557823129,
+          "task_std": 0.39829336512393054,
+          "Steps_success_pooled": 152.97727272727272,
+          "Steps_success_task_equal": 148.75438596491227,
+          "Steps_failure_capped_record_equal": 332.3945578231292,
+          "FT_record": 0.7755102040816326,
+          "FT_distinct_task": 0.7755102040816326,
+          "success_by_budget": {
+            "100": 0.17006802721088432,
+            "200": 0.47619047619047616,
+            "300": 0.5510204081632653,
+            "400": 0.5850340136054422,
+            "600": 0.5986394557823129
+          },
+          "normalized_AUC_0_600": 0.44600907029478454,
+          "pass_at_k": {
+            "1": 0.5986394557823129,
+            "2": 0.7210884353741497,
+            "3": 0.7755102040816326
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        }
+      },
+      "overall": {
+        "records": 798,
+        "unique_task_names": 788,
+        "retained_episodes": 2394,
+        "ASR": 0.7878028404344193,
+        "task_std": 0.32713781361687694,
+        "Steps_success_pooled": 156.31283138918346,
+        "Steps_success_task_equal": 164.39158576051778,
+        "Steps_failure_capped_record_equal": 250.46198830409358,
+        "FT_record": 0.9035087719298246,
+        "FT_distinct_task": 0.9035532994923858,
+        "success_by_budget": {
+          "100": 0.34795321637426896,
+          "200": 0.5989974937343359,
+          "300": 0.681704260651629,
+          "400": 0.7330827067669173,
+          "600": 0.7878028404344193
+        },
+        "normalized_AUC_0_600": 0.5825633528265107,
+        "pass_at_k": {
+          "1": 0.7878028404344193,
+          "2": 0.8780284043441939,
+          "3": 0.9035087719298246
+        },
+        "pass_at_8": null,
+        "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+      },
+      "macro_ASR": 0.7009989180857528,
+      "macro_by_budget": {
+        "100": 0.3163604492256758,
+        "200": 0.5490446737979308,
+        "300": 0.6239641021708211,
+        "400": 0.6632381513380893,
+        "600": 0.7009989180857529
+      }
+    }
+  },
+  "contrasts": {
+    "collection": {
+      "ec0-e4": {
+        "delta_pp": 1.3071895424836697,
+        "ci95_pp": [
+          -3.0501089324618675,
+          5.44662309368195
+        ]
+      },
+      "ecL-e4L": {
+        "delta_pp": 2.1786492374727686,
+        "ci95_pp": [
+          -2.1786492374727686,
+          6.535947712418306
+        ]
+      },
+      "e4L-e4": {
+        "delta_pp": 1.0893246187364127,
+        "ci95_pp": [
+          -3.0501089324618817,
+          5.22875816993465
+        ]
+      },
+      "ecL-ec0": {
+        "delta_pp": 1.9607843137255117,
+        "ci95_pp": [
+          -1.7429193899781978,
+          5.6644880174291785
+        ]
+      },
+      "difference_in_differences": {
+        "delta_pp": 0.8714596949890989,
+        "ci95_pp": [
+          -5.010893246187337,
+          6.753812636165591
+        ]
+      }
+    },
+    "gui": {
+      "ec0-e4": {
+        "delta_pp": 9.395973154362437,
+        "ci95_pp": [
+          6.90235690235697,
+          11.952861952862008
+        ]
+      },
+      "ecL-e4L": {
+        "delta_pp": 9.843400447427342,
+        "ci95_pp": [
+          7.38255033557054,
+          12.227805695142393
+        ]
+      },
+      "e4L-e4": {
+        "delta_pp": 1.6219239373602221,
+        "ci95_pp": [
+          -0.6131806374869654,
+          3.921568627450995
+        ]
+      },
+      "ecL-ec0": {
+        "delta_pp": 2.069351230425127,
+        "ci95_pp": [
+          0.1661060698720867,
+          3.991006183249027
+        ]
+      },
+      "difference_in_differences": {
+        "delta_pp": 0.44742729306490503,
+        "ci95_pp": [
+          -2.5728150320531538,
+          3.5001460767946826
+        ]
+      }
+    },
+    "combat": {
+      "ec0-e4": {
+        "delta_pp": 4.761904761904745,
+        "ci95_pp": [
+          -2.7210884353741633,
+          12.9251700680272
+        ]
+      },
+      "ecL-e4L": {
+        "delta_pp": 2.7210884353741562,
+        "ci95_pp": [
+          -5.442176870748291,
+          10.884353741496597
+        ]
+      },
+      "e4L-e4": {
+        "delta_pp": 1.360544217687064,
+        "ci95_pp": [
+          -5.442176870748305,
+          8.163265306122447
+        ]
+      },
+      "ecL-ec0": {
+        "delta_pp": -0.6802721088435248,
+        "ci95_pp": [
+          -8.843537414965994,
+          6.8027210884353835
+        ]
+      },
+      "difference_in_differences": {
+        "delta_pp": -2.0408163265305888,
+        "ci95_pp": [
+          -12.9251700680272,
+          8.843537414966008
+        ]
+      }
+    },
+    "macro": {
+      "ec0-e4": {
+        "delta_pp": 5.155022486250303,
+        "ci95_pp": [
+          2.1217190392489336,
+          8.300922297905483
+        ]
+      },
+      "ecL-e4L": {
+        "delta_pp": 4.914379373424751,
+        "ci95_pp": [
+          1.7545437427978638,
+          8.057839160724026
+        ]
+      },
+      "e4L-e4": {
+        "delta_pp": 1.357264257927909,
+        "ci95_pp": [
+          -1.4416543731727782,
+          4.1204747892423095
+        ]
+      },
+      "ecL-ec0": {
+        "delta_pp": 1.116621145102357,
+        "ci95_pp": [
+          -2.018464371570864,
+          4.0271175787632245
+        ]
+      },
+      "difference_in_differences": {
+        "delta_pp": -0.24064311282555195,
+        "ci95_pp": [
+          -4.457238178108409,
+          4.053055296192582
+        ]
+      }
+    }
+  },
+  "retained_per_model": 2394,
+  "bootstrap": "10,000 paired task-name clusters stratified by category, seed 20261213. Fixed checkpoints.",
+  "formula": "(ecL - ec0) - (e4L - e4)",
+  "train_sequence": 0,
+  "pair_metrics": {
+    "ec0-e4": {
+      "ASR_difference": 0.07560568086883875,
+      "ci95": [
+        0.05409876804937224,
+        0.09737874885612129
+      ],
+      "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+      "task_win_tie_loss": {
+        "tie": 428,
+        "loss": 121,
+        "win": 239
+      },
+      "paired_success_episodes": 1463,
+      "paired_steps_base": 158.6015037593985,
+      "paired_steps_method": 147.04647983595353,
+      "paired_steps_difference": -11.555023923444976
+    },
+    "ecL-e4L": {
+      "ASR_difference": 0.07936507936507936,
+      "ci95": [
+        0.058626465661641536,
+        0.10079464659138435
+      ],
+      "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+      "task_win_tie_loss": {
+        "tie": 459,
+        "win": 228,
+        "loss": 101
+      },
+      "paired_success_episodes": 1523,
+      "paired_steps_base": 157.0032829940906,
+      "paired_steps_method": 141.30794484569927,
+      "paired_steps_difference": -15.695338148391333
+    },
+    "e4L-e4": {
+      "ASR_difference": 0.015037593984962405,
+      "ci95": [
+        -0.0045890696704213585,
+        0.034381551362683435
+      ],
+      "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+      "task_win_tie_loss": {
+        "tie": 463,
+        "loss": 151,
+        "win": 174
+      },
+      "paired_success_episodes": 1415,
+      "paired_steps_base": 153.8685512367491,
+      "paired_steps_method": 147.07632508833922,
+      "paired_steps_difference": -6.792226148409894
+    },
+    "ecL-ec0": {
+      "ASR_difference": 0.018796992481203006,
+      "ci95": [
+        0.0016687526074259493,
+        0.03568467794469312
+      ],
+      "bootstrap": "task-name clusters, retaining duplicated official-record weights",
+      "task_win_tie_loss": {
+        "tie": 522,
+        "win": 150,
+        "loss": 116
+      },
+      "paired_success_episodes": 1653,
+      "paired_steps_base": 154.71627344222625,
+      "paired_steps_method": 147.03629764065334,
+      "paired_steps_difference": -7.679975801572898
+    }
+  },
+  "model": "e4L",
+  "utc": "2026-12-17T06:01:50.762597+00:00",
+  "exclusions": {
+    "rule": "union_of_final_invalid_trial_ids",
+    "union_trials": 0,
+    "by_model": {
+      "e4": 0,
+      "ec0": 0,
+      "e4L": 0,
+      "ecL": 0
+    },
+    "trial_ids": []
+  },
+  "requests_checked": 173728,
+  "retry_episodes": 1,
+  "invalid_actions": 0,
+  "seven_model_supplement": {
+    "exclusions": {
+      "rule": "union_of_final_invalid_trial_ids",
+      "union_trials": 1,
+      "by_model": {
+        "GROW": 1,
+        "e4": 0,
+        "e4b": 0,
+        "ec0": 0,
+        "ec1": 0,
+        "ecL": 0,
+        "e4L": 0
+      },
+      "trial_ids": [
+        "openha606efc6_0047_r0"
+      ]
+    },
+    "models": {
+      "GROW": {
+        "groups": {
+          "collection": {
+            "records": 153,
+            "unique_task_names": 153,
+            "retained_episodes": 458,
+            "ASR": 0.6154684095860565,
+            "task_std": 0.39572931014841756,
+            "Steps_success_pooled": 123.16312056737588,
+            "Steps_success_task_equal": 139.03221288515408,
+            "Steps_failure_capped_record_equal": 306.80610021786487,
+            "FT_record": 0.7777777777777778,
+            "FT_distinct_task": 0.7777777777777778,
+            "success_by_budget": {
+              "100": 0.3899782135076253,
+              "200": 0.477124183006536,
+              "300": 0.5424836601307189,
+              "400": 0.5893246187363834,
+              "600": 0.6154684095860565
+            },
+            "normalized_AUC_0_600": 0.48865649963689184,
+            "pass_at_k": {
+              "1": 0.6154684095860565,
+              "2": 0.7363834422657952,
+              "3": 0.7763157894736842
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "gui": {
+            "records": 596,
+            "unique_task_names": 586,
+            "retained_episodes": 1788,
+            "ASR": 0.62751677852349,
+            "task_std": 0.3586001357009575,
+            "Steps_success_pooled": 184.0,
+            "Steps_success_task_equal": 196.6153846153846,
+            "Steps_failure_capped_record_equal": 338.9530201342282,
+            "FT_record": 0.8506711409395973,
+            "FT_distinct_task": 0.8515358361774744,
+            "success_by_budget": {
+              "100": 0.22706935123042502,
+              "200": 0.42673378076062635,
+              "300": 0.4977628635346755,
+              "400": 0.5598434004474273,
+              "600": 0.62751677852349
+            },
+            "normalized_AUC_0_600": 0.43507829977628637,
+            "pass_at_k": {
+              "1": 0.62751677852349,
+              "2": 0.785234899328859,
+              "3": 0.8506711409395973
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "combat": {
+            "records": 49,
+            "unique_task_names": 49,
+            "retained_episodes": 147,
+            "ASR": 0.5102040816326531,
+            "task_std": 0.39326553558624855,
+            "Steps_success_pooled": 199.52,
+            "Steps_success_task_equal": 210.21428571428572,
+            "Steps_failure_capped_record_equal": 395.6734693877551,
+            "FT_record": 0.7142857142857143,
+            "FT_distinct_task": 0.7142857142857143,
+            "success_by_budget": {
+              "100": 0.14965986394557823,
+              "200": 0.29931972789115646,
+              "300": 0.3877551020408163,
+              "400": 0.4489795918367347,
+              "600": 0.5102040816326531
+            },
+            "normalized_AUC_0_600": 0.3405442176870748,
+            "pass_at_k": {
+              "1": 0.5102040816326531,
+              "2": 0.6530612244897959,
+              "3": 0.7142857142857143
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          }
+        },
+        "overall": {
+          "records": 798,
+          "unique_task_names": 788,
+          "retained_episodes": 2393,
+          "ASR": 0.6180033416875522,
+          "task_std": 0.3692515720537804,
+          "Steps_success_pooled": 173.1872887085869,
+          "Steps_success_task_equal": 186.96873424104894,
+          "Steps_failure_capped_record_equal": 336.2723475355055,
+          "FT_record": 0.8283208020050126,
+          "FT_distinct_task": 0.8286802030456852,
+          "success_by_budget": {
+            "100": 0.2535505430242272,
+            "200": 0.42857142857142855,
+            "300": 0.49958228905597324,
+            "400": 0.558688387635756,
+            "600": 0.6180033416875522
+          },
+          "normalized_AUC_0_600": 0.4395460874408243,
+          "pass_at_k": {
+            "1": 0.6180033416875522,
+            "2": 0.7677527151211363,
+            "3": 0.8281053952321205
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "macro_ASR": 0.5843964232473999,
+        "macro_by_budget": {
+          "100": 0.25556914289454286,
+          "200": 0.4010592305527729,
+          "300": 0.47600054190207025,
+          "400": 0.5327158703401819,
+          "600": 0.5843964232473998
+        }
+      },
+      "e4": {
+        "groups": {
+          "collection": {
+            "records": 153,
+            "unique_task_names": 153,
+            "retained_episodes": 458,
+            "ASR": 0.6383442265795207,
+            "task_std": 0.3996143973232244,
+            "Steps_success_pooled": 119.89041095890411,
+            "Steps_success_task_equal": 132.70218579234972,
+            "Steps_failure_capped_record_equal": 293.7657952069717,
+            "FT_record": 0.7973856209150327,
+            "FT_distinct_task": 0.7973856209150327,
+            "success_by_budget": {
+              "100": 0.4150326797385621,
+              "200": 0.5152505446623094,
+              "300": 0.5588235294117647,
+              "400": 0.5958605664488017,
+              "600": 0.6383442265795207
+            },
+            "normalized_AUC_0_600": 0.5103903413217139,
+            "pass_at_k": {
+              "1": 0.6383442265795207,
+              "2": 0.7450980392156863,
+              "3": 0.7960526315789473
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "gui": {
+            "records": 596,
+            "unique_task_names": 586,
+            "retained_episodes": 1788,
+            "ASR": 0.7186800894854586,
+            "task_std": 0.3439279008934393,
+            "Steps_success_pooled": 178.84046692607004,
+            "Steps_success_task_equal": 194.71006289308178,
+            "Steps_failure_capped_record_equal": 297.32102908277403,
+            "FT_record": 0.889261744966443,
+            "FT_distinct_task": 0.8890784982935154,
+            "success_by_budget": {
+              "100": 0.23154362416107382,
+              "200": 0.5190156599552572,
+              "300": 0.5989932885906041,
+              "400": 0.6510067114093959,
+              "600": 0.7186800894854586
+            },
+            "normalized_AUC_0_600": 0.5044649515287098,
+            "pass_at_k": {
+              "1": 0.7186800894854587,
+              "2": 0.8445190156599554,
+              "3": 0.889261744966443
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "combat": {
+            "records": 49,
+            "unique_task_names": 49,
+            "retained_episodes": 147,
+            "ASR": 0.5578231292517006,
+            "task_std": 0.3650723228571085,
+            "Steps_success_pooled": 160.5,
+            "Steps_success_task_equal": 163.43162393162393,
+            "Steps_failure_capped_record_equal": 354.83673469387753,
+            "FT_record": 0.7959183673469388,
+            "FT_distinct_task": 0.7959183673469388,
+            "success_by_budget": {
+              "100": 0.21088435374149658,
+              "200": 0.3673469387755102,
+              "300": 0.4965986394557823,
+              "400": 0.5374149659863945,
+              "600": 0.5578231292517006
+            },
+            "normalized_AUC_0_600": 0.4086054421768708,
+            "pass_at_k": {
+              "1": 0.5578231292517007,
+              "2": 0.7278911564625852,
+              "3": 0.7959183673469388
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          }
+        },
+        "overall": {
+          "records": 798,
+          "unique_task_names": 788,
+          "retained_episodes": 2393,
+          "ASR": 0.6934001670843775,
+          "task_std": 0.3596285034991979,
+          "Steps_success_pooled": 167.5581675708258,
+          "Steps_success_task_equal": 181.9968644476604,
+          "Steps_failure_capped_record_equal": 300.17105263157896,
+          "FT_record": 0.8659147869674185,
+          "FT_distinct_task": 0.8654822335025381,
+          "success_by_budget": {
+            "100": 0.2654553049289891,
+            "200": 0.5089807852965748,
+            "300": 0.5850041771094403,
+            "400": 0.6334586466165414,
+            "600": 0.6934001670843775
+          },
+          "normalized_AUC_0_600": 0.49971491228070175,
+          "pass_at_k": {
+            "1": 0.6934001670843775,
+            "2": 0.818295739348371,
+            "3": 0.8657465495608532
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "macro_ASR": 0.6382824817722267,
+        "macro_by_budget": {
+          "100": 0.28582021921371087,
+          "200": 0.4672043811310256,
+          "300": 0.551471819152717,
+          "400": 0.5947607479481974,
+          "600": 0.6382824817722267
+        }
+      },
+      "e4b": {
+        "groups": {
+          "collection": {
+            "records": 153,
+            "unique_task_names": 153,
+            "retained_episodes": 458,
+            "ASR": 0.6884531590413943,
+            "task_std": 0.39361867463709505,
+            "Steps_success_pooled": 111.68888888888888,
+            "Steps_success_task_equal": 120.9489247311828,
+            "Steps_failure_capped_record_equal": 264.07952069716777,
+            "FT_record": 0.8104575163398693,
+            "FT_distinct_task": 0.8104575163398693,
+            "success_by_budget": {
+              "100": 0.4531590413943355,
+              "200": 0.5697167755991285,
+              "300": 0.6154684095860565,
+              "400": 0.6623093681917211,
+              "600": 0.6884531590413943
+            },
+            "normalized_AUC_0_600": 0.5598674655047204,
+            "pass_at_k": {
+              "1": 0.6884531590413944,
+              "2": 0.7777777777777778,
+              "3": 0.8092105263157895
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "gui": {
+            "records": 596,
+            "unique_task_names": 586,
+            "retained_episodes": 1788,
+            "ASR": 0.7477628635346756,
+            "task_std": 0.32245190935754303,
+            "Steps_success_pooled": 162.84891548242334,
+            "Steps_success_task_equal": 175.70658135283364,
+            "Steps_failure_capped_record_equal": 273.11465324384784,
+            "FT_record": 0.9177852348993288,
+            "FT_distinct_task": 0.9163822525597269,
+            "success_by_budget": {
+              "100": 0.3126398210290828,
+              "200": 0.5659955257270695,
+              "300": 0.6398210290827742,
+              "400": 0.6912751677852349,
+              "600": 0.7477628635346756
+            },
+            "normalized_AUC_0_600": 0.5448089112602535,
+            "pass_at_k": {
+              "1": 0.7477628635346757,
+              "2": 0.8747203579418346,
+              "3": 0.9177852348993288
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "combat": {
+            "records": 49,
+            "unique_task_names": 49,
+            "retained_episodes": 147,
+            "ASR": 0.5578231292517007,
+            "task_std": 0.4279771281639682,
+            "Steps_success_pooled": 176.5609756097561,
+            "Steps_success_task_equal": 188.24999999999997,
+            "Steps_failure_capped_record_equal": 363.7959183673469,
+            "FT_record": 0.6938775510204082,
+            "FT_distinct_task": 0.6938775510204082,
+            "success_by_budget": {
+              "100": 0.19047619047619047,
+              "200": 0.380952380952381,
+              "300": 0.44217687074829937,
+              "400": 0.5238095238095237,
+              "600": 0.5578231292517007
+            },
+            "normalized_AUC_0_600": 0.3936734693877551,
+            "pass_at_k": {
+              "1": 0.5578231292517007,
+              "2": 0.6530612244897959,
+              "3": 0.6938775510204082
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          }
+        },
+        "overall": {
+          "records": 798,
+          "unique_task_names": 788,
+          "retained_episodes": 2393,
+          "ASR": 0.7247284878863827,
+          "task_std": 0.3478037510655601,
+          "Steps_success_pooled": 154.2035755478662,
+          "Steps_success_task_equal": 166.68037825059102,
+          "Steps_failure_capped_record_equal": 276.9505012531328,
+          "FT_record": 0.8834586466165414,
+          "FT_distinct_task": 0.881979695431472,
+          "success_by_budget": {
+            "100": 0.33208020050125314,
+            "200": 0.5553467000835421,
+            "300": 0.623015873015873,
+            "400": 0.6754385964912281,
+            "600": 0.7247284878863827
+          },
+          "normalized_AUC_0_600": 0.5384158312447785,
+          "pass_at_k": {
+            "1": 0.7247284878863827,
+            "2": 0.8425229741019216,
+            "3": 0.8833124215809285
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "macro_ASR": 0.6646797172759236,
+        "macro_by_budget": {
+          "100": 0.3187583509665362,
+          "200": 0.5055548940928597,
+          "300": 0.5658221031390434,
+          "400": 0.6257980199288266,
+          "600": 0.6646797172759236
+        }
+      },
+      "ec0": {
+        "groups": {
+          "collection": {
+            "records": 153,
+            "unique_task_names": 153,
+            "retained_episodes": 458,
+            "ASR": 0.6503267973856209,
+            "task_std": 0.4023193044839842,
+            "Steps_success_pooled": 107.12751677852349,
+            "Steps_success_task_equal": 116.0013888888889,
+            "Steps_failure_capped_record_equal": 279.4161220043573,
+            "FT_record": 0.7843137254901961,
+            "FT_distinct_task": 0.7843137254901961,
+            "success_by_budget": {
+              "100": 0.4150326797385621,
+              "200": 0.5566448801742919,
+              "300": 0.5893246187363834,
+              "400": 0.630718954248366,
+              "600": 0.6503267973856209
+            },
+            "normalized_AUC_0_600": 0.5343064633260712,
+            "pass_at_k": {
+              "1": 0.6503267973856209,
+              "2": 0.7494553376906319,
+              "3": 0.7828947368421053
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "gui": {
+            "records": 596,
+            "unique_task_names": 586,
+            "retained_episodes": 1788,
+            "ASR": 0.8126398210290827,
+            "task_std": 0.29873678246956176,
+            "Steps_success_pooled": 173.72952512044046,
+            "Steps_success_task_equal": 182.6924924924925,
+            "Steps_failure_capped_record_equal": 253.59563758389262,
+            "FT_record": 0.9312080536912751,
+            "FT_distinct_task": 0.931740614334471,
+            "success_by_budget": {
+              "100": 0.33557046979865773,
+              "200": 0.5771812080536913,
+              "300": 0.668903803131991,
+              "400": 0.7354586129753915,
+              "600": 0.8126398210290827
+            },
+            "normalized_AUC_0_600": 0.5773406040268457,
+            "pass_at_k": {
+              "1": 0.8126398210290828,
+              "2": 0.9071588366890382,
+              "3": 0.9312080536912751
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "combat": {
+            "records": 49,
+            "unique_task_names": 49,
+            "retained_episodes": 147,
+            "ASR": 0.6054421768707483,
+            "task_std": 0.40782298741011874,
+            "Steps_success_pooled": 159.0,
+            "Steps_success_task_equal": 152.63963963963965,
+            "Steps_failure_capped_record_equal": 333.0,
+            "FT_record": 0.7551020408163265,
+            "FT_distinct_task": 0.7551020408163265,
+            "success_by_budget": {
+              "100": 0.19047619047619047,
+              "200": 0.42857142857142855,
+              "300": 0.5510204081632653,
+              "400": 0.564625850340136,
+              "600": 0.6054421768707483
+            },
+            "normalized_AUC_0_600": 0.445,
+            "pass_at_k": {
+              "1": 0.6054421768707483,
+              "2": 0.7142857142857143,
+              "3": 0.7551020408163265
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          }
+        },
+        "overall": {
+          "records": 798,
+          "unique_task_names": 788,
+          "retained_episodes": 2393,
+          "ASR": 0.768796992481203,
+          "task_std": 0.33714144831256226,
+          "Steps_success_pooled": 162.23043478260868,
+          "Steps_success_task_equal": 169.89068352059925,
+          "Steps_failure_capped_record_equal": 263.421888053467,
+          "FT_record": 0.8922305764411027,
+          "FT_distinct_task": 0.8921319796954315,
+          "success_by_budget": {
+            "100": 0.34189640768588125,
+            "200": 0.5641186299081036,
+            "300": 0.64640768588137,
+            "400": 0.7048872180451128,
+            "600": 0.768796992481203
+          },
+          "normalized_AUC_0_600": 0.5609635199108883,
+          "pass_at_k": {
+            "1": 0.768796992481203,
+            "2": 0.8650793650793651,
+            "3": 0.8920953575909661
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "macro_ASR": 0.689469598428484,
+        "macro_by_budget": {
+          "100": 0.3136931133378034,
+          "200": 0.5207991722664705,
+          "300": 0.6030829433438799,
+          "400": 0.6436011391879645,
+          "600": 0.689469598428484
+        }
+      },
+      "ec1": {
+        "groups": {
+          "collection": {
+            "records": 153,
+            "unique_task_names": 153,
+            "retained_episodes": 458,
+            "ASR": 0.7015250544662309,
+            "task_std": 0.39267697293458975,
+            "Steps_success_pooled": 112.85046728971963,
+            "Steps_success_task_equal": 119.45564516129033,
+            "Steps_failure_capped_record_equal": 258.1808278867103,
+            "FT_record": 0.8104575163398693,
+            "FT_distinct_task": 0.8104575163398693,
+            "success_by_budget": {
+              "100": 0.45642701525054474,
+              "200": 0.579520697167756,
+              "300": 0.636165577342048,
+              "400": 0.6644880174291938,
+              "600": 0.7015250544662309
+            },
+            "normalized_AUC_0_600": 0.5696986201888162,
+            "pass_at_k": {
+              "1": 0.701525054466231,
+              "2": 0.7843137254901961,
+              "3": 0.8092105263157895
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "gui": {
+            "records": 596,
+            "unique_task_names": 586,
+            "retained_episodes": 1788,
+            "ASR": 0.8131991051454139,
+            "task_std": 0.2962685862470285,
+            "Steps_success_pooled": 172.96492434663,
+            "Steps_success_task_equal": 178.8516847172082,
+            "Steps_failure_capped_record_equal": 252.73545861297535,
+            "FT_record": 0.9295302013422819,
+            "FT_distinct_task": 0.9300341296928327,
+            "success_by_budget": {
+              "100": 0.3227069351230425,
+              "200": 0.5704697986577181,
+              "300": 0.6683445190156598,
+              "400": 0.7455257270693513,
+              "600": 0.8131991051454139
+            },
+            "normalized_AUC_0_600": 0.578774235645041,
+            "pass_at_k": {
+              "1": 0.8131991051454139,
+              "2": 0.9093959731543624,
+              "3": 0.9295302013422819
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "combat": {
+            "records": 49,
+            "unique_task_names": 49,
+            "retained_episodes": 147,
+            "ASR": 0.6394557823129251,
+            "task_std": 0.39747921518344337,
+            "Steps_success_pooled": 162.0,
+            "Steps_success_task_equal": 164.8815789473684,
+            "Steps_failure_capped_record_equal": 319.91836734693874,
+            "FT_record": 0.7755102040816326,
+            "FT_distinct_task": 0.7755102040816326,
+            "success_by_budget": {
+              "100": 0.2312925170068027,
+              "200": 0.44217687074829937,
+              "300": 0.5714285714285714,
+              "400": 0.6258503401360545,
+              "600": 0.6394557823129251
+            },
+            "normalized_AUC_0_600": 0.4668027210884354,
+            "pass_at_k": {
+              "1": 0.6394557823129252,
+              "2": 0.7482993197278912,
+              "3": 0.7755102040816326
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          }
+        },
+        "overall": {
+          "records": 798,
+          "unique_task_names": 788,
+          "retained_episodes": 2393,
+          "ASR": 0.7811194653299917,
+          "task_std": 0.3286894136504629,
+          "Steps_success_pooled": 162.0888175494917,
+          "Steps_success_task_equal": 167.8237895716946,
+          "Steps_failure_capped_record_equal": 257.9047619047619,
+          "FT_record": 0.8972431077694235,
+          "FT_distinct_task": 0.8972081218274112,
+          "success_by_budget": {
+            "100": 0.34273182957393483,
+            "200": 0.5643274853801169,
+            "300": 0.6562238930659984,
+            "400": 0.7226399331662489,
+            "600": 0.7811194653299917
+          },
+          "normalized_AUC_0_600": 0.5701587301587302,
+          "pass_at_k": {
+            "1": 0.7811194653299917,
+            "2": 0.8755221386800335,
+            "3": 0.8971141781681304
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "macro_ASR": 0.7180599806415233,
+        "macro_by_budget": {
+          "100": 0.33680882246013,
+          "200": 0.5307224555245912,
+          "300": 0.625312889262093,
+          "400": 0.6786213615448666,
+          "600": 0.7180599806415233
+        }
+      },
+      "ecL": {
+        "groups": {
+          "collection": {
+            "records": 153,
+            "unique_task_names": 153,
+            "retained_episodes": 458,
+            "ASR": 0.6699346405228758,
+            "task_std": 0.3999230991053164,
+            "Steps_success_pooled": 113.26058631921823,
+            "Steps_success_task_equal": 126.16528925619836,
+            "Steps_failure_capped_record_equal": 273.8529411764706,
+            "FT_record": 0.7908496732026143,
+            "FT_distinct_task": 0.7908496732026143,
+            "success_by_budget": {
+              "100": 0.4411764705882353,
+              "200": 0.5479302832244008,
+              "300": 0.6089324618736383,
+              "400": 0.6328976034858388,
+              "600": 0.6699346405228758
+            },
+            "normalized_AUC_0_600": 0.5435784313725489,
+            "pass_at_k": {
+              "1": 0.6699346405228758,
+              "2": 0.7625272331154684,
+              "3": 0.7894736842105263
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "gui": {
+            "records": 596,
+            "unique_task_names": 586,
+            "retained_episodes": 1788,
+            "ASR": 0.8333333333333335,
+            "task_std": 0.2841185329936343,
+            "Steps_success_pooled": 165.38255033557047,
+            "Steps_success_task_equal": 173.59193357058126,
+            "Steps_failure_capped_record_equal": 237.81879194630872,
+            "FT_record": 0.9429530201342282,
+            "FT_distinct_task": 0.9436860068259386,
+            "success_by_budget": {
+              "100": 0.3389261744966443,
+              "200": 0.6219239373601789,
+              "300": 0.7108501118568232,
+              "400": 0.7706935123042505,
+              "600": 0.8333333333333335
+            },
+            "normalized_AUC_0_600": 0.603635346756152,
+            "pass_at_k": {
+              "1": 0.8333333333333335,
+              "2": 0.9205816554809845,
+              "3": 0.9429530201342282
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "combat": {
+            "records": 49,
+            "unique_task_names": 49,
+            "retained_episodes": 147,
+            "ASR": 0.5986394557823129,
+            "task_std": 0.39829336512393054,
+            "Steps_success_pooled": 152.97727272727272,
+            "Steps_success_task_equal": 148.75438596491227,
+            "Steps_failure_capped_record_equal": 332.3945578231292,
+            "FT_record": 0.7755102040816326,
+            "FT_distinct_task": 0.7755102040816326,
+            "success_by_budget": {
+              "100": 0.17006802721088432,
+              "200": 0.47619047619047616,
+              "300": 0.5510204081632653,
+              "400": 0.5850340136054422,
+              "600": 0.5986394557823129
+            },
+            "normalized_AUC_0_600": 0.44600907029478454,
+            "pass_at_k": {
+              "1": 0.5986394557823129,
+              "2": 0.7210884353741497,
+              "3": 0.7755102040816326
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          }
+        },
+        "overall": {
+          "records": 798,
+          "unique_task_names": 788,
+          "retained_episodes": 2393,
+          "ASR": 0.7875939849624061,
+          "task_std": 0.3272682609546153,
+          "Steps_success_pooled": 156.31458885941643,
+          "Steps_success_task_equal": 164.32362459546925,
+          "Steps_failure_capped_record_equal": 250.53487886382624,
+          "FT_record": 0.9035087719298246,
+          "FT_distinct_task": 0.9035532994923858,
+          "success_by_budget": {
+            "100": 0.34816207184628234,
+            "200": 0.5987886382623224,
+            "300": 0.6814954051796156,
+            "400": 0.7328738512949038,
+            "600": 0.7875939849624061
+          },
+          "normalized_AUC_0_600": 0.5824418685602897,
+          "pass_at_k": {
+            "1": 0.7875939849624061,
+            "2": 0.8780284043441939,
+            "3": 0.903387703889586
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "macro_ASR": 0.7006358098795074,
+        "macro_by_budget": {
+          "100": 0.3167235574319213,
+          "200": 0.5486815655916853,
+          "300": 0.6236009939645756,
+          "400": 0.6628750431318439,
+          "600": 0.7006358098795072
+        }
+      },
+      "e4L": {
+        "groups": {
+          "collection": {
+            "records": 153,
+            "unique_task_names": 153,
+            "retained_episodes": 458,
+            "ASR": 0.6492374727668846,
+            "task_std": 0.40294999639902024,
+            "Steps_success_pooled": 115.6969696969697,
+            "Steps_success_task_equal": 130.71666666666667,
+            "Steps_failure_capped_record_equal": 285.4226579520697,
+            "FT_record": 0.7843137254901961,
+            "FT_distinct_task": 0.7843137254901961,
+            "success_by_budget": {
+              "100": 0.4095860566448802,
+              "200": 0.5294117647058824,
+              "300": 0.5773420479302833,
+              "400": 0.6100217864923747,
+              "600": 0.6492374727668846
+            },
+            "normalized_AUC_0_600": 0.5242955700798839,
+            "pass_at_k": {
+              "1": 0.6492374727668846,
+              "2": 0.7472766884531591,
+              "3": 0.7828947368421053
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "gui": {
+            "records": 596,
+            "unique_task_names": 586,
+            "retained_episodes": 1788,
+            "ASR": 0.7348993288590604,
+            "task_std": 0.3429884797597023,
+            "Steps_success_pooled": 170.08599695585997,
+            "Steps_success_task_equal": 182.10408805031446,
+            "Steps_failure_capped_record_equal": 284.05648769574947,
+            "FT_record": 0.889261744966443,
+            "FT_distinct_task": 0.8890784982935154,
+            "success_by_budget": {
+              "100": 0.25223713646532436,
+              "200": 0.540268456375839,
+              "300": 0.6353467561521252,
+              "400": 0.6789709172259507,
+              "600": 0.7348993288590604
+            },
+            "normalized_AUC_0_600": 0.5265725205070841,
+            "pass_at_k": {
+              "1": 0.7348993288590604,
+              "2": 0.8506711409395973,
+              "3": 0.889261744966443
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          },
+          "combat": {
+            "records": 49,
+            "unique_task_names": 49,
+            "retained_episodes": 147,
+            "ASR": 0.5714285714285714,
+            "task_std": 0.42056004125370705,
+            "Steps_success_pooled": 184.13095238095238,
+            "Steps_success_task_equal": 187.26851851851853,
+            "Steps_failure_capped_record_equal": 362.3605442176871,
+            "FT_record": 0.7346938775510204,
+            "FT_distinct_task": 0.7346938775510204,
+            "success_by_budget": {
+              "100": 0.18367346938775506,
+              "200": 0.3673469387755102,
+              "300": 0.47619047619047616,
+              "400": 0.5238095238095238,
+              "600": 0.5714285714285714
+            },
+            "normalized_AUC_0_600": 0.39606575963718815,
+            "pass_at_k": {
+              "1": 0.5714285714285714,
+              "2": 0.673469387755102,
+              "3": 0.7346938775510204
+            },
+            "pass_at_8": null,
+            "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+          }
+        },
+        "overall": {
+          "records": 798,
+          "unique_task_names": 788,
+          "retained_episodes": 2393,
+          "ASR": 0.7084377610693399,
+          "task_std": 0.36359476305860366,
+          "Steps_success_pooled": 161.25191740412978,
+          "Steps_success_task_equal": 173.3860544217687,
+          "Steps_failure_capped_record_equal": 289.1265664160401,
+          "FT_record": 0.8596491228070176,
+          "FT_distinct_task": 0.8591370558375635,
+          "success_by_budget": {
+            "100": 0.2781954887218045,
+            "200": 0.5275689223057645,
+            "300": 0.614452798663325,
+            "400": 0.6562238930659983,
+            "600": 0.7084377610693399
+          },
+          "normalized_AUC_0_600": 0.5181223893065999,
+          "pass_at_k": {
+            "1": 0.7084377610693401,
+            "2": 0.8199665831244779,
+            "3": 0.8594730238393977
+          },
+          "pass_at_8": null,
+          "pass_at_8_note": "Only3 repeats per official record; pass@8 not estimable"
+        },
+        "macro_ASR": 0.6518551243515055,
+        "macro_by_budget": {
+          "100": 0.2818322208326532,
+          "200": 0.47900905328574384,
+          "300": 0.5629597600909616,
+          "400": 0.6042674091759497,
+          "600": 0.6518551243515055
+        }
+      },
+      "RL150": {
+        "models": [
+          "e4",
+          "e4b"
+        ],
+        "macro_ASR": 0.6514810995240752,
+        "groups": {
+          "collection": {
+            "ASR": 0.6633986928104575
+          },
+          "gui": {
+            "ASR": 0.7332214765100671
+          },
+          "combat": {
+            "ASR": 0.5578231292517006
+          }
+        },
+        "macro_by_budget": {
+          "100": 0.30228928509012354,
+          "200": 0.48637963761194264,
+          "300": 0.5586469611458802,
+          "400": 0.610279383938512,
+          "600": 0.6514810995240752
+        }
+      },
+      "EC150": {
+        "models": [
+          "ec0",
+          "ec1"
+        ],
+        "macro_ASR": 0.7037647895350037,
+        "groups": {
+          "collection": {
+            "ASR": 0.6759259259259259
+          },
+          "gui": {
+            "ASR": 0.8129194630872483
+          },
+          "combat": {
+            "ASR": 0.6224489795918366
+          }
+        },
+        "macro_by_budget": {
+          "100": 0.3252509678989667,
+          "200": 0.5257608138955309,
+          "300": 0.6141979163029865,
+          "400": 0.6611112503664156,
+          "600": 0.7037647895350037
+        }
+      }
+    }
+  }
+}

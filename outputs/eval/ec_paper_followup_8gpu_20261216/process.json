@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-16T17:49:29.040649+00:00",
+  "pid": 3437428,
+  "start_ticks": "185444185",
+  "steps": [
+    {
+      "name": "mini",
+      "episodes": 900,
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_mcu_mini_extra_20261215"
+    },
+    {
+      "name": "all_e4L",
+      "episodes": 2394,
+      "path": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_phase2_all/extensions/e4L"
+    }
+  ],
+  "sha256": {
+    "outputs/eval/ec_mcu_mini_extra_20261215/preparation/acceptance.json": "535f71477780691fef932c7507e1a462248da7400ae408267ebd03afd3ff0f4d",
+    "scripts/eval/ec_mini_extra.py": "5f7f2c0ef0da8f4f6f3c57c323d9137aa188ec559508321074f825b8ee43693a",
+    "outputs/eval/ec_phase2_all/extensions/e4L/acceptance.json": "40edfa0c687fa4a82844546f05a38256f8ec236defe08e0cb28a5d8b8032feb4",
+    "scripts/eval/ec_all_e4L.py": "c7964810e3513522d8af3bc7be32d8e35df938d0491014de795fe0e779ad9fe1"
+  }
+}

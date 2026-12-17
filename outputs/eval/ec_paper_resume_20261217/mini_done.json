@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-17T03:30:18.184433+00:00",
+  "completion": {
+    "utc": "2026-12-17T03:30:18.131933+00:00",
+    "phase": "mini_extra_complete",
+    "models": [
+      "e4",
+      "e4b",
+      "ec0"
+    ],
+    "formal": 900,
+    "combined": 1800,
+    "retained_per_model": 300,
+    "analysis_sha256": "628d0fc06a91d494565756ec84dfe433836cb133469cbe9b08d21769a5019593",
+    "wall_seconds": 4222.082050926285,
+    "prior_models_seconds": 2897.757567915367,
+    "resumed_seconds": 1324.324483010918,
+    "reserved_GPU_hours": 9.382404557613967,
+    "omitted": "interrupted handoff and queue waiting time"
+  }
+}

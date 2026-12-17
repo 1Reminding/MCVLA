@@ -1,0 +1,40 @@
+{
+  "source": "MCU All zero / logged actions replayed in MineStudio on CPU",
+  "trial_id": "openha606efc6_0232_r0",
+  "task": "craft_item:cooked_beef",
+  "model": "e4",
+  "results": "outputs/eval/ec_phase2_all/e4/worker0/results.jsonl",
+  "requests": "outputs/eval/ec_phase2_all/e4/worker0/requests.jsonl",
+  "reset": 1200000715,
+  "inference": 2000000715,
+  "seen": false,
+  "calls": 131,
+  "steps": 522,
+  "won": true,
+  "observed_steps": 522,
+  "observed_won": true,
+  "cfg": "1a6327aa55eaa8d472aa016a849f82a8f5cf9217577f200944e96ce201b24f3d",
+  "init": "ca1703331f1fc7678c4dbacc543e8d6d14f1d6b24906cb9925ba95da4e50d107",
+  "action_list_sha256": "e2686d9685ea052a48aa00d0bf5ead15caeb4c64bd87148d5a47c3f92e1da152",
+  "check": {
+    "task_config_sha256": true,
+    "initial_state_sha256": true,
+    "effective_reset_seed": true,
+    "won": true,
+    "step_count": true,
+    "terminal_reason": true,
+    "phase_traj": false,
+    "ms_traj": false,
+    "stage": true,
+    "phi_traj": false,
+    "calls": true,
+    "done": true,
+    "dumps": true,
+    "actions": true,
+    "gui_states": true
+  },
+  "different_ms": [
+    14
+  ],
+  "elapsed": 66.96
+}

@@ -1,0 +1,164 @@
+{
+ "S01": [
+  "From furnace to crafting table",
+  "RL opens the inventory, then the crafting table. EC stays at the furnace until the blue tile appears.",
+  "第 152 步，普通 RL 进了背包的 2×2 合成栏，EC 的炉火已亮。第 284 步，对照上排营火配方与下排浅蓝成品。",
+  "主图 · 工作站切换"
+ ],
+ "S02": [
+  "The same output, 329 steps apart",
+  "Both finish with quartz. At the second snapshot, only the EC furnace is burning.",
+  "第 144 步比较两个输入槽和火焰。第 232 步 EC 已能看到石英，普通 RL 后来也完成了。",
+  "效率 · 同为成功"
+ ],
+ "S03": [
+  "A campfire recipe or a cooked fish",
+  "The crafting grid shows a campfire recipe while the furnace produces cooked salmon.",
+  "对照第 372 步的营火配方与熟鲑鱼提示。与 S04 来自同一批 8 次采样。",
+  "主图 · 关联整组结果"
+ ],
+ "S04": [
+  "Two paths to cooked salmon",
+  "Both finish. EC has an output while RL is still handling the ingredients.",
+  "第 280 步右下方已出现熟鲑鱼提示。两边最终都成功，可与 S03 对看同一批普通 RL 的不同结局。",
+  "效率 · 同组另一局"
+ ],
+ "S05": [
+  "A visible result in the furnace",
+  "RL is in the recipe book when the magenta tile appears in the EC output slot.",
+  "第 308 步上排显示营火预览，下排出现品红陶瓦提示。末帧还可看下排快捷栏。",
+  "迁移示意 · 不同釉色"
+ ],
+ "S06": [
+  "Two stations, one stone target",
+  "The upper interface shows a crafting grid. The lower interface shows smooth stone in the furnace.",
+  "第 392 步上排处于工作台配方页，下排能直接读出平滑石头的英文名。",
+  "流程 · 石材"
+ ],
+ "S07": [
+  "When EC leaves the furnace",
+  "Here the direction reverses. RL produces cooked chicken, while EC switches to a crafting interface.",
+  "反例。普通 RL 留在炉前完成烤鸡，EC 切到工作台并超时。与 S03 并列能说明这类错误依然存在。",
+  "反例 · 普通 RL 成功"
+ ],
+ "S08": [
+  "Charcoal appears at different times",
+  "EC shows charcoal in the output slot while RL is still smelting. Both finish within budget.",
+  "比较第 144 步炉火和第 288 步输出格。两边都在上限内完成，适合作为 S02 的备选。",
+  "效率 · 木炭"
+ ],
+ "C01": [
+  "Leaving the workbench",
+  "The RL view shifts to a wall and later to snow. EC selects the sticky piston recipe.",
+  "第 28 步到第 56 步观察界面差异。普通 RL 的最后一帧已经到了雪地，EC 完成黏性活塞。",
+  "主图 · 离开操作场景"
+ ],
+ "C02": [
+  "Same planks, different recipes",
+  "The output previews differ. RL browses other wooden items while EC selects a door.",
+  "第 88 步可以看到木棍和门的不同配方，普通 RL 末帧停在台阶配方。不要把配方预览当作已经合成。",
+  "主图 · 配方形状"
+ ],
+ "C03": [
+  "Choosing a recipe among diamond items",
+  "The recipe list contains several diamond items. Only EC completes the enchanting table in this pair.",
+  "第 52 步下排能读到附魔台。普通 RL 末帧还能看到其他钻石制品。可对照正式回放，不能混作同一次运行。",
+  "配方 · 材料相同"
+ ],
+ "C04": [
+  "Both make glass panes",
+  "The EC recipe fills two rows early. RL also reaches the pane recipe later in the episode.",
+  "玻璃板配方的两行玻璃很清楚。这里只展示速度差距较大的一局，不能代表平均节省的步数。",
+  "效率 · 玻璃板"
+ ],
+ "C05": [
+  "A complete bed pattern",
+  "The EC grid shows wool above planks. The RL grid remains incomplete in the matched views.",
+  "第 80 步比较上排分散的羊毛与下排整齐的两行材料。合成床与采集床是两种任务。",
+  "流程 · 合成"
+ ],
+ "M01": [
+  "Indoors or out in the village",
+  "At the same step, RL is outside and EC has the bed in view. Both eventually finish.",
+  "第 68 步上排在村庄外景，下排是带裂纹的青色床。两边最终都完成。与 M02 目标相同，开局和装备不同。",
+  "效率 · 室内外"
+ ],
+ "M02": [
+  "A reversal in the desert village",
+  "RL reaches the cyan bed. EC turns toward the door and ends the episode in the desert.",
+  "反例。第 44 步上排是床，下排是门口。末帧室内外差异明显。与 M01 并列，避免把个例外推成采集能力提升。",
+  "主图 · 搜索反例"
+ ],
+ "M03": [
+  "Similar colors, two timeouts",
+  "The views center on plain and patterned yellow surfaces. Neither episode meets the task criterion.",
+  "两边分别对着纯黄墙面和带花纹的黄色方块。两边都超时，仅凭画面不能断言失败是颜色混淆造成的。",
+  "边界 · 都失败"
+ ],
+ "M04": [
+  "Across a field of flowers",
+  "Both collect the target. The two cameras show different patches of grass and shoreline.",
+  "花丛、海岸和白色花朵清楚，可用于任务概览。是否采到目标按判定日志，不能按手里拿着的花判断。",
+  "场景 · 采集"
+ ],
+ "M05": [
+  "The crop field falls out of view",
+  "The initial views show a farm. Neither rollout completes the requested farmland task.",
+  "画面从农田转向村庄和室内，最后两边均超时。可与 M03 一起展示不同的失败场景。",
+  "边界 · 场景变化"
+ ],
+ "B01": [
+  "Red mushrooms and a mooshroom",
+  "The upper view centers on a giant mushroom. The lower view clearly shows the target entity.",
+  "第 72 步最醒目。上排是红色巨型蘑菇，下排是红色哞菇。能看到画面分岔，不能据此断言模型认错了物体。",
+  "主图 · 同色不同目标"
+ ],
+ "B02": [
+  "A target against the sunset",
+  "The husk is visible earlier in the lower row. The top row ends at night without a recorded success.",
+  "夕阳与夜景对比强。下面几帧目标很清楚，上排末帧虽出现实体，日志仍为超时。",
+  "场景 · 黄昏"
+ ],
+ "B03": [
+  "Different distances in the swamp",
+  "At the third matched observation the witch fills more of the EC view. Only EC finishes here.",
+  "第 156 步目标在画面中的大小差异很明显。保留最后一帧，成功与否依任务日志。",
+  "场景 · 目标尺度"
+ ],
+ "B04": [
+  "A small moving target",
+  "The bee is small against the sky in the top row and much closer to the center in the bottom row.",
+  "同一时间点能看到蜜蜂在天空和地面背景上的差别。适合展示小目标任务。",
+  "场景 · 小目标"
+ ],
+ "B05": [
+  "Two completions at dusk",
+  "The target is visible at different times in the two rows. Both episodes succeed.",
+  "草地、晚霞和目标同时入镜。两边最终成功，属于同任务不同完成时刻的例子。",
+  "效率 · 同为成功"
+ ],
+ "R01": [
+  "Competing diamond recipes",
+  "The upper grid previews armor. EC assembles an enchanting table and finishes at step 161.",
+  "第 152 步，对照上排钻石胸甲形状和下排附魔台配方。终局判定分别为超时与成功。",
+  "主图 · 正式评测动作回放"
+ ],
+ "R02": [
+  "The last step is collecting the potato",
+  "At timeout, RL still has a potato in the output slot. EC has moved it to the hotbar by step 286.",
+  "第 120 步普通 RL 只加了燃料，EC 炉火已亮。第 280 步下排出现烤马铃薯提示。对照最后一列上排的输出格与下排快捷栏右端。",
+  "主图 · 池外目标"
+ ],
+ "R03": [
+  "One furnace stays unlit",
+  "RL has input but an empty fuel slot. The EC furnace is lit and produces a white tile.",
+  "第 252 步上排原料已放入，燃料格空着，煤仍在背包里。第 392 步下排产物有英文提示。",
+  "主图 · 操作顺序"
+ ],
+ "R04": [
+  "From a menu to a finished table",
+  "Both open recipes. The EC grid shows four planks and a crafting table in the output slot.",
+  "第 128 步对照配方书与右侧 2×2 木板图案。下排的输出格已显示工作台名称。",
+  "配方 · 工作台"
+ ]
+}

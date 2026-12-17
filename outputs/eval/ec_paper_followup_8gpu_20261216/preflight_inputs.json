@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-16T17:49:14.807077+00:00",
+  "models": {
+    "e4": "c9ddd395af6a2aeb67d32fe0f21298ec18da6f1f1030d649115138d809fb9a4c",
+    "e4b": "218dac7221ea8458520bbb94396401384d118fce45a7b24536356857585d5d72",
+    "ec0": "f2b44dc6085fd23009cfd5009ee1557479424b10a3e008ad297054ca801d1722",
+    "e4L": "576e8f25dc1daaf2bbbcb0522768a8cdeab39696ff3737cb010432019b25daef"
+  },
+  "prior_pins": {
+    "outputs/eval/ec_mcu_mini_extra_20261215/preparation/acceptance.json": "535f71477780691fef932c7507e1a462248da7400ae408267ebd03afd3ff0f4d",
+    "scripts/eval/ec_mini_extra.py": "5f7f2c0ef0da8f4f6f3c57c323d9137aa188ec559508321074f825b8ee43693a",
+    "outputs/eval/ec_phase2_all/extensions/e4L/acceptance.json": "40edfa0c687fa4a82844546f05a38256f8ec236defe08e0cb28a5d8b8032feb4",
+    "scripts/eval/ec_all_e4L.py": "c7964810e3513522d8af3bc7be32d8e35df938d0491014de795fe0e779ad9fe1"
+  },
+  "mini_trials": "addf15802cfa5bca7ced2bfde67b3ba920bae32c796f6397dcbbd2f8233c2f13",
+  "all_trials": "aa952322f5483aa74e4efc6a219ac9464cbf33c705397fdf76cff81a1104820d",
+  "mini_orig": "cf6232f10118378d23aa18943fae0f33152a72042a83e03bd441a0b1953e8fb9",
+  "mini_plan": "4ab31b15fde01073433a7ba51f8cfe6b62ab58daaffff62c8b262224d4000e2e",
+  "all_plan": "a1aaf768ee0f0efc8917596ce04aef1fb5b924f4a5c16c84ca537232d04cad88",
+  "old_mini_models": [
+    "GROW",
+    "ec1",
+    "ecL"
+  ],
+  "old_all_models": [
+    "GROW",
+    "e4",
+    "e4b",
+    "ec0",
+    "ec1",
+    "ecL"
+  ],
+  "verified_all_request_seeds": true,
+  "accepted": true,
+  "controller_sha256": "40b01bac4b2f527dd408602204912a009cc807843f32ec6ffae445952ed3ef3d",
+  "physical_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "new_episodes": 3294
+}

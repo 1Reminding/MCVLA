@@ -1,0 +1,11 @@
+2026-12-16T17:50:01.943626+00:00 pause Paused. All guard workers have exited.
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/eval/ec_paper_followup_8gpu_20261216/run.py", line 21, in <module>
+    ctl.run()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_paper_followup.py", line 216, in run
+    launch(name,workdir,cmd,total)
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_paper_followup.py", line 175, in launch
+    require(p.returncode==0 and (workdir/'complete.json').exists(),f'{name} exit {p.returncode}')
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_paper_followup.py", line 34, in require
+    raise RuntimeError(msg)
+RuntimeError: mini exit 1

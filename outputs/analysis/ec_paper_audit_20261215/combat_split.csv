@@ -1,0 +1,3 @@
+suite,metric,records,RL,EC,delta_pp,lo,hi,goals,wins,ties,losses
+MineDojo,other_kill_target,118,45.904,53.5311,7.6271,4.5801,10.6669,17,16,1,0
+MineDojo,same_kill_target,82,50.2033,54.6748,4.4715,-3.0703,14.0351,10,5,1,4

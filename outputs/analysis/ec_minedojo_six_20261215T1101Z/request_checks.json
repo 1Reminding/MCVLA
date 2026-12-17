@@ -1,0 +1,398 @@
+{
+  "requests": {
+    "GROW": 162978,
+    "e4": 157039,
+    "e4b": 161943,
+    "ec0": 150575,
+    "ec1": 154160,
+    "ecL": 151633
+  },
+  "all": 938328,
+  "matched_prompts": 900,
+  "workers": [
+    {
+      "rank": 0,
+      "trials": 113,
+      "models": {
+        "GROW": {
+          "requests": 19843,
+          "sha256": "a5cd582a6de38fc05a2f667b8b57da3bb409c45c3aa531ffea6c00ae3c58df0c",
+          "finish_reasons": {
+            "stop": 19843
+          }
+        },
+        "e4": {
+          "requests": 19761,
+          "sha256": "f9c1ecbb2344d763972e5572d01da49e359404434788c97c6cac15f950959ea9",
+          "finish_reasons": {
+            "stop": 19761
+          }
+        },
+        "e4b": {
+          "requests": 20016,
+          "sha256": "1f3b754d5c83d1d1ef7c650330cd5c30d465abc01c59154cd285c4280f9559fa",
+          "finish_reasons": {
+            "stop": 20016
+          }
+        },
+        "ec0": {
+          "requests": 17964,
+          "sha256": "61da3aeae99e32d683ba0e79dac93e10d6775d6a3474ddfa218ff65c96376392",
+          "finish_reasons": {
+            "stop": 17964
+          }
+        },
+        "ec1": {
+          "requests": 18671,
+          "sha256": "63a04bf34127aa7621c81945b2184695d23ea2d7498552a75213a47971c36ecf",
+          "finish_reasons": {
+            "stop": 18671
+          }
+        },
+        "ecL": {
+          "requests": 19201,
+          "sha256": "96845be1c263ac1c23df7a356b7202fba0e80cf454ce5a914ff6b1cbe255a79a",
+          "finish_reasons": {
+            "stop": 19201
+          }
+        }
+      }
+    },
+    {
+      "rank": 1,
+      "trials": 113,
+      "models": {
+        "GROW": {
+          "requests": 20492,
+          "sha256": "c24171abe63574b982728f134b3e190dab02728029fa48fb5d8f707ec5d1d973",
+          "finish_reasons": {
+            "stop": 20492
+          }
+        },
+        "e4": {
+          "requests": 19059,
+          "sha256": "aa8c46ed9405bc46ccdea886a9823b91bfcb5072010b6bf209e00689fdd53dba",
+          "finish_reasons": {
+            "stop": 19059
+          }
+        },
+        "e4b": {
+          "requests": 19727,
+          "sha256": "3b914dfde9e378237aa2145ea4a623f557e290077710a1ac84ca0ae82a776fae",
+          "finish_reasons": {
+            "stop": 19727
+          }
+        },
+        "ec0": {
+          "requests": 18240,
+          "sha256": "14018e39793af4e2a28ca887f2f313b61c3447e7f882fcd43d8a629628af4ca7",
+          "finish_reasons": {
+            "stop": 18240
+          }
+        },
+        "ec1": {
+          "requests": 19098,
+          "sha256": "ef49ae213e00b7e0d2c9fffb60f89589ac74cf1079947510b9a22bc1a787da72",
+          "finish_reasons": {
+            "stop": 19098
+          }
+        },
+        "ecL": {
+          "requests": 18491,
+          "sha256": "8b4ff7216899635891b362d9f7b64f1839a76b0474f8d5f6b7689f0f1e4f9275",
+          "finish_reasons": {
+            "stop": 18491
+          }
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "trials": 113,
+      "models": {
+        "GROW": {
+          "requests": 20333,
+          "sha256": "83474ce0e279a8c4c05cc519fb1417b6b7d337c17015d38dbb432e3bd817efd6",
+          "finish_reasons": {
+            "stop": 20333
+          }
+        },
+        "e4": {
+          "requests": 19062,
+          "sha256": "ec1b52958a64df822c62bf24b6f839fc454a74e146697b8b61af8bb44e9b21c5",
+          "finish_reasons": {
+            "stop": 19062
+          }
+        },
+        "e4b": {
+          "requests": 19757,
+          "sha256": "831ec1ad5222ad5d580d573abe7bcd5f8229865cf76d024038f4265976b11dee",
+          "finish_reasons": {
+            "stop": 19757
+          }
+        },
+        "ec0": {
+          "requests": 18949,
+          "sha256": "0a0f7123c69fd43881ffbf441f0bcac0787dc55a56f5fa5796bc26efb674a39d",
+          "finish_reasons": {
+            "stop": 18949
+          }
+        },
+        "ec1": {
+          "requests": 18440,
+          "sha256": "f9d9bf337c421e7f21acdf8737511a411111695328b1512b07449f568b3b06df",
+          "finish_reasons": {
+            "stop": 18440
+          }
+        },
+        "ecL": {
+          "requests": 19725,
+          "sha256": "d8413bf796cb55085824bf293ec342043051cea485386bc2d663c224f7187ba8",
+          "finish_reasons": {
+            "stop": 19725
+          }
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "trials": 113,
+      "models": {
+        "GROW": {
+          "requests": 19936,
+          "sha256": "05dedfa7f64e72fe122e801e875c175eafa4ebccfca53a9abe2bf67cad0e7b05",
+          "finish_reasons": {
+            "stop": 19936
+          }
+        },
+        "e4": {
+          "requests": 20115,
+          "sha256": "0ad94976c546c23c589abaf4a9c9d614d1baac37eed7879fdbd813b29842a067",
+          "finish_reasons": {
+            "stop": 20115
+          }
+        },
+        "e4b": {
+          "requests": 19299,
+          "sha256": "b8d726f64dddcd84c4a4593809c12fa6ff3d6cf43505b2a94ec2298e046d36ce",
+          "finish_reasons": {
+            "stop": 19299
+          }
+        },
+        "ec0": {
+          "requests": 19164,
+          "sha256": "c27a2940fb8a714af7c200d89893e06aa4855a459ad5d0a12957829956890d29",
+          "finish_reasons": {
+            "stop": 19164
+          }
+        },
+        "ec1": {
+          "requests": 17745,
+          "sha256": "9b1877713a87a797ad5103f53494792b5132b75001d32efd898fbc55935ee2e2",
+          "finish_reasons": {
+            "stop": 17745
+          }
+        },
+        "ecL": {
+          "requests": 18451,
+          "sha256": "477246b4970329b59b53b8354643d8c9670353f687f7cf661ccc9cc4b0c942a3",
+          "finish_reasons": {
+            "stop": 18451
+          }
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "trials": 112,
+      "models": {
+        "GROW": {
+          "requests": 20188,
+          "sha256": "cb649745128cd0beda88ead087ca79643393f92a556a6eae314b0c8a26597aaa",
+          "finish_reasons": {
+            "stop": 20188
+          }
+        },
+        "e4": {
+          "requests": 19234,
+          "sha256": "cadeae4415635e13bbc0c33e758ce4b33fafb4a1ecfdc2a29d53883244da57e5",
+          "finish_reasons": {
+            "stop": 19234
+          }
+        },
+        "e4b": {
+          "requests": 20587,
+          "sha256": "e2bcabe1253e4682384b2c87b72cfac48e11276ca6db5ee4bd895301fd9c68c7",
+          "finish_reasons": {
+            "stop": 20587
+          }
+        },
+        "ec0": {
+          "requests": 18412,
+          "sha256": "1d50b9132d7a6724b2f0971685d7863855d0810d3756c70c386dde1e22db4b1e",
+          "finish_reasons": {
+            "stop": 18412
+          }
+        },
+        "ec1": {
+          "requests": 19182,
+          "sha256": "6dea1e942ddb5018f55752e8a8610c023f2c1512bc2f2723003ea191a7f1f6f0",
+          "finish_reasons": {
+            "stop": 19182
+          }
+        },
+        "ecL": {
+          "requests": 19496,
+          "sha256": "65ef1aa0b25bdb96ba457334b9e9e1528dcd9551c64e0378f0dd5276bcbaad50",
+          "finish_reasons": {
+            "stop": 19496
+          }
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "trials": 112,
+      "models": {
+        "GROW": {
+          "requests": 20908,
+          "sha256": "40a4a71169bed5223840f1bc4def777b3e2b8b978c5d1cb061da876164feb315",
+          "finish_reasons": {
+            "stop": 20908
+          }
+        },
+        "e4": {
+          "requests": 20676,
+          "sha256": "bf047eb43b8101a3853f6d8325f1fd2c272d36d9afd5574f2427f03cd3b82dea",
+          "finish_reasons": {
+            "stop": 20676
+          }
+        },
+        "e4b": {
+          "requests": 21717,
+          "sha256": "1badb139e268143696348a3191aa4ce716cae7b4f82fe04c5491aa1698c90e8b",
+          "finish_reasons": {
+            "stop": 21717
+          }
+        },
+        "ec0": {
+          "requests": 20153,
+          "sha256": "e6a1e41bfa40c85ef15fc01574c98acde9ee72c4832f7114e32f570c48275bfc",
+          "finish_reasons": {
+            "stop": 20153
+          }
+        },
+        "ec1": {
+          "requests": 21007,
+          "sha256": "d6f0affb3f207d386fa6426bd79a0f465bd8b44db600d5c27546ce518ad63134",
+          "finish_reasons": {
+            "stop": 21007
+          }
+        },
+        "ecL": {
+          "requests": 19739,
+          "sha256": "a0ccad45767dd57fb42d7b94cf48a3928da9af744bc3bba39c3bae38c22b6478",
+          "finish_reasons": {
+            "stop": 19739
+          }
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "trials": 112,
+      "models": {
+        "GROW": {
+          "requests": 21410,
+          "sha256": "cb9356ae550dbad38f4bad9952b2e7d255b5516eefc1b62c6eafadde1a04c639",
+          "finish_reasons": {
+            "stop": 21410
+          }
+        },
+        "e4": {
+          "requests": 20089,
+          "sha256": "325dd745ee01dd50a0d58231808296358e1540253685187489c0d27de7fbd6e2",
+          "finish_reasons": {
+            "stop": 20089
+          }
+        },
+        "e4b": {
+          "requests": 20826,
+          "sha256": "437a3b7d45bae9cd2620ff97cda14d296861cc6f6d9433481c48d2b25d5e1c88",
+          "finish_reasons": {
+            "stop": 20826
+          }
+        },
+        "ec0": {
+          "requests": 17707,
+          "sha256": "4eb0e312e46d8b1ee9ae84fe13d60bde46b2d537fd90070155f15af297b3eedf",
+          "finish_reasons": {
+            "stop": 17707
+          }
+        },
+        "ec1": {
+          "requests": 20625,
+          "sha256": "b039106301826ea94e13fef1c1137895a6bf824fd5f90f09819dcd2a4db38e14",
+          "finish_reasons": {
+            "stop": 20625
+          }
+        },
+        "ecL": {
+          "requests": 18661,
+          "sha256": "87eee3b0ba7fea603505cc8db4b41948119799fc11769e8aec3b36366c42c6a3",
+          "finish_reasons": {
+            "stop": 18661
+          }
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "trials": 112,
+      "models": {
+        "GROW": {
+          "requests": 19868,
+          "sha256": "6cc51607081f6466b7415b5ba4f56f7823d18dacee095beb709bb7f5fc211510",
+          "finish_reasons": {
+            "stop": 19868
+          }
+        },
+        "e4": {
+          "requests": 19043,
+          "sha256": "40a0d3d9af964c40553b3052f73fe005931d58360cea8f591ef1854b7eb59b60",
+          "finish_reasons": {
+            "stop": 19043
+          }
+        },
+        "e4b": {
+          "requests": 20014,
+          "sha256": "c782c943ebf91473a74f26c84474a96960d5b160cff5403d20e47de4f48aa72e",
+          "finish_reasons": {
+            "stop": 20014
+          }
+        },
+        "ec0": {
+          "requests": 19986,
+          "sha256": "48482ffd979c8a49cfc0925fbde5deee5181746beac19c1177660d078a68e95e",
+          "finish_reasons": {
+            "stop": 19986
+          }
+        },
+        "ec1": {
+          "requests": 19392,
+          "sha256": "b7df959bf2d95dbca191f0cb6e7f8ec7458edaec4f7a1ad895cd547f5f338acb",
+          "finish_reasons": {
+            "stop": 19392
+          }
+        },
+        "ecL": {
+          "requests": 17869,
+          "sha256": "1d7d176b3eff7018b83d2046f4ed682727c946ff55369ccc46d693db6899b21d",
+          "finish_reasons": {
+            "stop": 17869
+          }
+        }
+      }
+    }
+  ]
+}

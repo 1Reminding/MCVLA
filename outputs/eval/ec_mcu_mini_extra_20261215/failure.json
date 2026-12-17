@@ -1,0 +1,5 @@
+{
+  "phase": "failed",
+  "utc": "2026-12-16T18:39:35.146912+00:00",
+  "error": "Traceback (most recent call last):\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_mini_extra.py\", line 235, in <module>\n    run()\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_mini_extra.py\", line 215, in run\n    old[m]=q.run_model(m)\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py\", line 282, in run_model\n    gpus=guard_gpus()\n  File \"/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_robust.py\", line 140, in guard_gpus\n    raise RuntimeError(f\"GPUs occupied {gpu}\")\nRuntimeError: GPUs occupied ['0, 65041, 55', '1, 0, 0', '2, 65041, 55', '3, 65041, 54', '4, 65041, 56', '5, 65041, 55', '6, 65041, 54', '7, 65041, 52']\n"
+}

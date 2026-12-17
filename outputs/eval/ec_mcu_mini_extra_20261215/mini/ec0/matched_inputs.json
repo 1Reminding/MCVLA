@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-17T03:13:24.973052+00:00",
+  "model": "ec0",
+  "references": [
+    "GROW",
+    "ec1",
+    "ecL"
+  ],
+  "first_request_comparisons": 192,
+  "engine_comparisons": 24
+}

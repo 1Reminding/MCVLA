@@ -1,0 +1,12 @@
+{'phase': 'model_complete', 'utc': '2026-12-16T18:14:07.978200+00:00', 'suite': 'mini', 'model': 'e4', 'scheduled': 300, 'children': {3437513: 0, 3437514: 0, 3437515: 0, 3437516: 0, 3437517: 0, 3437518: 0, 3437519: 0, 3437520: 0}, 'completed': 300, 'engines': 8, 'wall_seconds': 1433.9312898542266, 'accepted_first_batch': True, 'invalid': 0, 'retries': 0, 'reserved_GPU_hours': 3.186513977453837}
+{'phase': 'model_complete', 'utc': '2026-12-16T18:38:32.215476+00:00', 'suite': 'mini', 'model': 'e4b', 'scheduled': 300, 'children': {3465048: 0, 3465049: 0, 3465050: 0, 3465051: 0, 3465052: 0, 3465053: 0, 3465054: 0, 3465055: 0}, 'completed': 300, 'engines': 8, 'wall_seconds': 1463.8262780611403, 'accepted_first_batch': True, 'invalid': 0, 'retries': 0, 'reserved_GPU_hours': 3.252947284580312}
+Traceback (most recent call last):
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_mini_extra.py", line 235, in <module>
+    run()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_mini_extra.py", line 215, in run
+    old[m]=q.run_model(m)
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_benchmark_queue.py", line 282, in run_model
+    gpus=guard_gpus()
+  File "/mnt/chenhanting/liyang/xingqinghua/MCVLA/scripts/eval/ec_robust.py", line 140, in guard_gpus
+    raise RuntimeError(f"GPUs occupied {gpu}")
+RuntimeError: GPUs occupied ['0, 65041, 55', '1, 0, 0', '2, 65041, 55', '3, 65041, 54', '4, 65041, 56', '5, 65041, 55', '6, 65041, 54', '7, 65041, 52']

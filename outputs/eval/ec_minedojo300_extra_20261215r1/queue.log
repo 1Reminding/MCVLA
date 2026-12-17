@@ -1,0 +1,8 @@
+2026-12-15T03:39:26.425980+00:00 pause Paused. All guard workers have exited.
+2026-12-15T03:39:32.273274+00:00 starting e4
+{'phase': 'model_complete', 'utc': '2026-12-15T05:05:21.305359+00:00', 'suite': 'minedojo300', 'model': 'e4', 'scheduled': 900, 'children': {3216141: 0, 3216142: 0, 3216143: 0, 3216144: 0, 3216145: 0, 3216146: 0, 3216147: 0, 3216148: 0}, 'completed': 900, 'engines': 8, 'wall_seconds': 5148.349511878099, 'accepted_first_batch': True, 'invalid': 0, 'retries': 0, 'reserved_GPU_hours': 11.440776693062443}
+2026-12-15T05:05:21.405843+00:00 starting e4b
+{'phase': 'model_complete', 'utc': '2026-12-15T06:32:09.263263+00:00', 'suite': 'minedojo300', 'model': 'e4b', 'scheduled': 900, 'children': {3489008: 0, 3489009: 0, 3489010: 0, 3489011: 0, 3489012: 0, 3489013: 0, 3489014: 0, 3489015: 0}, 'completed': 900, 'engines': 8, 'wall_seconds': 5206.944463317981, 'accepted_first_batch': True, 'invalid': 0, 'retries': 0, 'reserved_GPU_hours': 11.57098769626218}
+2026-12-15T06:32:09.364385+00:00 starting ec0
+{'phase': 'model_complete', 'utc': '2026-12-15T07:58:44.048044+00:00', 'suite': 'minedojo300', 'model': 'ec0', 'scheduled': 900, 'children': {3771544: 0, 3771545: 0, 3771546: 0, 3771547: 0, 3771548: 0, 3771549: 0, 3771550: 0, 3771551: 0}, 'completed': 900, 'engines': 8, 'wall_seconds': 5193.815469259862, 'accepted_first_batch': True, 'invalid': 0, 'retries': 0, 'reserved_GPU_hours': 11.541812153910804}
+2026-12-15T07:58:44.617890+00:00 resume Enabled. Idle cooldown applies.

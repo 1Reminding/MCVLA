@@ -4,6 +4,8 @@
 
 2026 年 12 月 14 日补齐 Hard 六模型、MCU Mini 三模型与 MineDojo-300 首轮三模型，包含报告、任务与逐局记录、请求日志、评测脚本及恢复凭据。本文日期按洛杉矶时间，实验目录保留原有 UTC 编号。
 
+2026 年 12 月 16 日更新。新增 5,994 局正式记录，含 MineDojo-300 的 2,700 局、MCU Mini 的 900 局与 e4L 的 All zero 2,394 局。补测沿用原有检查点，没有新增训练。首轮报告保留当时的模型范围，最终结论以[全模型报告](../../outputs/analysis/ec_evidence_20261217/README.md)及[终局复核](../../outputs/analysis/ec_evidence_20261217/final/README.md)为准。
+
 ## 先复核已经完成的实验
 
 在 Linux 上使用支持 SHA-256 仓库的 Git（本次使用 2.43）和 Python 3.10+。运行下列命令不需要模型、GPU、Minecraft 或原服务器目录。校验命令应在仓库根目录执行。
@@ -15,6 +17,7 @@ git rev-parse HEAD
 sha256sum --quiet -c docs/migration/SHA256SUMS
 python3 tools/verify_openha_all.py
 python3 tools/verify_extended_evals.py
+python3 tools/verify_final_evals.py
 ```
 
 [逐局复核脚本](../../tools/verify_openha_all.py) 读取 6 个模型各 8 个工作进程的终局记录。每个模型有 798 条任务记录、2,394 局。对齐任务与种子，按 6 个模型的共同无效掩码排除 1 局，先算每条任务记录的成功率，再按采集、GUI、战斗三组等权计算宏平均。脚本同时和 [六模型原始报告](../../outputs/eval/ec_phase2_all/extensions/ecL/analysis.json) 比对。
@@ -33,16 +36,28 @@ python3 tools/verify_extended_evals.py
 | 两次序列及延长训练 | [All 六模型表](../../outputs/eval/ec_phase2_all/extensions/ecL/table.md)、[延长训练与优化器消融](../../outputs/rl_runs/_launch/ec_remaining_20261210/final/report.md)、[eor 配对差值](../../outputs/analysis/eor_final_20261213T060816Z/paired_differences.csv) |
 | 评测协议 | [任务清单](../../configs/ec_openha_all_manifest.json)、[统计口径](../paper_metrics_20261205.md)、[扩展评测协议](../ec_robust_launch_20261213.md) |
 | MCU All hard | [试跑](../../outputs/eval/ec_robust_20261213/pilot/table.md) · [正式六模型状态](../../outputs/eval/ec_robust_20261213/archived_models.json) · [主表](../../outputs/eval/ec_robust_20261213/hard/table.md) |
-| MCU Mini | [三模型主表](../../outputs/eval/ec_mcu_mini_20261213/mini/table.md) · [Hard 与 Mini 复核](../../outputs/analysis/ec_eval_review_20261214T1431Z/README.md) |
+| MCU Mini 首轮 | [三模型主表](../../outputs/eval/ec_mcu_mini_20261213/mini/table.md) · [Hard 与 Mini 复核](../../outputs/analysis/ec_eval_review_20261214T1431Z/README.md) |
 | MineDojo-300 首轮 | [协议](../ec_mcu_queue_20261213.md) · [三模型主表](../../outputs/eval/ec_minedojo300_20261214r1/minedojo300/table.md) · [逐任务对比与曲线](../../outputs/analysis/ec_minedojo_final_20261215T0323Z/README.md) |
+| MCU Mini 六模型 | [完整表](../../outputs/eval/ec_mcu_mini_extra_20261215/mini/table.md) · [逐任务数据](../../outputs/analysis/ec_evidence_20261217/mini_six/tasks.csv) · [预检与恢复](../ec_paper_followup_8gpu_20261216.md) |
+| MineDojo-300 六模型 | [完整表](../../outputs/eval/ec_minedojo300_extra_20261215r1/minedojo300/table.md) · [独立复核](../../outputs/analysis/ec_minedojo_six_20261215T1101Z/README.md) · [预算数据](../../outputs/analysis/ec_minedojo_budget_20261215/) |
+| All 延长对照 | [四模型比较](../../outputs/eval/ec_phase2_all/extensions/e4L/table.md) · [四模型和七模型并列](../../outputs/analysis/ec_evidence_20261217/final/all_scores.csv) |
+| 消融与训练统计 | [任务族分解](../../outputs/analysis/ec_evidence_20261217/controls_by_family.csv) · [留出分析](../../outputs/analysis/ec_evidence_20261217/controls_heldout.csv) · [训练样本统计](../../outputs/analysis/ec_evidence_20261217/final/supervision.csv) |
+
+[最终复核工具](../../tools/verify_final_evals.py)读取未压缩的终局记录和任务计划，重算开发集 137 项、训练评测 138 项以及四套正式评测。它检查各模型任务与种子、共同排除项、两序列均值和增益，并与 [scores.csv](../../outputs/analysis/ec_evidence_20261217/scores.csv) 和 [primary.csv](../../outputs/analysis/ec_evidence_20261217/primary.csv) 逐项比对。工具只复算点估计。重采样、行为分析和绘图所需的依赖见相应研究脚本。
 
 [扩展评测复核脚本](../../tools/verify_extended_evals.py)直接校对 3 份试次清单和 96 个 worker 的终局文件、初始化摘要及完成标记。Hard 从每个模型的 2,394 局中剔除共同无效的 3 个试次，按记录和类别两级平均，300 局试跑单列。Mini 每模型 30 项各 10 局。MineDojo-300 每模型 300 项各 3 局。后两项按任务等权，三模型都没有无效局。脚本复算成功率，区间和预算曲线的计算见各报告所列分析脚本。
 
 **MineDojo-300 只计合并后的终局表。** 原目录 [ec_minedojo300_20261213](../../outputs/eval/ec_minedojo300_20261213/) 的失败标记记录共享盘中断。恢复目录中的 [recovery.json](../../outputs/eval/ec_minedojo300_20261214r1/recovery.json) 记录保留与重跑范围。GROW 已保留的 496 局和恢复执行的 404 局合计 900 局，40 个未完整提交的试次包含在后者中。脚本逐 worker 核对合并文件，防止重复计分。ec1 和 ecL 各 900 局。请勿重启历史控制器或沿用旧 PID。
 
+## 如何合并补测记录
+
+- **Mini 与 MineDojo-300。** 各自先跑 GROW、ec1、ecL，再补 e4、e4b、ec0。两份补测计划相对原计划只改了模型列表。正式总数分别为 1,800 局和 5,400 局。MineDojo 只取 [r1](../../outputs/eval/ec_minedojo300_extra_20261215r1/complete.json) 的新增模型，启动失败目录没有正式终局。Mini 交接中断前 e4、e4b 各 300 局已完成，[恢复记录](../../outputs/eval/ec_mcu_mini_extra_20261215/resume.json)只新增 ec0 的 300 局。旧失败标记、预检及交接文件用于审计，详见[最后的总控回执](../../outputs/eval/ec_paper_resume_20261217/complete.json)。
+- **All zero。** 七模型共 16,758 条终局，GROW 有一个无效位置，故主表每模型用 2,393 个共同有效位置。序列 0 的 e4、ec0、e4L、ecL 均无无效位置，延长对照每模型用满 2,394 个位置。两表使用相同原始行，不能相加。ecL 在两表分别为 70.06% 和 70.10%。
+- **画面材料。** [精选图册与逐帧索引](../ec_mc_visual_materials_20261215.md)已按文件归档。复核精选集可在 `outputs/analysis/ec_mc_materials_20261215/MC_frames` 运行 `sha256sum --quiet -c SHA256SUMS`。两份原机 ZIP、完整观测序列和排版临时目录留在服务器。复核评测分数无需这些材料。
+
 ## 还原较大的记录
 
-大部分报告、代码、参数和逐局结果可直接打开。日志、SFT 索引、逐请求记录、早期轨迹等压缩为同目录的 `.zst` 文件。每个 `*_frames` 目录的 `metadata-*.tar.zst` 包含该实验按原相对路径保存的 `meta.json`。训练截图另存。机器需提供系统 libzstd（Ubuntu 软件包 `libzstd1`）。建议在新克隆中操作，展开时建议额外预留至少 50 GB。
+大部分报告、代码、参数和逐局结果可直接打开。日志、SFT 索引、逐请求记录、早期轨迹等压缩为同目录的 `.zst` 文件。每个 `*_frames` 目录的 `metadata-*.tar.zst` 包含该实验按原相对路径保存的 `meta.json`。完整训练截图另存，论文精选图册单独保留。机器需提供系统 libzstd（Ubuntu 软件包 `libzstd1`）。建议在新克隆中操作，展开时建议额外预留至少 50 GB。
 
 ```bash
 # 仅读取和校验，保持压缩状态
@@ -51,7 +66,7 @@ python3 tools/restore_snapshot.py
 python3 tools/restore_snapshot.py --records
 ```
 
-[清单](compressed.json) 每行依次记录原路径、展开字节数、展开 SHA-256、压缩字节数，元数据包另带成员数。共 2,626 个压缩文件，含 2,579 份独立记录和 47 个分组包，可还原 43,758 份逐局元数据。工具不覆盖内容不同的已有文件，完整性校验以公开副本为准。历史脚本中的旧哈希可能指向原始私有日志。
+[清单](compressed.json) 每行依次记录原路径、展开字节数、展开 SHA-256、压缩字节数，元数据包另带成员数。共 2,738 个压缩文件，含 2,691 份独立记录和 47 个分组包，可还原 43,758 份逐局元数据。工具不覆盖内容不同的已有文件，完整性校验以公开副本为准。历史脚本中的旧哈希可能指向原始私有日志。
 
 ## 补齐源码与运行环境
 

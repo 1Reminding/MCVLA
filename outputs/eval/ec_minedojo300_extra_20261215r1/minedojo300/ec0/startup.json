@@ -1,0 +1,9 @@
+{
+  "model": "ec0",
+  "suite": "minedojo300",
+  "utc": "2026-12-15T06:36:50.909686+00:00",
+  "gpus": 8,
+  "observed": 64,
+  "requests": 64,
+  "completed": 0
+}

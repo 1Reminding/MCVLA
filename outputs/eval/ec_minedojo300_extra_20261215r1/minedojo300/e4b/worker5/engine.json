@@ -1,0 +1,18 @@
+{
+  "model": "e4b",
+  "gpu": 5,
+  "utc": "2026-12-15T05:06:40.198413+00:00",
+  "options": {
+    "model": "/mnt/chenhanting/liyang/xingqinghua/MCVLA/outputs/rl_runs/e4b/hf/step_150",
+    "tensor_parallel_size": 1,
+    "trust_remote_code": true,
+    "gpu_memory_utilization": 0.8,
+    "max_model_len": 32768,
+    "enable_prefix_caching": false,
+    "limit_mm_per_prompt": {
+      "image": 1
+    },
+    "enforce_eager": true
+  },
+  "plan_sha256": "4d33e3f8a4c016369427dcb9d17aa20bea79b9eed2429d1c6756a7c5d80c845c"
+}
